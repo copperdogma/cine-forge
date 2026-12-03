@@ -17309,6 +17309,16 @@
       "retryWhen": [],
       "attempts": [
         {
+          "id": "064",
+          "date": "2026-12-03",
+          "approach": "Exact production ScriptBible prompt and strict schema on Open Frequency. The answer duplicates the morning resolution in two acts and fails the source partition hard gate. The fresh Gemini control was gated and did not run.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-subject-model-or-source-grounding-evidence"
+          ]
+        },
+        {
           "id": "049",
           "date": "2026-10-07",
           "approach": "Fresh medium-adaptive/low-disabled/high-adaptive Haiku5.5 value calibration; source-grounded progressive stop, no default change",
@@ -17542,14 +17552,14 @@
         "whyNow": "Attempt 038 exact-runtime synthetic Open Frequency progressive stop. Direct xAI Responses returned exact grok-4.7 identity, terminal provider-strict ScriptBible JSON, low reasoning, store=false, and reconciled provider-reported cost. The recorded aggregate 0.80995 is below 0.90. Offline source adjudication replayed the unchanged scorer at 0.6999 hard / 0.8967 raw: four theme deductions are faithf…",
         "retryTriggerStatus": "exhausted",
         "retryWhen": [
-          "new-subject-model"
+          "new-subject-model-or-source-grounding-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-10-07",
+          "date": "2026-12-03",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "049",
-          "summary": "Fresh medium-adaptive/low-disabled/high-adaptive Haiku5.5 value calibration; source-grounded progressive stop, no default change"
+          "sourceId": "064",
+          "summary": "Exact production ScriptBible prompt and strict schema on Open Frequency. The answer duplicates the morning resolution in two acts and fails the source partition hard gate. The fresh Gemini control was gated and did not run."
         }
       }
     },
@@ -17723,6 +17733,16 @@
       "compromiseIds": [],
       "retryWhen": [],
       "attempts": [
+        {
+          "id": "064",
+          "date": "2026-12-03",
+          "approach": "First matched authored v4 case. Routed strict request, dated generation receipt, original five-media admission and adapter replay passed. GLM missed visible gradual figure growth and teal. Retain Sol 6.1 and Luna headless references.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-subject-model-or-source-grounding-evidence"
+          ]
+        },
         {
           "id": "063",
           "date": "2026-11-18",
@@ -18007,14 +18027,14 @@
         "whyNow": "Attempt060; six complete source-adjudicated v4 outputs; 0/6 full quality. Subject means use complete outputs. The result also records original Carbon002 MAX_TOKENS and its charged repair.",
         "retryTriggerStatus": "exhausted",
         "retryWhen": [
-          "new-subject-model-or-source-backed-corpus"
+          "new-subject-model-or-source-grounding-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-11-18",
+          "date": "2026-12-03",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "063",
-          "summary": "Scout 119 first matched authored v4 case with native Gemini, fresh Sol and Luna, strict adapter replay, fixed blind Opus and original-pixel review. Neon makes an unsupported camera claim and incorrectly reports prop enlargement. It also misses both operational targets. All six physical calls settled at USD0.128053175 of USD7."
+          "sourceId": "064",
+          "summary": "First matched authored v4 case. Routed strict request, dated generation receipt, original five-media admission and adapter replay passed. GLM missed visible gradual figure growth and teal. Retain Sol 6.1 and Luna headless references."
         }
       }
     },
@@ -18718,7 +18738,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 26 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 40 days old against a 14-day cadence; +1 more"
     ]
   }
 }

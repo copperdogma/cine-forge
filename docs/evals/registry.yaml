@@ -2632,6 +2632,27 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "064"
+        story: attempts/064-glm54-ordered-frames-and-script-bible.md
+        date: 2026-12-03
+        status: failed
+        worker_model: "Codex owner agent"
+        git_sha: "fd0cabc6007a583ae12758116e35ac41c5df65a2+scout124-glm54-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-124-glm54/manifest.json
+        retry_status: exhausted-until-new-trigger
+        subject_model: "z-ai/glm-5.4-20261202 high/4096 on OpenRouter PrimeIntellect"
+        approach: "First matched authored v4 case. Routed strict request, dated generation receipt, original five-media admission and adapter replay passed. GLM missed visible gradual figure growth and teal. Retain Sol 6.1 and Luna headless references."
+        score_before: 0.76110
+        score_after: 0.51645
+        latency_before: 8461
+        latency_after: 3176
+        cost_before: 0.0099635
+        cost_after: 0.0049472
+        result_file: docs/evals/evidence/scout-124-glm54/frames-first-case.json
+        evidence_status: fresh-one-case-source-reviewed-progressive-screen
+        retry_when:
+          - condition: new-subject-model-or-source-grounding-evidence
+            note: "Reopen for a materially changed checkpoint or eligible new evidence of figure-scale grounding. The rest of the cohort and other settings were unmeasured."
       - id: "063"
         story: attempts/063-neon-ordered-frame-screen.md
         date: 2026-11-18
@@ -5093,6 +5114,27 @@ evals:
         note: "Production default retained: still the best non-preview value point despite a tiny quality gap to Gemini 3.1 Flash Lite."
 
     attempts:
+      - id: "064"
+        story: attempts/064-glm54-ordered-frames-and-script-bible.md
+        date: 2026-12-03
+        status: failed
+        worker_model: "Codex owner agent"
+        git_sha: "fd0cabc6007a583ae12758116e35ac41c5df65a2+scout124-glm54-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-124-glm54/manifest.json
+        retry_status: exhausted-until-new-trigger
+        subject_model: "z-ai/glm-5.4-20261202 low/8192 on OpenRouter PrimeIntellect"
+        approach: "Exact production ScriptBible prompt and strict schema on Open Frequency. The answer duplicates the morning resolution in two acts and fails the source partition hard gate. The fresh Gemini control was gated and did not run."
+        score_before: null
+        score_after: 0.70995
+        latency_before: null
+        latency_after: null
+        cost_before: null
+        cost_after: 0.0079896
+        result_file: docs/evals/evidence/scout-124-glm54/script-first-case.json
+        evidence_status: bounded-one-case-absolute-quality-rejection
+        retry_when:
+          - condition: new-subject-model-or-source-grounding-evidence
+            note: "Reopen for eligible evidence of correct scene partition and exact strict schema handling. Other effort settings and the second screenplay were unmeasured."
       - id: "049"
         story: attempts/049-haiku55-thinking-value.md
         date: 2026-10-07

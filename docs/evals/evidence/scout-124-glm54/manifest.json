@@ -1,0 +1,243 @@
+{
+  "base": "fd0cabc6007a583ae12758116e35ac41c5df65a2",
+  "branch": "codex/glm54-20261203-cine-forge",
+  "comparison_20261203": {
+    "frames": {
+      "physical_calls": 6,
+      "settled_usd": "0.073435375",
+      "unknown_usd": "0"
+    },
+    "script": {
+      "physical_calls": 2,
+      "settled_usd": "0.0340796",
+      "unknown_usd": "0"
+    }
+  },
+  "custody": "Owner isolated worktree retained. Raw synthetic material is ignored under output/evals/scout-124-glm54. No credential injected.",
+  "paid_commands": "Runner preflight, frames, script; reviewer frames, script via scripts/with_cine_forge_provider_env.py. Historical interrupted script receipt recovered without another POST. These identifiers have settled and are not repeat commands.",
+  "protected_synthetic_receipts": [
+    {
+      "bytes": 3135,
+      "path": "output/evals/scout-124-glm54/adapter/vfp_active_001-raw-envelope.json",
+      "sha256": "0bb6021546a553c3310194ad5003ef06e602dce5e2bb3f475f1beca7129102a5"
+    },
+    {
+      "bytes": 3573,
+      "path": "output/evals/scout-124-glm54/frames-adapter-result.json",
+      "sha256": "05d49574ab2376ca5a8cc8ba906bdd0ffb0fa9e50138286215c289e1dda731f7"
+    },
+    {
+      "bytes": 1679,
+      "path": "output/evals/scout-124-glm54/frames-generation.json",
+      "sha256": "0b3f429b9dee45351dd7cb20c41b69cc208484c6bf3804376b3b591fe3096ff4"
+    },
+    {
+      "bytes": 1707,
+      "path": "output/evals/scout-124-glm54/frames-glm-opus-raw.json",
+      "sha256": "9fa5c9499ff5779aef0c2305f1d8b151796ca6f794051ae446659fe0bbcbea0d"
+    },
+    {
+      "bytes": 94078,
+      "path": "output/evals/scout-124-glm54/frames-glm-opus-request.json",
+      "sha256": "a2c0bfd8a23549f1ea63a9763b8cf10c0f46e3a55716c3f75a8457a8b57cf6c9"
+    },
+    {
+      "bytes": 1646,
+      "path": "output/evals/scout-124-glm54/frames-luna-opus-raw.json",
+      "sha256": "324d7784319bd0415fe6fbe34ac7b0146732069b89354124d1c79b66ed385bfd"
+    },
+    {
+      "bytes": 93789,
+      "path": "output/evals/scout-124-glm54/frames-luna-opus-request.json",
+      "sha256": "c0d0ad5c7d520b52803593effd19a2fef3e77417a8bb1a6e4b4dff6e3c1a383e"
+    },
+    {
+      "bytes": 3127,
+      "path": "output/evals/scout-124-glm54/frames-raw.json",
+      "sha256": "7dd6fe6896bf5b7e592b330cf867c7bb3e789b4558328c57ddfaa07e3bccb04a"
+    },
+    {
+      "bytes": 100127,
+      "path": "output/evals/scout-124-glm54/frames-request.json",
+      "sha256": "6d1f099fbce4002857ac477a3ea5a10757fffbddd68a06a2bfb7eebbd4ebf866"
+    },
+    {
+      "bytes": 1890,
+      "path": "output/evals/scout-124-glm54/frames-sol-opus-raw.json",
+      "sha256": "651a04a1eed01acceae21ae087313f2ff46ffe79c2319174fd60c10f046ec11e"
+    },
+    {
+      "bytes": 94126,
+      "path": "output/evals/scout-124-glm54/frames-sol-opus-request.json",
+      "sha256": "2a03d62f64c17fcbd538a47bd140e1bd6b8310b99fc6f6810360cb6302317279"
+    },
+    {
+      "bytes": 13695,
+      "path": "output/evals/scout-124-glm54/luna/vfp_active_001-raw-envelope.json",
+      "sha256": "09d756a0f8048ebcf2c1dd28bac4a1a98ee47396e3774487941b589ea3f6c85f"
+    },
+    {
+      "bytes": 3160,
+      "path": "output/evals/scout-124-glm54/luna-adapter-result.json",
+      "sha256": "183e31aa71dc8716fe4da35886040ebc52b8429e91ff246f43796b337216544b"
+    },
+    {
+      "bytes": 13696,
+      "path": "output/evals/scout-124-glm54/luna-raw.json",
+      "sha256": "1630c7f404f26bc78c28aa60f2eb1a5ebeef41b8c9e3fb5798842945caf8e88f"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-124-glm54/luna-request.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 8430,
+      "path": "output/evals/scout-124-glm54/script-adapter-result.json",
+      "sha256": "ebce7dd56edc610ddfece899a3d19d4432654a979632eb1ea721bb5b75978ffa"
+    },
+    {
+      "bytes": 1683,
+      "path": "output/evals/scout-124-glm54/script-generation.json",
+      "sha256": "9a61510a33077633ee98eec2694efd764d541f2115fcadc0530b3ccfbeeba124"
+    },
+    {
+      "bytes": 2411,
+      "path": "output/evals/scout-124-glm54/script-glm-opus-raw.json",
+      "sha256": "a03442b30cb23b1021beb281a75f230887e6cb9c5ba05f95c722f9ad208715c9"
+    },
+    {
+      "bytes": 13503,
+      "path": "output/evals/scout-124-glm54/script-glm-opus-request.json",
+      "sha256": "32738ca3b69eddb064a9f764cd381fe617e8e1359600e41bb91d7893821799c1"
+    },
+    {
+      "bytes": 7843,
+      "path": "output/evals/scout-124-glm54/script-raw.json",
+      "sha256": "492ae6a2c1ccfb6deec7ebc51cf90880b360b90f32f1d83e34e40d52479787ea"
+    },
+    {
+      "bytes": 12245,
+      "path": "output/evals/scout-124-glm54/script-request.json",
+      "sha256": "75abd21d7792526bdc23c183376144c3c82b6ef639e1e49e4579c68528bd3bd0"
+    },
+    {
+      "bytes": 8807,
+      "path": "output/evals/scout-124-glm54/sol/vfp_active_001-raw-envelope.json",
+      "sha256": "b0b0c5373c584950fd7c2ef0486d503329cf96ab2d2589174e1f60241d5a74e7"
+    },
+    {
+      "bytes": 3493,
+      "path": "output/evals/scout-124-glm54/sol-adapter-result.json",
+      "sha256": "42a8c668c396627a8a4ec8397ece0106d588b2af6d1122bb3fb73f8631567b03"
+    },
+    {
+      "bytes": 8808,
+      "path": "output/evals/scout-124-glm54/sol-raw.json",
+      "sha256": "a82a6d760326c6eaaa40cef9f5d937fe94588b8a04dc615430cd29d7b0bcbbf9"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-124-glm54/sol-request.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    },
+    {
+      "bytes": 41493,
+      "path": "output/evals/scout-124-glm54/source-inspection.jpg",
+      "sha256": "0fb33a04f7c06c8304146137a3b0874f64eade2e49f6c0661dcd78765f17c851"
+    }
+  ],
+  "tracked_evidence": [
+    {
+      "bytes": 11588,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-calltime-runner.py.txt",
+      "sha256": "7bd90d5e7a9286281fb617375cec535e8c2317e986319c8e0ba4372b3a2f9b61"
+    },
+    {
+      "bytes": 9970,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-first-case.json",
+      "sha256": "62718946c9f026d76c1650359355c4689073700524178712d7cf81bacff87758"
+    },
+    {
+      "bytes": 2278,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-freeze.json",
+      "sha256": "1bce8f3e7b03517f1c1828235cc59cce70f3efb53c403eb3d5707c5aa20a31b9"
+    },
+    {
+      "bytes": 187,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-ledger.json",
+      "sha256": "b8445818f51206a070575947fe550587048e7804de45efd6a52950a1e5f14492"
+    },
+    {
+      "bytes": 846,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-review-ledger.json",
+      "sha256": "536d647ebf8bf0890f81a03545456535dad6620f45d269ae243d8f9704f09fc1"
+    },
+    {
+      "bytes": 1655,
+      "path": "docs/evals/evidence/scout-124-glm54/frames-transport.json",
+      "sha256": "bc12e17a2e54c54729c685454cbd75f79ca29e73686a7766f7fd7cdfdae867fd"
+    },
+    {
+      "bytes": 10150,
+      "path": "docs/evals/evidence/scout-124-glm54/review-calltime-runner.py.txt",
+      "sha256": "7ab1c4c61aa847d1f8ea4f9702c83138c41e54726112151bb0b9eaa6e8afd521"
+    },
+    {
+      "bytes": 1965,
+      "path": "docs/evals/evidence/scout-124-glm54/route.json",
+      "sha256": "cb730c86dfebf875062c058cce7404f1860c18ab748cbb19333b069bae5bffca"
+    },
+    {
+      "bytes": 11373,
+      "path": "docs/evals/evidence/scout-124-glm54/script-calltime-runner.py.txt",
+      "sha256": "53f2fb8fb4f6c0be9fe4339e0fb9688d6b41114d16a4d4c852f3b36b43a80bce"
+    },
+    {
+      "bytes": 10142,
+      "path": "docs/evals/evidence/scout-124-glm54/script-first-case.json",
+      "sha256": "54e5acb295444927846dd10cccab0cf14bcade7c18600011923b65c1729e864a"
+    },
+    {
+      "bytes": 1425,
+      "path": "docs/evals/evidence/scout-124-glm54/script-freeze.json",
+      "sha256": "e4cc67189ce237ce650f59e22f9f96b6e128ef6f23565fc107f4b7f454cc06d6"
+    },
+    {
+      "bytes": 240,
+      "path": "docs/evals/evidence/scout-124-glm54/script-ledger.json",
+      "sha256": "ab3d439eb4daea360363193942a8722c15e7e1a5569653c361e4959df7e181fc"
+    },
+    {
+      "bytes": 161,
+      "path": "docs/evals/evidence/scout-124-glm54/script-review-ledger.json",
+      "sha256": "76217436cd4741950ca0997c1ed824be97e1c2aa66700dd27b828749d6e109b4"
+    },
+    {
+      "bytes": 1870,
+      "path": "docs/evals/evidence/scout-124-glm54/script-transport.json",
+      "sha256": "d54b53685c86d60d58cfe570db8e26b91ce1b598f50afde2fcc02cc92272d3e3"
+    },
+    {
+      "bytes": 2651,
+      "path": "docs/evals/evidence/scout-124-glm54/source-inspection.json",
+      "sha256": "09c511cdeecbd9b14549d45220d50fe908fa6b5fa1d9edfd83acef30d48dc2ae"
+    },
+    {
+      "bytes": 8267,
+      "path": "docs/evals/attempts/064-glm54-ordered-frames-and-script-bible.md",
+      "sha256": "df3007dfb7c100cb8ad374fab6c6562baa07be4c13204d5191e3c741366c9efc"
+    },
+    {
+      "bytes": 10241,
+      "path": "benchmarks/scripts/review_glm54_cineforge_screen.py",
+      "sha256": "04d5093f2d6cd42229f291eb14c36fb6d5ed930d0c5f1c935ba7cdee35ae3a73"
+    },
+    {
+      "bytes": 12156,
+      "path": "benchmarks/scripts/run_glm54_cineforge_screen.py",
+      "sha256": "b185b62744f8a6c3e6f3d3cc7fb84f33c41125a3244a3d948d722ab8982387ad"
+    }
+  ],
+  "worktree": "/Users/cam/.codex/worktrees/glm54-20261203/cine-forge"
+}

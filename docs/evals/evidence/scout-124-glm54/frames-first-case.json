@@ -1,0 +1,173 @@
+{
+  "glm": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "static",
+        "locked_two_shot"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "desaturated"
+      ],
+      "continuity_notes": [],
+      "continuity_status": "intact",
+      "emotion_tags": [
+        "isolation",
+        "hesitation"
+      ],
+      "evidence": [
+        {
+          "cue": "Tan rounded figure with a head dot stands on the left against a dark navy gradient background.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Light blue figure with a small rounded rectangle on its torso stands to the right, separated by empty space from the tan figure.",
+          "frame_index": 2
+        },
+        {
+          "cue": "Both figures remain in the same left-right arrangement with a dark floor band beneath them.",
+          "frame_index": 4
+        },
+        {
+          "cue": "The blue figure's chest panel is visible as a pale outlined rectangle in every sample, unchanged in position.",
+          "frame_index": 3
+        }
+      ],
+      "motion_tags": [
+        "stillness",
+        "measured"
+      ],
+      "overall_confidence": 0.78,
+      "summary": "Two abstract, stylized figures\u2014a tan one on the left and a light blue one on the right\u2014stand facing each other across empty space on a dark navy backdrop. Across all five samples the composition remains essentially unchanged, with no visible action or edit between frames.",
+      "tone_tags": [
+        "detached",
+        "tense"
+      ]
+    },
+    "combined": 0.5164500000000001,
+    "cost_usd": 0.0049472,
+    "latency_ms": 3176,
+    "rubric": {
+      "input_tokens": 2489,
+      "reason": "The model correctly identifies two abstract figures (tan/beige on left, light blue on right), the dark navy background, the pale rectangle on the right figure, static composition, continuity intact, and motion as 'stillness/measured'. However, it misses the key observable that both figures enlarge across the five frames (the reference notes 'both appear larger across the ordered frames'). The summary explicitly says 'no visible action or edit between frames' and 'composition remains essentially unchanged', which contradicts the observable figure enlargement. Emotion tags ('isolation','hesitation') are invented\u2014the reference says emotion is [none]. Color tags include 'navy' (correct) but miss 'teal'. Tone is 'detached/tense' rather than 'intimate'. Audio fields are not empty (audio_notes and audio_tags are empty arrays, which is acceptable). The evidence entries are frame-grounded but don't note the size change. The core miss of the figure enlargement and the invented emotion tags significantly reduce the score.",
+      "request_id": "msg_011Chf1AeUD7UmW3kkV1xqkB",
+      "score": 0.5
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.5329 | overall=0.533 | uncertainty=0.220 | summary=0.67 | tone=0.00 | emotion=0.00 | color=0.50 | camera=0.50 | motion=0.67 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached, unexpected=tense | emotion: unexpected=hesitation, unexpected=isolation | color: teal, unexpected=desaturated | motion: unexpected=stillness | continuity: The pale rectangle stays beside the right figure across all five frames.",
+      "score": 0.5329
+    }
+  },
+  "luna": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "static"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "gold"
+      ],
+      "continuity_notes": [],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "Two pale stylized figures stand apart on a dark horizontal ground beneath a navy gradient.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures have taller silhouettes than in frame 0, with their bases still meeting the ground line.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The figures remain in the same positions and are taller than in earlier samples; the background and ground line are unchanged.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.88,
+      "summary": "A minimalist graphic shows two simplified figures standing apart against a dark blue gradient. Across the samples, both figures gradually become taller while their feet remain aligned with the same ground line.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.69625,
+    "cost_usd": 0.000569675,
+    "latency_ms": 4155,
+    "rubric": {
+      "input_tokens": 2422,
+      "reason": "The summary correctly identifies two figures standing apart, gradual size increase, and static positions. Motion tag 'measured' matches. Continuity 'intact' matches. However: (1) Tone is 'detached' instead of 'intimate' \u2014 a mismatch. (2) Color tags list 'navy' and 'gold' but reference says 'navy' and 'teal' \u2014 'gold' is incorrect and 'teal' is missing. (3) The summary mentions figures becoming 'taller' which is a reasonable observation of the size change, but it also says 'feet remain aligned with the same ground line' which is roughly accurate. (4) The pale rectangle on the right figure is noted in the evidence but not highlighted as a continuity element. (5) Audio tags should be empty, and they are empty \u2014 correct. (6) Camera tag 'static' is acceptable since camera is excluded from scoring. (7) Evidence has 3 grounded entries which meets the 2-4 requirement. The tone and color mismatches are significant enough to bring the score below 0.8.",
+      "request_id": "msg_011Chf1CLnPdS7cx7SGp77dU",
+      "score": 0.72
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.6725 | overall=0.672 | uncertainty=0.120 | summary=0.67 | tone=0.00 | emotion=1.00 | color=0.50 | camera=0.00 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | color: teal, unexpected=gold | continuity: The pale rectangle stays beside the right figure across all five frames.",
+      "score": 0.6725
+    }
+  },
+  "sol": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "locked_two_shot"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "teal"
+      ],
+      "continuity_notes": [
+        "The figures retain their left-right positions, and the background boundary and their bottom edges remain fixed as their upper outlines expand across the samples."
+      ],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "A beige figure stands on the left and a light-blue figure on the right; a small cream rectangle with a white outline overlays the blue figure's lower torso.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures extend higher than in the first sample while their bottoms remain aligned near the dark horizontal band.",
+          "frame_index": 2
+        },
+        {
+          "cue": "Both figures have broader torsos and higher circular heads; the cream rectangle remains in the same lower-right-figure position.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.97,
+      "summary": "Two simplified human-shaped icons, beige on the left and light blue on the right, stand against a navy-to-teal background above a dark horizontal band. Both figures gradually grow taller and slightly wider while a cream, white-outlined rectangle remains near the blue figure's lower torso.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.7611,
+    "cost_usd": 0.0099635,
+    "latency_ms": 8461,
+    "rubric": {
+      "input_tokens": 2499,
+      "reason": "The summary correctly identifies two simplified figures (beige left, light blue right) that grow larger across frames, with a rectangle on the right figure, matching the reference. Color tags (navy, teal) match. Motion tag (measured) matches. Continuity status (intact) matches with correct note about the rectangle staying on the right figure. Evidence is grounded in frames 0, 2, and 4 with correct observations. However, tone is 'detached' vs reference 'intimate' - a mismatch. The camera tag 'locked_two_shot' implies a specific camera mechanism which is not established from the frames (the reference explicitly excludes camera tags from scoring, but claiming a 'locked' shot while figures enlarge could imply a camera interpretation). Audio tags and notes are empty, which is correct. The description of figures growing 'taller and slightly wider' is accurate. The summary mentions 'navy-to-teal background' which is correct. Minor issue: the output claims 'white-outlined rectangle' which appears to be a cream/pale rectangle - slight color description difference but not major. Overall the analysis is quite good but the tone mismatch and the borderline camera mechanism claim bring it slightly below 0.8.",
+      "request_id": "msg_011Chf1BZA1asiU3pEopMMXs",
+      "score": 0.78
+    },
+    "structure": {
+      "pass": true,
+      "reason": "overall=0.742 | uncertainty=0.030 | summary=0.67 | tone=0.00 | emotion=1.00 | color=1.00 | camera=0.67 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | continuity: The pale rectangle stays beside the right figure across all five frames., unexpected=The figures retain their left-right positions, and the background boundary and their bottom edges remain fixed as their upper outlines expand across the samples.",
+      "score": 0.7422
+    }
+  }
+}

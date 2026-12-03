@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026-12-03-01] — GLM 5.4 ordered-frame and ScriptBible screens
+
+- Recorded the matched synthetic ordered-frame screen and retained Sol 6.1 and
+  Luna after GLM missed visible figure growth.
+- Retained Gemini 3.5 Flash-Lite after GLM repeated the final Open Frequency
+  scene as two acts. Eight requests settled at US$0.107514975.
+
 ## [2026-11-17-01] — GPT-6.2 Sol ordered-frame screen (Story 236)
 
 - Recorded one matched v4 case with strict native Responses, three blind

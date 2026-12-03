@@ -1,0 +1,41 @@
+{
+  "cap_usd": "1.25",
+  "files": [
+    {
+      "bytes": 7942,
+      "path": "benchmarks/runtime_tasks/script-bible-runtime.yaml",
+      "sha256": "a63892417bd70dc7dece148c8a51b4b655fe6292b08fc7c643fccbcfb090d095"
+    },
+    {
+      "bytes": 3899,
+      "path": "benchmarks/golden/open-frequency-script-bible.json",
+      "sha256": "1bcef2cef929850f025a64701edf3b04bcdb7b88f5e916f753aea76d91232368"
+    },
+    {
+      "bytes": 20039,
+      "path": "benchmarks/scorers/script_bible_scorer.py",
+      "sha256": "87a3fa7a91ff47a7edf63ea2bbacae7cb16412e205542359da19f2e224f1c6d9"
+    },
+    {
+      "bytes": 7150,
+      "path": "src/cine_forge/modules/ingest/script_bible_v1/main.py",
+      "sha256": "7361da008a1d058fcae7e9e8733128a60e459d4677612a7f11681bdeda54376d"
+    },
+    {
+      "bytes": 3447,
+      "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+      "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+    },
+    {
+      "bytes": 11373,
+      "path": "benchmarks/scripts/run_glm54_cineforge_screen.py",
+      "sha256": "53f2fb8fb4f6c0be9fe4339e0fb9688d6b41114d16a4d4c852f3b36b43a80bce"
+    }
+  ],
+  "full_request_custody": "approved authored synthetic content, owner ignored output",
+  "request": {
+    "bytes": 12245,
+    "path": "output/evals/scout-124-glm54/script-request.json",
+    "sha256": "75abd21d7792526bdc23c183376144c3c82b6ef639e1e49e4579c68528bd3bd0"
+  }
+}

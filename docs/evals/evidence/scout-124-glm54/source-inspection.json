@@ -1,0 +1,109 @@
+{
+  "approximate_color_threshold_pixel_boxes": [
+    {
+      "file": "frame_00.jpg",
+      "left_figure": [
+        130,
+        124,
+        209,
+        250
+      ],
+      "right_figure": [
+        428,
+        120,
+        512,
+        250
+      ]
+    },
+    {
+      "file": "frame_01.jpg",
+      "left_figure": [
+        130,
+        122,
+        210,
+        250
+      ],
+      "right_figure": [
+        427,
+        114,
+        513,
+        250
+      ]
+    },
+    {
+      "file": "frame_02.jpg",
+      "left_figure": [
+        128,
+        116,
+        213,
+        250
+      ],
+      "right_figure": [
+        425,
+        109,
+        515,
+        250
+      ]
+    },
+    {
+      "file": "frame_03.jpg",
+      "left_figure": [
+        127,
+        110,
+        213,
+        250
+      ],
+      "right_figure": [
+        424,
+        103,
+        516,
+        250
+      ]
+    },
+    {
+      "file": "frame_04.jpg",
+      "left_figure": [
+        125,
+        106,
+        215,
+        250
+      ],
+      "right_figure": [
+        422,
+        100,
+        518,
+        250
+      ]
+    }
+  ],
+  "limitations": "Tone and color naming may be interpretive. The bound check is local only.",
+  "ordered_frames": "Both upper outlines rise and forms widen with near-fixed horizontal centers. The background and pale rectangle hold. Motion mechanism is not identified.",
+  "original_files_verified_in_wire": [
+    {
+      "bytes": 12984,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_00.jpg",
+      "sha256": "f6a684176e3dcbbd98bab53ea2e2028aa106b6f6c77eb6188da53fe2249e1d84"
+    },
+    {
+      "bytes": 12943,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_01.jpg",
+      "sha256": "9c6255a0ea90a52743030e04ef4176354818b7b763058a7791d4817594e2cde5"
+    },
+    {
+      "bytes": 13273,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_02.jpg",
+      "sha256": "390f81ee5fa4010fad72320fc4cca5b34d09d66d84637ce554b61c996c79ef24"
+    },
+    {
+      "bytes": 13223,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_03.jpg",
+      "sha256": "12cd1cb4d48b91ac9e06e621f54a2a892ec97d55d69c99bbe7047a77292d4576"
+    },
+    {
+      "bytes": 13602,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_04.jpg",
+      "sha256": "96d44f0822096afd1fa3a0c4e9d83b5428fd41ef0303f4e95a27963875dec49c"
+    }
+  ],
+  "script_bible": "Open Frequency contains four unique scene headings. GLM assigned acts 3 and 4 to the single morning studio scene. It gets all three terminal beats."
+}

@@ -1,0 +1,60 @@
+{
+  "adapter_error": null,
+  "adapter_replayed": true,
+  "exact_dated_identity_proven": true,
+  "finish_reason": "stop",
+  "generation": {
+    "finish_reason": "stop",
+    "generation_time": 2934,
+    "model": "z-ai/glm-5.4-20261202",
+    "native_tokens_cached": 0,
+    "native_tokens_completion": 308,
+    "native_tokens_prompt": 3096,
+    "native_tokens_reasoning": 55,
+    "num_input_audio_prompt": null,
+    "num_media_prompt": 5,
+    "provider_name": "PrimeIntellect",
+    "provider_responses": [
+      {
+        "model_permaslug": "z-ai/glm-5.4-20261202",
+        "provider_name": "PrimeIntellect",
+        "status": 200
+      }
+    ],
+    "response_cache_source_id": null,
+    "total_cost": 0.0049472
+  },
+  "http_status": 200,
+  "latency_seconds": 3.176,
+  "provider": "PrimeIntellect",
+  "receipt": {
+    "bytes": 3127,
+    "path": "output/evals/scout-124-glm54/frames-raw.json",
+    "sha256": "7dd6fe6896bf5b7e592b330cf867c7bb3e789b4558328c57ddfaa07e3bccb04a"
+  },
+  "reported_model": "z-ai/glm-5.4",
+  "request_id": "gen-1796310378-CZ7AZrIOK63grWwOz3xQ",
+  "usage": {
+    "completion_tokens": 308,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 55
+    },
+    "cost": 0.0049472,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.001232,
+      "upstream_inference_cost": 0.0049472,
+      "upstream_inference_prompt_cost": 0.0037152
+    },
+    "is_byok": false,
+    "prompt_tokens": 3096,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "total_tokens": 3404
+  }
+}

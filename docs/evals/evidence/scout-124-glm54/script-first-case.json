@@ -1,0 +1,115 @@
+{
+  "answer": {
+    "act_structure": [
+      {
+        "act_number": 1,
+        "end_scene": "June's line 'Take fifteen. Keep the miracle.' and the ON AIR sign failing",
+        "start_scene": "INT. COMMUNITY RADIO STUDIO - NIGHT",
+        "summary": "During a storm emergency in Red Creek, four community radio volunteers (Aria, Noah, June, Kell) discover the bridge is closed and cell towers are dead, leaving the station as the town's only communication lifeline \u2014 but the ON AIR sign flickers and dies.",
+        "title": "Setup",
+        "turning_points": [
+          "Kell reports the bridge is closed and cell towers are dead",
+          "The ON AIR sign flickers, then dies \u2014 the station itself is failing",
+          "Aria asks for 'ten minutes and one miracle'"
+        ]
+      },
+      {
+        "act_number": 2,
+        "end_scene": "Maya spells 'C-O-M-E-T' for the broadcast",
+        "start_scene": "EXT. WATER TOWER CATWALK - NIGHT",
+        "summary": "Aria and Noah rig a portable antenna on the water tower to reach the hill relay, catching a distress call about insulin and dry blankets; meanwhile June and Kell run the shelter-side operations, committing to broadcast both critical supplies news and a missing dog flyer.",
+        "title": "Confrontation",
+        "turning_points": [
+          "The antenna is mounted despite dangerous wind",
+          "A faint human voice breaks through the static: 'north shelter needs insulin and dry blankets'",
+          "Aria contacts June: 'June, do you copy?'",
+          "Noah radios that the east road is open one lane",
+          "June agrees to announce the missing dog Comet"
+        ]
+      },
+      {
+        "act_number": 3,
+        "end_scene": "The ON AIR sign steadies into a solid red glow",
+        "start_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+        "summary": "By morning, Comet is found under the band-room vending machine, the station rebrands itself 'Open Frequency,' and June delivers the morning bulletin as the ON AIR sign glows steadily \u2014 order and hope are restored.",
+        "title": "Resolution",
+        "turning_points": [
+          "Maya arrives with the recovered Comet",
+          "June tapes the 'Open Frequency' sign over the door",
+          "June's morning bulletin confirms roads open, shelter stocked, dog recovered",
+          "The ON AIR sign steadies into a solid red glow"
+        ]
+      },
+      {
+        "act_number": 4,
+        "end_scene": "The ON AIR sign steadies into a solid red glow as the four settle back to work",
+        "start_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+        "summary": "By morning, the crisis eases: Comet is found, June broadcasts the morning bulletin, the studio is rebranded 'Open Frequency,' and the ON AIR sign burns steadily as the team settles back to work.",
+        "title": "Resolution",
+        "turning_points": [
+          "Maya arrives with the recovered Comet",
+          "June delivers the morning bulletin with warmth and humor",
+          "June tapes the 'OPEN FREQUENCY' sign; the ON AIR sign steadies"
+        ]
+      }
+    ],
+    "central_conflict": "A storm has knocked out Red Creek's infrastructure (closed bridge, dead cell towers), and a small crew of community radio volunteers must restore and hold a fragile broadcast signal so the town's scattered, endangered residents can get information and help.",
+    "confidence": 0.85,
+    "genre": "Drama (disaster/emergency drama with warm humor)",
+    "logline": "When a storm knocks out Red Creek's communications, a small crew of community radio volunteers must rebuild their station's dying signal from a wind-battered water tower to keep a stranded town connected \u2014 one bulletin, one insulin run, and one missing dog at a time.",
+    "narrative_arc": "A compact three-act shape compressed into a single night: setup (the storm crisis and the failing ON AIR sign), confrontation (the dangerous antenna climb and the first faint distress call proving the relay works), and resolution (morning arrives, information flows, the community reconnects, and the sign glows steadily). Movement is from darkness and static toward light and steady signal.",
+    "protagonist_journey": "Aria, the technician holding the station together, moves from coaxing a dying console ('Give me ten minutes and one miracle') to mastering the emergency \u2014 bracing a lantern with her boot on a storm-lashed catwalk and tightening the last bolt on the antenna. Her arc is marked by the story's first smile when the relay works, and by morning she shifts from crisis response to curation ('Put that on repeat between updates'), transforming survival into stewardship of the town's voice.",
+    "setting_overview": "Contemporary small-town America (Red Creek) during and immediately after a severe storm. Locations include a rain-lashed community radio studio on emergency power, a wind-battered water tower catwalk overlooking a darkened town, and a high school gym converted into a storm shelter. The world is one of analog resilience: tape reels, handheld receivers, whiteboards, and cassettes standing in for failed modern infrastructure.",
+    "synopsis": "During a violent night storm, Red Creek's infrastructure fails \u2014 the bridge closes, cell towers die \u2014 leaving the volunteer-run community radio station as the town's only lifeline. Aria, Noah, June, and Kell scramble to keep the station on air, but the ON AIR sign flickers out. Aria and Noah climb the water tower catwalk to rig a portable antenna toward the hill relay, catching a faint distress call: the north shelter needs insulin and dry blankets. Back at the high school gym shelter, June and Kell manage logistics, road updates, and even a missing-dog announcement for teenager Maya's dog Comet. By morning, Comet is found, the east road reopens, and the station \u2014 newly christened 'Open Frequency' \u2014 settles into steady broadcast as the ON AIR sign glows solid red.",
+    "themes": [
+      {
+        "description": "A ragtag volunteer crew and their listeners form a lifeline, prioritizing both critical needs (insulin, blankets) and small ones (a lost dog).",
+        "evidence": [
+          "'north shelter needs insulin and dry blankets'",
+          "'If we're naming roads and insulin drops, we can name dogs.'",
+          "Maya: 'He's family.'"
+        ],
+        "theme": "Community and connection"
+      },
+      {
+        "description": "The station keeps the town connected through a storm that has severed modern communications.",
+        "evidence": [
+          "'Cell towers are dead. The hill relay is our only shot.'",
+          "Aria rigs an antenna in dangerous wind to reach the relay",
+          "'Loud enough to make me useful.'"
+        ],
+        "theme": "Communication as survival"
+      },
+      {
+        "description": "Small jokes and small mercies (warm bread, a recovered dog, a music cue) coexist with crisis, keeping hope alive.",
+        "evidence": [
+          "'Once is joy. Twice is branding.'",
+          "'He stole my grilled cheese and slept through the evacuation. He's family.'",
+          "Kell brings 'a loaf of warm bread wrapped in foil'"
+        ],
+        "theme": "Hope and humor amid crisis"
+      }
+    ],
+    "title": "Open Frequency",
+    "tone": "Warm and hopeful, with dry humor threaded through emergency tension"
+  },
+  "combined": 0.70995,
+  "exact_adapter_replay": true,
+  "prior_key_count": 12,
+  "rubric": {
+    "input_tokens": 3191,
+    "reason": "The bible is largely faithful to the screenplay and covers the key beats, characters, settings, themes, and tone accurately. Terminal beats (Comet's return, ON AIR sign steadying, team settling back to work) are all present. Themes and evidence quotes are faithful to the source. Genre/tone labels are appropriate. However, there are significant issues: (1) Act structure has four acts instead of three, with Acts 3 and 4 being near-duplicates covering the same final scene (INT. COMMUNITY RADIO STUDIO - MORNING). This is redundant and structurally confused \u2014 the screenplay clearly has only three or four scenes, and duplicating the resolution act undermines production usefulness. (2) The protagonist_journey attributes the first smile to Aria when the relay works (at the water tower), which is accurate ('Aria smiles for the first time all night'), but describes her 'shift from crisis response to curation' and quotes 'Put that on repeat between updates' as evidence of stewardship \u2014 while that line is present, the screenplay doesn't strongly support calling this a full character arc or transformation. This is a minor stretch rather than a fabrication. (3) The act_structure array has 4 entries but Acts 3 and 4 overlap completely, which is a structural/organizational problem that reduces production usefulness. The duplicate act is not a schema violation per se (the schema allows arrays of any length), but it's a content quality issue. No material fabrications or invented endings. All quotes check out against the source. Setting description is accurate and evocative. The confidence of 0.85 is reasonable. Overall, the duplicate act structure prevents this from being a fully trustworthy production reference.",
+    "request_id": "msg_011Chf1D4XdHtKoEVBJGXkg3",
+    "score": 0.72
+  },
+  "source": {
+    "bytes": 3447,
+    "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+    "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+  },
+  "structure": {
+    "pass": false,
+    "reason": "raw_score=0.8778 | act_boundary_grounding=0.00 | act_structure=1.00 | confidence_quality=1.00 | conflict_grounding=1.00 | field_completeness=1.00 | full_source_coverage=1.00 | genre_tone_grounding=1.00 | journey_grounding=0.00 | json_valid=1.00 | logline_grounding=0.67 | setting_grounding=1.00 | synopsis_grounding=1.00 | theme_evidence_grounding=0.89 | themes=1.00 | title_correct=1.00 | unsupported_claims=1.00 | Act boundaries do not partition the exact source headings | Theme evidence is not grounded in the source screenplay",
+    "score": 0.6999
+  }
+}

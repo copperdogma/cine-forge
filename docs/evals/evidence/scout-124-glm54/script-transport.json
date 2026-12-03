@@ -1,0 +1,69 @@
+{
+  "adapter_replayed": true,
+  "exact_dated_identity_proven": true,
+  "finish_reason": "stop",
+  "generation": {
+    "finish_reason": "stop",
+    "generation_time": 7227,
+    "model": "z-ai/glm-5.4-20261202",
+    "native_tokens_cached": 0,
+    "native_tokens_completion": 1395,
+    "native_tokens_prompt": 2008,
+    "native_tokens_reasoning": 0,
+    "num_input_audio_prompt": null,
+    "num_media_prompt": null,
+    "provider_name": "PrimeIntellect",
+    "provider_responses": [
+      {
+        "model_permaslug": "z-ai/glm-5.4-20261202",
+        "provider_name": "PrimeIntellect",
+        "status": 200
+      }
+    ],
+    "response_cache_source_id": null,
+    "total_cost": 0.0079896
+  },
+  "local_out_of_bound_mutants_rejected": true,
+  "provider": "PrimeIntellect",
+  "receipt": {
+    "bytes": 7843,
+    "path": "output/evals/scout-124-glm54/script-raw.json",
+    "sha256": "492ae6a2c1ccfb6deec7ebc51cf90880b360b90f32f1d83e34e40d52479787ea"
+  },
+  "reported_model": "z-ai/glm-5.4",
+  "request_id": "gen-1796310356-tghQghbv26lD80kHq4Ku",
+  "strict_json_schema": true,
+  "upstream_adversarial_constraint_probe": "not measured",
+  "usage": {
+    "completion_tokens": 1395,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "cost": 0.0079896,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.00558,
+      "upstream_inference_cost": 0.0079896,
+      "upstream_inference_prompt_cost": 0.0024096
+    },
+    "is_byok": false,
+    "prompt_tokens": 2008,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "total_tokens": 3403
+  },
+  "wire_numeric_constraints": {
+    "act_number": {
+      "minimum": 1
+    },
+    "confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0
+    }
+  }
+}

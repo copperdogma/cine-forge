@@ -1,0 +1,81 @@
+{
+  "authenticated_key_check_http": 200,
+  "endpoint": {
+    "context_length": 1048576,
+    "latency_last_30m": {
+      "p50": 985,
+      "p75": 1945,
+      "p90": 4664.600000000002,
+      "p99": 16174.000000000011
+    },
+    "max_completion_tokens": 131072,
+    "max_prompt_tokens": null,
+    "model_id": "z-ai/glm-5.4",
+    "model_name": "Z.ai: GLM 5.4",
+    "name": "PrimeIntellect | z-ai/glm-5.4-20261202",
+    "native_tools": {},
+    "perf_last_30m_by_workload": {
+      "text_generation": {
+        "latency": {
+          "p50": 985,
+          "p75": 1945,
+          "p90": 4664.600000000002,
+          "p99": 16174.000000000011
+        },
+        "request_count": 4109,
+        "throughput": {
+          "p50": 121,
+          "p75": 86,
+          "p90": 50,
+          "p99": 13.73
+        }
+      }
+    },
+    "pricing": {
+      "completion": "0.000004",
+      "discount": 0,
+      "input_cache_read": "0.0000001",
+      "prompt": "0.0000012"
+    },
+    "provider_name": "PrimeIntellect",
+    "quantization": "unknown",
+    "service_tier": null,
+    "status": 0,
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "response_format",
+      "structured_outputs",
+      "tools",
+      "tool_choice",
+      "logprobs",
+      "top_logprobs",
+      "reasoning_effort"
+    ],
+    "supports_diarization": false,
+    "supports_image_reference": false,
+    "supports_implicit_caching": true,
+    "supports_multiple_audio_references": false,
+    "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+    },
+    "supports_voice_cloning": false,
+    "tag": "primeintellect",
+    "throughput_last_30m": {
+      "p50": 121,
+      "p75": 86,
+      "p90": 50,
+      "p99": 13.73
+    },
+    "uptime_last_1d": 99.86111111111111,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100
+  },
+  "listed_zdr_no_safety_retention": true
+}
