@@ -1,0 +1,277 @@
+{
+  "base": "56b4fcb9c0cb3ca80f8b07712eeff86f87ab275c",
+  "branch": "codex/minimax-m4-20261204-cine-forge",
+  "case": "vfp_active_001",
+  "frozen_source": [
+    {
+      "bytes": 12064,
+      "path": "benchmarks/tasks/video-understanding.yaml",
+      "sha256": "7099a13de9353f374fd9f3f2fe3177208378e4ef697cbbedba74baec283b1733"
+    },
+    {
+      "bytes": 3101,
+      "path": "benchmarks/prompts/video-understanding.txt",
+      "sha256": "53ea0b8ef7487d8dcaea352c0eb133100e18eb45d78b953f2007f14148beb6e2"
+    },
+    {
+      "bytes": 9076,
+      "path": "benchmarks/scorers/video_understanding_scorer.py",
+      "sha256": "ee89f6458ed313d0b187f529f218eaeaced7af2a13f0b89ce44cf2c49f228738"
+    },
+    {
+      "bytes": 7132,
+      "path": "src/cine_forge/schemas/video_analysis.py",
+      "sha256": "dc92b71ebc183ee15e1a92aaac814317bca1f1a9c76ae075164071edfbee5a36"
+    },
+    {
+      "bytes": 12984,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_00.jpg",
+      "sha256": "f6a684176e3dcbbd98bab53ea2e2028aa106b6f6c77eb6188da53fe2249e1d84"
+    },
+    {
+      "bytes": 12943,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_01.jpg",
+      "sha256": "9c6255a0ea90a52743030e04ef4176354818b7b763058a7791d4817594e2cde5"
+    },
+    {
+      "bytes": 13273,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_02.jpg",
+      "sha256": "390f81ee5fa4010fad72320fc4cca5b34d09d66d84637ce554b61c996c79ef24"
+    },
+    {
+      "bytes": 13223,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_03.jpg",
+      "sha256": "12cd1cb4d48b91ac9e06e621f54a2a892ec97d55d69c99bbe7047a77292d4576"
+    },
+    {
+      "bytes": 13602,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_04.jpg",
+      "sha256": "96d44f0822096afd1fa3a0c4e9d83b5428fd41ef0303f4e95a27963875dec49c"
+    },
+    {
+      "bytes": 5893,
+      "path": "benchmarks/video_understanding_truth_v4/manifest.json",
+      "sha256": "61008dfc76f9cd75ee8fdebdbce1b0968c81fc88995912135d7014c7f1d030e8"
+    },
+    {
+      "bytes": 803,
+      "path": "benchmarks/video_understanding_truth_v4/dialogue_confession_push_in/target.md",
+      "sha256": "b8a723c5e68b6ac65f65f76b9aaba4e15257bbc3d497e457ec8cd75480b3a160"
+    },
+    {
+      "bytes": 15031,
+      "path": "benchmarks/providers/video_understanding_provider.py",
+      "sha256": "b6d73b2387cfe5dc5fed16507105f26a1c6690c9f40e0feea769057bea0b20f3"
+    },
+    {
+      "bytes": 8149,
+      "path": "benchmarks/providers/video_understanding_transport.py",
+      "sha256": "7236575192c38cc4b5cda3df2b543f84dcb88d3c2bb4ceff86cacc97a441ba1d"
+    },
+    {
+      "bytes": 15474,
+      "path": "benchmarks/providers/video_understanding_provider_vision.py",
+      "sha256": "970cce6651ccb48f716c828d33ac3705b98db20a9c61d9abf70b450f76113f7b"
+    },
+    {
+      "bytes": 15055,
+      "path": "benchmarks/providers/video_understanding_provider_support.py",
+      "sha256": "fcc635335bad66fd16d69a9be3700dcb14d6edd5c73e792162dafa3c6ae8bd83"
+    },
+    {
+      "bytes": 13311,
+      "path": "benchmarks/scripts/run_minimax_m4_video_diagnostic.py",
+      "sha256": "67c03d74f5396d81d7c32db98583df91a10b1b3ad7b3f3c690e44b89feb7a8d0"
+    },
+    {
+      "bytes": 10241,
+      "path": "benchmarks/scripts/review_glm54_cineforge_screen.py",
+      "sha256": "04d5093f2d6cd42229f291eb14c36fb6d5ed930d0c5f1c935ba7cdee35ae3a73"
+    },
+    {
+      "bytes": 21083,
+      "path": "benchmarks/scripts/run_neon_video_comparison.py",
+      "sha256": "2c5e3002eb6bb5d28f4310ddc1aa6147af4c229d0fba9e045e3fc117e93760fb"
+    },
+    {
+      "bytes": 20081,
+      "path": "benchmarks/scripts/run_fable52_video_comparison.py",
+      "sha256": "01ab483e5f054c506b476c3e19c53b83c8c9b896af9bf4751c222524cfab1315"
+    }
+  ],
+  "ignored_source_class": "authored synthetic ordered JPEGs and resulting responses; no auth headers",
+  "producing_source_archives": [
+    {
+      "bytes": 13311,
+      "original_path": "benchmarks/scripts/run_minimax_m4_video_diagnostic.py",
+      "path": "docs/evals/evidence/scout-125-minimax-m4/frames-calltime-runner.py.txt",
+      "sha256": "67c03d74f5396d81d7c32db98583df91a10b1b3ad7b3f3c690e44b89feb7a8d0"
+    }
+  ],
+  "protected_ignored_receipts": [
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-125-minimax-m4/frozen-luna-request.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 96965,
+      "path": "output/evals/scout-125-minimax-m4/frozen-m4-request.json",
+      "sha256": "abd7ae30c496c76f077f50c5da29da502b8dada83ca458329f3469abcaed9dcf"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-125-minimax-m4/frozen-sol-request.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    },
+    {
+      "bytes": 13439,
+      "path": "output/evals/scout-125-minimax-m4/luna/vfp_active_001-raw-envelope.json",
+      "sha256": "7d6eed475acd3690ddc35a5c1484d6657c348390c863f30f231c13528600f7c1"
+    },
+    {
+      "bytes": 3195,
+      "path": "output/evals/scout-125-minimax-m4/luna-adapter-result.json",
+      "sha256": "d5bd2d7f9a22c65d0d8a1ab20f37b8eb3588f32cfe9b2ed1e1c3ca4439b1cfb0"
+    },
+    {
+      "bytes": 13439,
+      "path": "output/evals/scout-125-minimax-m4/luna-http-body.txt",
+      "sha256": "6a3c6dab190478c774b48cdcbe5f3709fc82bd9a9d2b8731eb56aa4fc8cabf29"
+    },
+    {
+      "bytes": 13440,
+      "path": "output/evals/scout-125-minimax-m4/luna-raw.json",
+      "sha256": "f8e72d7082ecb539198c58622c0f51c0b75789485801b631fc3f479ddf48e3d6"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-125-minimax-m4/luna-request.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 1682,
+      "path": "output/evals/scout-125-minimax-m4/m4-generation.json",
+      "sha256": "ec6812a5c7b7f56e0457928705338fa1bc841a01d67560f4b51ba4e29b960eb9"
+    },
+    {
+      "bytes": 18635,
+      "path": "output/evals/scout-125-minimax-m4/m4-http-body.txt",
+      "sha256": "3c2875c8034c6e25b2beec3df91d1864c57df8d44513697e63b7f5660c3c7068"
+    },
+    {
+      "bytes": 18906,
+      "path": "output/evals/scout-125-minimax-m4/m4-raw.json",
+      "sha256": "5ca748db5cd308e04d39d5e775e61cf35cc54a9ddcfc46f9a7689337558efaf6"
+    },
+    {
+      "bytes": 96965,
+      "path": "output/evals/scout-125-minimax-m4/m4-request.json",
+      "sha256": "abd7ae30c496c76f077f50c5da29da502b8dada83ca458329f3469abcaed9dcf"
+    },
+    {
+      "bytes": 1711,
+      "path": "output/evals/scout-125-minimax-m4/review-01-http-body.txt",
+      "sha256": "07898e987504130cab88ee9bf01d84eff184d68bc32b4e33f1fe1bd633c09f6b"
+    },
+    {
+      "bytes": 1858,
+      "path": "output/evals/scout-125-minimax-m4/review-01-raw.json",
+      "sha256": "1c5caeb164082582dde38135a891d0fdd9b7da41ce6a84efad14ff04096e5b9b"
+    },
+    {
+      "bytes": 93809,
+      "path": "output/evals/scout-125-minimax-m4/review-01-request.json",
+      "sha256": "cf448d0aac531f82c4dde6929be2517e44d4858964d4efa20ad83a8d327e5c3c"
+    },
+    {
+      "bytes": 1632,
+      "path": "output/evals/scout-125-minimax-m4/review-02-http-body.txt",
+      "sha256": "5c099d36dbb75213d730939c5873dc194b773febd36ecaff879706ec32c118af"
+    },
+    {
+      "bytes": 1782,
+      "path": "output/evals/scout-125-minimax-m4/review-02-raw.json",
+      "sha256": "69bc16e0d3476c3419c56c54bc750b9c2dfa887003a340af8eb26a80bb5e84d8"
+    },
+    {
+      "bytes": 94058,
+      "path": "output/evals/scout-125-minimax-m4/review-02-request.json",
+      "sha256": "08bcb4730fedca392b6120dd4d839ff50ce5a9ee10e8f32dc6c25ac75c2be210"
+    },
+    {
+      "bytes": 1869,
+      "path": "output/evals/scout-125-minimax-m4/review-03-http-body.txt",
+      "sha256": "794fe5fc1d541dfb82e4f7a65786ff86275d334e05b9918704e503ad3ef00012"
+    },
+    {
+      "bytes": 2022,
+      "path": "output/evals/scout-125-minimax-m4/review-03-raw.json",
+      "sha256": "7f132f1192bcc33d4c0bce0f480c9dfa44ec73fc6df5b9ac58d8ed52d0944fd1"
+    },
+    {
+      "bytes": 94136,
+      "path": "output/evals/scout-125-minimax-m4/review-03-request.json",
+      "sha256": "8b10777eab0c627807a79a1e6ad50488f8f4c399cee9430240a6eec9ece520c0"
+    },
+    {
+      "bytes": 8817,
+      "path": "output/evals/scout-125-minimax-m4/sol/vfp_active_001-raw-envelope.json",
+      "sha256": "6373bd2846191f26bb0cd22900076263c01b29a6df1a51bec007ab13da2e5259"
+    },
+    {
+      "bytes": 3508,
+      "path": "output/evals/scout-125-minimax-m4/sol-adapter-result.json",
+      "sha256": "efaeb78a024dee041cf67bdfece59454afa25d1c9e3f94e09872de99ebb24f0c"
+    },
+    {
+      "bytes": 8817,
+      "path": "output/evals/scout-125-minimax-m4/sol-http-body.txt",
+      "sha256": "2bfa279f6ea626859d638d0e3ceaf3057633900c95b99843bb0488e78b48ae6d"
+    },
+    {
+      "bytes": 8818,
+      "path": "output/evals/scout-125-minimax-m4/sol-raw.json",
+      "sha256": "d88b050c10191c43030b0f6a1a0203531f6d8a6d43c9936dca8ddabeaae4f0e7"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-125-minimax-m4/sol-request.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    }
+  ],
+  "publication_runner": {
+    "bytes": 13605,
+    "path": "benchmarks/scripts/run_minimax_m4_video_diagnostic.py",
+    "sha256": "785037764d899a1626d5fd91b9aec16dc10cde2517c5adb2c542410fdaff2f16"
+  },
+  "regeneration_command": "python scripts/with_cine_forge_provider_env.py python benchmarks/scripts/run_minimax_m4_video_diagnostic.py {preflight,run}",
+  "safe_evidence": [
+    {
+      "bytes": 11181,
+      "path": "docs/evals/evidence/scout-125-minimax-m4/first-case.json",
+      "sha256": "16f6608d6586d606f753559cc4d0685c7a75397e3dc98cd682b1be2c0eee297c"
+    },
+    {
+      "bytes": 1069,
+      "path": "docs/evals/evidence/scout-125-minimax-m4/ledger.json",
+      "sha256": "dbcef052a2769b6f058e41a31ca0f64488b69b249d66e79702a019acdec40579"
+    },
+    {
+      "bytes": 5217,
+      "path": "docs/evals/evidence/scout-125-minimax-m4/preflight.json",
+      "sha256": "cc5744b6d55a84aba54b8f0a11c36e67e6bbd3da43a8e50981884f6ea87fa541"
+    },
+    {
+      "bytes": 1869,
+      "path": "docs/evals/evidence/scout-125-minimax-m4/route.json",
+      "sha256": "a7f4013b62ed1413594c49836dba3ceeced5244491d391976211274497532b50"
+    },
+    {
+      "bytes": 1505,
+      "path": "docs/evals/evidence/scout-125-minimax-m4/source-review.json",
+      "sha256": "9d4f39aa8e6c2a92064fcbe4a131d8acff9f541ae3cc2ec81bd51977cbc9c005"
+    }
+  ],
+  "validation": "65 focused unit checks; offline frozen wire and score replay; spend guard checks; focused Ruff and eval-registry check"
+}

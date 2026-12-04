@@ -1,0 +1,145 @@
+{
+  "all_slots_usd": "3.096213632",
+  "base": "56b4fcb9c0cb3ca80f8b07712eeff86f87ab275c",
+  "caps_usd": {
+    "luna": "0.0032",
+    "m4": "0.891426816",
+    "m4-recovery": "0.891426816",
+    "review-01": "0.3048",
+    "review-02": "0.3048",
+    "review-03": "0.3048",
+    "review-repair": "0.3048",
+    "sol": "0.09096"
+  },
+  "case": "vfp_active_001",
+  "configuration": {
+    "luna": "6 low/1400 strict Responses",
+    "m4": "high/8192, JSON object with full schema instructions",
+    "review": "fixed blind Claude Opus 4.6; five JPEGs, max 8192",
+    "sol": "6.1 low/4096 strict Responses"
+  },
+  "frozen": [
+    {
+      "bytes": 12064,
+      "path": "benchmarks/tasks/video-understanding.yaml",
+      "sha256": "7099a13de9353f374fd9f3f2fe3177208378e4ef697cbbedba74baec283b1733"
+    },
+    {
+      "bytes": 3101,
+      "path": "benchmarks/prompts/video-understanding.txt",
+      "sha256": "53ea0b8ef7487d8dcaea352c0eb133100e18eb45d78b953f2007f14148beb6e2"
+    },
+    {
+      "bytes": 9076,
+      "path": "benchmarks/scorers/video_understanding_scorer.py",
+      "sha256": "ee89f6458ed313d0b187f529f218eaeaced7af2a13f0b89ce44cf2c49f228738"
+    },
+    {
+      "bytes": 7132,
+      "path": "src/cine_forge/schemas/video_analysis.py",
+      "sha256": "dc92b71ebc183ee15e1a92aaac814317bca1f1a9c76ae075164071edfbee5a36"
+    },
+    {
+      "bytes": 12984,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_00.jpg",
+      "sha256": "f6a684176e3dcbbd98bab53ea2e2028aa106b6f6c77eb6188da53fe2249e1d84"
+    },
+    {
+      "bytes": 12943,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_01.jpg",
+      "sha256": "9c6255a0ea90a52743030e04ef4176354818b7b763058a7791d4817594e2cde5"
+    },
+    {
+      "bytes": 13273,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_02.jpg",
+      "sha256": "390f81ee5fa4010fad72320fc4cca5b34d09d66d84637ce554b61c996c79ef24"
+    },
+    {
+      "bytes": 13223,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_03.jpg",
+      "sha256": "12cd1cb4d48b91ac9e06e621f54a2a892ec97d55d69c99bbe7047a77292d4576"
+    },
+    {
+      "bytes": 13602,
+      "path": "benchmarks/video_understanding/dialogue_confession_push_in/frames/frame_04.jpg",
+      "sha256": "96d44f0822096afd1fa3a0c4e9d83b5428fd41ef0303f4e95a27963875dec49c"
+    },
+    {
+      "bytes": 5893,
+      "path": "benchmarks/video_understanding_truth_v4/manifest.json",
+      "sha256": "61008dfc76f9cd75ee8fdebdbce1b0968c81fc88995912135d7014c7f1d030e8"
+    },
+    {
+      "bytes": 803,
+      "path": "benchmarks/video_understanding_truth_v4/dialogue_confession_push_in/target.md",
+      "sha256": "b8a723c5e68b6ac65f65f76b9aaba4e15257bbc3d497e457ec8cd75480b3a160"
+    },
+    {
+      "bytes": 15031,
+      "path": "benchmarks/providers/video_understanding_provider.py",
+      "sha256": "b6d73b2387cfe5dc5fed16507105f26a1c6690c9f40e0feea769057bea0b20f3"
+    },
+    {
+      "bytes": 8149,
+      "path": "benchmarks/providers/video_understanding_transport.py",
+      "sha256": "7236575192c38cc4b5cda3df2b543f84dcb88d3c2bb4ceff86cacc97a441ba1d"
+    },
+    {
+      "bytes": 15474,
+      "path": "benchmarks/providers/video_understanding_provider_vision.py",
+      "sha256": "970cce6651ccb48f716c828d33ac3705b98db20a9c61d9abf70b450f76113f7b"
+    },
+    {
+      "bytes": 15055,
+      "path": "benchmarks/providers/video_understanding_provider_support.py",
+      "sha256": "fcc635335bad66fd16d69a9be3700dcb14d6edd5c73e792162dafa3c6ae8bd83"
+    },
+    {
+      "bytes": 13311,
+      "path": "benchmarks/scripts/run_minimax_m4_video_diagnostic.py",
+      "sha256": "67c03d74f5396d81d7c32db98583df91a10b1b3ad7b3f3c690e44b89feb7a8d0"
+    },
+    {
+      "bytes": 10241,
+      "path": "benchmarks/scripts/review_glm54_cineforge_screen.py",
+      "sha256": "04d5093f2d6cd42229f291eb14c36fb6d5ed930d0c5f1c935ba7cdee35ae3a73"
+    },
+    {
+      "bytes": 21083,
+      "path": "benchmarks/scripts/run_neon_video_comparison.py",
+      "sha256": "2c5e3002eb6bb5d28f4310ddc1aa6147af4c229d0fba9e045e3fc117e93760fb"
+    },
+    {
+      "bytes": 20081,
+      "path": "benchmarks/scripts/run_fable52_video_comparison.py",
+      "sha256": "01ab483e5f054c506b476c3e19c53b83c8c9b896af9bf4751c222524cfab1315"
+    }
+  ],
+  "qualification": {
+    "combined": 0.8,
+    "per_call_usd": 0.02,
+    "rubric": 0.8,
+    "seconds": 15,
+    "source": "growth, teal, zero invented events",
+    "structure": 0.7
+  },
+  "scope": "one authored synthetic case, five JPEGs, no audio, no response cache",
+  "total_usd": "3.50",
+  "wires": {
+    "luna": {
+      "bytes": 99011,
+      "path": "output/evals/scout-125-minimax-m4/frozen-luna-request.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    "m4": {
+      "bytes": 96965,
+      "path": "output/evals/scout-125-minimax-m4/frozen-m4-request.json",
+      "sha256": "abd7ae30c496c76f077f50c5da29da502b8dada83ca458329f3469abcaed9dcf"
+    },
+    "sol": {
+      "bytes": 99012,
+      "path": "output/evals/scout-125-minimax-m4/frozen-sol-request.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    }
+  }
+}

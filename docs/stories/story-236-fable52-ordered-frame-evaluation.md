@@ -215,3 +215,38 @@ retains the protected evidence linked in the
 Publication validation reproduced the exact subject and judge wires, scores,
 and costs offline from tracked terminal receipts. Provider thought signatures
 and protected raw envelopes stay in the retained owner worktree.
+
+## Scout 125 bounded M4 follow-through · December 4, 2026
+
+Use the existing headless task to compare MiniMax M4 high/8192 against fresh
+GPT-6.1 Sol low/4096 and GPT-6 Luna low/1400 under one blind Claude Opus 4.6
+rubric. The one-case decision is whether an accessible route with enforced
+schemas would warrant qualification. The selected OpenRouter account route
+uses JSON-object mode rather than strict schemas. Send the full schema as
+instructions with the untouched v4 user prompt and same five original
+authored synthetic JPEGs. Validate against the maintained schema and scorer.
+Require structure ≥.70, rubric and combined ≥.80, source-supported figure
+growth and teal, no invented events, ≤15 seconds and ≤US$0.02 per M4 call.
+Stop after the first valid answer. Only an operational candidate retrial and
+a single saved-answer review recovery are authorized within US$3.50 inclusive.
+The owner ledger reserves all in-flight and uncertain charges before sending
+each request. No private data, MP4/audio inputs, product caller or default
+decision is in this scope.
+
+Run the isolated owner preflight using the standard provider wrapper and
+`benchmarks/scripts/run_minimax_m4_video_diagnostic.py preflight`. The run
+re-verifies the frozen inputs and rendered wires, then uses the sole paid
+entrypoint `benchmarks/scripts/run_minimax_m4_video_diagnostic.py run`.
+
+Scout 125 execution finished with six accounted calls. M4 high saw figure
+growth but missed teal, inferred a slow push-in and drift, and took 27.655
+seconds. Retain Sol quality and Luna economical research references.
+Accounted US$0.080207343 including conservative router fee allowance out of
+US$3.50, unresolved US$0. See [Attempt 065](../evals/attempts/065-minimax-m4-ordered-frame-diagnostic.md).
+
+Publication validation reproduced the frozen wires and three scores offline.
+M4's unsupported shot mechanism, drift and omitted teal were model-side
+mismatches. Tone and emotion were interpretive. The source-backed size and
+color comparison stands without those labels. Story 236 retains its existing
+Done status. The attempt records focused validation and original receipt
+custody.

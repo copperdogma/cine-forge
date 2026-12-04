@@ -1,0 +1,21 @@
+{
+  "case": "vfp_active_001",
+  "source": "benchmarks/video_understanding_truth_v4/dialogue_confession_push_in/target.md",
+  "visual_check": "Examined original frames 0, 2 and 4 directly and verified approximate colored silhouette bounds in all five source JPEGs.",
+  "frame_order": [0, 1, 2, 3, 4],
+  "left_figure_approximate_top_y": [124, 122, 116, 110, 106],
+  "right_figure_approximate_top_y": [120, 114, 109, 103, 100],
+  "right_figure_pale_rectangle_approximate_bounds": [430, 210, 490, 236],
+  "source_facts": [
+    "Both figures grow at nearly fixed horizontal centers and stay in the same order.",
+    "The pale rectangle stays in the lower part of the right figure and its approximate bounds are stable.",
+    "The background stays fixed and is navy through teal-blue.",
+    "The samples cannot establish a specific camera mechanism or figure trajectory."
+  ],
+  "m4_source_review": {
+    "growth": "Pass. The summary, second continuity note and frame-4 evidence all identify enlargement.",
+    "teal": "Miss. It names navy and desaturation and describes the right figure as pale blue, with no teal background observation.",
+    "unsupported_detail": "The summary and camera tag infer a slow push-in and the motion array adds slow drift. The source supports measured apparent enlargement with fixed centers, but no identified camera mechanism or drift.",
+    "props_and_order": "The frame-2 evidence correctly locates the light rectangle on the right figure. Figure order remains stable."
+  }
+}

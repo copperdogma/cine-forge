@@ -1,0 +1,196 @@
+{
+  "luna": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "static"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "gold",
+        "desaturated"
+      ],
+      "continuity_notes": [],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "Two flat, rounded figures stand side by side above a dark horizontal ground; the left figure is pale gold and the right is light blue.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures remain in the same positions, with their tops slightly higher than in frame 0.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The figures' heads and upper bodies extend higher than in frame 0 while their bases remain aligned at the ground.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.91,
+      "summary": "A minimalist graphic shows two simplified figures standing against a dark blue background above a dark ground. Across the samples, both figures gradually extend upward while remaining in place.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.63925,
+    "cost_usd": 0.0005611749999999999,
+    "latency_ms": 4120,
+    "rubric": {
+      "input_tokens": 2430,
+      "reason": "The model correctly identifies two simplified figures against a dark background, notes the static camera, measured motion, intact continuity, and the light-colored rectangle on the right figure. However, there are several mismatches: (1) Tone is 'detached' rather than 'intimate' as in the reference. (2) Color tags include 'gold' and 'desaturated' but miss 'teal' from the reference. (3) The summary mentions figures 'extend upward' rather than accurately describing that both figures enlarge/grow at nearly fixed centers, which is the key observable change. The evidence entries mention tops being 'slightly higher' and figures 'extending higher,' which partially captures the size increase but frames it as upward extension rather than overall enlargement. (4) The audio_tags and audio_notes fields are empty as required, which is correct. (5) The pale rectangle on the right figure is mentioned in the summary but not explicitly tracked across frames in the evidence as a continuity element. Overall the analysis captures the basic scene but mischaracterizes the primary motion (enlargement vs. upward extension), gets the tone wrong, and has incomplete color characterization.",
+      "request_id": "msg_011Chgyhy6Xm3H7aWvDAtgb6",
+      "score": 0.62
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.6585 | overall=0.658 | uncertainty=0.090 | summary=0.67 | tone=0.00 | emotion=1.00 | color=0.40 | camera=0.00 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | color: teal, unexpected=desaturated, unexpected=gold | continuity: The pale rectangle stays beside the right figure across all five frames.",
+      "score": 0.6585
+    },
+    "usage": {
+      "completion": 218,
+      "completionDetails": {
+        "reasoning": 182
+      },
+      "prompt": 2890,
+      "total": 3290
+    }
+  },
+  "m4": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "slow_push_in"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "desaturated"
+      ],
+      "continuity_notes": [
+        "The beige left figure and pale blue right figure retain their ordering, colors, and separation in every sample.",
+        "The apparent enlargement progresses gradually from frame 0 through frame 4 without a visible cut or discontinuity."
+      ],
+      "continuity_status": "intact",
+      "emotion_tags": [
+        "isolation"
+      ],
+      "evidence": [
+        {
+          "cue": "Two simplified figures stand apart against a dark navy gradient above a charcoal lower band.",
+          "frame_index": 0
+        },
+        {
+          "cue": "The beige figure remains on the left while the pale blue figure with a light rectangular chest patch remains on the right.",
+          "frame_index": 2
+        },
+        {
+          "cue": "Both figures are visibly larger than in frame 0 while preserving their relative positions and color scheme.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured",
+        "slow_drift"
+      ],
+      "overall_confidence": 0.84,
+      "summary": "Two minimalist figures remain separated in a dark navy, desaturated composition while gradually increasing in apparent size. Their stable ordering and palette support an intact, measured slow push-in.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.5377000000000001,
+    "cost_usd": 0.0087571,
+    "latency_ms": 27655,
+    "rubric": {
+      "input_tokens": 2483,
+      "reason": "The output correctly identifies two figures (beige/tan left, pale blue right) maintaining fixed positions across all frames, notes the light rectangular patch on the right figure, and calls continuity 'intact' with grounded evidence. However, several issues reduce the score: (1) 'slow_push_in' camera tag is penalized because the reference explicitly states no camera mechanism is established\u2014figures enlarge but background does not scale, so inferring a push-in is unsupported and counts as an invented camera mechanism. (2) Tone 'detached' vs reference 'intimate' is a mismatch. (3) Emotion 'isolation' is invented; reference lists no emotion. (4) Color tags miss 'teal' which is present in the reference and visible in the gradient. (5) The 'slow_drift' motion tag is not well-supported since the figures hold fixed centers. (6) The summary mentions 'gradually increasing in apparent size' which is correct, but attributes it to a 'slow push-in' which is unsupported. The core visual observations are mostly accurate but the camera mechanism invention and tone/emotion mismatches are significant.",
+      "request_id": "msg_011ChgyimU4mggjDJvR4vtic",
+      "score": 0.62
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.4554 | overall=0.455 | uncertainty=0.160 | summary=0.33 | tone=0.00 | emotion=0.00 | color=0.50 | camera=0.67 | motion=0.67 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: blue, closer | tone: intimate, unexpected=detached | emotion: unexpected=isolation | color: teal, unexpected=desaturated | motion: unexpected=slow_drift | continuity: The pale rectangle stays beside the right figure across all five frames., unexpected=The beige left figure and pale blue right figure retain their ordering, colors, and separation in every sample., unexpected=The apparent enlargement progresses gradually from frame 0 through frame 4 without a visible cut or discontinuity.",
+      "score": 0.4554
+    },
+    "usage": {
+      "completion": 2025,
+      "completionDetails": {
+        "reasoning": 1784
+      },
+      "prompt": 3272,
+      "total": 5297
+    }
+  },
+  "sol": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "locked_two_shot"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "teal",
+        "gold"
+      ],
+      "continuity_notes": [
+        "The figures retain their left-right positions, colors, and aligned lower edges throughout the samples.",
+        "The background boundary and cream rectangle remain fixed as the figures gradually increase in size."
+      ],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "A pale gold figure stands left of a light blue figure, which has a cream rounded rectangle across its lower torso.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures extend higher than in the first sample while their bottom edges remain aligned near the dark horizontal band.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The figures are taller and wider than initially, with the same gold-left and blue-right arrangement and unchanged background boundary.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.96,
+      "summary": "Two simplified human icons, pale gold on the left and light blue on the right, stand against a navy-to-teal background above a dark horizontal band. Both figures gradually grow taller and slightly wider while a cream rounded rectangle remains on the blue figure's lower torso.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.7321500000000001,
+    "cost_usd": 0.0099335,
+    "latency_ms": 7829,
+    "rubric": {
+      "input_tokens": 2492,
+      "reason": "The summary correctly identifies two figures (pale gold left, light blue right) that grow larger across frames, with a cream/pale rectangle on the right figure, matching the reference. Continuity is correctly marked as intact. Motion tag 'measured' matches. Color tags include 'gold' which is not in the reference (navy, teal only); the reference excludes gold as a color/grade tag. Tone is 'detached' vs reference 'intimate' \u2014 a mismatch, though tone can be ambiguous. Camera tag 'locked_two_shot' asserts a specific camera mechanism; the reference says camera is ambiguous and excluded from scoring, but the model's claim of a locked shot doesn't assert push-in so it's not penalizing but also not rewarded. The summary mentions 'Both figures gradually grow taller and slightly wider' which is correct. However, the summary says the cream rectangle 'remains' which is accurate. Audio_tags is empty as required. Audio_notes is empty as required. Emotion_tags is empty, matching reference. Evidence has 3 grounded entries (frames 0, 2, 4) which meets the 2-4 requirement. The color tag includes 'gold' which isn't in the reference navy/teal set \u2014 this is an addition but not necessarily penalized heavily since the figure is gold-colored. Overall, the tone mismatch and extra color tag bring the score slightly below the 0.8 threshold.",
+      "request_id": "msg_011ChgyjRaG7U3pWeTJkad6i",
+      "score": 0.75
+    },
+    "structure": {
+      "pass": true,
+      "reason": "overall=0.714 | uncertainty=0.040 | summary=0.67 | tone=0.00 | emotion=1.00 | color=0.80 | camera=0.67 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | color: unexpected=gold | continuity: The pale rectangle stays beside the right figure across all five frames., unexpected=The figures retain their left-right positions, colors, and aligned lower edges throughout the samples., unexpected=The background boundary and cream rectangle remain fixed as the figures gradually increase in size.",
+      "score": 0.7143
+    },
+    "usage": {
+      "completion": 271,
+      "completionDetails": {
+        "reasoning": 0
+      },
+      "prompt": 2890,
+      "total": 3161
+    }
+  }
+}

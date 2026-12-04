@@ -2632,6 +2632,27 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "065"
+        story: attempts/065-minimax-m4-ordered-frame-diagnostic.md
+        date: 2026-12-04
+        status: failed
+        worker_model: "Codex owner agent"
+        git_sha: "56b4fcb9c0cb3ca80f8b07712eeff86f87ab275c+scout125-minimax-m4-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-125-minimax-m4/manifest.json
+        subject_model: "minimax/minimax-m4-20261203 high/8192 on OpenRouter Minimax"
+        approach: "Fresh paired v4 synthetic first case, JSON-object diagnostic plus local schema, blind original-frame Opus review. M4 saw growth but omitted teal, inferred unsupported camera push-in and drift, and missed the 15-second gate. Retain Sol and Luna headless references."
+        score_before: 0.73215
+        score_after: 0.53770
+        latency_before: 7829
+        latency_after: 27655
+        cost_before: 0.0099335
+        cost_after: 0.0087571
+        result_file: docs/evals/evidence/scout-125-minimax-m4/first-case.json
+        evidence_status: fresh-one-case-source-reviewed-json-object-diagnostic
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-source-grounding-and-latency-evidence
+            note: "Reopen for decision-bearing evidence of better mechanism restraint and plausible 15-second operation on the full packet. Production parity also requires an eligible enforced-schema route."
       - id: "064"
         story: attempts/064-glm54-ordered-frames-and-script-bible.md
         date: 2026-12-03
