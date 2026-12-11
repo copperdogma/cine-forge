@@ -250,3 +250,18 @@ mismatches. Tone and emotion were interpretive. The source-backed size and
 color comparison stands without those labels. Story 236 retains its existing
 Done status. The attempt records focused validation and original receipt
 custody.
+
+## Scout 128 Astra 6.3 follow-through · December 11, 2026
+
+Fresh direct Astra high and medium, Sol 6.1 and Luna each completed the same
+authored growth case with strict ordered-frame transport and fixed blind
+full-source Opus review. Both Astra settings saw enlargement. Medium avoided
+high's unsupported push-in and drift tags and improved to .67065 combined.
+Sol scored .73785 and Luna .73500 at lower subject cost. Both Astra arms
+decisively missed quality and exceeded the US$0.02 subject target. Keep Sol
+and Luna as the headless references. Neither Astra arm advanced to stillness
+or expansion and xhigh did not meet its trigger.
+
+Eight inferences settled at US$0.170726925 of US$16 with zero unresolved
+exposure. The worktree retains the exact runner and protected raw receipts.
+[Attempt 066](../evals/attempts/066-astra63-ordered-frame-screen.md).

@@ -1,0 +1,74 @@
+[
+  {
+    "arm": "high",
+    "exposure_usd": "0.042914",
+    "group": "candidate",
+    "name": "vfp_active_001-high",
+    "recovery": false,
+    "reserve_usd": "0.85536",
+    "state": "settled"
+  },
+  {
+    "arm": "opus",
+    "exposure_usd": "0.019865",
+    "group": "review",
+    "name": "vfp_active_001-high-opus",
+    "recovery": false,
+    "reserve_usd": "0.3048",
+    "state": "settled"
+  },
+  {
+    "arm": "medium",
+    "exposure_usd": "0.040274",
+    "group": "candidate",
+    "name": "vfp_active_001-medium",
+    "recovery": false,
+    "reserve_usd": "0.85536",
+    "state": "settled"
+  },
+  {
+    "arm": "opus",
+    "exposure_usd": "0.01933",
+    "group": "review",
+    "name": "vfp_active_001-medium-opus",
+    "recovery": false,
+    "reserve_usd": "0.3048",
+    "state": "settled"
+  },
+  {
+    "arm": "sol",
+    "exposure_usd": "0.0099185",
+    "group": "control",
+    "name": "vfp_active_001-sol",
+    "recovery": false,
+    "reserve_usd": "0.09096",
+    "state": "settled"
+  },
+  {
+    "arm": "opus",
+    "exposure_usd": "0.018505",
+    "group": "review",
+    "name": "vfp_active_001-sol-opus",
+    "recovery": false,
+    "reserve_usd": "0.3048",
+    "state": "settled"
+  },
+  {
+    "arm": "luna",
+    "exposure_usd": "0.000535425",
+    "group": "control",
+    "name": "vfp_active_001-luna",
+    "recovery": false,
+    "reserve_usd": "0.0032",
+    "state": "settled"
+  },
+  {
+    "arm": "opus",
+    "exposure_usd": "0.019385",
+    "group": "review",
+    "name": "vfp_active_001-luna-opus",
+    "recovery": false,
+    "reserve_usd": "0.3048",
+    "state": "settled"
+  }
+]

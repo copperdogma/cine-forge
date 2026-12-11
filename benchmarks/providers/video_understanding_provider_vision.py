@@ -30,9 +30,15 @@ def call_openai_responses_strict(
     raw_output_path: Path,
 ) -> dict[str, Any]:
     """Direct foreground Responses, with raw retention before validation."""
-    allowed = {"gpt-6-sol": "low", "gpt-6.1-sol": "low", "gpt-6-luna": "low",
-               "gpt-6.1-terra": "high", "gpt-6.2-sol": "medium"}
-    if model not in allowed or reasoning_effort != allowed[model]:
+    allowed = {
+        "gpt-6-sol": {"low"},
+        "gpt-6.1-sol": {"low"},
+        "gpt-6-luna": {"low"},
+        "gpt-6.1-terra": {"high"},
+        "gpt-6.2-sol": {"medium"},
+        "gpt-6.3-astra": {"medium", "high", "xhigh"},
+    }
+    if reasoning_effort not in allowed.get(model, set()):
         raise RuntimeError("This bounded lane requires its declared exact model/effort")
     if len(frames) != 5:
         raise RuntimeError("Five ordered JPEGs are required")

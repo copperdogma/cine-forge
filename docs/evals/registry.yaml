@@ -2632,6 +2632,27 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "066"
+        story: attempts/066-astra63-ordered-frame-screen.md
+        date: 2026-12-11
+        status: measured-below-target
+        worker_model: "Codex owner agent and independent Opus 4.6 original-frame reviewer"
+        git_sha: "85dc873c53c0bc247d46ad00b47cfb85eaf1ca4b+scout128-astra63-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-128-astra63/manifest.json
+        subject_model: "gpt-6.3-astra high and medium/16384 native Standard Responses"
+        approach: "Fresh paired growth case with five authored JPEGs, strict native contract and adapter replay, Sol 6.1 and Luna controls, blind full-source Opus and independent pixel review. High .56950, medium .67065, Sol .73785, Luna .73500. Both candidate arms decisively miss quality and exceed subject cost target. Retain Sol and Luna."
+        score_before: 0.73785
+        score_after: 0.67065
+        latency_before: 7134
+        latency_after: 5088
+        cost_before: 0.0099185
+        cost_after: 0.040274
+        result_file: docs/evals/evidence/scout-128-astra63/growth-results.json
+        evidence_status: fresh-one-case-two-effort-source-reviewed-progressive-screen
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-checkpoint-or-source-grounding-and-operational-evidence
+            note: "Medium alone names teal but both candidate efforts stop on the growth case. Xhigh and the five remaining cases are unmeasured. Reopen for a materially different checkpoint or comparable source-backed evidence that addresses the decisive quality and cost misses."
       - id: "065"
         story: attempts/065-minimax-m4-ordered-frame-diagnostic.md
         date: 2026-12-04

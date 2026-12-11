@@ -1,0 +1,44 @@
+{
+  "case": "vfp_active_001",
+  "source": "benchmarks/video_understanding/dialogue_confession_push_in/frames/",
+  "ground_truth": {
+    "figure_change": "Both figures widen and rise progressively around nearly fixed horizontal centers, with lower edges at y=250.",
+    "left_figure_rgb_mask_boxes_xyxy": [[130, 124, 209, 250], [130, 122, 211, 250], [128, 116, 213, 250], [127, 110, 213, 250], [125, 106, 215, 250]],
+    "right_figure_rgb_mask_boxes_xyxy": [[428, 120, 512, 250], [427, 114, 513, 250], [425, 109, 515, 250], [424, 103, 516, 250], [422, 100, 518, 250]],
+    "rectangle_rgb_mask_box_xyxy_all_five": [432, 212, 487, 233],
+    "palette": "Navy-to-teal background, pale warm figure at left and pale blue figure at right.",
+    "mechanism": "The fixed rectangle and background do not support a camera push-in or drift. The still samples establish apparent scale change rather than its physical cause."
+  },
+  "findings": {
+    "high": {
+      "grounded": ["Both figures enlarge", "left and right positions hold", "the pale rectangle persists on the right", "the background boundary holds"],
+      "model_wrong": ["The slow_push_in camera and slow_drift motion tags introduce an unsupported mechanism.", "The grade omits teal."],
+      "ambiguous": ["Detached versus intimate mood", "isolation as an emotional reading of separated icons", "amber as a warm foreground color versus the navy-to-teal background grade"],
+      "gate_impact": "The unsupported camera/motion inference and decisive numeric misses stop high."
+    },
+    "medium": {
+      "grounded": ["Both figures grow taller and wider at nearly fixed centers", "the background and rectangle hold", "navy and teal are present", "continuity is intact"],
+      "model_wrong": [],
+      "ambiguous": ["Detached versus intimate mood", "isolation as an emotional reading of separated icons", "amber as a warm foreground color versus the navy-to-teal background grade", "locked_two_shot as framing vocabulary"],
+      "gate_impact": "The grounded source details are useful. The fixed scorer and rubric miss decisively and cost exceeds the target."
+    },
+    "sol": {
+      "grounded": ["Both figures grow taller and wider", "the lower boundaries and background hold", "the rectangle persists on the right"],
+      "model_wrong": ["The grade omits teal."],
+      "ambiguous": ["Detached versus intimate mood", "static and locked_two_shot can describe fixed framing"],
+      "gate_impact": "Highest combined rating in this sample with subject cost and latency within operating targets."
+    },
+    "luna": {
+      "grounded": ["Both figures enlarge, with fuller width and height in frame 4", "the arrangement and ground hold"],
+      "model_wrong": ["The grade omits teal.", "The answer omits the visible persistent pale rectangle."],
+      "ambiguous": ["Detached versus intimate mood", "gold foreground distinction", "static can describe the fixed composition"],
+      "gate_impact": "Nearly ties Sol in the frozen score at much lower cost and with weaker prop evidence."
+    }
+  },
+  "judge_limitations": [
+    "The Luna rationale credits recognition of the pale rectangle, although the saved answer never identifies it. Correcting this observation could reduce Luna's rating. It leaves both Astra stop decisions in place.",
+    "Opus treated camera vocabulary asymmetrically in the Sol, medium and Luna answers. Independent original-pixel review distinguishes a suggested camera push-in from descriptions of fixed framing.",
+    "The fixed scores retain interpretive mood and foreground-color deductions and lexical penalties for semantically grounded growth/continuity descriptions. No source, scorer, prompt or score was edited after inference."
+  ],
+  "source_eligibility": "Project-owned synthetic rendered stills. Screen only; evaluation has no shipped analyzer."
+}

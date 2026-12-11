@@ -1,5 +1,13 @@
 # Changelog
 
+## [2026-12-11-01] — GPT-6.3 Astra ordered-frame screen (Story 236)
+
+- Recorded matched high and medium effort on the authored growth case. Medium
+  improved source grounding, and both Astra settings missed the quality and
+  cost gates. Sol 6.1 and Luna remain the headless references.
+- Preserved strict benchmark transport, blind source review, and eight
+  reconciled calls totaling an estimated US$0.170726925.
+
 ## [2026-12-03-01] — GLM 5.4 ordered-frame and ScriptBible screens
 
 - Recorded the matched synthetic ordered-frame screen and retained Sol 6.1 and

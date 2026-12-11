@@ -17734,6 +17734,26 @@
       "retryWhen": [],
       "attempts": [
         {
+          "id": "066",
+          "date": "2026-12-11",
+          "approach": "Fresh paired growth case with five authored JPEGs, strict native contract and adapter replay, Sol 6.1 and Luna controls, blind full-source Opus and independent pixel review. High .56950, medium .67065, Sol .73785, Luna .73500. Both candidate arms decisively miss quality and exceed subject cost target. Retain Sol and Luna.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-checkpoint-or-source-grounding-and-operational-evidence"
+          ]
+        },
+        {
+          "id": "065",
+          "date": "2026-12-04",
+          "approach": "Fresh paired v4 synthetic first case, JSON-object diagnostic plus local schema, blind original-frame Opus review. M4 saw growth but omitted teal, inferred unsupported camera push-in and drift, and missed the 15-second gate. Retain Sol and Luna headless references.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-source-grounding-and-latency-evidence"
+          ]
+        },
+        {
           "id": "064",
           "date": "2026-12-03",
           "approach": "First matched authored v4 case. Routed strict request, dated generation receipt, original five-media admission and adapter replay passed. GLM missed visible gradual figure growth and teal. Retain Sol 6.1 and Luna headless references.",
@@ -18027,14 +18047,14 @@
         "whyNow": "Attempt060; six complete source-adjudicated v4 outputs; 0/6 full quality. Subject means use complete outputs. The result also records original Carbon002 MAX_TOKENS and its charged repair.",
         "retryTriggerStatus": "exhausted",
         "retryWhen": [
-          "new-subject-model-or-source-grounding-evidence"
+          "new-checkpoint-or-source-grounding-and-operational-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-12-03",
+          "date": "2026-12-11",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "064",
-          "summary": "First matched authored v4 case. Routed strict request, dated generation receipt, original five-media admission and adapter replay passed. GLM missed visible gradual figure growth and teal. Retain Sol 6.1 and Luna headless references."
+          "sourceId": "066",
+          "summary": "Fresh paired growth case with five authored JPEGs, strict native contract and adapter replay, Sol 6.1 and Luna controls, blind full-source Opus and independent pixel review. High .56950, medium .67065, Sol .73785, Luna .73500. Both candidate arms decisively miss quality and exceed subject cost target. Retain Sol and Luna."
         }
       }
     },
@@ -18738,7 +18758,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 40 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 48 days old against a 14-day cadence; +1 more"
     ]
   }
 }
