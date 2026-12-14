@@ -1,0 +1,88 @@
+{
+  "answer": {
+    "act_structure": [
+      {
+        "act_number": 1,
+        "end_scene": "EXT. WATER TOWER CATWALK - NIGHT",
+        "start_scene": "INT. COMMUNITY RADIO STUDIO - NIGHT",
+        "summary": "During a blackout storm, Aria, Noah, June, and Kell scramble to fix their broken studio equipment and brave a perilous water tower climb to erect an emergency antenna.",
+        "title": "Setup",
+        "turning_points": [
+          "Kell arrives with critical news that the bridge is closed and cell towers are dead.",
+          "Aria and Noah brave the wind on the water tower catwalk to clamp down the antenna and successfully pick up a distress voice."
+        ]
+      },
+      {
+        "act_number": 2,
+        "end_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+        "start_scene": "INT. HIGH SCHOOL GYM SHELTER - PRE-DAWN",
+        "summary": "The radio team coordinates disaster relief with the high school shelter, broadcasting supply updates and taking missing pet reports from stranded locals.",
+        "title": "Confrontation",
+        "turning_points": [
+          "Teenager Maya asks the station to announce her missing dog, Comet.",
+          "Noah broadcasts road opening updates while June logs resources on the whiteboard."
+        ]
+      },
+      {
+        "act_number": 3,
+        "end_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+        "start_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+        "summary": "As dawn breaks, the town's emergency is successfully managed, Comet is found, and the team officially rebrands their station as 'Open Frequency'.",
+        "title": "Resolution",
+        "turning_points": [
+          "Maya and a sleepy Comet return to the station, symbolizing the community's survival and recovery.",
+          "The ON AIR sign glows steadily as the team settles in to run their newly minted open frequency channel."
+        ]
+      }
+    ],
+    "central_conflict": "The team struggles against severe storm conditions and broken communication infrastructure to provide essential updates to a stranded town.",
+    "confidence": 1.0,
+    "genre": "Drama",
+    "logline": "During a severe storm that knocks out communication lines, four resilient community radio operators brave dangerous weather to restore a vital lifeline for their stranded town.",
+    "narrative_arc": "The story follows a classic crisis-to-recovery curve, beginning with imminent danger and infrastructure failure, escalating through hands-on emergency coordination, and concluding with stable community recovery and renewed purpose.",
+    "protagonist_journey": "The collective team shifts from scrambling in the dark under emergency power to operating a confident, organized, and permanent community lifeline.",
+    "setting_overview": "A stormy, rain-lashed mountain valley town experiencing a blackout, centered primarily in a battered community radio station and a high school gymnasium shelter.",
+    "synopsis": "When a severe rainstorm knocks out cell towers and bridges, a small team at a community radio station\u2014Aria, Noah, June, and Kell\u2014struggle against failing equipment to reestablish contact with the outside world. After braving the freezing elements atop a water tower to rig an emergency antenna, they successfully broadcast vital medical and shelter updates to the stranded townsfolk. By morning, as displaced locals and pets find refuge in the high school gym shelter, the team transforms their struggling station into a permanent community hub called Open Frequency.",
+    "themes": [
+      {
+        "description": "The collective strength of ordinary people coming together to support and sustain one another during a crisis.",
+        "evidence": [
+          "June covers a whiteboard with road closures and shelter names.",
+          "The team working through the night to broadcast crucial survival information.",
+          "Maya and Comet returning safely to the station."
+        ],
+        "theme": "Community Resilience"
+      },
+      {
+        "description": "The vital importance of staying connected when physical infrastructure collapses.",
+        "evidence": [
+          "Cell towers are dead and the hill relay is their only shot.",
+          "An unknown voice on the radio requests insulin and dry blankets.",
+          "Broadcasting shelter updates and missing dog flyers."
+        ],
+        "theme": "Communication as a Lifeline"
+      }
+    ],
+    "title": "Open Frequency",
+    "tone": "Gritty, hopeful, and resilient"
+  },
+  "combined": 0.7599499999999999,
+  "exact_adapter_replay": true,
+  "prior_key_count": 12,
+  "rubric": {
+    "input_tokens": 2501,
+    "reason": "The bible is structurally valid, matches the JSON schema exactly, and covers most of the screenplay's content faithfully. Terminal beats are present: Maya's missing-dog plea, Comet's return, and the ON AIR sign steadying are all captured. Themes and evidence are grounded in the actual script (June's whiteboard, the insulin request, Comet's return). Genre 'Drama' and tone 'Gritty, hopeful, and resilient' are reasonable, though the screenplay has a notable comedic/warm-humored streak (the banter about the antenna being 'cursed,' Comet stealing grilled cheese, June's 'Once is joy. Twice is branding') that isn't reflected in the tone label\u2014a mild omission. The act structure is somewhat forced: Act 1 spanning from the studio to the water tower is reasonable, but Acts 2 and 3 both start and end in the same or near-same locations with thin separation; the screenplay really has four scenes, not a clean three-act structure, and the 'Confrontation' act feels lightweight. The synopsis embellishes slightly by calling Open Frequency a 'permanent community hub'\u2014the screenplay shows only a hand-drawn sign and one morning's work, not a formal rebranding into a permanent entity. Similarly, the logline says they 'restore a vital lifeline,' which is fair, but calling it 'permanent' goes slightly beyond what's shown. The protagonist_journey describes the team as operating 'a confident, organized, and permanent community lifeline,' which over-extrapolates. The confidence score of 1.0 is overconfident given these minor liberties. The setting_overview calls it a 'mountain valley town,' which is a reasonable inference from 'valley' and 'hill relay' but not explicitly stated. Overall, the bible is largely faithful with only minor embellishments and omissions, making it a usable but not perfectly precise production reference.",
+    "request_id": "msg_011Ci1oUbJtVKwMvoDvQYPHP",
+    "score": 0.82
+  },
+  "source": {
+    "bytes": 3447,
+    "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+    "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+  },
+  "structure": {
+    "pass": false,
+    "reason": "raw_score=0.8017 | act_boundary_grounding=0.00 | act_structure=1.00 | confidence_quality=1.00 | conflict_grounding=0.50 | field_completeness=1.00 | full_source_coverage=0.67 | genre_tone_grounding=1.00 | journey_grounding=0.50 | json_valid=1.00 | logline_grounding=0.67 | setting_grounding=0.00 | synopsis_grounding=1.00 | theme_evidence_grounding=0.50 | themes=1.00 | title_correct=1.00 | unsupported_claims=1.00 | Required story events missing: the tower signal carries the north shelter plea | Act boundaries do not partition the exact source headings | Theme evidence is not grounded in the source screenplay",
+    "score": 0.6999
+  }
+}

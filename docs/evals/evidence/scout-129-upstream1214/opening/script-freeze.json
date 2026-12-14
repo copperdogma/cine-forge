@@ -1,0 +1,66 @@
+{
+  "cap_usd": "1.5",
+  "files": [
+    {
+      "bytes": 7942,
+      "path": "benchmarks/runtime_tasks/script-bible-runtime.yaml",
+      "sha256": "a63892417bd70dc7dece148c8a51b4b655fe6292b08fc7c643fccbcfb090d095"
+    },
+    {
+      "bytes": 3899,
+      "path": "benchmarks/golden/open-frequency-script-bible.json",
+      "sha256": "1bcef2cef929850f025a64701edf3b04bcdb7b88f5e916f753aea76d91232368"
+    },
+    {
+      "bytes": 20039,
+      "path": "benchmarks/scorers/script_bible_scorer.py",
+      "sha256": "87a3fa7a91ff47a7edf63ea2bbacae7cb16412e205542359da19f2e224f1c6d9"
+    },
+    {
+      "bytes": 7150,
+      "path": "src/cine_forge/modules/ingest/script_bible_v1/main.py",
+      "sha256": "7361da008a1d058fcae7e9e8733128a60e459d4677612a7f11681bdeda54376d"
+    },
+    {
+      "bytes": 3447,
+      "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+      "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+    },
+    {
+      "bytes": 4782,
+      "path": "benchmarks/scripts/scout129.py",
+      "sha256": "5f680597e7d7bbf2671110d13e8278bd13a45b8360e4103d3b13b5a2f36b5903"
+    },
+    {
+      "bytes": 10241,
+      "path": "benchmarks/scripts/review_glm54_cineforge_screen.py",
+      "sha256": "04d5093f2d6cd42229f291eb14c36fb6d5ed930d0c5f1c935ba7cdee35ae3a73"
+    },
+    {
+      "bytes": 15031,
+      "path": "benchmarks/providers/video_understanding_provider.py",
+      "sha256": "b6d73b2387cfe5dc5fed16507105f26a1c6690c9f40e0feea769057bea0b20f3"
+    },
+    {
+      "bytes": 36212,
+      "path": "benchmarks/providers/script_bible_runtime_provider.py",
+      "sha256": "deb810f5d65268926a2be29fecaab517c5141beccaa0aaac9aa7ef95f226058a"
+    },
+    {
+      "bytes": 2790,
+      "path": "benchmarks/scripts/upstream1214.py",
+      "sha256": "606e01879799983c7c9d4e7b6c1fe1a2efe9b5bedfa2a7168433c0559a1f361e"
+    },
+    {
+      "bytes": 12156,
+      "path": "benchmarks/scripts/run_glm54_cineforge_screen.py",
+      "sha256": "b185b62744f8a6c3e6f3d3cc7fb84f33c41125a3244a3d948d722ab8982387ad"
+    }
+  ],
+  "full_request_custody": "approved authored synthetic content, owner ignored output",
+  "request": {
+    "bytes": 12250,
+    "path": "output/evals/scout-129-upstream1214/opening/script-request.json",
+    "sha256": "0717b3661e57e4d8064580dcc8407c967e8c9b7ef2372c87931994732a7d3e45"
+  }
+}

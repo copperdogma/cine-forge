@@ -1,0 +1,200 @@
+{
+  "base": "f1a5b5a1752d85ce216221be1d75253876017c41",
+  "evidence": [
+    {
+      "bytes": 3023,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/frames-freeze.json",
+      "sha256": "f937a5474cfdd40e809e489c1ab1b27e245d6d7b49cda1801e711de8e2838e58"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/frames-ledger.json",
+      "sha256": "603c2e4fb98617a9c582f5b4603581137ce85bddf5d0c20b8532ab6153e41488"
+    },
+    {
+      "bytes": 924,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/frames-transport.json",
+      "sha256": "2263f7f73b32dd9900e5a19d50f0df6801531c1623e8ad895b5cee7963141e4c"
+    },
+    {
+      "bytes": 939,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/matrix.json",
+      "sha256": "47951594300d3b439f4a4324b7b2ccc85ac27aa1a77597b6864a79913cac7b6a"
+    },
+    {
+      "bytes": 2107,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/route.json",
+      "sha256": "00dd045a67e0dbe327ab5ad06d41098e24ff3d3d53925fa08922f4ce7a407f7b"
+    },
+    {
+      "bytes": 2168,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/script-freeze.json",
+      "sha256": "ec75e6c62a3f4a4f29ef9dfdb0df5a0ef7284968c2da5179818976419ca3fa2f"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/script-ledger.json",
+      "sha256": "98925d6e87c2aa64a8699eb237ed6a13af75982fc8898233024981daa59d99dc"
+    },
+    {
+      "bytes": 924,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/opening/script-transport.json",
+      "sha256": "55b7d9aa8b31accce86901121b26017cf93b006a62f1cfcdd8c16e072cf909d9"
+    },
+    {
+      "bytes": 3024,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/frames-freeze.json",
+      "sha256": "4f9c2c5a4fdae39115804056fcbf3cd85c0b58d08b981096c31a4569cd15cc66"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/frames-ledger.json",
+      "sha256": "f691d08c8c96f94de6f7d8c47bc08e7f0f353d5216ec33a64ba8e851b269721e"
+    },
+    {
+      "bytes": 237,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/frames-recovery.json",
+      "sha256": "9b3c7f57b942e66d56516d7fba8bd504957c765ab8f9336fbde5898025c50d03"
+    },
+    {
+      "bytes": 925,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/frames-transport.json",
+      "sha256": "3582a60d3a68363a7f0ea0fa138538ff2edbff80196f75dc9f84ed0325dea62f"
+    },
+    {
+      "bytes": 941,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/matrix.json",
+      "sha256": "fca49e7fae9ebab22702859000d0c3b5cc6833dc44cdcfd9c1fdfa7415eefb10"
+    },
+    {
+      "bytes": 2109,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/route.json",
+      "sha256": "9c054dc51f17af9e2a2f41cc0cf44809f977e5fa12a011f3c2d793414ffabfe1"
+    },
+    {
+      "bytes": 2169,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/script-freeze.json",
+      "sha256": "55b6774aba297b7887eb0bac8a8c3c457153b878f7da6d49a5defe5506643235"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/script-ledger.json",
+      "sha256": "cc54590d7ebc08cd6b6458fe4f370da807f7a00c292e167b17058fccd91bd44e"
+    },
+    {
+      "bytes": 237,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/script-recovery.json",
+      "sha256": "a7276351c84b1e1485495e1e8c093f8994528b77e1e8fef132dbfeab11a9bc62"
+    },
+    {
+      "bytes": 925,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/recovery/script-transport.json",
+      "sha256": "37deffa57ad463639b18af6ba122f9d2df328d820722db5780291cc7f2bf05ef"
+    }
+  ],
+  "frozen_producers": [
+    {
+      "bytes": 4670,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/scout129.py.txt",
+      "sha256": "0cbb7350169c38bff6c8d5403b39934289399a8a6356d002aa3653c09c017d82"
+    },
+    {
+      "bytes": 1031,
+      "path": "docs/evals/evidence/scout-129-deepseek1214/scout129_recover.py.txt",
+      "sha256": "8585d6729f598fbf72bea3d902541c9bd1011f1f24141ad36293dd019a2d162f"
+    }
+  ],
+  "producers": [
+    {
+      "bytes": 4782,
+      "path": "benchmarks/scripts/scout129.py",
+      "sha256": "5f680597e7d7bbf2671110d13e8278bd13a45b8360e4103d3b13b5a2f36b5903"
+    },
+    {
+      "bytes": 1128,
+      "path": "benchmarks/scripts/scout129_recover.py",
+      "sha256": "b5c9733da94fd763a9d51ab7c2db3e63920cf59f73592a51abf7fb936fc4e008"
+    },
+    {
+      "bytes": 4374,
+      "path": "benchmarks/scripts/verify_scout129.py",
+      "sha256": "b28fa19f892bf41cf8fa100004e675fb807981306e00d219baf082eb1e95676b"
+    }
+  ],
+  "raw": [
+    {
+      "bytes": 720,
+      "path": "output/evals/scout-129-deepseek1214/opening/frames-raw.json",
+      "sha256": "2e57dbeb6cff61205d8759239989ba6a101f98880e95fe529a7197412d4b8e72"
+    },
+    {
+      "bytes": 100135,
+      "path": "output/evals/scout-129-deepseek1214/opening/frames-request.json",
+      "sha256": "5e4c6244f5bf437d280d7007c549db83815d91e2bcd117c224d7235afb9215f6"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-129-deepseek1214/opening/luna-freeze.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 720,
+      "path": "output/evals/scout-129-deepseek1214/opening/script-raw.json",
+      "sha256": "2e57dbeb6cff61205d8759239989ba6a101f98880e95fe529a7197412d4b8e72"
+    },
+    {
+      "bytes": 12253,
+      "path": "output/evals/scout-129-deepseek1214/opening/script-request.json",
+      "sha256": "e327584272b12aa432fded2bb958e100e8e98f562fad1a6142ab2cc3a2682204"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-129-deepseek1214/opening/sol-freeze.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    },
+    {
+      "bytes": 720,
+      "path": "output/evals/scout-129-deepseek1214/recovery/frames-raw.json",
+      "sha256": "2e57dbeb6cff61205d8759239989ba6a101f98880e95fe529a7197412d4b8e72"
+    },
+    {
+      "bytes": 100135,
+      "path": "output/evals/scout-129-deepseek1214/recovery/frames-request.json",
+      "sha256": "5e4c6244f5bf437d280d7007c549db83815d91e2bcd117c224d7235afb9215f6"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-129-deepseek1214/recovery/luna-freeze.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 720,
+      "path": "output/evals/scout-129-deepseek1214/recovery/script-raw.json",
+      "sha256": "2e57dbeb6cff61205d8759239989ba6a101f98880e95fe529a7197412d4b8e72"
+    },
+    {
+      "bytes": 12253,
+      "path": "output/evals/scout-129-deepseek1214/recovery/script-request.json",
+      "sha256": "e327584272b12aa432fded2bb958e100e8e98f562fad1a6142ab2cc3a2682204"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-129-deepseek1214/recovery/sol-freeze.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    }
+  ],
+  "raw_custody": "Ignored owner directory with synthetic sources and protected receipts.",
+  "reproduction": "docs/evals/attempts/067-deepseek1214-cineforge.md",
+  "totals": {
+    "frames": {
+      "held": "0",
+      "limit": "8.50",
+      "spent": "0"
+    },
+    "script": {
+      "held": "0",
+      "limit": "1.50",
+      "spent": "0"
+    }
+  }
+}

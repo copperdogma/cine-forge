@@ -1,0 +1,35 @@
+{
+  "controls": {
+    "luna": {
+      "max_output": 1400,
+      "model": "gpt-6-luna",
+      "request": {
+        "bytes": 99011,
+        "path": "output/evals/scout-129-admitted1214/opening/luna-freeze.json",
+        "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+      }
+    },
+    "sol": {
+      "max_output": 4096,
+      "model": "gpt-6.1-sol",
+      "request": {
+        "bytes": 99012,
+        "path": "output/evals/scout-129-admitted1214/opening/sol-freeze.json",
+        "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+      }
+    }
+  },
+  "groups": "one independent request per subject, concurrency one, no subject cache",
+  "judge": "claude-opus-4-6",
+  "max_judge_usd": "0.3048",
+  "max_subject_usd": "0.36765696",
+  "opening": [
+    "vfp_active_001",
+    "Open Frequency"
+  ],
+  "provider": "DeepSeek",
+  "reserves": {
+    "frames": "8.5",
+    "script": "1.5"
+  }
+}

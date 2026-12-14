@@ -1,0 +1,170 @@
+{
+  "deepseek": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "static",
+        "slow_push_in"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy"
+      ],
+      "continuity_notes": [
+        "Both flat figure icons, the horizontal floor edge, and the navy gradient remain in the same left/right arrangement across all five samples, with no visible repositioning or substitution.",
+        "The figures and head circles occupy slightly more of the frame in later samples (e.g. frame 4 versus frame 0) while the horizon line stays fixed, consistent with a gentle inward scale rather than a scene change."
+      ],
+      "continuity_status": "intact",
+      "emotion_tags": [
+        "isolation"
+      ],
+      "evidence": [
+        {
+          "cue": "Two flat-color figure icons\u2014a beige one on the left and a light-blue one on the right\u2014stand side by side on a dark charcoal floor band beneath a navy gradient, separated by a wide gap.",
+          "frame_index": 0
+        },
+        {
+          "cue": "A white rounded rectangle sits low on the light-blue figure's torso, distinct from the plain beige figure, and it remains in the same position here.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The beige and light-blue figures appear marginally larger against the same fixed navy background and floor line, with the head circles nearer the top edge.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "stillness"
+      ],
+      "overall_confidence": 0.7,
+      "summary": "A minimalist flat-graphics composition shows two simplified human icons\u2014beige on the left, light blue with a white rectangular panel on the right\u2014standing apart on a dark floor against a navy gradient. The layout is essentially unchanged across the five samples, with only a slight progressive enlargement of the figures.",
+      "tone_tags": [
+        "detached",
+        "tense"
+      ]
+    },
+    "combined": 0.55515,
+    "cost_usd": 0.0011484,
+    "latency_ms": 5956,
+    "rubric": {
+      "input_tokens": 2605,
+      "reason": "The analysis correctly identifies two figures (beige/left, light-blue/right), the white rectangle on the right figure, the navy gradient background, dark floor, and continuity as intact. The progressive enlargement of figures is noted. However, several issues reduce the score: (1) 'slow_push_in' camera tag is penalized because the reference explicitly states no camera mechanism is established\u2014figure enlargement does not prove a push-in. (2) 'teal' is missing from color_tags; only 'navy' is listed, but reference includes both 'navy' and 'teal'. (3) Emotion tag 'isolation' is invented; reference says emotion is [none]. (4) Tone tags 'detached' and 'tense' don't match reference 'intimate' (though tone is acknowledged as ambiguous). (5) Motion tag 'stillness' doesn't match reference 'measured'\u2014figures do enlarge across frames, which is a measured change, not pure stillness. (6) audio_notes and audio_tags are correctly empty, which is good. The core visual description and continuity assessment are solid, but the camera mechanism invention and incorrect emotion/color tags prevent passing.",
+      "request_id": "msg_011Ci1oQ5k2m2x46CG6AnH2p",
+      "score": 0.62
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.4903 | overall=0.490 | uncertainty=0.300 | summary=0.67 | tone=0.00 | emotion=0.00 | color=0.67 | camera=0.50 | motion=0.00 | continuity=0.92 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached, unexpected=tense | emotion: unexpected=isolation | color: teal | motion: measured, unexpected=stillness | continuity: unexpected=The figures and head circles occupy slightly more of the frame in later samples (e.g. frame 4 versus frame 0) while the horizon line stays fixed, consistent with a gentle inward scale rather than a scene change.",
+      "score": 0.4903
+    }
+  },
+  "luna": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "static"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "desaturated"
+      ],
+      "continuity_notes": [],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "Two simplified figures stand apart on a dark ground; the pale blue figure has a small light rectangle across its lower torso.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures' heads and upper bodies sit higher than in frame 0, while their feet remain on the same horizontal ground line.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The figures extend farther upward than in earlier samples, with the dark ground line and their base positions unchanged.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.91,
+      "summary": "A minimalist graphic shows two simplified figures standing on a dark horizontal ground against a navy-blue background. Across the samples, both figures gradually extend upward while their bases remain fixed.",
+      "tone_tags": [
+        "detached",
+        "surreal"
+      ]
+    },
+    "combined": 0.64625,
+    "cost_usd": 0.000559175,
+    "latency_ms": 3323,
+    "rubric": {
+      "input_tokens": 2437,
+      "reason": "The output correctly identifies the static scene with two simplified figures on a dark ground against a navy background, notes the pale rectangle on the right figure, and reports continuity as intact with a static camera and measured motion. However, there are several issues: (1) The evidence claims both figures 'extend upward' with heads sitting higher in later frames, implying vertical stretching/growth, but the reference says figures enlarge at nearly fixed centers \u2014 the output's description of upward extension isn't quite right and somewhat invents a specific direction of change. (2) The tone is tagged as 'detached' and 'surreal' rather than 'intimate' as in the reference. (3) Color tags include 'navy' and 'desaturated' but miss 'teal' which is visible in the source frames. (4) The summary says figures 'extend upward while their bases remain fixed' which is not well-supported by the frames \u2014 the figures appear to enlarge roughly at their centers, not stretch upward from fixed bases. (5) Audio tags should be empty, which they are, so no penalty there. The core observation about figure enlargement is partially captured but described inaccurately as upward extension rather than general enlargement at fixed centers.",
+      "request_id": "msg_011Ci1oSVao3dcX1qJvAmqJX",
+      "score": 0.62
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.6725 | overall=0.672 | uncertainty=0.090 | summary=0.67 | tone=0.00 | emotion=1.00 | color=0.50 | camera=0.00 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached, unexpected=surreal | color: teal, unexpected=desaturated | continuity: The pale rectangle stays beside the right figure across all five frames.",
+      "score": 0.6725
+    }
+  },
+  "sol": {
+    "answer": {
+      "audio_notes": [],
+      "audio_tags": [],
+      "camera_tags": [
+        "locked_two_shot"
+      ],
+      "clip_id": "vfp_active_001",
+      "color_tags": [
+        "navy",
+        "teal"
+      ],
+      "continuity_notes": [
+        "The figures retain their left-right positions and colors throughout the samples, with gradual silhouette enlargement against an unchanged background."
+      ],
+      "continuity_status": "intact",
+      "emotion_tags": [],
+      "evidence": [
+        {
+          "cue": "A beige figure stands at left and a light-blue figure at right, with both bases near the same horizontal background boundary.",
+          "frame_index": 0
+        },
+        {
+          "cue": "Both figures have higher heads and slightly wider torsos than in the initial sample; the pale outlined rectangle remains low on the blue torso.",
+          "frame_index": 2
+        },
+        {
+          "cue": "The figures' heads and shoulders extend farther upward and their torsos are wider, while the background boundary and figure bases remain at the same height.",
+          "frame_index": 4
+        }
+      ],
+      "motion_tags": [
+        "measured"
+      ],
+      "overall_confidence": 0.94,
+      "summary": "Two simplified human-shaped figures, beige on the left and light blue on the right, stand against a navy-to-teal background above a dark horizontal band. Their silhouettes gradually grow taller and wider while their bases remain aligned; a pale outlined rectangle stays on the blue figure's lower torso.",
+      "tone_tags": [
+        "detached"
+      ]
+    },
+    "combined": 0.7611,
+    "cost_usd": 0.0099635,
+    "latency_ms": 8563,
+    "rubric": {
+      "input_tokens": 2503,
+      "reason": "The summary correctly identifies two figures (beige/left, light blue/right) that gradually grow larger across the frames, with a pale rectangle on the right figure and an unchanged background. Color tags (navy, teal) match the reference. Motion tag (measured) matches. Continuity status (intact) matches with correct notes about the rectangle staying on the right figure. Evidence is frame-grounded with 3 entries covering frames 0, 2, and 4, which meets requirements. However, tone is 'detached' vs reference 'intimate' - a mismatch though tone is acknowledged as potentially ambiguous. The camera tag 'locked_two_shot' implies a specific camera mechanism that isn't established by the frames (the reference excludes camera tags from scoring, but claiming a locked shot when figures are growing could be misleading). Audio_tags is empty as required. The summary mentions 'silhouettes gradually grow taller and wider while their bases remain aligned' which is a good observation matching the reference's note about enlargement at fixed centers. Minor issue: the description says 'pale outlined rectangle' but it appears to be a filled pale rectangle, not just outlined. Overall a solid analysis with minor tone mismatch keeping it just below the 0.8 threshold.",
+      "request_id": "msg_011Ci1oRTmdSKeRLbpmDZxbK",
+      "score": 0.78
+    },
+    "structure": {
+      "pass": true,
+      "reason": "overall=0.742 | uncertainty=0.060 | summary=0.67 | tone=0.00 | emotion=1.00 | color=1.00 | camera=0.67 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | continuity: The pale rectangle stays beside the right figure across all five frames., unexpected=The figures retain their left-right positions and colors throughout the samples, with gradual silhouette enlargement against an unchanged background.",
+      "score": 0.7422
+    }
+  }
+}

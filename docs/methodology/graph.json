@@ -17309,6 +17309,36 @@
       "retryWhen": [],
       "attempts": [
         {
+          "id": "069",
+          "date": "2026-12-14",
+          "approach": "Open Frequency, valid DeepSeek heading partition and .92 rubric. Two lexical false positives, 4.72x latency and no independent proof. Retain Gemini.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-relevant-source-evidence"
+          ]
+        },
+        {
+          "id": "068",
+          "date": "2026-12-14",
+          "approach": "Strict Open Frequency production prompt rejected before inference by the account training policy. No performance evidence.",
+          "note": "",
+          "retryStatus": "open",
+          "retryWhen": [
+            "eligible-owner-route"
+          ]
+        },
+        {
+          "id": "067",
+          "date": "2026-12-14",
+          "approach": "Exact Open Frequency strict ScriptBible request and one identical recovery rejected before inference by Cloudflare shared pool. No transport or semantic verdict.",
+          "note": "",
+          "retryStatus": "open",
+          "retryWhen": [
+            "provider-capacity-available"
+          ]
+        },
+        {
           "id": "064",
           "date": "2026-12-03",
           "approach": "Exact production ScriptBible prompt and strict schema on Open Frequency. The answer duplicates the morning resolution in two acts and fails the source partition hard gate. The fresh Gemini control was gated and did not run.",
@@ -17552,14 +17582,14 @@
         "whyNow": "Attempt 038 exact-runtime synthetic Open Frequency progressive stop. Direct xAI Responses returned exact grok-4.7 identity, terminal provider-strict ScriptBible JSON, low reasoning, store=false, and reconciled provider-reported cost. The recorded aggregate 0.80995 is below 0.90. Offline source adjudication replayed the unchanged scorer at 0.6999 hard / 0.8967 raw: four theme deductions are faithf…",
         "retryTriggerStatus": "exhausted",
         "retryWhen": [
-          "new-subject-model-or-source-grounding-evidence"
+          "new-relevant-source-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-12-03",
+          "date": "2026-12-14",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "064",
-          "summary": "Exact production ScriptBible prompt and strict schema on Open Frequency. The answer duplicates the morning resolution in two acts and fails the source partition hard gate. The fresh Gemini control was gated and did not run."
+          "sourceId": "069",
+          "summary": "Open Frequency, valid DeepSeek heading partition and .92 rubric. Two lexical false positives, 4.72x latency and no independent proof. Retain Gemini."
         }
       }
     },
@@ -17733,6 +17763,36 @@
       "compromiseIds": [],
       "retryWhen": [],
       "attempts": [
+        {
+          "id": "069",
+          "date": "2026-12-14",
+          "approach": "Five ordered frames, source growth. DeepSeek misses teal and adds unsupported push-in. Both Sol and Luna ahead. Retain references.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-relevant-source-evidence"
+          ]
+        },
+        {
+          "id": "068",
+          "date": "2026-12-14",
+          "approach": "Strict five-JPEG growth case rejected before inference by the account training policy. No performance evidence.",
+          "note": "",
+          "retryStatus": "open",
+          "retryWhen": [
+            "eligible-owner-route"
+          ]
+        },
+        {
+          "id": "067",
+          "date": "2026-12-14",
+          "approach": "Exact ordered five-JPEG growth case request and one identical recovery rejected before inference by Cloudflare shared pool. No transport or semantic verdict.",
+          "note": "",
+          "retryStatus": "open",
+          "retryWhen": [
+            "provider-capacity-available"
+          ]
+        },
         {
           "id": "066",
           "date": "2026-12-11",
@@ -18047,14 +18107,14 @@
         "whyNow": "Attempt060; six complete source-adjudicated v4 outputs; 0/6 full quality. Subject means use complete outputs. The result also records original Carbon002 MAX_TOKENS and its charged repair.",
         "retryTriggerStatus": "exhausted",
         "retryWhen": [
-          "new-checkpoint-or-source-grounding-and-operational-evidence"
+          "new-relevant-source-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "066",
-          "summary": "Fresh paired growth case with five authored JPEGs, strict native contract and adapter replay, Sol 6.1 and Luna controls, blind full-source Opus and independent pixel review. High .56950, medium .67065, Sol .73785, Luna .73500. Both candidate arms decisively miss quality and exceed subject cost target. Retain Sol and Luna."
+          "sourceId": "069",
+          "summary": "Five ordered frames, source growth. DeepSeek misses teal and adds unsupported push-in. Both Sol and Luna ahead. Retain references."
         }
       }
     },
@@ -18758,7 +18818,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 48 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 51 days old against a 14-day cadence; +1 more"
     ]
   }
 }

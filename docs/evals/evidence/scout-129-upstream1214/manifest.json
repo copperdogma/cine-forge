@@ -1,0 +1,95 @@
+{
+  "actual_usd": 0,
+  "base": "f1a5b5a1752d85ce216221be1d75253876017c41",
+  "cap_usd": 10,
+  "evidence": [
+    {
+      "bytes": 3192,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/frames-freeze.json",
+      "sha256": "ca8c181786078207f4b9b3f72edcedf2e2355a78bbe477286765da851d12c2c5"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/frames-ledger.json",
+      "sha256": "c88f79f4420eb774413c4e2b5cda52f34e4cb15daee6aeeed5c52760668b19af"
+    },
+    {
+      "bytes": 1255,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/frames-transport.json",
+      "sha256": "b95fbfc0820a7ce41bbe8c86f855f492ba8cff7865fe03e2c6d3338f3072a0d3"
+    },
+    {
+      "bytes": 937,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/matrix.json",
+      "sha256": "50b021f56e7e67e56a0239dfa0f9af5c81e3ff76d34f62e2f8f81698b6a7e532"
+    },
+    {
+      "bytes": 3477,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/route.json",
+      "sha256": "41822115e7fa2044c3a4d7c9909ee9c841a399e75feb03a4d24459431a894f06"
+    },
+    {
+      "bytes": 2337,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/script-freeze.json",
+      "sha256": "32f425790ada91a33e2907ecb0a6902d5804eea06a728be2b4b188410a17ede1"
+    },
+    {
+      "bytes": 198,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/script-ledger.json",
+      "sha256": "0486885f49e3cc2eb8492c030c381963ec207a384eed9dd37b03f5a69a29c26a"
+    },
+    {
+      "bytes": 1255,
+      "path": "docs/evals/evidence/scout-129-upstream1214/opening/script-transport.json",
+      "sha256": "7795ccd35b79e2d89ed6421b7dc9bcdc3e1c5b20a9569dbd9b6a38c5a228b84e"
+    }
+  ],
+  "outcome": "OpenRouter account disallowed upstream paid model training",
+  "raw": [
+    {
+      "bytes": 1001,
+      "path": "output/evals/scout-129-upstream1214/opening/frames-raw.json",
+      "sha256": "61ae23c2dc9927dfa579551aeed5d1ddf4859b978fbaf513d3ac74c5f35309ae"
+    },
+    {
+      "bytes": 100132,
+      "path": "output/evals/scout-129-upstream1214/opening/frames-request.json",
+      "sha256": "b1e57b03ad6609aa9a26db17383a5cc725dc46ce475afe82b603a7dd4a121eb0"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/scout-129-upstream1214/opening/luna-freeze.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 1001,
+      "path": "output/evals/scout-129-upstream1214/opening/script-raw.json",
+      "sha256": "61ae23c2dc9927dfa579551aeed5d1ddf4859b978fbaf513d3ac74c5f35309ae"
+    },
+    {
+      "bytes": 12250,
+      "path": "output/evals/scout-129-upstream1214/opening/script-request.json",
+      "sha256": "0717b3661e57e4d8064580dcc8407c967e8c9b7ef2372c87931994732a7d3e45"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/scout-129-upstream1214/opening/sol-freeze.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    }
+  ],
+  "raw_custody": "Ignored owner synthetic inputs and protected router receipts.",
+  "reproduction": "docs/evals/attempts/068-upstream1214-cineforge.md",
+  "scripts": [
+    {
+      "bytes": 2790,
+      "path": "benchmarks/scripts/upstream1214.py",
+      "sha256": "606e01879799983c7c9d4e7b6c1fe1a2efe9b5bedfa2a7168433c0559a1f361e"
+    },
+    {
+      "bytes": 3633,
+      "path": "benchmarks/scripts/verify_upstream1214.py",
+      "sha256": "d9e429c784810295c40b3b97428f916bce2479ca8569e09c01bd7cd2823e47df"
+    }
+  ],
+  "unknown_usd": 0
+}

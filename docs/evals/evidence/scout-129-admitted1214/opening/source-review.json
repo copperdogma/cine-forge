@@ -1,0 +1,35 @@
+{
+  "deepseek": {
+    "estimate_if_two_false_flags_resolved": 0.9533,
+    "estimated_combined": 0.93665,
+    "frozen_combined": 0.80995,
+    "frozen_structure": {
+      "pass": false,
+      "reason": "raw_score=0.9002 | act_boundary_grounding=1.00 | act_structure=1.00 | confidence_quality=1.00 | conflict_grounding=1.00 | field_completeness=1.00 | full_source_coverage=1.00 | genre_tone_grounding=1.00 | journey_grounding=0.50 | json_valid=1.00 | logline_grounding=0.67 | setting_grounding=1.00 | synopsis_grounding=1.00 | theme_evidence_grounding=0.94 | themes=1.00 | title_correct=1.00 | unsupported_claims=0.00 | Theme evidence is not grounded in the source screenplay | Unsupported claim patterns matched: 1",
+      "score": 0.6999
+    },
+    "lexical_theme_flags": [
+      "The Unknown Voice channeled from the static \u2014 proof the lifeline works both ways."
+    ],
+    "limitations": "One map, cassette cue and no stated origin for the portable antenna.",
+    "rubric": 0.92,
+    "source": "Static yields the Unknown Voice. Flood describes the many practical needs.",
+    "supported_themes": 16
+  },
+  "gemini": {
+    "frozen_combined": 0.7599499999999999,
+    "frozen_structure": {
+      "pass": false,
+      "reason": "raw_score=0.8017 | act_boundary_grounding=0.00 | act_structure=1.00 | confidence_quality=1.00 | conflict_grounding=0.50 | field_completeness=1.00 | full_source_coverage=0.67 | genre_tone_grounding=1.00 | journey_grounding=0.50 | json_valid=1.00 | logline_grounding=0.67 | setting_grounding=0.00 | synopsis_grounding=1.00 | theme_evidence_grounding=0.50 | themes=1.00 | title_correct=1.00 | unsupported_claims=1.00 | Required story events missing: the tower signal carries the north shelter plea | Act boundaries do not partition the exact source headings | Theme evidence is not grounded in the source screenplay",
+      "score": 0.6999
+    },
+    "lexical_theme_flags": [
+      "The team working through the night to broadcast crucial survival information.",
+      "Maya and Comet returning safely to the station.",
+      "Broadcasting shelter updates and missing dog flyers."
+    ],
+    "limitations": "Permanence and a mountain location exceed the text.",
+    "rubric": 0.82,
+    "source": "Overnight work and Maya bringing Comet back are grounded. The crew agrees to broadcast his name. Broadcasting flyers is ambiguous. The final heading appears in two acts, so the source partition still fails."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "cap_usd": "1.5",
+  "files": [
+    {
+      "bytes": 7942,
+      "path": "benchmarks/runtime_tasks/script-bible-runtime.yaml",
+      "sha256": "a63892417bd70dc7dece148c8a51b4b655fe6292b08fc7c643fccbcfb090d095"
+    },
+    {
+      "bytes": 3899,
+      "path": "benchmarks/golden/open-frequency-script-bible.json",
+      "sha256": "1bcef2cef929850f025a64701edf3b04bcdb7b88f5e916f753aea76d91232368"
+    },
+    {
+      "bytes": 20039,
+      "path": "benchmarks/scorers/script_bible_scorer.py",
+      "sha256": "87a3fa7a91ff47a7edf63ea2bbacae7cb16412e205542359da19f2e224f1c6d9"
+    },
+    {
+      "bytes": 7150,
+      "path": "src/cine_forge/modules/ingest/script_bible_v1/main.py",
+      "sha256": "7361da008a1d058fcae7e9e8733128a60e459d4677612a7f11681bdeda54376d"
+    },
+    {
+      "bytes": 3447,
+      "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+      "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+    },
+    {
+      "bytes": 4670,
+      "path": "benchmarks/scripts/scout129.py",
+      "sha256": "0cbb7350169c38bff6c8d5403b39934289399a8a6356d002aa3653c09c017d82"
+    },
+    {
+      "bytes": 10241,
+      "path": "benchmarks/scripts/review_glm54_cineforge_screen.py",
+      "sha256": "04d5093f2d6cd42229f291eb14c36fb6d5ed930d0c5f1c935ba7cdee35ae3a73"
+    },
+    {
+      "bytes": 15031,
+      "path": "benchmarks/providers/video_understanding_provider.py",
+      "sha256": "b6d73b2387cfe5dc5fed16507105f26a1c6690c9f40e0feea769057bea0b20f3"
+    },
+    {
+      "bytes": 36212,
+      "path": "benchmarks/providers/script_bible_runtime_provider.py",
+      "sha256": "deb810f5d65268926a2be29fecaab517c5141beccaa0aaac9aa7ef95f226058a"
+    },
+    {
+      "bytes": 12156,
+      "path": "benchmarks/scripts/run_glm54_cineforge_screen.py",
+      "sha256": "b185b62744f8a6c3e6f3d3cc7fb84f33c41125a3244a3d948d722ab8982387ad"
+    }
+  ],
+  "full_request_custody": "approved authored synthetic content, owner ignored output",
+  "request": {
+    "bytes": 12253,
+    "path": "output/evals/scout-129-deepseek1214/recovery/script-request.json",
+    "sha256": "e327584272b12aa432fded2bb958e100e8e98f562fad1a6142ab2cc3a2682204"
+  }
+}

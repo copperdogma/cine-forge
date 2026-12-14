@@ -1,0 +1,35 @@
+{
+  "http_status": 404,
+  "latency_seconds": 0.156,
+  "provider_error": {
+    "code": 404,
+    "message": "0 endpoints out of 1 requested are available matching your guardrail restrictions and data policy. We removed them for the following reasons (an endpoint may have matched multiple reasons):\nPaid model training violation (account settings): 1 endpoint excluded; configurable at https://openrouter.ai/settings/privacy",
+    "metadata": {
+      "failed_routing_step": "Filter by Guardrails",
+      "ineligibility_reasons": [
+        {
+          "configure_url": "https://openrouter.ai/settings/privacy",
+          "endpoint_count": 1,
+          "reason": "paid-model-training-violation-by-account"
+        }
+      ],
+      "input_endpoint_count": 1,
+      "routing_funnel": [
+        {
+          "endpoint_count": 2,
+          "step": "Initial Endpoints"
+        },
+        {
+          "endpoint_count": 1,
+          "reason": "not in your request's provider.only preference",
+          "step": "Filter by Allowed Providers"
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "bytes": 1001,
+    "path": "output/evals/scout-129-upstream1214/opening/frames-raw.json",
+    "sha256": "61ae23c2dc9927dfa579551aeed5d1ddf4859b978fbaf513d3ac74c5f35309ae"
+  }
+}

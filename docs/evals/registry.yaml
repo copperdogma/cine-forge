@@ -2632,6 +2632,69 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "069"
+        story: attempts/069-admitted1214-cineforge.md
+        date: 2026-12-14
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-admitted-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-admitted1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via OpenRouter DeepSeek high/16384"
+        approach: "Five ordered frames, source growth. DeepSeek misses teal and adds unsupported push-in. Both Sol and Luna ahead. Retain references."
+        score_before: 0.7611
+        score_after: 0.55515
+        latency_before: 8563
+        latency_after: 5956
+        cost_before: 0.0099635
+        cost_after: 0.0011484
+        result_file: docs/evals/evidence/scout-129-admitted1214/opening/frames-first-case.json
+        evidence_status: one-case-paired-source-reviewed-screen-only
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-relevant-source-evidence
+            note: "Require new visual grounding evidence or changed checkpoint."
+      - id: "068"
+        story: attempts/068-upstream1214-cineforge.md
+        date: 2026-12-14
+        status: inconclusive
+        worker_model: "Codex CineForge owner"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-upstream-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-upstream1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via OpenRouter DeepSeek high/16384"
+        approach: "Strict five-JPEG growth case rejected before inference by the account training policy. No performance evidence."
+        score_before: null
+        score_after: null
+        latency_before: null
+        latency_after: null
+        cost_before: null
+        cost_after: null
+        access_probe_cost_usd: 0.0
+        evidence_status: pre-inference-account-policy-stop
+        retry_status: open
+        retry_when:
+          - condition: eligible-owner-route
+            note: "Reopen only for a verified eligible owner route and new bounded approval."
+      - id: "067"
+        story: attempts/067-deepseek1214-cineforge.md
+        date: 2026-12-14
+        status: inconclusive
+        worker_model: "Codex CineForge owner"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-deepseek1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via Cloudflare high/16384"
+        approach: "Exact ordered five-JPEG growth case request and one identical recovery rejected before inference by Cloudflare shared pool. No transport or semantic verdict."
+        score_before: null
+        score_after: null
+        latency_before: null
+        latency_after: null
+        cost_before: null
+        cost_after: null
+        access_probe_cost_usd: 0.0
+        evidence_status: pre-inference-shared-capacity-stop
+        retry_status: open
+        retry_when:
+          - condition: provider-capacity-available
+            note: "Require verified restored availability for the owner on the pinned checkpoint and Cloudflare ZDR route."
       - id: "066"
         story: attempts/066-astra63-ordered-frame-screen.md
         date: 2026-12-11
@@ -5156,6 +5219,69 @@ evals:
         note: "Production default retained: still the best non-preview value point despite a tiny quality gap to Gemini 3.1 Flash Lite."
 
     attempts:
+      - id: "069"
+        story: attempts/069-admitted1214-cineforge.md
+        date: 2026-12-14
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-admitted-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-admitted1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via OpenRouter DeepSeek low/16384"
+        approach: "Open Frequency, valid DeepSeek heading partition and .92 rubric. Two lexical false positives, 4.72x latency and no independent proof. Retain Gemini."
+        score_before: 0.75995
+        score_after: 0.80995
+        latency_before: 4032
+        latency_after: 19031
+        cost_before: 0.0028401
+        cost_after: 0.0029544
+        result_file: docs/evals/evidence/scout-129-admitted1214/opening/script-first-case.json
+        evidence_status: one-case-paired-source-reviewed-screen-only
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-relevant-source-evidence
+            note: "Require independent source-validated paraphrase scoring and a second eligible screenplay."
+      - id: "068"
+        story: attempts/068-upstream1214-cineforge.md
+        date: 2026-12-14
+        status: inconclusive
+        worker_model: "Codex CineForge owner"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-upstream-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-upstream1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via OpenRouter DeepSeek low/16384"
+        approach: "Strict Open Frequency production prompt rejected before inference by the account training policy. No performance evidence."
+        score_before: null
+        score_after: null
+        latency_before: null
+        latency_after: null
+        cost_before: null
+        cost_after: null
+        access_probe_cost_usd: 0.0
+        evidence_status: pre-inference-account-policy-stop
+        retry_status: open
+        retry_when:
+          - condition: eligible-owner-route
+            note: "Reopen only for a verified eligible owner route and new bounded approval."
+      - id: "067"
+        story: attempts/067-deepseek1214-cineforge.md
+        date: 2026-12-14
+        status: inconclusive
+        worker_model: "Codex CineForge owner"
+        git_sha: "f1a5b5a1752d85ce216221be1d75253876017c41+scout129-producer-freeze"
+        contract_manifest: docs/evals/evidence/scout-129-deepseek1214/manifest.json
+        subject_model: "deepseek/deepseek-v4.1-flash-1214 via Cloudflare low/16384"
+        approach: "Exact Open Frequency strict ScriptBible request and one identical recovery rejected before inference by Cloudflare shared pool. No transport or semantic verdict."
+        score_before: null
+        score_after: null
+        latency_before: null
+        latency_after: null
+        cost_before: null
+        cost_after: null
+        access_probe_cost_usd: 0.0
+        evidence_status: pre-inference-shared-capacity-stop
+        retry_status: open
+        retry_when:
+          - condition: provider-capacity-available
+            note: "Require verified restored availability for the owner on the pinned checkpoint and Cloudflare ZDR route."
       - id: "064"
         story: attempts/064-glm54-ordered-frames-and-script-bible.md
         date: 2026-12-03

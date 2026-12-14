@@ -265,3 +265,80 @@ or expansion and xhigh did not meet its trigger.
 Eight inferences settled at US$0.170726925 of US$16 with zero unresolved
 exposure. The worktree retains the exact runner and protected raw receipts.
 [Attempt 066](../evals/attempts/066-astra63-ordered-frame-screen.md).
+
+## Scout 129 · 2026-12-14 · Frozen screening contract
+
+Attempt 067, base f1a5b5a1752d85ce216221be1d75253876017c41.
+Use Scout 124's scoped owner adapter replay on the actual maintained Promptfoo
+provider bodies with serial reservations. Bypass subject caches. Production
+and source contracts frozen. Router Chat Completions only on Cloudflare,
+deepseek/deepseek-v4.1-flash-1214 (canonical 20261214), no fallback, ZDR,
+collection denied, strict JSON Schema. Account endpoint reports US$0.15/0.60
+per million input/output including thinking, independent of cheaper public
+quotes. Reserve full context plus total output plus fees. None/low/high/max
+are catalog choices, default high. No max arm or level inference from usage.
+US$10 inclusive, $8.50 frames and $1.50 ScriptBible, including a recovery per
+surface and one saved-review repair. No private material, runtime change, new
+architecture or compromise promotion. Historical contaminated rows excluded.
+
+* Headless video-understanding v4. Growth vfp_active_001, original five
+  synthetic JPEGs, opaque ID and native 13 fields. High/16384 for difficult
+  motion against fresh Sol 6.1 low/4096 and Luna low/1400. Require .70 structure,
+  .80 blind Opus 4.6 rubric and combined, supported growth without inventions,
+  ≤15s and ≤$0.02. Low once on quality pass with slow timing. Only a viable
+  improvement advances to remaining five and one independent authored case.
+* ScriptBible (spec 2.5). Authored Open Frequency alone, current production
+  prompt and full constraints. Low/16384 for latency, high once for a
+  recoverable structural miss with operating headroom. Require .70 structure,
+  hard source partition, .80 blind Opus rubric, .90 combined, ≤30s and ≤$0.01.
+  Fresh Gemini 3.5 Flash-Lite default control on qualifying answer per Attempt
+  064. A second eligible script and ingest are outside this screen.
+
+Stop each arm independently on valid failures. One diagnostic schema relaxation
+only for strict transport rejection. Preserve raw evidence before parsing.
+No positive decision without native identity, usage and exact adapter parity.
+
+Scout 129 stopped after two upstream Cloudflare shared-pool 429s on each of
+the two owner-authored tasks. No model answer, billed cost or unresolved
+exposure. Retain Sol and Luna for headless references and Gemini 3.5 Flash-Lite
+for ScriptBible pending proven capacity. [Attempt 067](../evals/attempts/067-deepseek1214-cineforge.md)
+records the source freeze, cooled recoveries, limits and evidence.
+
+### Scout 129 follow-through · Attempt 068 · DeepSeek upstream
+
+Cam authorized one additional US$10 owner wallet for the same two screens
+on the pinned 1214 checkpoint via OpenRouter DeepSeek only. No fallback or
+account changes. Only the synthetic growth frames and authored Open Frequency
+opening, and the authorized synthetic frame progression, are eligible for
+possible provider retention or training. Same contracts and gates as 067,
+including conditionally low for slow but successful frame reasoning, high
+for a recoverable script structure miss with headroom. Hold the prior
+$8.50/$1.50 lane split, including controls and blind reviews, one operational
+recovery per lane and a single diagnostic schema relaxation only for a
+strict-specific rejection. Charge against peak $0.30/$1.20 per million and
+10% overhead. An account routing stop leaves quality unknown. The public
+catalog lists DeepSeek, while the owner-authenticated list omitted it. Check
+the actual pinned requests independently without changing account policy.
+
+[Attempt 068](../evals/attempts/068-upstream1214-cineforge.md) closed both
+pinned DeepSeek screens at the owner's account-level training restriction.
+Two pre-generation HTTP 404 rejections, zero dollars spent or unresolved.
+No quality signal, account changes or new reference choice.
+
+### Attempt 069 · Coordinated DeepSeek upstream access window
+
+Cam approved a fresh, separate $10 total with the same $8.50/$1.50 split,
+strict thresholds, synthetic inputs, original controls, level triggers and
+recovery as the Attempt 068 plan. Exact pinned DeepSeek via OpenRouter only.
+Original authored sources may be retained or used for training. The coordinator
+manages the temporary policy window. No shared settings changes by the owner.
+Serial dispatch only on coordinator release. No controls/judges for a rejected
+transport. One diagnostic relaxation for a schema rejection. Preserve 067/068.
+
+[Attempt 069](../evals/attempts/069-admitted1214-cineforge.md) obtained both
+DeepSeek answers and fresh controls. Retain Sol/Luna and Gemini. The script
+preserves all four source boundaries, but two lexical false positives block
+the canonical score and inference takes 4.72 times as long as Gemini. The
+first growth answer loses to both references. Five subjects and five blind
+reviews cost $0.133890575, no unresolved exposure. The coordinator was
+notified immediately when further DeepSeek calls became unnecessary.

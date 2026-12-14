@@ -1,0 +1,39 @@
+{
+  "frames-deepseek-opus": {
+    "http_status": 200,
+    "reserved_usd": "0.3048",
+    "seconds": 8.833,
+    "settled_usd": "0.020585",
+    "unknown_usd": "0"
+  },
+  "frames-luna-opus": {
+    "http_status": 200,
+    "reserved_usd": "0.3048",
+    "seconds": 9.165,
+    "settled_usd": "0.01977",
+    "unknown_usd": "0"
+  },
+  "frames-sol-opus": {
+    "http_status": 200,
+    "reserved_usd": "0.3048",
+    "seconds": 10.113,
+    "settled_usd": "0.020175",
+    "unknown_usd": "0"
+  },
+  "luna": {
+    "admitted_input_tokens": 2890,
+    "http_status": 200,
+    "reserved_usd": "0.0032",
+    "seconds": 3.323,
+    "settled_usd": "0.000559175",
+    "unknown_usd": "0"
+  },
+  "sol": {
+    "admitted_input_tokens": 2890,
+    "http_status": 200,
+    "reserved_usd": "0.09096",
+    "seconds": 8.563,
+    "settled_usd": "0.0099635",
+    "unknown_usd": "0"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "adapter_error": null,
+  "adapter_replayed": true,
+  "exact_dated_identity_proven": true,
+  "finish_reason": "stop",
+  "generation": {
+    "api_type": "completions",
+    "billed_duration_ms": null,
+    "cache_discount": null,
+    "cancelled": false,
+    "created_at": "2026-12-14T14:45:38.607Z",
+    "data_region": "global",
+    "finish_reason": "stop",
+    "generation_time": 18834,
+    "id": "gen-1797259538-3LsTkADZ5lR1bd4TQ2SQ",
+    "is_byok": false,
+    "latency": 825,
+    "model": "deepseek/deepseek-v4.1-flash-20261214",
+    "moderation_latency": null,
+    "native_finish_reason": "stop",
+    "native_tokens_cached": 0,
+    "native_tokens_completion": 4357,
+    "native_tokens_completion_images": null,
+    "native_tokens_prompt": 2268,
+    "native_tokens_reasoning": 1990,
+    "num_fetches": null,
+    "num_input_audio_prompt": null,
+    "num_media_completion": 0,
+    "num_media_prompt": null,
+    "num_search_results": null,
+    "origin": "",
+    "provider_name": "DeepSeek",
+    "provider_responses": [
+      {
+        "endpoint_id": "e7ede340-9e3d-4cc4-a34f-ef157733eb04",
+        "id": "59fbc719-b9f1-4cb7-afce-3152cb803bd2",
+        "is_byok": false,
+        "latency": 281,
+        "model_permaslug": "deepseek/deepseek-v4.1-flash-20261214",
+        "provider_name": "DeepSeek",
+        "status": 200
+      }
+    ],
+    "request_id": "req-1797259538-BO7Rk0LtnLd4uFqmAcUB",
+    "response_cache_source_id": null,
+    "router": null,
+    "service_tier": null,
+    "streamed": true,
+    "tokens_completion": 4796,
+    "tokens_prompt": 1322,
+    "total_cost": 0.0029544,
+    "upstream_id": "59fbc719-b9f1-4cb7-afce-3152cb803bd2",
+    "upstream_inference_completions_cost": 0.0026142,
+    "upstream_inference_cost": 0,
+    "upstream_inference_prompt_cost": 0.0003402,
+    "upstream_inference_request_cost": null,
+    "usage": 0.0029544,
+    "web_search_engine": null
+  },
+  "http_status": 200,
+  "latency_seconds": 19.031,
+  "provider": "DeepSeek",
+  "receipt": {
+    "bytes": 11852,
+    "path": "output/evals/scout-129-admitted1214/opening/script-raw.json",
+    "sha256": "2beb3665acbc6d6d0a951ccc37c053cb9685a2a31e8b2a79bdc94648b5e9895d"
+  },
+  "reported_model": "deepseek/deepseek-v4.1-flash-1214",
+  "request_id": "gen-1797259538-3LsTkADZ5lR1bd4TQ2SQ",
+  "usage": {
+    "completion_tokens": 4357,
+    "completion_tokens_details": {
+      "audio_tokens": 0,
+      "image_tokens": 0,
+      "reasoning_tokens": 1990
+    },
+    "cost": 0.0029544,
+    "cost_details": {
+      "upstream_inference_completions_cost": 0.0026142,
+      "upstream_inference_cost": 0.0029544,
+      "upstream_inference_prompt_cost": 0.0003402
+    },
+    "is_byok": false,
+    "prompt_tokens": 2268,
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "total_tokens": 6625
+  }
+}
