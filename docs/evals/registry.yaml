@@ -2632,6 +2632,24 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "070"
+        story: attempts/070-helium.md
+        date: 2026-12-18
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "d81c50a67146bfab08ae74cd3778af62a506a6dc+scout131-freeze"
+        contract_manifest: docs/evals/evidence/scout-131-helium/manifest.json
+        subject_model: "Google gemini-helium medium/16384"
+        approach: "Story 236 v4 growth, unsupported push-in and cost miss. Retain Sol and Luna."
+        score_after: 0.59005
+        latency_after: 12790
+        cost_after: 0.0247755
+        result_file: docs/evals/evidence/scout-131-helium/manifest.json
+        evidence_status: one-case-source-reviewed-screen-only
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-relevant-source-evidence
+            note: "Reopen with grounded quality and cost improvement."
       - id: "069"
         story: attempts/069-admitted1214-cineforge.md
         date: 2026-12-14
@@ -5219,6 +5237,24 @@ evals:
         note: "Production default retained: still the best non-preview value point despite a tiny quality gap to Gemini 3.1 Flash Lite."
 
     attempts:
+      - id: "070"
+        story: attempts/070-helium.md
+        date: 2026-12-18
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "d81c50a67146bfab08ae74cd3778af62a506a6dc+scout131-freeze"
+        contract_manifest: docs/evals/evidence/scout-131-helium/manifest.json
+        subject_model: "Google gemini-helium minimal/8192"
+        approach: "Spec 2.5/8 Open Frequency partition passed, theme grounding and cost missed. Retain Flash-Lite."
+        score_after: 0.80995
+        latency_after: 4325
+        cost_after: 0.0124335
+        result_file: docs/evals/evidence/scout-131-helium/manifest.json
+        evidence_status: one-case-source-reviewed-screen-only
+        retry_status: exhausted-until-new-trigger
+        retry_when:
+          - condition: new-relevant-source-evidence
+            note: "Reopen with grounded quality and cost improvement."
       - id: "069"
         story: attempts/069-admitted1214-cineforge.md
         date: 2026-12-14

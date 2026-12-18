@@ -342,3 +342,21 @@ the canonical score and inference takes 4.72 times as long as Gemini. The
 first growth answer loses to both references. Five subjects and five blind
 reviews cost $0.133890575, no unresolved exposure. The coordinator was
 notified immediately when further DeepSeek calls became unnecessary.
+
+## 2026-12-18 · Attempt 070 · Scout 131
+
+Selected $11 fresh owner comparison, base d81c50a67146bfab08ae74cd3778af62a506a6dc.
+Keep Story 236 v4 source-reviewed frames separate from legacy quarantined QA and video.
+Use paid native gemini-helium, no fallback, serialized authored synthetic trials only.
+Possible provider logging. No private data or runtime change. Freeze Promptfoo contracts,
+strict adapter replay and blind Opus 4.6. No subject caches. Reserve before every dispatch.
+$9 frames, $2 ScriptBible. Compare MEDIUM/16384 on growth vs Sol 6.1 and Luna low.
+Require exact 13 keys, no invented events, .70 structure and .80 rubric and combined,
+15 s and $.02. Only if reasoning drives a quality pass over budget, test LOW once.
+If improved, expand to six then one independent authored packet for reference only.
+Independently test MINIMAL/8192 on Open Frequency (spec 2.5/8), production ScriptBible
+schema and source partition, .70 structure, .80 rubric, .90 combined, 30 s and $.01.
+Fresh Gemini 3.5 Flash-Lite on passing case. Additional screenplay and ingest needed for promotion.
+One operational recovery per fault within cap. Stop valid quality failures independently.
+
+[Attempt 070](../evals/attempts/070-helium.md) retained all three references. Ledger closed at $0.130732675.

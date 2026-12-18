@@ -16,6 +16,7 @@ def call_gemini4(scope: dict[str, Any], request: dict[str, Any]) -> dict[str, An
         "gemini-4-argon": ("medium", 32768),
         "gemini-4-carbon": ("high", 32768),
         "gemini-4-neon": ("medium", 4096),
+        "gemini-helium": ("medium", 16384),
     }[model]
     if config.get("reasoning_effort") != effort:
         raise RuntimeError(f"{model} lane requires {effort} thinking")
@@ -29,7 +30,7 @@ def call_gemini4(scope: dict[str, Any], request: dict[str, Any]) -> dict[str, An
         response_schema=scope["_VIDEO_ANALYSIS_RESPONSE_SCHEMA"],
     )
     payload["generationConfig"]["thinkingConfig"] = {
-        "thinkingLevel": effort.upper() if model == "gemini-4-neon" else effort
+        "thinkingLevel": effort.upper() if model in {"gemini-4-neon", "gemini-helium"} else effort
     }
     url = scope["GEMINI_MODELS_URL"] + f"/{model}:generateContent"
     try:
@@ -70,7 +71,7 @@ def call_gemini4(scope: dict[str, Any], request: dict[str, Any]) -> dict[str, An
         raise RuntimeError("Gemini 4 requires one complete final text")
     output = texts[0]
     scope["VideoAnalysisPrediction"].model_validate_json(output)
-    if model in {"gemini-4-carbon", "gemini-4-neon"}:
+    if model in {"gemini-4-carbon", "gemini-4-neon", "gemini-helium"}:
         if set(json.loads(output)) != set(scope["_VIDEO_ANALYSIS_RESPONSE_SCHEMA"]["required"]):
             raise RuntimeError(f"{model} output does not contain the exact thirteen keys")
     usage = response["usageMetadata"]
@@ -86,7 +87,11 @@ def call_gemini4(scope: dict[str, Any], request: dict[str, Any]) -> dict[str, An
     if cached > tokens.prompt:
         raise RuntimeError("Cached input exceeds prompt")
     input_price, cached_price, output_price = (
-        (3, 0.15, 15) if model == "gemini-4-neon" else (2, 0.1, 10)
+        (1.5, 0.075, 7.5)
+        if model == "gemini-helium"
+        else (3, 0.15, 15)
+        if model == "gemini-4-neon"
+        else (2, 0.1, 10)
     )
     cost = (
         (tokens.prompt - cached) * input_price

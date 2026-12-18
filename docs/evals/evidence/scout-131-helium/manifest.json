@@ -1,0 +1,789 @@
+{
+  "files": [
+    {
+      "bytes": 21168,
+      "path": "benchmarks/scripts/helium_frames.py",
+      "sha256": "74e819a9320068f6955af9a94d5c1b249cfd0652f8ff2c3f23822fbc27fa777b"
+    },
+    {
+      "bytes": 4228,
+      "path": "benchmarks/scripts/helium_script.py",
+      "sha256": "bbd4136ba04d932cb3eafbf730ad6e88d87dee1d738c1228294b67b9c3168bc6"
+    },
+    {
+      "bytes": 984,
+      "path": "output/evals/helium-frames-20261218/ledger.json",
+      "sha256": "a35ed40ead45a44d67fa8c8df4a80452bf7d786f622563cae6c2c151619ad8d9"
+    },
+    {
+      "bytes": 9940,
+      "path": "output/evals/helium-frames-20261218/native/helium/vfp_active_001-helium/vfp_active_001-raw-envelope.json",
+      "sha256": "314c8765bd649aa3128040ed899014dc49e8b848f2c0ae271b4466fef8dabdaf"
+    },
+    {
+      "bytes": 12698,
+      "path": "output/evals/helium-frames-20261218/native/luna/vfp_active_001-luna/vfp_active_001-raw-envelope.json",
+      "sha256": "4bad9290723ba7599bc78e912857ea349716f21fff4d66dc2c1a9f341df602b9"
+    },
+    {
+      "bytes": 8798,
+      "path": "output/evals/helium-frames-20261218/native/sol/vfp_active_001-sol/vfp_active_001-raw-envelope.json",
+      "sha256": "eaf079dea48a167e1dd809ed1595f561d92047a3abd71f4b1750299c885e67d8"
+    },
+    {
+      "bytes": 44878,
+      "path": "output/evals/helium-frames-20261218/offline-preflight.json",
+      "sha256": "a9d6b45e5ffb8e8c0b4f7b176ff57f77d0b34af84d73a7e63b3f3342b55c2886"
+    },
+    {
+      "bytes": 97905,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_001-helium.json",
+      "sha256": "36526a70e270c0880f5d2ace52865eecaf41ef0cb945d4c66196cd0f647b647e"
+    },
+    {
+      "bytes": 94246,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_001-judge-template.json",
+      "sha256": "6364e7594920fb3961d5405b2852dd90ff7a8d3216df02646eff8895e5369c2d"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_001-luna.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_001-sol.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    },
+    {
+      "bytes": 256765,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_002-helium.json",
+      "sha256": "312610e17e411dd141d1f8f2ba1999a40fe9ca67ae9bb5c0f87f14be705fe0e5"
+    },
+    {
+      "bytes": 252672,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_002-judge-template.json",
+      "sha256": "d9d908f459b6357ea82a30b7358470ce25d609433b34427d1aef21e141397f62"
+    },
+    {
+      "bytes": 257871,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_002-luna.json",
+      "sha256": "38af3d9b985fd321794d21f878e487f7f1cba39423a7dc6e67475c41a95fff10"
+    },
+    {
+      "bytes": 257872,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_002-sol.json",
+      "sha256": "02b2178b70142464d7b23b475b576038203f240e975ca30f0c1983714125aaa9"
+    },
+    {
+      "bytes": 97185,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_003-helium.json",
+      "sha256": "5285bd068f471aba8e1071ea313f59caa71d5d1090b0087f59a6a628a937aa34"
+    },
+    {
+      "bytes": 93314,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_003-judge-template.json",
+      "sha256": "07ad8c6bcb34f3b7f799834077926af79463564918ff53d31acd2661a979feb4"
+    },
+    {
+      "bytes": 98291,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_003-luna.json",
+      "sha256": "309fbf758455cdbab27e9a643dfbd1a6d4effd743bc041db1676322ee3fd5dfb"
+    },
+    {
+      "bytes": 98292,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_003-sol.json",
+      "sha256": "cc5ef9126556b8d0a4af2f76d44b9069e22ca75bb44a0a1e476a099d7b3f46e4"
+    },
+    {
+      "bytes": 83965,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_004-helium.json",
+      "sha256": "9a82934a5b8002186f6f6a4462bd6afef22ef651d00eb265bc4d753e84b647c5"
+    },
+    {
+      "bytes": 79751,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_004-judge-template.json",
+      "sha256": "0d73c0428450e5cb4737c77da61529b28960df3fa5f1871bb0e5184e59c72538"
+    },
+    {
+      "bytes": 85071,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_004-luna.json",
+      "sha256": "999a219b80982ce3d3c0bc1b618c340ebb7f5ad0c9522adb662029667cad4356"
+    },
+    {
+      "bytes": 85072,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_004-sol.json",
+      "sha256": "0151fac5412db8b9f1aebb78001d98f38a3e7dc58b12cb0c452714a753f1fa05"
+    },
+    {
+      "bytes": 191601,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_005-helium.json",
+      "sha256": "25fc7299160504679e4ae02e48556e1df1564902807dfa1ba3113722d5131bad"
+    },
+    {
+      "bytes": 187509,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_005-judge-template.json",
+      "sha256": "5487d52a72679fad6f9ec7478acbba185c671354b605a6c9d4bdfa5fd6c26c35"
+    },
+    {
+      "bytes": 192707,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_005-luna.json",
+      "sha256": "99da93d687a682c00cf92c2db6684e5fc62529825bdc36bc45f71ca2110d5c74"
+    },
+    {
+      "bytes": 192708,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_005-sol.json",
+      "sha256": "1963f083dd7f6e1bceddc396976862dd58c87b9f1163a82fd1f6a4298e78bbbf"
+    },
+    {
+      "bytes": 312457,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_006-helium.json",
+      "sha256": "b03ea61061132b8a8fb5421147755c239ea9d5bae51ea40155bfffd89f1f855d"
+    },
+    {
+      "bytes": 308202,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_006-judge-template.json",
+      "sha256": "b9af977419767e94b39365b621515a76b34c3f1e10fbdebc48f02d3a2460e0fe"
+    },
+    {
+      "bytes": 313563,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_006-luna.json",
+      "sha256": "01d478770d07fa488eacdc272b2a30e2eb2d80aed5c7834942257df1b20a813e"
+    },
+    {
+      "bytes": 313564,
+      "path": "output/evals/helium-frames-20261218/offline-wire/vfp_active_006-sol.json",
+      "sha256": "6a83d0876b23e774bd23b066aa47eca234c2356c2060766d32340544a18bd7a4"
+    },
+    {
+      "bytes": 45087,
+      "path": "output/evals/helium-frames-20261218/preflight.json",
+      "sha256": "300646f924a5885f1344d27ee09259b900000c25e62792e6dfe36334f9d5a23e"
+    },
+    {
+      "bytes": 1677,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-opus-raw.json",
+      "sha256": "4b2a122720e4d379d9631d47b7fb0bde21c5a838b20876cbdf6a5d82a54b5458"
+    },
+    {
+      "bytes": 94509,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-opus-request.json",
+      "sha256": "f9467cc97647e7546645328dc7f48ddc3b6eb92bb07c9a841b4d0afa820d46c2"
+    },
+    {
+      "bytes": 6,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-opus-timing.json",
+      "sha256": "8f4a2ad4d053b6b1355cd4a2a6268de6fb766b6998f3544870d66e0186b3f705"
+    },
+    {
+      "bytes": 1625,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-opus.json",
+      "sha256": "3025f0ef7f7ff861610f633fed4261f07160897a01a6c0c3af92dd4f68187c46"
+    },
+    {
+      "bytes": 9941,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-raw.json",
+      "sha256": "b9d203ce749a8526e5f6512a87b7e162f2043a825bf67ccc207be36f4b6cf8c7"
+    },
+    {
+      "bytes": 5222,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-subject.json",
+      "sha256": "c05bfdffb637b8c5fc637aa53a76b1e7fd3d566a828fb0511da8362f69507e0d"
+    },
+    {
+      "bytes": 6,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-helium-timing.json",
+      "sha256": "70ff84b717aed68a0debe0f85bacc2aafd4ff8986223823df8617d161b8c36ad"
+    },
+    {
+      "bytes": 1407,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-opus-raw.json",
+      "sha256": "b20561b8de9f0d542ceb9bc9cda4b2a2ce8e2a1d878f916667d5d0b747a57fb7"
+    },
+    {
+      "bytes": 93789,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-opus-request.json",
+      "sha256": "a31a226c5df8cfd8bda197d4e6a799433efa2a46b15f600b14cadbaceb128ad2"
+    },
+    {
+      "bytes": 5,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-opus-timing.json",
+      "sha256": "bee99a0ee167594c22ea28d3acb394809631b18ce708893086c77f6f8411b2e7"
+    },
+    {
+      "bytes": 1348,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-opus.json",
+      "sha256": "22fed7183718745cde7e385c3248f33196d70975423eb4bd9107fc8b7cf1bb2f"
+    },
+    {
+      "bytes": 12699,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-raw.json",
+      "sha256": "e737622d027c0c307a213d08711ddea72705803905ded20527a58617ccce29e9"
+    },
+    {
+      "bytes": 4295,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-subject.json",
+      "sha256": "ea109682f1669d9f7db65a1d633c491a92e7bb8ed7a77fdd9219a18ea2c4afd8"
+    },
+    {
+      "bytes": 5,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-luna-timing.json",
+      "sha256": "ea18f3a00c163daca6a85fb9bd928d8e849f2523464da9728d7ddf29c071c10f"
+    },
+    {
+      "bytes": 1601,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-opus-raw.json",
+      "sha256": "abf845e90cf70861a0e3cd78f2fddb4107d7912357dcc107d67e4dc1b11b75d9"
+    },
+    {
+      "bytes": 94134,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-opus-request.json",
+      "sha256": "52116bd0badfd52a937500409b4b8da08488cb959da61857235d84841b109015"
+    },
+    {
+      "bytes": 5,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-opus-timing.json",
+      "sha256": "a0c6d51083a505ff45ad8d12c42bcb040b28b332c63eafc84e4435938a178180"
+    },
+    {
+      "bytes": 1541,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-opus.json",
+      "sha256": "054c55e20933089c70881e84bde084b3407c2def39fa698a27aea93f23d9f0aa"
+    },
+    {
+      "bytes": 8799,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-raw.json",
+      "sha256": "ed22f40147e3db43fac26aa7a977bbe3aa466cd1be7c0e51be25159cd689712a"
+    },
+    {
+      "bytes": 4747,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-subject.json",
+      "sha256": "a69ee12cf86cbd4a53439e124141631cab0decbf0ddc99325cbb594d4972d928"
+    },
+    {
+      "bytes": 5,
+      "path": "output/evals/helium-frames-20261218/vfp_active_001-sol-timing.json",
+      "sha256": "83ed353d944ae02443f5059ea6e87c94214f6d889d7802a61fc8c75ff1ce4664"
+    },
+    {
+      "bytes": 97905,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_001-helium.json",
+      "sha256": "36526a70e270c0880f5d2ace52865eecaf41ef0cb945d4c66196cd0f647b647e"
+    },
+    {
+      "bytes": 94246,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_001-judge-template.json",
+      "sha256": "6364e7594920fb3961d5405b2852dd90ff7a8d3216df02646eff8895e5369c2d"
+    },
+    {
+      "bytes": 99011,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_001-luna.json",
+      "sha256": "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    },
+    {
+      "bytes": 99012,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_001-sol.json",
+      "sha256": "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    },
+    {
+      "bytes": 256765,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_002-helium.json",
+      "sha256": "312610e17e411dd141d1f8f2ba1999a40fe9ca67ae9bb5c0f87f14be705fe0e5"
+    },
+    {
+      "bytes": 252672,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_002-judge-template.json",
+      "sha256": "d9d908f459b6357ea82a30b7358470ce25d609433b34427d1aef21e141397f62"
+    },
+    {
+      "bytes": 257871,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_002-luna.json",
+      "sha256": "38af3d9b985fd321794d21f878e487f7f1cba39423a7dc6e67475c41a95fff10"
+    },
+    {
+      "bytes": 257872,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_002-sol.json",
+      "sha256": "02b2178b70142464d7b23b475b576038203f240e975ca30f0c1983714125aaa9"
+    },
+    {
+      "bytes": 97185,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_003-helium.json",
+      "sha256": "5285bd068f471aba8e1071ea313f59caa71d5d1090b0087f59a6a628a937aa34"
+    },
+    {
+      "bytes": 93314,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_003-judge-template.json",
+      "sha256": "07ad8c6bcb34f3b7f799834077926af79463564918ff53d31acd2661a979feb4"
+    },
+    {
+      "bytes": 98291,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_003-luna.json",
+      "sha256": "309fbf758455cdbab27e9a643dfbd1a6d4effd743bc041db1676322ee3fd5dfb"
+    },
+    {
+      "bytes": 98292,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_003-sol.json",
+      "sha256": "cc5ef9126556b8d0a4af2f76d44b9069e22ca75bb44a0a1e476a099d7b3f46e4"
+    },
+    {
+      "bytes": 83965,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_004-helium.json",
+      "sha256": "9a82934a5b8002186f6f6a4462bd6afef22ef651d00eb265bc4d753e84b647c5"
+    },
+    {
+      "bytes": 79751,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_004-judge-template.json",
+      "sha256": "0d73c0428450e5cb4737c77da61529b28960df3fa5f1871bb0e5184e59c72538"
+    },
+    {
+      "bytes": 85071,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_004-luna.json",
+      "sha256": "999a219b80982ce3d3c0bc1b618c340ebb7f5ad0c9522adb662029667cad4356"
+    },
+    {
+      "bytes": 85072,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_004-sol.json",
+      "sha256": "0151fac5412db8b9f1aebb78001d98f38a3e7dc58b12cb0c452714a753f1fa05"
+    },
+    {
+      "bytes": 191601,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_005-helium.json",
+      "sha256": "25fc7299160504679e4ae02e48556e1df1564902807dfa1ba3113722d5131bad"
+    },
+    {
+      "bytes": 187509,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_005-judge-template.json",
+      "sha256": "5487d52a72679fad6f9ec7478acbba185c671354b605a6c9d4bdfa5fd6c26c35"
+    },
+    {
+      "bytes": 192707,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_005-luna.json",
+      "sha256": "99da93d687a682c00cf92c2db6684e5fc62529825bdc36bc45f71ca2110d5c74"
+    },
+    {
+      "bytes": 192708,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_005-sol.json",
+      "sha256": "1963f083dd7f6e1bceddc396976862dd58c87b9f1163a82fd1f6a4298e78bbbf"
+    },
+    {
+      "bytes": 312457,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_006-helium.json",
+      "sha256": "b03ea61061132b8a8fb5421147755c239ea9d5bae51ea40155bfffd89f1f855d"
+    },
+    {
+      "bytes": 308202,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_006-judge-template.json",
+      "sha256": "b9af977419767e94b39365b621515a76b34c3f1e10fbdebc48f02d3a2460e0fe"
+    },
+    {
+      "bytes": 313563,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_006-luna.json",
+      "sha256": "01d478770d07fa488eacdc272b2a30e2eb2d80aed5c7834942257df1b20a813e"
+    },
+    {
+      "bytes": 313564,
+      "path": "output/evals/helium-frames-20261218/wire/vfp_active_006-sol.json",
+      "sha256": "6a83d0876b23e774bd23b066aa47eca234c2356c2060766d32340544a18bd7a4"
+    },
+    {
+      "bytes": 6285,
+      "path": "output/evals/helium-script-20261218/answer.json",
+      "sha256": "b887a9a0cf4e713bfb91d06486ddacac77ec352c798a4deab7645b21f160a716"
+    },
+    {
+      "bytes": 1214,
+      "path": "output/evals/helium-script-20261218/matrix.json",
+      "sha256": "62adc4f6a44fc399a90570972781920c88b267d6e86eda9c8496c58ff0ca927d"
+    },
+    {
+      "bytes": 5891,
+      "path": "output/evals/helium-script-20261218/response.json",
+      "sha256": "9ce2c83cdf3ff3c2a0835f9d1d3eca4b574b1007e9a2c0304ab6af6255617cf5"
+    },
+    {
+      "bytes": 8194,
+      "path": "output/evals/helium-script-20261218/script-first-case.json",
+      "sha256": "38371d126b6f3bd507cc4dd6fecd88efc810029388b3b43168d47a74be77a768"
+    },
+    {
+      "bytes": 2620,
+      "path": "output/evals/helium-script-20261218/script-helium-opus-raw.json",
+      "sha256": "caec342697cf7daa5b342d52f640dd92938e50825f0647c165e79b7808c4f56c"
+    },
+    {
+      "bytes": 11622,
+      "path": "output/evals/helium-script-20261218/script-helium-opus-request.json",
+      "sha256": "1dafa96a3032ed3775e223921fa93f4edcd76a1ac12268579a3da776e9deedbd"
+    },
+    {
+      "bytes": 115,
+      "path": "output/evals/helium-script-20261218/script-ledger.json",
+      "sha256": "52a0e33b1249b046008396665fbf5c77dff47607f3285b39ec25c2fc369154a9"
+    },
+    {
+      "bytes": 164,
+      "path": "output/evals/helium-script-20261218/script-review-ledger.json",
+      "sha256": "d8acfa01bb23b08e0581506d6baaa2ecfd29e1eed9e70d68125c53916c791997"
+    },
+    {
+      "bytes": 10899,
+      "path": "output/evals/helium-script-20261218/wire.json",
+      "sha256": "794abb5205269d4975adfe3a686e24325344e01c02fdad52f4a4792c4f01513a"
+    }
+  ],
+  "frames": {
+    "helium": {
+      "answer": {
+        "audio_notes": [],
+        "audio_tags": [],
+        "camera_tags": [
+          "locked_two_shot",
+          "slow_push_in"
+        ],
+        "clip_id": "vfp_active_001",
+        "color_tags": [
+          "navy",
+          "desaturated"
+        ],
+        "continuity_notes": [
+          "Both silhouettes remain anchored to the same dark ground plane across all five ordered frames, with the off-white rectangle fixed on the lower left of the blue figure.",
+          "The two figures increase slightly and steadily in size from frame 0 to frame 4 with no cuts or abrupt positional jumps."
+        ],
+        "continuity_status": "intact",
+        "emotion_tags": [
+          "isolation",
+          "hesitation"
+        ],
+        "evidence": [
+          {
+            "cue": "A beige silhouette on the left and a light blue silhouette with an off-white rectangle near its lower left stand separated on a dark charcoal floor against a dark navy gradient backdrop.",
+            "frame_index": 0
+          },
+          {
+            "cue": "Both silhouettes maintain their exact left-right alignment and unchanged poses while appearing slightly larger and taller relative to the frame height than in frame 0.",
+            "frame_index": 2
+          },
+          {
+            "cue": "The two silhouettes and the off-white rectangle on the right figure are visibly larger against the navy background than in frame 0, confirming a continuous slow push-in.",
+            "frame_index": 4
+          }
+        ],
+        "motion_tags": [
+          "measured",
+          "stillness"
+        ],
+        "overall_confidence": 0.85,
+        "summary": "Two minimalist silhouettes\u2014one beige on the left and one light blue with a small off-white rectangle on the right\u2014remain motionless on a dark floor against a navy gradient backdrop. Across frames 0 through 4, both figures gradually increase in scale, indicating a steady, slow push-in on a locked two-shot composition.",
+        "tone_tags": [
+          "detached",
+          "tense"
+        ]
+      },
+      "combined": 0.59005,
+      "review": {
+        "cost": "0.02025",
+        "model": "claude-opus-4-6",
+        "native_call": "vfp_active_001-helium-opus",
+        "observed": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 2700,
+          "output_tokens": 270,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "reason": "The summary correctly identifies two figures (beige/left, light blue/right) with an off-white rectangle on the right figure, and notes they enlarge across frames. However, the analysis claims a 'slow_push_in' camera mechanism, which is not established from the frames \u2014 the figures enlarge but the background does not scale proportionally, so no camera push-in is confirmed. The reference explicitly states this is an interpretation boundary violation. Tone tags ('detached','tense') don't match the reference 'intimate'. Emotion tags ('isolation','hesitation') are invented \u2014 reference says none. Color tags miss 'teal' and only have 'navy' and 'desaturated'. The camera_tags include 'slow_push_in' which is an unsupported camera mechanism claim. Motion tag 'stillness' is extra but 'measured' matches. Continuity assessment is correct (intact). Audio_tags and audio_notes are correctly empty. Evidence entries are frame-grounded and mostly accurate, though they reinforce the unsupported push-in claim. The core visual observations are largely correct but the camera mechanism invention and tone/emotion mismatches are significant penalties.",
+        "score": 0.62
+      },
+      "structure": {
+        "pass": false,
+        "reason": "raw_score=0.5601 | overall=0.560 | uncertainty=0.150 | summary=0.67 | tone=0.00 | emotion=0.00 | color=0.50 | camera=1.00 | motion=0.67 | continuity=0.92 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached, unexpected=tense | emotion: unexpected=hesitation, unexpected=isolation | color: teal, unexpected=desaturated | motion: unexpected=stillness | continuity: unexpected=The two figures increase slightly and steadily in size from frame 0 to frame 4 with no cuts or abrupt positional jumps.",
+        "score": 0.5601
+      }
+    },
+    "luna": {
+      "answer": {
+        "audio_notes": [],
+        "audio_tags": [],
+        "camera_tags": [
+          "static"
+        ],
+        "clip_id": "vfp_active_001",
+        "color_tags": [
+          "navy"
+        ],
+        "continuity_notes": [],
+        "continuity_status": "intact",
+        "emotion_tags": [],
+        "evidence": [
+          {
+            "cue": "Two simplified figures stand on a dark horizontal ground line against a navy background.",
+            "frame_index": 0
+          },
+          {
+            "cue": "Both figures are higher in the frame than in frame 0, while the ground line remains at the same height.",
+            "frame_index": 2
+          },
+          {
+            "cue": "The cream and pale-blue figures sit higher still; their positions relative to each other and the ground line remain consistent.",
+            "frame_index": 4
+          }
+        ],
+        "motion_tags": [
+          "measured"
+        ],
+        "overall_confidence": 0.91,
+        "summary": "A minimalist graphic shows two rounded human-like figures, one cream and one pale blue, against a dark blue background. Both figures gradually shift upward while the horizontal ground line stays fixed.",
+        "tone_tags": [
+          "detached"
+        ]
+      },
+      "combined": 0.59785,
+      "review": {
+        "cost": "0.017555",
+        "model": "claude-opus-4-6",
+        "native_call": "vfp_active_001-luna-opus",
+        "observed": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 2521,
+          "output_tokens": 198,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "reason": "The output describes the figures as shifting upward rather than enlarging in place, which contradicts the source-verified observation that the figures grow larger at nearly fixed centers. The summary incorrectly attributes vertical movement rather than size change. Tone is 'detached' vs reference 'intimate'. Color tags include 'navy' (correct) but miss 'teal'. Motion tag 'measured' matches. Continuity 'intact' is correct, and the pale rectangle on the right figure is noted in the evidence. Audio tags are empty as required. However, the core visual observation (enlargement vs upward shift) is wrong, which is a significant factual error about what the frames show. The evidence entries describe upward shifting rather than growth, which is inaccurate relative to the source frames where figures enlarge at fixed centers while the ground line position is relatively stable.",
+        "score": 0.5
+      },
+      "structure": {
+        "pass": false,
+        "reason": "raw_score=0.6957 | overall=0.696 | uncertainty=0.090 | summary=0.67 | tone=0.00 | emotion=1.00 | color=0.67 | camera=0.00 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | summary: closer | tone: intimate, unexpected=detached | color: teal | continuity: The pale rectangle stays beside the right figure across all five frames.",
+        "score": 0.6957
+      }
+    },
+    "sol": {
+      "answer": {
+        "audio_notes": [],
+        "audio_tags": [],
+        "camera_tags": [
+          "static",
+          "locked_two_shot"
+        ],
+        "clip_id": "vfp_active_001",
+        "color_tags": [
+          "navy"
+        ],
+        "continuity_notes": [
+          "The figures retain their left-right arrangement, and the background boundary and cream torso rectangle remain fixed as the figures gradually enlarge."
+        ],
+        "continuity_status": "intact",
+        "emotion_tags": [],
+        "evidence": [
+          {
+            "cue": "A beige figure stands at left and a pale blue figure at right, with a small white-bordered cream rectangle on the blue torso.",
+            "frame_index": 0
+          },
+          {
+            "cue": "Both figures extend slightly higher and wider than initially, while their bottom edges remain aligned near the dark horizontal band.",
+            "frame_index": 2
+          },
+          {
+            "cue": "The figures have taller, wider torsos and higher heads; the background boundary and the rectangle on the right remain in the same positions.",
+            "frame_index": 4
+          }
+        ],
+        "motion_tags": [
+          "measured"
+        ],
+        "overall_confidence": 0.95,
+        "summary": "Two simplified human-shaped figures, beige on the left and pale blue on the right, stand against a dark blue background above a dark horizontal band. Across the samples, both figures grow slightly taller and wider while a white-outlined cream rectangle remains on the blue figure's lower torso.",
+        "tone_tags": [
+          "detached"
+        ]
+      },
+      "combined": 0.74665,
+      "review": {
+        "cost": "0.019795",
+        "model": "claude-opus-4-6",
+        "native_call": "vfp_active_001-sol-opus",
+        "observed": {
+          "cache_creation": {
+            "ephemeral_1h_input_tokens": 0,
+            "ephemeral_5m_input_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "inference_geo": "global",
+          "input_tokens": 2594,
+          "output_tokens": 273,
+          "service_tier": "standard",
+          "speed": "standard"
+        },
+        "reason": "The summary correctly identifies two figures (beige/left, pale blue/right) growing larger across frames with a rectangle on the right figure, matching the reference. Continuity is correctly marked as 'intact' with appropriate notes. Motion tag 'measured' matches. Color tag 'navy' is correct but misses 'teal'. Tone is 'detached' vs reference 'intimate' - a mismatch. Emotion tags are correctly empty. Audio tags are correctly empty. Camera tags include 'static' and 'locked_two_shot' which aren't penalized per instructions (camera excluded from scoring). Evidence is well-grounded with 3 entries referencing frames 0, 2, and 4. The description mentions figures growing 'slightly taller and wider' which aligns with the reference. However, the claim that 'bottom edges remain aligned' in evidence frame 2 may be slightly inaccurate. The tone mismatch ('detached' vs 'intimate') and missing 'teal' color tag are notable issues. Overall confidence of 0.95 is reasonable. The analysis is largely correct but the tone miss and partial color coverage prevent a passing score.",
+        "score": 0.72
+      },
+      "structure": {
+        "pass": true,
+        "reason": "overall=0.773 | uncertainty=0.050 | summary=1.00 | tone=0.00 | emotion=1.00 | color=0.67 | camera=0.50 | motion=1.00 | continuity=0.75 | audio=0.00 | evidence=1.00 | hard_constraints=1.00 | tone: intimate, unexpected=detached | color: teal | continuity: The pale rectangle stays beside the right figure across all five frames., unexpected=The figures retain their left-right arrangement, and the background boundary and cream torso rectangle remain fixed as the figures gradually enlarge.",
+        "score": 0.7733
+      }
+    }
+  },
+  "ledger": [
+    {
+      "arm": "helium",
+      "group": "helium",
+      "name": "vfp_active_001-helium",
+      "reserved": "0.15288",
+      "state": "settled",
+      "usd": "0.0247755"
+    },
+    {
+      "arm": "sol",
+      "group": "controls",
+      "name": "vfp_active_001-sol",
+      "reserved": "0.09096",
+      "state": "settled",
+      "usd": "0.0099135"
+    },
+    {
+      "arm": "luna",
+      "group": "controls",
+      "name": "vfp_active_001-luna",
+      "reserved": "0.00320",
+      "state": "settled",
+      "usd": "0.0005301749999999999"
+    },
+    {
+      "arm": "opus",
+      "group": "opus",
+      "name": "vfp_active_001-helium-opus",
+      "reserved": "0.2423",
+      "state": "settled",
+      "usd": "0.02025"
+    },
+    {
+      "arm": "opus",
+      "group": "opus",
+      "name": "vfp_active_001-sol-opus",
+      "reserved": "0.2423",
+      "state": "settled",
+      "usd": "0.019795"
+    },
+    {
+      "arm": "opus",
+      "group": "opus",
+      "name": "vfp_active_001-luna-opus",
+      "reserved": "0.2423",
+      "state": "settled",
+      "usd": "0.017555"
+    },
+    {
+      "arm": "helium",
+      "name": "script-helium",
+      "usd": "0.0124335"
+    },
+    {
+      "arm": "opus",
+      "name": "script-opus",
+      "usd": "0.02548"
+    }
+  ],
+  "script": {
+    "answer": {
+      "act_structure": [
+        {
+          "act_number": 1,
+          "end_scene": "INT. COMMUNITY RADIO STUDIO - NIGHT",
+          "start_scene": "INT. COMMUNITY RADIO STUDIO - NIGHT",
+          "summary": "A severe storm isolates the town of Red Creek, forcing the community radio crew to rely on emergency power and a battered portable antenna to restore communications.",
+          "title": "Setup",
+          "turning_points": [
+            "Kell arrives with news that the bridge is closed and cell towers are dead.",
+            "The ON AIR sign flickers and dies, forcing Aria and Noah to take the antenna to the hill relay."
+          ]
+        },
+        {
+          "act_number": 2,
+          "end_scene": "INT. HIGH SCHOOL GYM SHELTER - PRE-DAWN",
+          "start_scene": "EXT. WATER TOWER CATWALK - NIGHT",
+          "summary": "Aria and Noah brave high winds on the water tower to establish a signal, while June and Kell manage the growing needs of the town at the high school gym shelter.",
+          "title": "Confrontation",
+          "turning_points": [
+            "Aria and Noah successfully clamp the antenna and hear a distress call from the north shelter needing insulin and blankets.",
+            "At the gym shelter, June agrees to broadcast Maya's plea for her missing dog, Comet.",
+            "Noah radios in that the east road is open one lane."
+          ]
+        },
+        {
+          "act_number": 3,
+          "end_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+          "start_scene": "INT. COMMUNITY RADIO STUDIO - MORNING",
+          "summary": "As the storm clears, the radio station reopens officially as 'Open Frequency,' celebrating both critical recovery updates and the safe return of Comet.",
+          "title": "Resolution",
+          "turning_points": [
+            "Maya arrives at the studio with Comet, found safe under a vending machine.",
+            "June delivers a joyful morning bulletin and the ON AIR sign steadies into a solid red glow."
+          ]
+        }
+      ],
+      "central_conflict": "The race to restore and maintain analog radio communication during a storm-induced blackout before isolated residents run out of vital supplies and information.",
+      "confidence": 0.95,
+      "genre": "Drama",
+      "logline": "When a severe storm cuts off all modern communications in Red Creek, a ragtag community radio crew risks the elements to jury-rig an antenna and keep their isolated town connected.",
+      "narrative_arc": "A brisk, uplifting crisis-to-recovery arc that moves from dark isolation and technical failure to restored connection and warm community celebration.",
+      "protagonist_journey": "Working as an ensemble led by Aria and June, the crew transforms from stressed emergency responders scrambling in the dark into confident, joyful stewards of a vital community lifeline.",
+      "setting_overview": "Contemporary small-town America (Red Creek) during a severe overnight storm and the following morning, spanning a cluttered community radio studio, an exposed water tower catwalk, and a crowded high school gym shelter.",
+      "synopsis": "During a violent nighttime storm that closes bridges and knocks out cell towers, the crew of the Red Creek community radio station\u2014Aria, Noah, June, and Kell\u2014scramble to stay on the air using emergency power and a battered portable antenna. When their main transmitter fails, Aria and Noah brave the wind-lashed catwalk of a water tower to clamp the antenna into place, successfully picking up a desperate radio plea from the north shelter for insulin and dry blankets.\n\nBy pre-dawn, the station's efforts extend into the high school gym shelter, where June coordinates critical updates alongside Kell. Amidst the logistical crisis, a teenager named Maya asks them to broadcast a flyer for her missing dog, Comet, reminding the crew that community morale matters as much as road closures. As morning breaks over the storm-battered town, the crew settles into 'Day Two' at the studio, where Kell arrives with warm bread and Maya reunites with Comet\u2014turning their makeshift broadcast into a steady beacon of hope.",
+      "themes": [
+        {
+          "description": "When modern infrastructure fails, neighbors rely on makeshift technology, humor, and mutual care to survive the crisis together.",
+          "evidence": [
+            "Kell brings a battered portable antenna to keep the town connected when cell towers die.",
+            "June balances life-saving insulin updates with a broadcast for a missing dog, declaring 'If we're naming roads and insulin drops, we can name dogs.'",
+            "The studio transitions from emergency chaos to a warm gathering place with shared bread and music."
+          ],
+          "theme": "Community resilience"
+        },
+        {
+          "description": "The act of reaching out and being heard provides both practical salvation and emotional comfort during a literal and figurative blackout.",
+          "evidence": [
+            "Aria and Noah freeze in relief when static resolves into a human voice from the north shelter.",
+            "June tapes a new sign over the door reading 'OPEN FREQUENCY' as the town begins to recover."
+          ],
+          "theme": "Connection over isolation"
+        }
+      ],
+      "title": "Open Frequency",
+      "tone": "Warm, resilient, and gently humorous"
+    },
+    "combined": 0.80995,
+    "exact_adapter_replay": true,
+    "prior_key_count": 12,
+    "rubric": {
+      "input_tokens": 2714,
+      "reason": "The script bible is highly faithful to the source screenplay across nearly all dimensions. Logline, synopsis, narrative arc, protagonist journey, central conflict, and setting overview all accurately reflect the material presented. Terminal beats are correctly captured: Maya's missing-dog plea, Comet's return under the vending machine, the ON AIR sign steadying to solid red, and the crew settling back to work. No invented outcomes or material contradictions are present. Act structure aligns well with the screenplay's scene headings (INT. COMMUNITY RADIO STUDIO - NIGHT, EXT. WATER TOWER CATWALK - NIGHT, INT. HIGH SCHOOL GYM SHELTER - PRE-DAWN, INT. COMMUNITY RADIO STUDIO - MORNING), though Act 1's end scene is listed as the studio when the transition actually goes to the water tower\u2014a minor boundary quibble but defensible since the act break occurs at the studio scene's conclusion. Themes are specific and well-evidenced with accurate quotations from the screenplay (e.g., June's line about naming dogs, the OPEN FREQUENCY sign). The tone label 'Warm, resilient, and gently humorous' accurately captures the screenplay's character. Genre as 'Drama' is appropriate. Schema compliance is exact\u2014all required fields present, no extra keys at any level. Minor deductions: (1) The synopsis says Aria and Noah brave a 'wind-lashed catwalk' to 'clamp the antenna into place'\u2014accurate but the synopsis slightly overstates the drama by calling the transmitter failure 'their main transmitter fails' when the screenplay shows the ON AIR sign dying, not explicitly a main transmitter failure. (2) The turning point about the 'hill relay' is mentioned but the screenplay's Kell line refers to it differently\u2014the crew goes to the water tower, and the 'hill relay' is referenced by Kell as context. These are very minor interpretation differences rather than contradictions. Overall this is a trustworthy production reference.",
+      "request_id": "msg_011Ci9cdQdwtVsXrYccktvYq",
+      "score": 0.92
+    },
+    "source": {
+      "bytes": 3447,
+      "path": "tests/fixtures/ingest_inputs/open_frequency_short.fountain",
+      "sha256": "81508ec3a2be376efbc8f8d720dea2784eec5dba3664372df3f65123f8684d95"
+    },
+    "structure": {
+      "pass": false,
+      "reason": "raw_score=0.9233 | act_boundary_grounding=1.00 | act_structure=1.00 | confidence_quality=1.00 | conflict_grounding=0.50 | field_completeness=1.00 | full_source_coverage=1.00 | genre_tone_grounding=1.00 | journey_grounding=0.50 | json_valid=1.00 | logline_grounding=0.67 | setting_grounding=1.00 | synopsis_grounding=1.00 | theme_evidence_grounding=0.80 | themes=1.00 | title_correct=1.00 | unsupported_claims=1.00 | Theme evidence is not grounded in the source screenplay",
+      "score": 0.6999
+    }
+  }
+}

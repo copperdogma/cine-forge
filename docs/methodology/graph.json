@@ -17309,6 +17309,16 @@
       "retryWhen": [],
       "attempts": [
         {
+          "id": "070",
+          "date": "2026-12-18",
+          "approach": "Spec 2.5/8 Open Frequency partition passed, theme grounding and cost missed. Retain Flash-Lite.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-relevant-source-evidence"
+          ]
+        },
+        {
           "id": "069",
           "date": "2026-12-14",
           "approach": "Open Frequency, valid DeepSeek heading partition and .92 rubric. Two lexical false positives, 4.72x latency and no independent proof. Retain Gemini.",
@@ -17585,11 +17595,11 @@
           "new-relevant-source-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "069",
-          "summary": "Open Frequency, valid DeepSeek heading partition and .92 rubric. Two lexical false positives, 4.72x latency and no independent proof. Retain Gemini."
+          "sourceId": "070",
+          "summary": "Spec 2.5/8 Open Frequency partition passed, theme grounding and cost missed. Retain Flash-Lite."
         }
       }
     },
@@ -17763,6 +17773,16 @@
       "compromiseIds": [],
       "retryWhen": [],
       "attempts": [
+        {
+          "id": "070",
+          "date": "2026-12-18",
+          "approach": "Story 236 v4 growth, unsupported push-in and cost miss. Retain Sol and Luna.",
+          "note": "",
+          "retryStatus": "exhausted-until-new-trigger",
+          "retryWhen": [
+            "new-relevant-source-evidence"
+          ]
+        },
         {
           "id": "069",
           "date": "2026-12-14",
@@ -18110,11 +18130,11 @@
           "new-relevant-source-evidence"
         ],
         "lastRelevantAction": {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "069",
-          "summary": "Five ordered frames, source growth. DeepSeek misses teal and adds unsupported push-in. Both Sol and Luna ahead. Retain references."
+          "sourceId": "070",
+          "summary": "Story 236 v4 growth, unsupported push-in and cost miss. Retain Sol and Luna."
         }
       }
     },
@@ -18818,7 +18838,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 51 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 55 days old against a 14-day cadence; +1 more"
     ]
   }
 }
