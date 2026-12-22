@@ -360,3 +360,16 @@ Fresh Gemini 3.5 Flash-Lite on passing case. Additional screenplay and ingest ne
 One operational recovery per fault within cap. Stop valid quality failures independently.
 
 [Attempt 070](../evals/attempts/070-helium.md) retained all three references. Ledger closed at $0.130732675.
+
+### 2026-12-22 · Scout135 plan, Attempt 071
+
+Cam selected a $13 maximum. Serial uncached direct Anthropic Claude Opus and Sonnet 5.6.
+Only authored v4 growth and Open Frequency. Use Attempt 070 frozen references and gates
+above, medium 16384 frames and low 8192 script. Test full numeric schema first, one
+owner host-validation diagnostic on unsupported bounds. Count and reserve each call,
+one repair per operational fault. Blind Opus 4.6 plus original source audit, no marginal
+promotion on shared-provider judgment. One low frames arm only on quality pass with
+reasoning-driven operational miss. No deployment. No new architecture or ADR.
+
+[Attempt 071](../evals/attempts/071-claude56.md) retained Sol and Luna for frames and
+Flash-Lite for ingest. Closed at $0.287907675 with no outstanding reservations.

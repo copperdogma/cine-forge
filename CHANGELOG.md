@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026-12-22-01] — Claude 5.6 ordered frames and ScriptBible
+
+- [Attempt 071](docs/evals/attempts/071-claude56.md) measured both models on synthetic frames and screenplay analysis. Retain Luna and Sol for frame research and Flash-Lite for ingest.
+
 ## [2026-12-11-01] — GPT-6.3 Astra ordered-frame screen (Story 236)
 
 - Recorded matched high and medium effort on the authored growth case. Medium

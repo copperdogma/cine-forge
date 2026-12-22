@@ -37,9 +37,15 @@ def call_anthropic(
         max_tokens=max_tokens,
         temperature=temperature,
     )
-    if model in {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"}:
+    if model in {
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5",
+    }:
         if (
-            (effort != "medium" and model != "claude-haiku-5-5")
+            (effort != "medium" and model in {"claude-opus-5-5", "claude-sonnet-5-5"})
             or effort not in {"low", "medium", "high"}
             or raw_output_path is None
         ):
@@ -105,8 +111,11 @@ def _normalize_anthropic_response(
         if response.get("stop_reason") != "end_turn" or response.get("type") != "message":
             raise RuntimeError("Fable response did not finish normally")
         identity = validate_provider_response_identity(
-            provider="anthropic", requested_model=model, returned_model=response.get("model"),
-            request_id=response.get("id"), require_returned=True,
+            provider="anthropic",
+            requested_model=model,
+            returned_model=response.get("model"),
+            request_id=response.get("id"),
+            require_returned=True,
         )
         texts = [b["text"] for b in response.get("content", []) if b.get("type") == "text"]
         if len(texts) != 1 or not texts[0].strip():
@@ -126,16 +135,27 @@ def _normalize_anthropic_response(
         return {
             "output": output,
             "token_usage": {"prompt": i + read, "completion": o, "total": i + read + o},
-            "reported_cost_usd": (i * 8 + read * .2 + o * 40) / 1000000,
+            "reported_cost_usd": (i * 8 + read * 0.2 + o * 40) / 1000000,
             "cost_estimated": True,
-            "raw": {"id": identity.request_id, "model": identity.returned_model,
-                    "usage": usage, "stop_reason": response["stop_reason"],
-                    "raw_envelope_path": raw_output_path.relative_to(REPO_ROOT).as_posix(),
-                    "raw_envelope_sha256": hashlib.sha256(raw_bytes).hexdigest(),
-                    "raw_envelope_bytes": len(raw_bytes)},
+            "raw": {
+                "id": identity.request_id,
+                "model": identity.returned_model,
+                "usage": usage,
+                "stop_reason": response["stop_reason"],
+                "raw_envelope_path": raw_output_path.relative_to(REPO_ROOT).as_posix(),
+                "raw_envelope_sha256": hashlib.sha256(raw_bytes).hexdigest(),
+                "raw_envelope_bytes": len(raw_bytes),
+            },
         }
     if (
-        model in {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"}
+        model
+        in {
+            "claude-opus-5-6",
+            "claude-sonnet-5-6",
+            "claude-opus-5-5",
+            "claude-sonnet-5-5",
+            "claude-haiku-5-5",
+        }
         and response.get("stop_reason") != "end_turn"
     ):
         raise RuntimeError(f"Anthropic response did not finish: {response.get('stop_reason')!r}")
@@ -149,7 +169,13 @@ def _normalize_anthropic_response(
         request_id=response.get("id"),
         require_returned=True,
     )
-    if model in {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"}:
+    if model in {
+        "claude-opus-5-6",
+        "claude-sonnet-5-6",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5",
+    }:
         VideoAnalysisPrediction.model_validate_json(output)
         input_tokens = _token_count(usage.get("input_tokens"), "input_tokens")
         output_tokens = _token_count(usage.get("output_tokens"), "output_tokens")
@@ -162,7 +188,7 @@ def _normalize_anthropic_response(
         input_rate, output_rate = (
             ((0.5, 2.5) if input_tokens > 100000 else (0.1, 0.5))
             if model == "claude-haiku-5-5"
-            else ((2, 10) if model == "claude-sonnet-5-5" else (4, 20))
+            else ((2, 10) if model in {"claude-sonnet-5-5", "claude-sonnet-5-6"} else (4, 20))
         )
         reported_cost = (input_tokens * input_rate + output_tokens * output_rate) / 1_000_000
     else:
@@ -187,13 +213,27 @@ def _normalize_anthropic_response(
                     "raw_envelope_sha256": hashlib.sha256(raw_bytes).hexdigest(),
                     "raw_envelope_bytes": len(raw_bytes),
                 }
-                if model in {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"}
+                if model
+                in {
+                    "claude-opus-5-6",
+                    "claude-sonnet-5-6",
+                    "claude-opus-5-5",
+                    "claude-sonnet-5-5",
+                    "claude-haiku-5-5",
+                }
                 else {}
             ),
         },
         **(
             {"reported_cost_usd": reported_cost, "cost_estimated": True}
-            if model in {"claude-opus-5-5", "claude-sonnet-5-5", "claude-haiku-5-5"}
+            if model
+            in {
+                "claude-opus-5-6",
+                "claude-sonnet-5-6",
+                "claude-opus-5-5",
+                "claude-sonnet-5-5",
+                "claude-haiku-5-5",
+            }
             else {}
         ),
     }

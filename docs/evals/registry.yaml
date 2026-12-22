@@ -2632,6 +2632,16 @@ evals:
         note: "Story 204 text/image reasoning probe passed only 1/6 anchor clips. Outputs parsed as JSON and latency/cost fit the pilot budget, but five misses were model-wrong director/shot-read failures: weak dialogue push-in detail, bedside emotional read, prop-continuity nuance, neon reveal/motion, and muzak tonal juxtaposition. No role-modality or generated-output-QA default change."
 
     attempts:
+      - id: "071"
+        story: attempts/071-claude56.md
+        date: 2026-12-22
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "a11022d54866c64dcdb8092e7061faf863c3ba02+scout135"
+        contract_manifest: docs/evals/evidence/scout135/manifest.json
+        subject_model: "claude-opus-5-6 and claude-sonnet-5-6 medium 16384"
+        approach: "Story 236 growth combined Opus .62155 and Sonnet .7001 vs Luna .735 and Sol .6991. No pass."
+        score_after: 0.7001
       - id: "070"
         story: attempts/070-helium.md
         date: 2026-12-18
@@ -5237,6 +5247,16 @@ evals:
         note: "Production default retained: still the best non-preview value point despite a tiny quality gap to Gemini 3.1 Flash Lite."
 
     attempts:
+      - id: "071"
+        story: attempts/071-claude56.md
+        date: 2026-12-22
+        status: measured-below-target
+        worker_model: "Codex CineForge owner and blind Opus 4.6"
+        git_sha: "a11022d54866c64dcdb8092e7061faf863c3ba02+scout135"
+        contract_manifest: docs/evals/evidence/scout135/manifest.json
+        subject_model: "claude-opus-5-6 and claude-sonnet-5-6 low 8192"
+        approach: "Story 236 spec 2.5/8. Diagnostic only. Native bounds rejected. Opus .81495 and Sonnet .80995 over cost."
+        score_after: 0.81495
       - id: "070"
         story: attempts/070-helium.md
         date: 2026-12-18

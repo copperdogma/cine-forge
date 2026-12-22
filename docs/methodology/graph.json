@@ -17309,6 +17309,14 @@
       "retryWhen": [],
       "attempts": [
         {
+          "id": "071",
+          "date": "2026-12-22",
+          "approach": "Story 236 spec 2.5/8. Diagnostic only. Native bounds rejected. Opus .81495 and Sonnet .80995 over cost.",
+          "note": "",
+          "retryStatus": "",
+          "retryWhen": []
+        },
+        {
           "id": "070",
           "date": "2026-12-18",
           "approach": "Spec 2.5/8 Open Frequency partition passed, theme grounding and cost missed. Retain Flash-Lite.",
@@ -17588,18 +17596,16 @@
         "sourceId": "script-bible",
         "sourcePath": "docs/evals/registry.yaml",
         "recommendedNow": false,
-        "posture": "trigger-exhausted",
+        "posture": "no-trigger-recorded",
         "whyNow": "Attempt 038 exact-runtime synthetic Open Frequency progressive stop. Direct xAI Responses returned exact grok-4.7 identity, terminal provider-strict ScriptBible JSON, low reasoning, store=false, and reconciled provider-reported cost. The recorded aggregate 0.80995 is below 0.90. Offline source adjudication replayed the unchanged scorer at 0.6999 hard / 0.8967 raw: four theme deductions are faithf…",
-        "retryTriggerStatus": "exhausted",
-        "retryWhen": [
-          "new-relevant-source-evidence"
-        ],
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
         "lastRelevantAction": {
-          "date": "2026-12-18",
+          "date": "2026-12-22",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "070",
-          "summary": "Spec 2.5/8 Open Frequency partition passed, theme grounding and cost missed. Retain Flash-Lite."
+          "sourceId": "071",
+          "summary": "Story 236 spec 2.5/8. Diagnostic only. Native bounds rejected. Opus .81495 and Sonnet .80995 over cost."
         }
       }
     },
@@ -17773,6 +17779,14 @@
       "compromiseIds": [],
       "retryWhen": [],
       "attempts": [
+        {
+          "id": "071",
+          "date": "2026-12-22",
+          "approach": "Story 236 growth combined Opus .62155 and Sonnet .7001 vs Luna .735 and Sol .6991. No pass.",
+          "note": "",
+          "retryStatus": "",
+          "retryWhen": []
+        },
         {
           "id": "070",
           "date": "2026-12-18",
@@ -18123,18 +18137,16 @@
         "sourceId": "video-understanding",
         "sourcePath": "docs/evals/registry.yaml",
         "recommendedNow": false,
-        "posture": "trigger-exhausted",
+        "posture": "no-trigger-recorded",
         "whyNow": "Attempt060; six complete source-adjudicated v4 outputs; 0/6 full quality. Subject means use complete outputs. The result also records original Carbon002 MAX_TOKENS and its charged repair.",
-        "retryTriggerStatus": "exhausted",
-        "retryWhen": [
-          "new-relevant-source-evidence"
-        ],
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
         "lastRelevantAction": {
-          "date": "2026-12-18",
+          "date": "2026-12-22",
           "sourceType": "eval-attempt",
           "source": "docs/evals/registry.yaml",
-          "sourceId": "070",
-          "summary": "Story 236 v4 growth, unsupported push-in and cost miss. Retain Sol and Luna."
+          "sourceId": "071",
+          "summary": "Story 236 growth combined Opus .62155 and Sonnet .7001 vs Luna .735 and Sol .6991. No pass."
         }
       }
     },
@@ -18838,7 +18850,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 55 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 59 days old against a 14-day cadence; +1 more"
     ]
   }
 }

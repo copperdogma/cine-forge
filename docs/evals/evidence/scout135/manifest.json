@@ -1,0 +1,375 @@
+{
+  "base": "a11022d54866c64dcdb8092e7061faf863c3ba02",
+  "ledger": [
+    {
+      "accounted_usd": "0.028324",
+      "arm": "op56",
+      "estimated": true,
+      "name": "native-op56-vfp_active_001",
+      "reservation_usd": "0.408",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.019615",
+      "arm": "opus",
+      "estimated": true,
+      "name": "judge-opus-op56-vfp_active_001",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.017852",
+      "arm": "sn56",
+      "estimated": true,
+      "name": "native-sn56-vfp_active_001",
+      "reservation_usd": "0.204",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.0196",
+      "arm": "opus",
+      "estimated": true,
+      "name": "judge-opus-sn56-vfp_active_001",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.0099935",
+      "arm": "sol",
+      "estimated": true,
+      "name": "native-sol-vfp_active_001",
+      "reservation_usd": "0.091",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.019395",
+      "arm": "opus",
+      "estimated": true,
+      "name": "judge-opus-sol-vfp_active_001",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.000573175",
+      "arm": "luna",
+      "estimated": true,
+      "name": "native-luna-vfp_active_001",
+      "reservation_usd": "0.0032",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.018555",
+      "arm": "opus",
+      "estimated": true,
+      "name": "judge-opus-luna-vfp_active_001",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0",
+      "arm": "op56",
+      "estimated": true,
+      "name": "script-op56subject",
+      "reservation_usd": "0.408",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0",
+      "arm": "sn56",
+      "estimated": true,
+      "name": "script-sn56subject",
+      "reservation_usd": "0.204",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0",
+      "arm": "op56",
+      "estimated": true,
+      "name": "script-op56-closedsubject",
+      "reservation_usd": "0.408",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0",
+      "arm": "sn56",
+      "estimated": true,
+      "name": "script-sn56-closedsubject",
+      "reservation_usd": "0.204",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.06834",
+      "arm": "op56",
+      "estimated": true,
+      "name": "script-op56-diagsubject",
+      "reservation_usd": "0.408",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.02742",
+      "arm": "opus",
+      "estimated": true,
+      "name": "script-op56-diagjudge",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.03353",
+      "arm": "sn56",
+      "estimated": true,
+      "name": "script-sn56-diagsubject",
+      "reservation_usd": "0.204",
+      "state": "settled"
+    },
+    {
+      "accounted_usd": "0.02471",
+      "arm": "opus",
+      "estimated": true,
+      "name": "script-sn56-diagjudge",
+      "reservation_usd": "0.33",
+      "state": "settled"
+    }
+  ],
+  "protected_authored_evidence_size_sha256": {
+    "output/evals/scout135/adapter.py": [
+      10667,
+      "c29b73d8e7057ce67e552ab086c709c1f10b8d1e4f4a046cf7b31eb0c683e254"
+    ],
+    "output/evals/scout135/judge-opus-luna-vfp_active_001-raw.json": [
+      1447,
+      "fbad8ca8ddd14b284a29d254588cc447c16ff4d0a6bda4c7bfdd0c7b3b90bdbc"
+    ],
+    "output/evals/scout135/judge-opus-luna-vfp_active_001-request.json": [
+      93708,
+      "6cd0c7e8b4443d22a330bb96d9debc86f8d9723283a8ccf319e78cd5cf710008"
+    ],
+    "output/evals/scout135/judge-opus-luna-vfp_active_001.json": [
+      1610,
+      "ed228fd9b2b8be5bd92b002698a5319113d8da2be2743bdf5a92c5e467bd183e"
+    ],
+    "output/evals/scout135/judge-opus-op56-vfp_active_001-raw.json": [
+      1599,
+      "57120e6bd6f434dcf16f3a8424c886e1702a1cf6854cb543126f9e35c5e43f62"
+    ],
+    "output/evals/scout135/judge-opus-op56-vfp_active_001-request.json": [
+      94204,
+      "5905f16850fb8c612a61403577d3dc7b6af8aefc1165ec039ecc8af130391724"
+    ],
+    "output/evals/scout135/judge-opus-op56-vfp_active_001.json": [
+      1760,
+      "c858fd6e77b08a6f27e57ae87391d6ca7e95f78f23d38ae2934a63fcc115d242"
+    ],
+    "output/evals/scout135/judge-opus-sn56-vfp_active_001-raw.json": [
+      1565,
+      "5ccddebba9eb1d09b3b1684acd0ec225c747b792234db288420f5c7b1268c6b0"
+    ],
+    "output/evals/scout135/judge-opus-sn56-vfp_active_001-request.json": [
+      94220,
+      "87adb9ec26fd9d077d7b0fa24f3938febb157c06553444ae23a6e184190c1d08"
+    ],
+    "output/evals/scout135/judge-opus-sn56-vfp_active_001.json": [
+      1732,
+      "3f5b05017865d55fa5973057e5f08018541403aeadb77ce0c58dd5a0efa0f107"
+    ],
+    "output/evals/scout135/judge-opus-sol-vfp_active_001-raw.json": [
+      1523,
+      "5d0b7da83ed869a6f1284cd8a234acd900e9cb67116c9cc66664d947c44ce014"
+    ],
+    "output/evals/scout135/judge-opus-sol-vfp_active_001-request.json": [
+      94161,
+      "146e32e03f78e328fff584ae75fe2341fd575d46ef857edf088c29d9b7be6db8"
+    ],
+    "output/evals/scout135/judge-opus-sol-vfp_active_001.json": [
+      1691,
+      "e0acfab3cadd4ccedb1f68a091fc317e52ec6969d78bf5af13d278462947586b"
+    ],
+    "output/evals/scout135/ledger.json": [
+      2843,
+      "53f196f4412d37cd5b9e45d9b7efbeed71db347bd570be4639054e75c6a85afa"
+    ],
+    "output/evals/scout135/luna-preflight.json": [
+      99660,
+      "d75345037e2e8c3135b00c941c949831e668673ae3eae0aee8b6c482fe38c76e"
+    ],
+    "output/evals/scout135/luna-score.json": [
+      2116,
+      "410bb676e86cf107725b41aa4fe3f7783dac8704f2e51645830b8c01327ffddd"
+    ],
+    "output/evals/scout135/native/luna/vfp_active_001-raw-envelope.json": [
+      13958,
+      "1caca5bdcae840bae8005942d2968e82e5a2439ab9e2887355b4b15b1bf58a7e"
+    ],
+    "output/evals/scout135/native/op56/vfp_active_001-raw-envelope.json": [
+      2080,
+      "c32a8490f3f9abe5056bbb3289a33ac1e33aba30b53d6fc3b04d884584755301"
+    ],
+    "output/evals/scout135/native/sn56/vfp_active_001-raw-envelope.json": [
+      4371,
+      "cb2fecede19e3002da3fb51db0bf82e855c1c16377f754fb0a16e8ac93c925e5"
+    ],
+    "output/evals/scout135/native/sol/vfp_active_001-raw-envelope.json": [
+      8842,
+      "d6b27c6049ca2cb317b54ab96c60f6794d851da12ccb5b098381614b03f9f831"
+    ],
+    "output/evals/scout135/native-luna-vfp_active_001-parity.json": [
+      153,
+      "5ec463d15969bbc7c11125f6946616997cb7b004f06d4347cc106582814077b3"
+    ],
+    "output/evals/scout135/native-luna-vfp_active_001-request.json": [
+      99011,
+      "1c76ea484bb83d6bfcafe2fe0e846b36c3c056f2868a5ba69c086fc75f80b517"
+    ],
+    "output/evals/scout135/native-luna-vfp_active_001.json": [
+      3659,
+      "33b3189e7dfeafe9658b0a1faf626c6988aa7a44f6005c91dbdfd83d70d9cd19"
+    ],
+    "output/evals/scout135/native-op56-vfp_active_001-parity.json": [
+      153,
+      "5ec463d15969bbc7c11125f6946616997cb7b004f06d4347cc106582814077b3"
+    ],
+    "output/evals/scout135/native-op56-vfp_active_001-request.json": [
+      99096,
+      "8b49de103161c340e2d6482579f5524f8a86b898d3375d0d9686cc35370567b1"
+    ],
+    "output/evals/scout135/native-op56-vfp_active_001.json": [
+      4023,
+      "6728cb1859a7d9be1eeb2504fa91d3293e18a0c563fa73968a492961568e05df"
+    ],
+    "output/evals/scout135/native-sn56-vfp_active_001-parity.json": [
+      153,
+      "5ec463d15969bbc7c11125f6946616997cb7b004f06d4347cc106582814077b3"
+    ],
+    "output/evals/scout135/native-sn56-vfp_active_001-request.json": [
+      99098,
+      "48a6e56d8281c0174cea9c6291b327bb997e7945209b624e7292e7690d56e699"
+    ],
+    "output/evals/scout135/native-sn56-vfp_active_001.json": [
+      4049,
+      "4f9aaa85a0dddc9c6abc4fe42e1981c3f9c74d4be5fc636c8f1155f1c2223eb5"
+    ],
+    "output/evals/scout135/native-sol-vfp_active_001-parity.json": [
+      153,
+      "5ec463d15969bbc7c11125f6946616997cb7b004f06d4347cc106582814077b3"
+    ],
+    "output/evals/scout135/native-sol-vfp_active_001-request.json": [
+      99012,
+      "35fa150d6cd6d32f95bbd36a143251e5976194aab56531fb570f60c2c0df7460"
+    ],
+    "output/evals/scout135/native-sol-vfp_active_001.json": [
+      4106,
+      "691275375119aad8bc7096c508ab0577e4a201cb0979847546af67906a5ed0cc"
+    ],
+    "output/evals/scout135/op56-preflight.json": [
+      111303,
+      "4f6427a0311318da19f43d563e03a8cc6fb47e725fced97fe3ad28aaa2b9162e"
+    ],
+    "output/evals/scout135/op56-score.json": [
+      2473,
+      "886f328252fbc724b83df3157c37708165bdab1b253d5c191aaa82014049d907"
+    ],
+    "output/evals/scout135/runner.py": [
+      4564,
+      "a481734680d1a210ed214e4d359fa44aa6ec66c456fdb7995e96996ce9959279"
+    ],
+    "output/evals/scout135/script-op56/error.json": [
+      279,
+      "8b9ccbfe5d8943a14b5006b30dae7e4cfc3712f107fb822c8cb6775a5fd0a283"
+    ],
+    "output/evals/scout135/script-op56/subject-wire.json": [
+      11181,
+      "384bf46c7c3f3ca2670fb836fb3b3717003dda72e3d1c7fabaae6c6e8aeebeef"
+    ],
+    "output/evals/scout135/script-op56-closed/error.json": [
+      261,
+      "8fc5c83341e5218f478ddfd9e271f632be4b4d09c2b42f32024d6f07793deb82"
+    ],
+    "output/evals/scout135/script-op56-closed/subject-wire.json": [
+      11364,
+      "a5e93f14a20a57685f7b54133a8ef720df7b01b52ce0fa1333301bf483351e38"
+    ],
+    "output/evals/scout135/script-op56-diag/judge-wire.json": [
+      14198,
+      "7111041a3a9128db37bc5ccdbec67114ce04f2cea1b2f32060dcdfb0edfc0320"
+    ],
+    "output/evals/scout135/script-op56-diag/judge.json": [
+      2575,
+      "3da5a6a725690a662c4f5a930a790a614a34fa1bcce225dd6767886f1fb309eb"
+    ],
+    "output/evals/scout135/script-op56-diag/replay.json": [
+      8620,
+      "dbf2ffc93037831179fc663f2f801090f656376dcde298ab3e1f86498b05616e"
+    ],
+    "output/evals/scout135/script-op56-diag/script-first-case.json": [
+      10877,
+      "24744684c036fe1a17a6c33dab055b7b7000fe2f9c4e243f9f22dd3b65c39327"
+    ],
+    "output/evals/scout135/script-op56-diag/subject-wire.json": [
+      11424,
+      "45e4fc1bdb4181617823a5fe03b48dbf1c84662ac41570ef07004cf7f6255382"
+    ],
+    "output/evals/scout135/script-op56-diag/subject.json": [
+      8380,
+      "658257b7941cfaedc36fd0600977a82d8680097c658801f68f9fed38406ebb54"
+    ],
+    "output/evals/scout135/script-sn56/error.json": [
+      279,
+      "3b879b71b835b089724a62b1a47e534f3ec09d75de4c691a49eae7c85fe2e14d"
+    ],
+    "output/evals/scout135/script-sn56/subject-wire.json": [
+      11183,
+      "642d3df18ba177941a2e90b3b789bf2261fef45bd5e4800fb4339db947fdad8e"
+    ],
+    "output/evals/scout135/script-sn56-closed/error.json": [
+      261,
+      "fab4605396a443db1894d3a94e82cc3a8c5b7729194fa4b5a1b0a2ceb94dc7f1"
+    ],
+    "output/evals/scout135/script-sn56-closed/subject-wire.json": [
+      11366,
+      "fe885c23a49631814c6e805ab364b1dff9d19fc93a572a43033a2a98defcae12"
+    ],
+    "output/evals/scout135/script-sn56-diag/judge-wire.json": [
+      13575,
+      "d0d733f430cb6dfc4e79e2b19a6074b3590f2ed79b459c1132151e43487042c3"
+    ],
+    "output/evals/scout135/script-sn56-diag/judge.json": [
+      2270,
+      "ac935de228318db1d22cc5f1ae23d7409ad6ed3712a16421c0a624c7d203f2fe"
+    ],
+    "output/evals/scout135/script-sn56-diag/replay.json": [
+      8005,
+      "26403848895ded764432c7c52619d2b669d07363c8a7cfd7ef8d47b9eeaedf0a"
+    ],
+    "output/evals/scout135/script-sn56-diag/script-first-case.json": [
+      9906,
+      "81a1c5a0bfc9df0c5a36f195965a5c12bc26ca646becff81303cf1e8e4da3353"
+    ],
+    "output/evals/scout135/script-sn56-diag/subject-wire.json": [
+      11426,
+      "db0a5c58291576d618102e621ba5cdc157c7ac507c0175ec33884d57413b53ca"
+    ],
+    "output/evals/scout135/script-sn56-diag/subject.json": [
+      9299,
+      "cb147e07df3e02c650a71c832940cc41a71fbd314e72f3546ba373cbaafa950d"
+    ],
+    "output/evals/scout135/sn56-preflight.json": [
+      111307,
+      "840d3476a557e2b619a869c84c8b28c2952b18b26b3df94682820a0f3801c879"
+    ],
+    "output/evals/scout135/sn56-score.json": [
+      2616,
+      "82ca089944ef46eebfbec49cfa75299f3eba2b03d66d7f8276ec721852a70303"
+    ],
+    "output/evals/scout135/sol-preflight.json": [
+      99661,
+      "af778297cfc3bb33b019839e74c239d3c63bf7e7163f651c9a3e55aec336bc66"
+    ],
+    "output/evals/scout135/sol-score.json": [
+      2466,
+      "95373a581e130e8d605cbe72f726a64b4c9c76b582f893aff96fa4714fb98d7c"
+    ]
+  },
+  "final_execution_sources": {
+    "output/evals/scout135/runner.py": "\"\"\"Attempt 071. Execute a single serial frozen row or preflight.\"\"\"\nimport sys,os,fcntl,json,time\nfrom decimal import Decimal as D\nfrom unittest.mock import patch\nimport helium_frames as h\nimport review_glm54_cineforge_screen as r\nassert __debug__\nos.umask(0o077)\nm=h.maintained\nb=r.screen.bible\no=m.OUT=m.EVIDENCE=m.ROOT/'output/evals/scout135'\no.mkdir(parents=True,exist_ok=True)\nlock=(o/'lock').open('a')\nfcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)\nm.CAP=D('13')\nm.RESERVE.update(op56=D('.408'),sn56=D('.204'),sol=D('.091'),luna=D('.0032'),opus=D('.33'))\norig=m.matrix\nmodels={'op56':'claude-opus-5-6','sn56':'claude-sonnet-5-6'}\ndef matrix():\n t,p,c,tests=orig()\n for arm,model in models.items():\n  c[arm]=dict(c['fable52'],model=model,reasoning_effort='medium',max_tokens=16384)\n return t,p,c,tests\nm.matrix=matrix\nt,p,c,tests=matrix()\ntest=tests[0]\nassert test['vars']['evaluation_id']=='vfp_active_001'\ndef render(a):\n with patch.object(h,'configured',matrix):\n  return h.render(a,test)\ndef script(a,diag=False):\n schema=b.ScriptBible.model_json_schema()\n if \"closed\" in sys.argv:schema=b._to_openai_strict_schema(schema)\n if diag:schema=b._anthropic_schema(schema)\n return dict(model=models[a],messages=[dict(role='user',content=b.EXTRACTION_PROMPT.format(script_text=r.SOURCE.read_text()))],max_tokens=8192,output_config=dict(effort='low',format=dict(type='json_schema',schema=schema)))\ndef count(body):\n return m.count_review({'system':'',**body})\nif sys.argv[1]=='check':\n for a in [*models,'sol','luna']:\n  w=render(a)\n  body=w['payload']\n  n=count(body) if a in models else h.count_openai(w)\n  print(a,n,body.keys(),body.get('max_tokens'),count(script(a)) if a in models else '')\n  h.dump(o/(a+'-preflight.json'),dict(wire=w,count=n,script=script(a) if a in models else None,judge=r.MODEL,cache=False,concurrency=1))\nif sys.argv[1]=='frame':\n a=sys.argv[2]\n pre=h.read(o/(a+'-preflight.json'))\n assert pre['wire']==render(a) and 0<pre['count']<10000\n row=m.subject(a,test,native=True)\n m.replay_parity(row)\n s=h.get_assert(row['response']['output'],{'vars':test['vars']})\n j=m.review('opus',row)\n h.dump(o/(a+'-score.json'),dict(structure=s,rubric=j,combined=(s['score']+j['score'])/2))\n print(s['score'],j['reason'],row['response']['output'][:320])\nif sys.argv[1]=='script':\n a=sys.argv[2]\n diag='diag' in sys.argv\n name='script-'+a+('-diag' if diag else '-closed' if 'closed' in sys.argv else '')\n d=r.OUT=r.EVIDENCE=o/name\n d.mkdir(exist_ok=True)\n body=script(a,diag)\n if 'closed' in sys.argv:assert 'minimum' in json.dumps(body) and 'maximum' in json.dumps(body)\n elif not diag:assert body==h.read(o/(a+'-preflight.json'))['script']\n def physical(label,w,arm,rate):\n  file=d/(label+'.json')\n  if not file.exists():\n   assert 0<count(w)<15000\n   h.dump(d/(label+'-wire.json'),w)\n   m.begin(name+label,arm)\n   start=time.monotonic()\n   try:raw=b._request_json(w,timeout_seconds=150)\n   except RuntimeError as e:\n    if 'HTTP error 400' in str(e):\n     h.dump(d/'error.json',dict(reason=str(e)[:450]))\n     m.settle(name+label,0)\n    raise\n   h.dump(file,dict(raw=raw,seconds=time.monotonic()-start))\n   u=raw['usage']\n   assert not u.get('cache_creation_input_tokens') and not u.get('cache_read_input_tokens')\n   assert 0<u['input_tokens']<=20000 and 0<u['output_tokens']<=8192\n   m.settle(name+label,D(rate*(u['input_tokens']+5*u['output_tokens']))/1000000)\n  assert h.read(d/(label+'-wire.json'))==w\n  raw=h.read(file)['raw']\n  assert raw['model']==w['model'] and raw['id'] and raw['stop_reason']=='end_turn'\n  text,=[x['text'] for x in raw['content'] if x['type']=='text']\n  return text,raw\n text,raw=physical('subject',body,a,4 if a=='op56' else 2)\n def adapter(**kw):\n  assert kw['model']==models[a] and kw['prompt']==body['messages'][0]['content'] and kw['response_schema']==b.ScriptBible and kw['max_tokens']==8192\n  return b.ScriptBible.model_validate_json(text),dict(**raw['usage'],returned_model=raw['model'],request_id=raw['id'],finish_reason=raw['stop_reason'],reasoning_effort='low',reported_cost_usd=float(next(x['accounted_usd'] for x in m.ledger() if x['name']==name+'subject')))\n with patch.object(b,'call_llm',adapter):\n  res=b.call_api('runtime marker',{'config':dict(model=models[a],max_tokens=8192)},{'vars':{'screenplay':r.SOURCE.read_text()}})\n assert res['output'],res.get('error')\n h.dump(d/'replay.json',res)\n r.assess_script=lambda:res['output']\n r.judge=lambda lane,n,w,*args:json.loads(physical('judge',w,'opus',5)[0])\n r.script()\n result=h.read(d/'script-first-case.json')\n print(result['combined'],result['rubric'])\n",
+    "output/evals/scout135/adapter.py": "\"\"\"Provider-specific direct transports for the ordered-frame evaluation.\n\nFunctions receive the caller namespace so test-injected HTTP and env boundaries\nremain the same as the Promptfoo entrypoint.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport hashlib\nfrom pathlib import Path\nfrom typing import Any\n\n\ndef call_anthropic(\n    scope: dict[str, Any],\n    *,\n    model: str,\n    user_text: str,\n    frames: list[dict[str, str]],\n    max_tokens: int,\n    temperature: float | None,\n    effort: str | None = None,\n    raw_output_path: Path | None = None,\n) -> dict[str, Any]:\n    _require_env = scope[\"_require_env\"]\n    _build_anthropic_payload = scope[\"_build_anthropic_payload\"]\n    _anthropic_video_schema = scope[\"_anthropic_video_schema\"]\n    _request_json = scope[\"_request_json\"]\n    ANTHROPIC_MESSAGES_URL = scope[\"ANTHROPIC_MESSAGES_URL\"]\n    ProviderHTTPError = scope[\"ProviderHTTPError\"]\n    _write_raw_envelope = scope[\"_write_raw_envelope\"]\n    api_key = _require_env(\"ANTHROPIC_API_KEY\")\n    payload = _build_anthropic_payload(\n        model=model,\n        user_text=user_text,\n        frames=frames,\n        max_tokens=max_tokens,\n        temperature=temperature,\n    )\n    if model in {\"claude-opus-5-6\", \"claude-sonnet-5-6\", \"claude-opus-5-5\", \"claude-sonnet-5-5\", \"claude-haiku-5-5\"}:\n        if (\n            (effort != \"medium\" and model in {\"claude-opus-5-5\",\"claude-sonnet-5-5\"})\n            or effort not in {\"low\", \"medium\", \"high\"}\n            or raw_output_path is None\n        ):\n            raise RuntimeError(\"Anthropic 5.5 requires supported effort and durable raw output\")\n        payload.pop(\"temperature\", None)\n        if model in {\"claude-sonnet-5-5\", \"claude-haiku-5-5\"}:\n            if len(frames) != 5:\n                raise RuntimeError(f\"{model} requires five ordered JPEGs\")\n            payload[\"thinking\"] = {\n                \"type\": \"disabled\"\n                if model == \"claude-haiku-5-5\" and effort == \"low\"\n                else \"adaptive\"\n            }\n        payload[\"output_config\"] = {\n            \"effort\": effort,\n            \"format\": {\"type\": \"json_schema\", \"schema\": _anthropic_video_schema()},\n        }\n    if model == \"claude-fable-5-2\":\n        if effort != \"xhigh\" or max_tokens != 32768 or raw_output_path is None or len(frames) != 5:\n            raise RuntimeError(\"Fable lane requires frozen xhigh32768 and five source frames\")\n        payload.pop(\"temperature\", None)\n        payload[\"output_config\"] = {\n            \"effort\": effort,\n            \"format\": {\"type\": \"json_schema\", \"schema\": _anthropic_video_schema()},\n        }\n    try:\n        response = _request_json(\n            ANTHROPIC_MESSAGES_URL,\n            headers={\n                \"x-api-key\": api_key,\n                \"anthropic-version\": \"2023-06-01\",\n                \"content-type\": \"application/json\",\n            },\n            body=payload,\n            **({\"timeout_seconds\": 360} if model == \"claude-fable-5-2\" else {}),\n        )\n    except ProviderHTTPError as exc:\n        if raw_output_path is not None:\n            _write_raw_envelope(\n                raw_output_path,\n                {\n                    \"request\": payload,\n                    \"response_error\": {\"status\": exc.status_code, \"body\": exc.body},\n                },\n            )\n        raise\n    if raw_output_path is not None:\n        _write_raw_envelope(raw_output_path, response)\n    return _normalize_anthropic_response(scope, response, model, raw_output_path)\n\n\ndef _normalize_anthropic_response(\n    scope: dict[str, Any],\n    response: dict[str, Any],\n    model: str,\n    raw_output_path: Path | None,\n) -> dict[str, Any]:\n    validate_provider_response_identity = scope[\"validate_provider_response_identity\"]\n    VideoAnalysisPrediction = scope[\"VideoAnalysisPrediction\"]\n    _token_count = scope[\"_token_count\"]\n    REPO_ROOT = scope[\"REPO_ROOT\"]\n    if model == \"claude-fable-5-2\":\n        if response.get(\"stop_reason\") != \"end_turn\" or response.get(\"type\") != \"message\":\n            raise RuntimeError(\"Fable response did not finish normally\")\n        identity = validate_provider_response_identity(\n            provider=\"anthropic\", requested_model=model, returned_model=response.get(\"model\"),\n            request_id=response.get(\"id\"), require_returned=True,\n        )\n        texts = [b[\"text\"] for b in response.get(\"content\", []) if b.get(\"type\") == \"text\"]\n        if len(texts) != 1 or not texts[0].strip():\n            raise RuntimeError(\"Fable requires one complete final text block\")\n        output = texts[0]\n        VideoAnalysisPrediction.model_validate_json(output)\n        usage = response[\"usage\"]\n        i = _token_count(usage.get(\"input_tokens\"), \"input_tokens\")\n        o = _token_count(usage.get(\"output_tokens\"), \"output_tokens\")\n        read = _token_count(usage.get(\"cache_read_input_tokens\", 0), \"cache_read_input_tokens\")\n        write = _token_count(\n            usage.get(\"cache_creation_input_tokens\", 0), \"cache_creation_input_tokens\"\n        )\n        if write:\n            raise RuntimeError(\"Unexpected cache creation requires explicit TTL billing review\")\n        raw_bytes = raw_output_path.read_bytes()\n        return {\n            \"output\": output,\n            \"token_usage\": {\"prompt\": i + read, \"completion\": o, \"total\": i + read + o},\n            \"reported_cost_usd\": (i * 8 + read * .2 + o * 40) / 1000000,\n            \"cost_estimated\": True,\n            \"raw\": {\"id\": identity.request_id, \"model\": identity.returned_model,\n                    \"usage\": usage, \"stop_reason\": response[\"stop_reason\"],\n                    \"raw_envelope_path\": raw_output_path.relative_to(REPO_ROOT).as_posix(),\n                    \"raw_envelope_sha256\": hashlib.sha256(raw_bytes).hexdigest(),\n                    \"raw_envelope_bytes\": len(raw_bytes)},\n        }\n    if (\n        model in {\"claude-opus-5-6\", \"claude-sonnet-5-6\", \"claude-opus-5-5\", \"claude-sonnet-5-5\", \"claude-haiku-5-5\"}\n        and response.get(\"stop_reason\") != \"end_turn\"\n    ):\n        raise RuntimeError(f\"Anthropic response did not finish: {response.get('stop_reason')!r}\")\n    blocks = response.get(\"content\", [])\n    output = \"\\n\".join(block.get(\"text\", \"\") for block in blocks if block.get(\"type\") == \"text\")\n    usage = response.get(\"usage\", {})\n    identity = validate_provider_response_identity(\n        provider=\"anthropic\",\n        requested_model=model,\n        returned_model=response.get(\"model\"),\n        request_id=response.get(\"id\"),\n        require_returned=True,\n    )\n    if model in {\"claude-opus-5-6\", \"claude-sonnet-5-6\", \"claude-opus-5-5\", \"claude-sonnet-5-5\", \"claude-haiku-5-5\"}:\n        VideoAnalysisPrediction.model_validate_json(output)\n        input_tokens = _token_count(usage.get(\"input_tokens\"), \"input_tokens\")\n        output_tokens = _token_count(usage.get(\"output_tokens\"), \"output_tokens\")\n        if any(\n            usage.get(name, 0)\n            for name in (\"cache_creation_input_tokens\", \"cache_read_input_tokens\")\n        ):\n            raise RuntimeError(\"Unexpected Anthropic cached input usage; billing needs review\")\n        raw_bytes = raw_output_path.read_bytes()\n        input_rate, output_rate = (\n            ((0.5, 2.5) if input_tokens > 100000 else (0.1, 0.5))\n            if model == \"claude-haiku-5-5\"\n            else ((2, 10) if model in {\"claude-sonnet-5-5\",\"claude-sonnet-5-6\"} else (4, 20))\n        )\n        reported_cost = (input_tokens * input_rate + output_tokens * output_rate) / 1_000_000\n    else:\n        reported_cost = None\n    return {\n        \"output\": output,\n        \"token_usage\": {\n            \"prompt\": usage.get(\"input_tokens\", 0),\n            \"completion\": usage.get(\"output_tokens\", 0),\n            \"total\": usage.get(\"input_tokens\", 0) + usage.get(\"output_tokens\", 0),\n        },\n        \"raw\": {\n            \"id\": identity.request_id,\n            \"model\": identity.returned_model,\n            \"usage\": usage,\n            **(\n                {\n                    \"stop_reason\": response.get(\"stop_reason\"),\n                    \"raw_envelope_path\": raw_output_path.resolve()\n                    .relative_to(REPO_ROOT)\n                    .as_posix(),\n                    \"raw_envelope_sha256\": hashlib.sha256(raw_bytes).hexdigest(),\n                    \"raw_envelope_bytes\": len(raw_bytes),\n                }\n                if model in {\"claude-opus-5-6\", \"claude-sonnet-5-6\", \"claude-opus-5-5\", \"claude-sonnet-5-5\", \"claude-haiku-5-5\"}\n                else {}\n            ),\n        },\n        **(\n            {\"reported_cost_usd\": reported_cost, \"cost_estimated\": True}\n            if model in {\"claude-opus-5-6\", \"claude-sonnet-5-6\", \"claude-opus-5-5\", \"claude-sonnet-5-5\", \"claude-haiku-5-5\"}\n            else {}\n        ),\n    }\n\n\ndef anthropic_video_schema(\n    scope: dict[str, Any],\n) -> dict[str, Any]:\n    \"\"\"Provider-supported projection of the maintained exact-key prompt shape.\n\n    The prompt requires every field even where the Pydantic model supplies a\n    default. Unsupported numeric/string constraints remain in descriptions and\n    are enforced by Pydantic after the complete envelope is retained.\n    \"\"\"\n    VideoAnalysisPrediction = scope[\"VideoAnalysisPrediction\"]\n    original = VideoAnalysisPrediction.model_json_schema()\n\n    def project(node: dict[str, Any]) -> dict[str, Any]:\n        if \"$ref\" in node:\n            return project(original[\"$defs\"][node[\"$ref\"].split(\"/\")[-1]])\n        supported = {\n            \"type\",\n            \"enum\",\n            \"properties\",\n            \"items\",\n            \"required\",\n            \"additionalProperties\",\n            \"description\",\n            \"title\",\n            \"default\",\n            \"minimum\",\n            \"maximum\",\n            \"minLength\",\n            \"$ref\",\n            \"$defs\",\n        }\n        unsupported = set(node) - supported\n        if unsupported:\n            raise RuntimeError(f\"Unhandled video schema keys: {sorted(unsupported)}\")\n        kept = {key: node[key] for key in (\"type\", \"enum\", \"description\") if key in node}\n        limits = [\n            f\"{key}={node[key]}\" for key in (\"minimum\", \"maximum\", \"minLength\") if key in node\n        ]\n        if limits:\n            kept[\"description\"] = (\n                kept.get(\"description\", \"\") + \" Local validation: \" + \", \".join(limits)\n            ).strip()\n        if \"properties\" in node:\n            kept[\"properties\"] = {key: project(value) for key, value in node[\"properties\"].items()}\n            kept[\"required\"] = list(node[\"properties\"])\n            kept[\"additionalProperties\"] = False\n        if \"items\" in node:\n            kept[\"items\"] = project(node[\"items\"])\n        return kept\n\n    return project(original)\n"
+  }
+}
