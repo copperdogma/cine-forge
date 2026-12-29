@@ -40,7 +40,7 @@ export function DesignStudyRoundStatusPanel({ round }: Props) {
         <AlertTriangle className="mt-0.5 h-4 w-4" />
         <div>
           <p className="font-medium">{getDesignStudyProgressText(round)}</p>
-          <p className="text-xs opacity-80">No provider failure metadata was saved.</p>
+          <p className="text-xs opacity-80">No provider error was recorded. Check saved images before retrying. A new round may incur charges.</p>
         </div>
       </div>
     )

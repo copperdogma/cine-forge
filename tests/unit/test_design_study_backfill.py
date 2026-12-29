@@ -292,3 +292,25 @@ def test_render_adapter_backfills_design_studies_before_reference_resolution(
         for item in generated_video.resolved_inputs
     )
     assert any(item.input_id == "prop_visual_console" for item in generated_video.resolved_inputs)
+
+
+@pytest.mark.unit
+def test_backfill_respects_active_study_writer(tmp_path: Path) -> None:
+    from cine_forge.services.design_study_backfill_store import bible_dir, study_writer
+
+    seeded = seed_storyboard_project(tmp_path, scene_count=1)
+    project_dir = seeded["project_dir"]
+    store = seeded["store"]
+    _add_owen_and_console_bibles(project_dir)
+    scene_ref = store.list_versions("scene", "scene_001")[-1]
+    scene = Scene.model_validate(store.load_artifact(scene_ref).data)
+    service = DefaultDesignStudyBackfillService(project_dir, image_model="mock")
+    with study_writer(bible_dir(project_dir, "character_owen")) as acquired:
+        assert acquired
+        items = {item.entity_id: item for item in service.backfill_scene(scene).items}
+        assert items["character_owen"].status == "failed"
+        assert "busy" in items["character_owen"].reason
+        assert read_design_study_state(project_dir, "character_owen") is None
+        assert items["prop_console"].status == "generated"
+    items = {item.entity_id: item for item in service.backfill_scene(scene).items}
+    assert items["character_owen"].status == "generated"

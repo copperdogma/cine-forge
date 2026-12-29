@@ -102,7 +102,7 @@ No blocked lines currently need attention.
 ## Active Focus
 
 - Active categories: `spec:6`, `spec:7`
-- UI scout freshness: attention needed — last run 2026-10-24 is 59 days old against a 14-day cadence; +1 more
+- UI scout freshness: attention needed — last run 2026-10-24 is 66 days old against a 14-day cadence; +1 more
 - Sequencing bias: `scene-generation-completion` — Keep `spec:6` / `spec:7` as the active product lane even after Story 164 closed the first surfaced real-scene render route. The next slice should deepen scene-generation completeness from that honest operator path instead of retreating to throughput-only or eval-polish work.
 - Sequencing bias: `pipeline-throughput-efficiency` — Keep screenplay-throughput and per-stage efficiency measurement visible, but do not let it displace scene-generation completeness while the operator-facing render path is still not feature complete. Use measured hotspot truth when throughput work resumes.
 - Sequencing bias: `ui-product-truth-scouting` — If CineForge has not been walked through recently on the canonical full-pipeline fixture, triage should treat stale or awaiting-recheck UI product-truth coverage as real execution risk rather than assuming the surfaced path still feels coherent.
@@ -233,6 +233,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 | 178 | AI Previz First-Pass xAI Prerequisite Collapse | High | Done | — | spec:4, spec:5, spec:6, spec:7, spec:8, spec:10 | 152, 175, 176 | [story-178](stories/story-178-ai-previz-first-pass-runtime-collapse.md) |
 | 096 | \"Chat About This\" Interaction Pattern | Medium | Done | — | spec:4 | 011f, 082, 099, 126 | [story-096](stories/story-096-chat-about-this.md) |
 | 131 | Preference Learning from User Choices | Medium | Done | — | spec:1, spec:4, spec:9 | 017 | [story-131](stories/story-131-preference-learning-from-user-choices.md) |
+| 240 | Reuse and Edit Design Study Round Inputs | Medium | Done | — | spec:4, spec:5 | 121 | [story-240](stories/story-240-design-study-reuse-round-inputs.md) |
 | 014 | Role System Foundation | Unknown | Done | — | spec:1, spec:4, spec:5 | 002, 006 | [story-014](stories/story-014-role-system-foundation.md) |
 | 015 | Director and Canon Guardians | Unknown | Done | — | spec:4, spec:5 | 011, 014 | [story-015](stories/story-015-director-canon-guardians.md) |
 | 017 | Suggestion and Decision Tracking | Unknown | Done | — | spec:1, spec:4, spec:5 | 014, 015 | [story-017](stories/story-017-suggestion-decision-tracking.md) |

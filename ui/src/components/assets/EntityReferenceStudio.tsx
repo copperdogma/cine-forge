@@ -31,7 +31,7 @@ export function EntityReferenceStudio({
   designStudyState,
 }: EntityReferenceStudioProps) {
   return (
-    <div className="grid gap-4 xl:grid-cols-[minmax(0,1.3fr)_minmax(340px,0.9fr)]">
+    <div className="grid grid-cols-1 gap-4 xl:grid-cols-[minmax(0,1.3fr)_minmax(340px,0.9fr)]">
       <ReferenceLibrarySection
         projectId={projectId}
         targetKind={entityType}

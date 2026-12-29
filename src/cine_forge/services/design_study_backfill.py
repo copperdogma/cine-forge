@@ -32,6 +32,7 @@ from cine_forge.services.design_study_backfill_store import (
     load_design_study_prompt_context,
     persist_visual_reference_image,
     read_design_study_state,
+    study_writer,
     write_design_study_state,
 )
 from cine_forge.services.design_study_failures import design_study_failure_from_exception
@@ -120,7 +121,30 @@ class DefaultDesignStudyBackfillService:
         bible_data, latest_manifest_ref = loaded
         display_name = _display_name_from_bible(bible_data) or target.display_name
 
-        state = read_design_study_state(self.project_dir, target.entity_key) or DesignStudyState(
+        with study_writer(bible_dir(self.project_dir, target.entity_key)) as acquired:
+            if not acquired:
+                return DesignStudyBackfillItem(
+                    entity_type=target.entity_type,
+                    entity_id=target.entity_key,
+                    display_name=display_name,
+                    status="failed",
+                    reason="Design study is busy. Retry after the current operation finishes.",
+                )
+            return self._generate_or_restore(
+                target, prompt_context, bible_data, latest_manifest_ref, display_name
+            )
+
+    def _generate_or_restore(
+        self,
+        target: _BackfillTarget,
+        prompt_context: DesignStudyPromptContext,
+        bible_data: dict[str, Any],
+        latest_manifest_ref: ArtifactRef,
+        display_name: str,
+    ) -> DesignStudyBackfillItem:
+        state = read_design_study_state(
+            self.project_dir, target.entity_key, writer_owned=True
+        ) or DesignStudyState(
             entity_id=target.entity_key,
             entity_type=target.entity_type,
         )

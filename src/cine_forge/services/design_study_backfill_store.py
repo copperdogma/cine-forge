@@ -2,9 +2,14 @@
 
 from __future__ import annotations
 
+import fcntl
 import json
+import os
+from collections.abc import Iterator
+from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from typing import Any
 
 from cine_forge.artifacts import ArtifactStore
@@ -26,11 +31,45 @@ def bible_dir(project_path: Path, entity_id: str) -> Path:
     return project_path / "artifacts" / "bibles" / entity_id
 
 
-def read_design_study_state(project_path: Path, entity_id: str) -> DesignStudyState | None:
-    state_file = bible_dir(project_path, entity_id) / DESIGN_STUDY_STATE_FILE
+@contextmanager
+def study_writer(directory: Path) -> Iterator[bool]:
+    """Lock the stable entity directory, not the JSON file replaced on each write.
+
+    A crashed worker releases its descriptor. No age threshold can safely distinguish
+    a slow paid request from an abandoned one.
+    """
+    fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        try:
+            fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            yield False
+        else:
+            yield True
+    finally:
+        os.close(fd)
+
+
+def read_design_study_state(
+    project_path: Path, entity_id: str, *, writer_owned: bool = False
+) -> DesignStudyState | None:
+    directory = bible_dir(project_path, entity_id)
+    state_file = directory / DESIGN_STUDY_STATE_FILE
     if not state_file.exists():
         return None
-    return DesignStudyState.model_validate_json(state_file.read_text(encoding="utf-8"))
+    state = DesignStudyState.model_validate_json(state_file.read_text(encoding="utf-8"))
+    pending = [item for item in state.rounds if item.status == "generating"]
+    if pending and not writer_owned:
+        with study_writer(directory) as acquired:
+            if not acquired:
+                return state
+            # The last writer may have finished between the snapshot and the probe.
+            return read_design_study_state(project_path, entity_id, writer_owned=True)
+    # Only a previous owner could have left a pending round in this snapshot.
+    # Reads do not mutate disk. The next successful edit persists the recovery.
+    for item in pending:
+        item.status = "failed"
+    return state
 
 
 def write_design_study_state(
@@ -38,12 +77,15 @@ def write_design_study_state(
     entity_id: str,
     state: DesignStudyState,
 ) -> None:
-    target_dir = bible_dir(project_path, entity_id)
-    target_dir.mkdir(parents=True, exist_ok=True)
-    (target_dir / DESIGN_STUDY_STATE_FILE).write_text(
-        state.model_dump_json(indent=2),
-        encoding="utf-8",
-    )
+    directory = bible_dir(project_path, entity_id)
+    directory.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=directory, delete=False) as stream:
+        temporary = Path(stream.name)
+    try:
+        temporary.write_text(state.model_dump_json(indent=2), encoding="utf-8")
+        temporary.replace(directory / DESIGN_STUDY_STATE_FILE)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def load_bible_data(

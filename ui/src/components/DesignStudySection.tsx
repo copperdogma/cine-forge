@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react'
+import { compositionInputs, studyDraft, studyModels, type StudyDraft } from '@/lib/design-study-draft'
+import { useEffect, useId, useRef, useState } from 'react'
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
 import { toast } from 'sonner'
 import { Badge } from '@/components/ui/badge'
@@ -7,6 +8,7 @@ import { ContactSheetRow } from '@/components/ContactSheetRow'
 import { ProductionFormatModal } from '@/components/ProductionFormatModal'
 import {
   getDesignStudy,
+  getDesignStudyImageUrl,
   generateDesignStudy,
   decideDesignStudy,
   updateProjectSettings,
@@ -29,12 +31,6 @@ interface Props {
 
 type FilterMode = 'all' | 'selected' | 'favorites' | 'rejected'
 
-const IMAGE_MODELS: Array<{ id: string; label: string }> = [
-  { id: 'gemini-nano-banana-2.1', label: 'Nano Banana 2.1' },
-  { id: 'imagen-4.0-generate-001', label: 'Imagen 4' },
-  { id: 'gpt-image-1', label: 'GPT-Image' },
-]
-
 const FILTER_LABELS: Record<FilterMode, string> = {
   all: 'All',
   selected: 'Selected',
@@ -50,16 +46,23 @@ function filterImages(images: DesignStudyImage[], mode: FilterMode): DesignStudy
   return images
 }
 
-export function DesignStudySection({ projectId, entityId, entityType }: Props) {
+export function DesignStudySection(props: Props) {
+  return <StudyEditor key={JSON.stringify([props.projectId, props.entityType, props.entityId])} {...props} />
+}
+
+function StudyEditor({ projectId, entityId, entityType }: Props) {
+  const editorId = useId()
   const queryClient = useQueryClient()
   const { data: project, isLoading: projectLoading } = useProject(projectId)
-  const [directive, setDirective] = useState('')
-  const [positiveRefs, setPositiveRefs] = useState<string[]>([])
-  const [negativeRefs, setNegativeRefs] = useState<string[]>([])
-  const [count, setCount] = useState<1 | 2 | 4 | 8>(1)
-  const [model, setModel] = useState(IMAGE_MODELS[0].id)
+  const [draft, setDraft] = useState(() => studyDraft())
+  const [dirty, setDirty] = useState(false)
   const [filter, setFilter] = useState<FilterMode>('all')
-  const [useSeedVariants, setUseSeedVariants] = useState(true)
+  const { directive, positiveRefs, negativeRefs, count, model } = draft
+  function edit(change: Partial<StudyDraft>) {
+    setDraft(current => ({ ...current, ...change }))
+    setDirty(true)
+    if (generateMutation.isError) generateMutation.reset()
+  }
   const [formatModalOpen, setFormatModalOpen] = useState(false)
   const [expandedRoundNumber, setExpandedRoundNumber] = useState<number | null>(null)
 
@@ -84,31 +87,40 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
       : latestRound?.round_number ?? null
   const allImages: DesignStudyImage[] = roundsNewestFirst.flatMap(round => round.images)
   const imageByFilename = new Map(allImages.map(image => [image.filename, image]))
-  const positiveRefChips = positiveRefs.map(filename => ({
+  const latest = latestSeedImage?.filename ?? null
+  const { inputs, errors, seed } = compositionInputs(draft, latest)
+  const [missing, setMissing] = useState<string[]>([])
+  const chip = (filename: string) => ({
     filename,
     label: formatCompositionRefLabel(imageByFilename.get(filename), filename),
-  }))
-  const negativeRefChips = negativeRefs.map(filename => ({
-    filename,
-    label: formatCompositionRefLabel(imageByFilename.get(filename), filename),
-  }))
+    url: getDesignStudyImageUrl(projectId, entityId, filename),
+  })
+  const names = new Set([...positiveRefs, ...negativeRefs])
+  if (seed !== null) names.add(seed)
+  for (const name of names) {
+    if (!imageByFilename.has(name) || missing.includes(name)) {
+      errors.push(`Missing image: ${name}. Remove or replace it.`)
+    }
+  }
+
+  const submitting = useRef(false)
+  function submitRound() {
+    // A second activation can arrive before React paints the disabled button.
+    if (submitting.current || hasGeneratingRound || errors.length) return
+    submitting.current = true
+    generateMutation.mutate(undefined, { onSettled: () => { submitting.current = false } })
+  }
 
   const generateMutation = useMutation({
-    mutationFn: () =>
-      generateDesignStudy(projectId, entityId, {
-        entity_type: entityType,
-        count,
-        directive: directive.trim() || null,
-        positive_refs: positiveRefs,
-        negative_refs: negativeRefs,
-        model,
-        seed_image_filename: useSeedVariants ? latestSeedImage?.filename ?? null : null,
-      }),
+    mutationFn: () => {
+      if (errors.length) throw new Error(errors.join(' '))
+      return generateDesignStudy(projectId, entityId, { entity_type: entityType, ...inputs })
+    },
     onSuccess: (updated) => {
       queryClient.setQueryData(['design-study', projectId, entityId], updated)
-      setDirective('')
-      setPositiveRefs([])
-      setNegativeRefs([])
+      setDraft({ ...studyDraft(), model, count, seed: draft.seed === undefined ? undefined : null })
+      setDirty(false)
+      setMissing([])
       setExpandedRoundNumber(updated.rounds[updated.rounds.length - 1]?.round_number ?? null)
     },
     onSettled: async () => {
@@ -155,46 +167,33 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
   }
 
   function handleComposeRef(filename: string, polarity: 'positive' | 'negative') {
-    if (polarity === 'positive') {
-      setPositiveRefs(current =>
-        current.includes(filename)
-          ? current.filter(value => value !== filename)
-          : [...current, filename],
-      )
-      setNegativeRefs(current => current.filter(value => value !== filename))
-      return
-    }
-    setNegativeRefs(current =>
-      current.includes(filename)
-        ? current.filter(value => value !== filename)
-        : [...current, filename],
-    )
-    setPositiveRefs(current => current.filter(value => value !== filename))
+    const addPositive = polarity === 'positive' && !positiveRefs.includes(filename)
+    const addNegative = polarity === 'negative' && !negativeRefs.includes(filename)
+    edit({
+      positiveRefs: addPositive ? [...positiveRefs, filename] : positiveRefs.filter(n => n !== filename),
+      negativeRefs: addNegative ? [...negativeRefs, filename] : negativeRefs.filter(n => n !== filename),
+    })
   }
 
-  function handleRemoveRef(filename: string, polarity: 'positive' | 'negative') {
-    if (polarity === 'positive') {
-      setPositiveRefs(current => current.filter(value => value !== filename))
-      return
-    }
-    setNegativeRefs(current => current.filter(value => value !== filename))
-  }
-
-  function handleRegenerateFromRound(round: DesignStudyRound) {
-    setExpandedRoundNumber(round.round_number)
-    setDirective(round.directive ?? '')
-    setPositiveRefs([])
-    setNegativeRefs([])
-    setModel(IMAGE_MODELS.some(option => option.id === round.model) ? round.model : IMAGE_MODELS[0].id)
-    setCount(isImageCount(round.count) ? round.count : 1)
-    setUseSeedVariants(false)
+  function replaceDraft(round?: DesignStudyRound, full = false) {
+    if (dirty && !window.confirm('Replace your unsaved draft? Cancel to keep your changes.')) return
+    setDraft(round ? studyDraft(round, full) : { ...studyDraft(), seed: null })
+    setMissing([])
+    setDirty(Boolean(round))
+    generateMutation.reset()
+    setExpandedRoundNumber(round?.round_number ?? latestRound?.round_number ?? null)
+    requestAnimationFrame(() => {
+      const editor = document.getElementById(editorId)
+      editor?.querySelector('textarea')?.focus({ preventScroll: true })
+      editor?.scrollIntoView({ block: 'center' })
+    })
   }
 
   async function handleFormatSelect(format: ProductionFormat) {
     try {
       await saveFormatMutation.mutateAsync(format)
       setFormatModalOpen(false)
-      generateMutation.mutate()
+      submitRound()
     } catch {
       // Error surfaced through mutation state; keep modal open for retry.
     }
@@ -205,7 +204,7 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
       setFormatModalOpen(true)
       return
     }
-    generateMutation.mutate()
+    submitRound()
   }
 
   const generationLabel = saveFormatMutation.isPending ? 'Saving format…' : 'Generating…'
@@ -214,6 +213,36 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
       ? `Generation failed: ${generateMutation.error.message}`
       : 'Generation failed: Unknown error'
     : null
+  const busy = generateMutation.isPending || saveFormatMutation.isPending
+  const editor = (
+    <CompositionBar
+      id={editorId}
+      allowSticky={roundsNewestFirst.some(round =>
+        round.round_number === activeRoundNumber && getDesignStudyRoundStatus(round) === 'completed'
+      )}
+      source={draft.source}
+      directive={directive}
+      positiveRefs={positiveRefs.map(chip)}
+      negativeRefs={negativeRefs.map(chip)}
+      count={count}
+      model={model}
+      models={studyModels}
+      canGenerate={!projectLoading && !decideMutation.isPending && !hasGeneratingRound && !errors.length}
+      isGenerating={busy}
+      generationLabel={generationLabel}
+      errorMessage={errors.join(' ') || generationError}
+      seed={seed !== null ? chip(seed) : null}
+      latest={latest}
+      onSeedChange={value => edit({ seed: value })}
+      onMissing={name => setMissing(old => old.includes(name) ? old : [...old, name])}
+      onReset={() => replaceDraft()}
+      onDirectiveChange={value => edit({ directive: value })}
+      onCountChange={value => edit({ count: value })}
+      onModelChange={value => edit({ model: value })}
+      onRemoveRef={handleComposeRef}
+      onGenerate={handleGenerateClick}
+    />
+  )
   const visibleRounds = roundsNewestFirst.filter(round => {
     if (getDesignStudyRoundStatus(round) !== 'completed') {
       return true
@@ -225,7 +254,7 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
   })
 
   return (
-    <div className="space-y-4">
+    <fieldset disabled={busy} className="min-w-0 space-y-4">
       <div className="flex items-center justify-between">
         <div>
           <h3 className="font-semibold text-sm">Design Study</h3>
@@ -280,37 +309,15 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
                   entityId={entityId}
                   expanded={expanded}
                   isLatest={round.round_number === latestRound?.round_number}
-                  isDeciding={decideMutation.isPending}
+                  isDeciding={decideMutation.isPending || hasGeneratingRound}
                   positiveRefs={positiveRefs}
                   negativeRefs={negativeRefs}
                   onExpand={() => setExpandedRoundNumber(round.round_number)}
-                  onRegenerateFromHere={handleRegenerateFromRound}
+                  onReuse={replaceDraft}
                   onDecide={handleDecide}
                   onComposeRef={handleComposeRef}
                 />
-                {expanded && (
-                  <CompositionBar
-                    directive={directive}
-                    positiveRefs={positiveRefChips}
-                    negativeRefs={negativeRefChips}
-                    count={count}
-                    model={model}
-                    models={IMAGE_MODELS}
-                    canGenerate={!projectLoading && !saveFormatMutation.isPending}
-                    isGenerating={generateMutation.isPending || saveFormatMutation.isPending}
-                    generationLabel={generationLabel}
-                    errorMessage={generationError}
-                    sticky={getDesignStudyRoundStatus(round) !== 'failed'}
-                    latestSeedFilename={latestSeedImage?.filename ?? null}
-                    useSeedVariants={useSeedVariants}
-                    onDirectiveChange={setDirective}
-                    onCountChange={setCount}
-                    onModelChange={setModel}
-                    onRemoveRef={handleRemoveRef}
-                    onToggleSeedVariants={() => setUseSeedVariants(value => !value)}
-                    onGenerate={handleGenerateClick}
-                  />
-                )}
+                {expanded && editor}
               </div>
             )
           })}
@@ -322,26 +329,7 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
           <p className="py-1 text-center text-xs text-muted-foreground">
             No design study yet. Generate the first image to start the contact-sheet loop.
           </p>
-          <CompositionBar
-            directive={directive}
-            positiveRefs={positiveRefChips}
-            negativeRefs={negativeRefChips}
-            count={count}
-            model={model}
-            models={IMAGE_MODELS}
-            canGenerate={!projectLoading && !saveFormatMutation.isPending}
-            isGenerating={generateMutation.isPending || saveFormatMutation.isPending}
-            generationLabel={generationLabel}
-            errorMessage={generationError}
-            latestSeedFilename={null}
-            useSeedVariants={false}
-            onDirectiveChange={setDirective}
-            onCountChange={setCount}
-            onModelChange={setModel}
-            onRemoveRef={handleRemoveRef}
-            onToggleSeedVariants={() => undefined}
-            onGenerate={handleGenerateClick}
-          />
+          {editor}
         </div>
       )}
 
@@ -355,10 +343,10 @@ export function DesignStudySection({ projectId, entityId, entityType }: Props) {
         onSelect={handleFormatSelect}
         onSkip={() => {
           setFormatModalOpen(false)
-          generateMutation.mutate()
+          submitRound()
         }}
       />
-    </div>
+    </fieldset>
   )
 }
 
@@ -370,8 +358,4 @@ function formatCompositionRefLabel(
     return filename
   }
   return `R${image.round_number} · ${filename}`
-}
-
-function isImageCount(value: number): value is 1 | 2 | 4 | 8 {
-  return value === 1 || value === 2 || value === 4 || value === 8
 }

@@ -1,5 +1,16 @@
 # Changelog
 
+## [2026-12-29-01] — Reuse Design Study round inputs (Story 240)
+
+### Added
+
+- Reuse a saved round’s references, seed, model and image count in an editable draft, or start from its directive alone.
+
+### Fixed
+
+- Preserve partial images after interrupted generation and allow a deliberate retry. Reject overlapping requests for the same entity.
+- Keep the composition panel visible on long contact sheets when space permits and within the screen on mobile.
+
 ## [2026-12-22-01] — Claude 5.6 ordered frames and ScriptBible
 
 - [Attempt 071](docs/evals/attempts/071-claude56.md) measured both models on synthetic frames and screenplay analysis. Retain Luna and Sol for frame research and Flash-Lite for ingest.

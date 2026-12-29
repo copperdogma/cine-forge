@@ -563,7 +563,8 @@
           "197",
           "199",
           "200",
-          "204"
+          "204",
+          "240"
         ],
         "adrIds": [
           "ADR-002",
@@ -723,7 +724,8 @@
           "228",
           "230",
           "232",
-          "233"
+          "233",
+          "240"
         ],
         "adrIds": [
           "ADR-002",
@@ -15683,6 +15685,60 @@
           "summary": ""
         }
       }
+    },
+    {
+      "id": "240",
+      "title": "Reuse and Edit Design Study Round Inputs",
+      "path": "docs/stories/story-240-design-study-reuse-round-inputs.md",
+      "status": "Done",
+      "priority": "Medium",
+      "idealRefs": [
+        "R12 (transparency & control)",
+        "R7 (generate -> react -> refine)"
+      ],
+      "specRefs": [
+        "spec:4.10.2",
+        "spec:5.4"
+      ],
+      "adrIds": [
+        "ADR-002"
+      ],
+      "compromiseIds": [],
+      "dependsOn": [
+        "121"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:5"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [],
+      "roadmapTags": [],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20261229-1442",
+        "date": "2026-12-29",
+        "summary": "Approved fixes and revalidation. Both the manual router and automatic backfill can write the same history. Use a shared nonblocking writer lock and atomic state publication for those paths, keep polling readable and rec…"
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "240",
+        "sourcePath": "docs/stories/story-240-design-study-reuse-round-inputs.md",
+        "recommendedNow": false,
+        "posture": "completed",
+        "whyNow": "Approved fixes and revalidation. Both the manual router and automatic backfill can write the same history. Use a shared nonblocking writer lock and atomic state publication for those paths, keep polling readable and rec…",
+        "lastRelevantAction": {
+          "date": "2026-12-29",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-240-design-study-reuse-round-inputs.md",
+          "summary": "Approved fixes and revalidation. Both the manual router and automatic backfill can write the same history. Use a shared nonblocking writer lock and atomic state publication for those paths, keep polling readable and rec…"
+        }
+      }
     }
   ],
   "adrs": [
@@ -18850,7 +18906,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 59 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 66 days old against a 14-day cadence; +1 more"
     ]
   }
 }

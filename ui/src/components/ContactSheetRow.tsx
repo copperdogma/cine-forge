@@ -1,3 +1,4 @@
+import { studyModels } from '@/lib/design-study-draft'
 import { CheckCircle2, ChevronDown, ChevronUp, GitBranch, Heart, Loader2, RotateCcw, XCircle } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { DesignStudyImageCard } from '@/components/DesignStudyImageCard'
@@ -10,14 +11,8 @@ import type { DesignStudyImage, DesignStudyRound, ImageDecision } from '@/lib/ap
 
 type CompositionRefPolarity = 'positive' | 'negative'
 
-const MODEL_LABELS: Record<string, string> = {
-  'gemini-nano-banana-2.1': 'Nano Banana 2.1',
-  'imagen-4.0-generate-001': 'Imagen 4',
-  'gpt-image-1': 'GPT-Image',
-}
-
-function modelLabel(model: string): string {
-  return MODEL_LABELS[model] ?? model
+function modelLabel(model: string) {
+  return studyModels.find(option => option.id === model)?.label ?? model
 }
 
 function decisionBadge(decision: ImageDecision) {
@@ -58,7 +53,7 @@ interface Props {
   positiveRefs: string[]
   negativeRefs: string[]
   onExpand: () => void
-  onRegenerateFromHere: (round: DesignStudyRound) => void
+  onReuse: (round: DesignStudyRound, full: boolean) => void
   onDecide: (filename: string, decision: ImageDecision, guidance?: string) => void
   onComposeRef: (filename: string, polarity: CompositionRefPolarity) => void
 }
@@ -74,7 +69,7 @@ export function ContactSheetRow({
   positiveRefs,
   negativeRefs,
   onExpand,
-  onRegenerateFromHere,
+  onReuse,
   onDecide,
   onComposeRef,
 }: Props) {
@@ -108,18 +103,8 @@ export function ContactSheetRow({
             </p>
           </button>
 
-          <div className="flex items-center gap-2">
-            {!isLatest && (
-              <Button
-                type="button"
-                variant="outline"
-                size="xs"
-                onClick={() => onRegenerateFromHere(round)}
-              >
-                <RotateCcw className="h-3 w-3" />
-                Regenerate from here
-              </Button>
-            )}
+          <div className="flex flex-wrap items-center gap-2">
+            {status !== 'generating' && <RoundActions round={round} onReuse={onReuse} />}
             <Button
               type="button"
               variant="ghost"
@@ -215,5 +200,19 @@ export function ContactSheetRow({
         </div>
       )}
     </section>
+  )
+}
+
+function RoundActions({ round, onReuse }: Pick<Props, 'round' | 'onReuse'>) {
+  return (
+    <>
+      <Button type="button" variant="outline" size="sm" onClick={() => onReuse(round, true)}>
+        <RotateCcw className="h-3 w-3" />
+        Reuse round inputs
+      </Button>
+      <Button type="button" variant="ghost" size="sm" onClick={() => onReuse(round, false)}>
+        Use directive only
+      </Button>
+    </>
   )
 }

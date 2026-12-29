@@ -1,7 +1,9 @@
+import { useEffect, useRef, useState } from 'react'
 import { Loader2, Minus, Plus, Wand2, X } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
+import { studyCounts } from '@/lib/design-study-draft'
 import { cn } from '@/lib/utils'
 
 type CompositionRefPolarity = 'positive' | 'negative'
@@ -12,6 +14,7 @@ type ModelOption = {
 }
 
 type CompositionRefChip = {
+  url: string
   filename: string
   label: string
 }
@@ -20,50 +23,60 @@ interface Props {
   directive: string
   positiveRefs: CompositionRefChip[]
   negativeRefs: CompositionRefChip[]
-  count: 1 | 2 | 4 | 8
+  count: number
   model: string
   models: ModelOption[]
   canGenerate: boolean
   isGenerating: boolean
   generationLabel: string
   errorMessage?: string | null
-  latestSeedFilename?: string | null
-  useSeedVariants: boolean
-  sticky?: boolean
+  allowSticky: boolean
+  id: string
+  source: number | null
+  seed: CompositionRefChip | null
+  latest: string | null
+  onMissing: (name: string) => void
+  onReset: () => void
   onDirectiveChange: (value: string) => void
   onCountChange: (count: 1 | 2 | 4 | 8) => void
   onModelChange: (model: string) => void
   onRemoveRef: (filename: string, polarity: CompositionRefPolarity) => void
-  onToggleSeedVariants: () => void
+  onSeedChange: (name: string | null) => void
   onGenerate: () => void
 }
 
 function RefChip({
   chip,
+  onMissing,
   polarity,
   onRemove,
 }: {
+  onMissing: Props['onMissing']
   chip: CompositionRefChip
-  polarity: CompositionRefPolarity
-  onRemove: (filename: string, polarity: CompositionRefPolarity) => void
+  polarity: CompositionRefPolarity | 'seed'
+  onRemove: () => void
 }) {
-  const positive = polarity === 'positive'
+  const tone = {
+    positive: 'border-emerald-500/30 bg-emerald-500/10 text-emerald-900 dark:text-emerald-200',
+    negative: 'border-red-500/30 bg-red-500/10 text-red-900 dark:text-red-200',
+    seed: 'border-sky-500/30 bg-sky-500/10 text-sky-900 dark:text-sky-200',
+  }
   return (
     <span
       className={cn(
         'inline-flex max-w-full items-center gap-1 rounded-full border px-2 py-1 text-[11px]',
-        positive
-          ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-200'
-          : 'border-destructive/30 bg-destructive/10 text-red-200',
+        tone[polarity],
       )}
     >
-      {positive ? <Plus className="h-3 w-3" /> : <Minus className="h-3 w-3" />}
+      {polarity === 'positive' && <Plus className="size-4 shrink-0" />}
+      {polarity === 'negative' && <Minus className="size-4 shrink-0" />}
+      <img src={chip.url} alt="" className="size-9 rounded-full object-cover" onError={() => onMissing(chip.filename)} />
       <span className="truncate">{chip.label}</span>
       <button
         type="button"
-        className="rounded-full p-0.5 transition-colors hover:bg-black/10"
-        onClick={() => onRemove(chip.filename, polarity)}
-        aria-label={`Remove ${chip.label}`}
+        className="rounded-full p-1.5 transition-colors hover:bg-black/10"
+        onClick={onRemove}
+        aria-label={`Remove ${polarity} ${chip.label}`}
       >
         <X className="h-3 w-3" />
       </button>
@@ -71,64 +84,58 @@ function RefChip({
   )
 }
 
-export function CompositionBar({
-  directive,
-  positiveRefs,
-  negativeRefs,
-  count,
-  model,
-  models,
-  canGenerate,
-  isGenerating,
-  generationLabel,
-  errorMessage = null,
-  latestSeedFilename = null,
-  useSeedVariants,
-  sticky = true,
-  onDirectiveChange,
-  onCountChange,
-  onModelChange,
-  onRemoveRef,
-  onToggleSeedVariants,
-  onGenerate,
-}: Props) {
+function usePanelPlacement() {
+  const panel = useRef<HTMLDivElement>(null)
+  const [fits, setFits] = useState(false)
+  useEffect(() => {
+    const element = panel.current
+    if (!element) return
+    const measure = () => {
+      const height = window.visualViewport?.height ?? window.innerHeight
+      // Leave at least one image and its decision controls in view.
+      setFits(element.offsetHeight <= Math.min(height * 0.6, height - 360))
+    }
+    const observer = new ResizeObserver(measure)
+    observer.observe(element)
+    window.addEventListener('resize', measure)
+    window.visualViewport?.addEventListener('resize', measure)
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('resize', measure)
+      window.visualViewport?.removeEventListener('resize', measure)
+    }
+  }, [])
+  return { panel, fits }
+}
+
+export function CompositionBar(props: Props) {
+  const { panel, fits } = usePanelPlacement()
+  const {
+    id, source, directive, positiveRefs, negativeRefs, isGenerating, generationLabel,
+    errorMessage, seed, latest, onRemoveRef, onMissing, onReset, onDirectiveChange,
+    onSeedChange, onGenerate, canGenerate,
+  } = props
   return (
     <div
+      id={id}
+      ref={panel}
       className={cn(
-        'rounded-xl border border-border/70 bg-card/95 p-3 shadow-xl backdrop-blur',
-        sticky && 'sticky bottom-3 z-20',
+        'rounded-xl border border-border/70 bg-card p-3 shadow-sm',
+        props.allowSticky && fits && 'md:sticky md:bottom-3 md:z-20 md:shadow-xl',
       )}
     >
       <div className="space-y-3">
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2">
-              <h4 className="text-sm font-semibold">Next round</h4>
-              <Badge variant="outline" className="text-[10px]">
-                {positiveRefs.length + negativeRefs.length} ref
-                {positiveRefs.length + negativeRefs.length !== 1 ? 's' : ''}
-              </Badge>
-            </div>
-            <p className="text-xs text-muted-foreground">
-              Stage positive and negative references, set a directive, then generate the next pass.
-            </p>
-          </div>
-          {latestSeedFilename && (
-            <button
-              type="button"
-              onClick={onToggleSeedVariants}
-              className={cn(
-                'rounded-full border px-2.5 py-1 text-xs transition-colors',
-                useSeedVariants
-                  ? 'border-sky-400/40 bg-sky-500/20 text-sky-100'
-                  : 'border-border bg-background text-muted-foreground hover:bg-muted',
-              )}
-            >
-              {useSeedVariants ? 'Seed on' : 'Seed off'}
-            </button>
-          )}
+        <div className="flex flex-wrap items-center gap-2">
+          <h4 className="text-sm font-semibold">Next round</h4>
+          {source !== null && <Badge variant="outline">From round {source}</Badge>}
+          <Button type="button" variant="ghost" size="sm" className="ml-auto" onClick={onReset}>
+            Start fresh
+          </Button>
         </div>
-
+        <p className="text-xs text-muted-foreground">
+          References guide the prompt. Seeds request variations. No images are sent.
+          Current settings and preferences may change the result.
+        </p>
         <div className="space-y-2 rounded-lg border border-border/60 bg-muted/20 p-3">
           <div className="flex flex-wrap gap-2">
             {positiveRefs.map(chip => (
@@ -136,7 +143,8 @@ export function CompositionBar({
                 key={`positive-${chip.filename}`}
                 chip={chip}
                 polarity="positive"
-                onRemove={onRemoveRef}
+                onMissing={onMissing}
+                onRemove={() => onRemoveRef(chip.filename, 'positive')}
               />
             ))}
             {negativeRefs.map(chip => (
@@ -144,7 +152,8 @@ export function CompositionBar({
                 key={`negative-${chip.filename}`}
                 chip={chip}
                 polarity="negative"
-                onRemove={onRemoveRef}
+                onMissing={onMissing}
+                onRemove={() => onRemoveRef(chip.filename, 'negative')}
               />
             ))}
             {positiveRefs.length === 0 && negativeRefs.length === 0 && (
@@ -153,68 +162,32 @@ export function CompositionBar({
               </p>
             )}
           </div>
-          {latestSeedFilename && (
-            <p className="text-xs text-muted-foreground">
-              Seed candidate: <span className="font-mono text-foreground">{latestSeedFilename}</span>
-              {' '}
-              {useSeedVariants
-                ? 'will also guide the next prompt.'
-                : 'is available but currently disabled.'}
-            </p>
-          )}
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span>Seed</span>
+            {seed ? (
+              <RefChip chip={seed} polarity="seed" onMissing={onMissing} onRemove={() => onSeedChange(null)} />
+            ) : <span className="text-muted-foreground">None</span>}
+            {latest && latest !== seed?.filename && (
+              <Button type="button" size="sm" variant="outline" onClick={() => onSeedChange(latest)}>
+                Use latest seed
+              </Button>
+            )}
+          </div>
         </div>
 
         <Textarea
+          aria-label="Next round directive"
           placeholder="Directive for the next round — e.g. 'older, harsher silhouette, less polished wardrobe'"
           value={directive}
           onChange={event => onDirectiveChange(event.target.value)}
           className="min-h-20 resize-none text-sm"
         />
 
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center gap-2">
-              {([1, 2, 4, 8] as const).map(option => (
-                <button
-                  key={option}
-                  type="button"
-                  onClick={() => onCountChange(option)}
-                  className={cn(
-                    'h-7 w-7 rounded border text-xs transition-colors',
-                    count === option
-                      ? 'border-primary bg-primary text-primary-foreground'
-                      : 'border-border bg-background text-muted-foreground hover:bg-muted',
-                  )}
-                >
-                  {option}
-                </button>
-              ))}
-              <span className="text-xs text-muted-foreground">
-                image{count !== 1 ? 's' : ''}
-              </span>
-            </div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              {models.map(option => (
-                <button
-                  key={option.id}
-                  type="button"
-                  onClick={() => onModelChange(option.id)}
-                  className={cn(
-                    'rounded border px-2 py-1 text-xs transition-colors',
-                    model === option.id
-                      ? 'border-primary bg-primary text-primary-foreground'
-                      : 'border-border bg-background text-muted-foreground hover:bg-muted',
-                  )}
-                >
-                  {option.label}
-                </button>
-              ))}
-            </div>
-          </div>
-
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <GenerationOptions {...props} />
           <Button
             size="sm"
-            className="min-w-36 justify-center"
+            className="min-w-28 flex-1 justify-center"
             disabled={!canGenerate || isGenerating}
             onClick={onGenerate}
           >
@@ -232,7 +205,53 @@ export function CompositionBar({
           </Button>
         </div>
 
-        {errorMessage && <p className="text-xs text-destructive">{errorMessage}</p>}
+        {errorMessage && <p role="alert" className="break-words text-xs text-destructive">{errorMessage}</p>}
+      </div>
+    </div>
+  )
+}
+
+function GenerationOptions({ count, model, models, onCountChange, onModelChange }: Props) {
+  return (
+    <div className="space-y-2">
+      <div className="flex flex-wrap items-center gap-2">
+        {studyCounts.map(option => (
+          <button
+            key={option}
+            type="button"
+            aria-pressed={count === option}
+            onClick={() => onCountChange(option)}
+            className={cn(
+              'h-7 w-7 rounded border text-xs transition-colors',
+              count === option
+                ? 'border-primary bg-primary text-primary-foreground'
+                : 'border-border bg-background text-muted-foreground hover:bg-muted',
+            )}
+          >
+            {option}
+          </button>
+        ))}
+        <span className="text-xs text-muted-foreground">
+          image{count !== 1 ? 's' : ''}
+        </span>
+      </div>
+      <div className="flex flex-wrap items-center gap-1.5">
+        {models.map(option => (
+          <button
+            key={option.id}
+            type="button"
+            aria-pressed={model === option.id}
+            onClick={() => onModelChange(option.id)}
+            className={cn(
+              'rounded border px-2 py-1 text-xs transition-colors',
+              model === option.id
+                ? 'border-primary bg-primary text-primary-foreground'
+                : 'border-border bg-background text-muted-foreground hover:bg-muted',
+            )}
+          >
+            {option.label}
+          </button>
+        ))}
       </div>
     </div>
   )
