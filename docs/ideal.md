@@ -27,7 +27,9 @@ You have a story — a screenplay, a short story, a voice memo, a sketch on a na
 
 Now the creative work begins — and it's *fun*. You explore your story through conversation. Talk to the Director about the opening scene. Ask Billy why he lied to Jane — and hear him explain in his own voice, drawing on a psychology you hadn't fully articulated, bringing you to tears with insight into your own character. Debate the ending with the Sound Designer, who argues that silence serves the final moment better than score. Every creative discipline lives inside CineForge, and talking to them feels like collaborating with talented, passionate people who care about your story — not operating software.
 
-The magic is in iteration. You may not know exactly what you want until you see it. CineForge generates — visuals, sound, video, storyboards — and you react. "No, darker." "Better — but John's wardrobe is wrong. Classy but shabby, with a green fedora." "Drop the fedora, make it slicked back hair." "Nice. Now make John speak two beats earlier." "John, can you say that line with more menace?" *"Actually, I think I'd be less menacing here and more vulnerable — because of my childhood. You want menacing or vulnerable?"* "Good point! Let's try vulnerable." Each iteration gets closer to the vision in your head — or helps you *discover* what that vision is. Some users know exactly what they want. Others find it through the act of reacting to what the AI produces. Both are first-class workflows. The AI anticipates too, generating options you didn't think to ask for — a variant framing, an alternate reading, a color grade that shifts the mood.
+The magic is in iteration. You may not know exactly what you want until you see it. CineForge generates — visuals, sound, video, storyboards — and you react. "No, darker." "Better — but John's wardrobe is wrong. Classy but shabby, with a green fedora." "Drop the fedora, make it slicked back hair." "Nice. Now make John speak two beats earlier." "John, can you say that line with more menace?" *"Actually, I think I'd be less menacing here and more vulnerable — because of my childhood. You want menacing or vulnerable?"* "Good point! Let's try vulnerable." You can start with a finished cut and discover what you want by watching it, or direct every performance from the first audition. The AI anticipates too, generating options you didn't think to ask for — a variant framing, an alternate reading, a color grade that shifts the mood.
+
+**Every time you work on your movie, CineForge should understand your vision a little better. Every iteration should accumulate creative progress.**
 
 CineForge's job is to extract your vision — whatever it is, however vague — in the easiest, most enjoyable way possible. The difficulty of turning intent into outcome is the core problem. A user who says "make this screenplay into a movie" will likely not get exactly what they had in mind on the first try. If they had no particular vision and just wanted to see what the AI would do — great, success out of the box. But if they have a vision, CineForge's job is to pull it out of them through iterative exploration, not forms and pipeline stages.
 
@@ -134,7 +136,7 @@ Requirements are capabilities the system must have regardless of implementation.
 - Script analysis: scene breakdowns, character/location/prop bibles, entity relationship graph
 - Production documents: shot lists, call sheets, breakdown sheets
 - Visual assets: storyboards (sketch, clean line, animation-style), reference image packs (multi-angle character/location/prop), keyframes
-- Motion assets: animatics with accurate timing and camera motion, previz video
+- Motion assets: timed animatics, previz video, editable 3D scenes you can direct from rehearsal through finished animation
 - Generated media: video with consistent characters, coherent visual language, and intentional editing
 - Generated audio: character-specific dialogue voices (tone, accent, age, personality), music/soundtrack, sound design, ambient atmosphere
 - Quality bar: A generated sequence of 3 scenes should maintain Billy's appearance (face, build, costume, injury state), visual style (lighting, color grade), and sound atmosphere — with editorial cuts motivated by the story beats identified in the editorial direction.
@@ -150,7 +152,7 @@ Requirements are capabilities the system must have regardless of implementation.
 
 **R10. The system must show a playable assembly at every stage.**
 - From the moment scenes exist, the user can "watch" their film
-- Best available representation per scene: text summary → storyboard → animatic → final render — mixed freely
+- Mix scenes at different stages and switch between available forms of the same moment — script, radio play, storyboard, 3D rehearsal or finished shot — without losing your place
 - Simple reordering and trim before export (drag scenes, cut at boundaries) — NOT a full NLE
 - Quality bar: After scene extraction + storyboards for Act 1, the user presses play and sees a timed sequence of storyboard frames with scene headings, temp dialogue, and sound atmosphere — enough to evaluate pacing and flow before committing to full generation.
 
@@ -170,8 +172,8 @@ Requirements are capabilities the system must have regardless of implementation.
 - Quality bar: When editorial direction recommends a jump cut, the user sees: the recommendation, the reasoning ("to emphasize the jarring time shift"), alternatives considered ("dissolve — too gentle; match cut — no visual match available"), confidence (0.85), and a link to the scene analysis that informed it.
 
 **R13. The system must learn from user choices.**
-- Every suggestion accepted, rejected, or modified is recorded as a preference signal
-- Future suggestions improve based on accumulated choices — across the project, not just the current scene
+- Watch straight through or pause to talk with your AI assistant director. A living record of directorial intent remembers what to change, what to preserve, how much it matters and why — down to a glance you loved on screen.
+- Every acceptance, rejection or revision informs future suggestions across the project
 - Preference learning is transparent: users can see what the system has learned about their taste
 - Quality bar: If the user consistently picks intimate close-ups over wide establishing shots, future shot plans should bias toward close framing for emotional beats — without explicit configuration. If asked, the system can explain: "I noticed you prefer close framing for dialogue — should I keep doing that?"
 
@@ -187,8 +189,8 @@ Requirements are capabilities the system must have regardless of implementation.
 - Quality bar: Six months after completing a project, the user can open it, navigate to Scene 12's visual direction v3, see exactly what changed from v2, read the conversation that led to the change, and understand the Director's reasoning — all without any context loading or "summarize what happened."
 
 **R15. Changes propagate intelligently through the dependency graph.**
-- When an upstream artifact changes, all downstream artifacts that depend on it are evaluated
-- Assessment distinguishes cosmetic changes (still valid) from fundamental changes (needs revision) with specific reasons
+- Revisions respect earlier choices across tools and models. If a change puts something you value at risk, CineForge shows you the conflict before replacing it.
+- Assess every downstream dependency and explain which changes are cosmetic and which require revision
 - Quality bar: Changing Billy's name spelling → only name references need updating, everything else confirmed still valid. Changing Billy's core motivation → all performance direction, dialogue alternatives, and relationship dynamics for his scenes are flagged for revision, each with a specific reason ("Billy's motivation in Scene 14 was 'prove himself to father' — this no longer applies given the new backstory").
 
 ### Real-World Integration

@@ -102,7 +102,7 @@ No blocked lines currently need attention.
 ## Active Focus
 
 - Active categories: `spec:6`, `spec:7`
-- UI scout freshness: attention needed — last run 2026-10-24 is 66 days old against a 14-day cadence; +1 more
+- UI scout freshness: attention needed — last run 2026-10-24 is 69 days old against a 14-day cadence; +1 more
 - Sequencing bias: `scene-generation-completion` — Keep `spec:6` / `spec:7` as the active product lane even after Story 164 closed the first surfaced real-scene render route. The next slice should deepen scene-generation completeness from that honest operator path instead of retreating to throughput-only or eval-polish work.
 - Sequencing bias: `pipeline-throughput-efficiency` — Keep screenplay-throughput and per-stage efficiency measurement visible, but do not let it displace scene-generation completeness while the operator-facing render path is still not feature complete. Use measured hotspot truth when throughput work resumes.
 - Sequencing bias: `ui-product-truth-scouting` — If CineForge has not been walked through recently on the canonical full-pipeline fixture, triage should treat stale or awaiting-recheck UI product-truth coverage as real execution risk rather than assuming the surfaced path still feels coherent.
@@ -221,6 +221,10 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 
 | ID | Title | Priority | Status | Blocker | Categories | Depends On | Link |
 |---|---|---|---|---|---|---|---|
+| 241 | Living Record of Directorial Intent | Medium | Draft | — | spec:1, spec:4, spec:5, spec:7, spec:9 | 017, 033, 131, 141 | [story-241](stories/story-241-living-record-of-directorial-intent.md) |
+| 242 | Conversational Screenings with the AI Assistant Director | Medium | Draft | — | spec:4, spec:5, spec:9, spec:10 | 096, 097, 166, 241 | [story-242](stories/story-242-conversational-screenings.md) |
+| 243 | Preserve Direction Across Renders | Medium | Draft | — | spec:1, spec:4, spec:6, spec:7 | 166, 168, 241 | [story-243](stories/story-243-preserve-direction-across-renders.md) |
+| 244 | Direct a Radio Play from Cast Performances | Medium | Draft | — | spec:4, spec:7, spec:10 | 027, 199 | [story-244](stories/story-244-directed-radio-play.md) |
 | 023 | Character & Performance — First Shipped Slice | High | Done | — | spec:4, spec:5 | 005, 008, 010, 011, 084, 094, 097 | [story-023](stories/story-023-actor-agents.md) |
 | 082 | Creative Direction UX | High | Done | — | spec:4, spec:5 | — | [story-082](stories/story-082-creative-direction-ux.md) |
 | 083 | Group Chat Architecture | High | Done | — | spec:4, spec:5, spec:9 | — | [story-083](stories/story-083-group-chat-architecture.md) |
@@ -255,6 +259,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 |---|---|---|---|---|---|---|---|
 | 232 | Canonical Full-Pipeline UI Recheck | High | Blocked | The declared bounded media envelope cannot be checked from the current fresh Render preflight:… | spec:5, spec:6, spec:7 | 156, 185, 201 | [story-232](stories/story-232-canonical-full-pipeline-ui-recheck.md) |
 | 228 | Original Music Video Pilot | Medium | Draft | — | spec:5, spec:6, spec:7, spec:8, spec:10 | 032, 166, 167 | [story-228](stories/story-228-original-music-video-pilot.md) |
+| 245 | Editable 3D Rehearsal on the Film Timeline | Medium | Draft | — | spec:5, spec:6, spec:10 | 027, 166 | [story-245](stories/story-245-editable-3d-rehearsal.md) |
 | 114 | Driver Progress Events | Medium | Deferred | — | spec:1, spec:5 | 115, 116 | [story-114](stories/story-114-driver-progress-events.md) |
 | 011e | Operator Console — UX Golden Path | Unknown | Deferred | — | spec:5 | 011d | [story-011e](stories/story-011e-ux-golden-path.md) |
 | 051 | Chat UX Polish: Ordering, Naming, Progress Card, and Live Counts | High | Done | — | spec:5 | — | [story-051](stories/story-051-chat-ux-polish.md) |
@@ -324,6 +329,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 
 | ID | Title | Priority | Status | Blocker | Categories | Depends On | Link |
 |---|---|---|---|---|---|---|---|
+| 246 | Finish an Animated Film in the Editable 3D Scene | Medium | Draft | — | spec:6, spec:7, spec:10 | 245 | [story-246](stories/story-246-finished-3d-animation.md) |
 | 143 | AI-Generated Low-Fidelity Previz | High | Done | — | spec:6, spec:7, spec:10 | 028, 029, 030, 056, 119, 137, 140 | [story-143](stories/story-143-ai-generated-low-fidelity-previz.md) |
 | 177 | OpenTimelineIO Narrative Interchange Export | High | Done | — | spec:6, spec:7, spec:10 | 130 | [story-177](stories/story-177-otio-narrative-interchange-export.md) |
 | 188 | Storyboard Grid Beat Router and Motion-Handoff Scout | High | Done | — | spec:6, spec:7, spec:8 | 186 | [story-188](stories/story-188-storyboard-grid-beat-router-and-motion-handoff-scout.md) |

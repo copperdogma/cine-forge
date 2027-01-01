@@ -180,7 +180,9 @@
           "139",
           "142",
           "182",
-          "216"
+          "216",
+          "241",
+          "243"
         ],
         "adrIds": [
           "ADR-002",
@@ -564,7 +566,11 @@
           "199",
           "200",
           "204",
-          "240"
+          "240",
+          "241",
+          "242",
+          "243",
+          "244"
         ],
         "adrIds": [
           "ADR-002",
@@ -725,7 +731,10 @@
           "230",
           "232",
           "233",
-          "240"
+          "240",
+          "241",
+          "242",
+          "245"
         ],
         "adrIds": [
           "ADR-002",
@@ -872,7 +881,10 @@
           "228",
           "232",
           "233",
-          "234"
+          "234",
+          "243",
+          "245",
+          "246"
         ],
         "adrIds": [
           "ADR-002",
@@ -997,7 +1009,11 @@
           "233",
           "234",
           "235",
-          "236"
+          "236",
+          "241",
+          "243",
+          "244",
+          "246"
         ],
         "adrIds": [
           "ADR-002",
@@ -1248,7 +1264,9 @@
           "229",
           "231",
           "235",
-          "236"
+          "236",
+          "241",
+          "242"
         ],
         "adrIds": [
           "ADR-002",
@@ -1326,7 +1344,11 @@
           "196",
           "199",
           "201",
-          "228"
+          "228",
+          "242",
+          "244",
+          "245",
+          "246"
         ],
         "adrIds": [
           "ADR-003"
@@ -1893,7 +1915,11 @@
           "200",
           "204",
           "208",
-          "213"
+          "213",
+          "242",
+          "243",
+          "244",
+          "245"
         ],
         "evalIds": [
           "compromise-C5-role-modality"
@@ -1918,7 +1944,11 @@
             "200",
             "204",
             "208",
-            "213"
+            "213",
+            "242",
+            "243",
+            "244",
+            "245"
           ],
           "evalIds": [
             "compromise-C5-role-modality"
@@ -1950,21 +1980,23 @@
           "202",
           "203",
           "228",
-          "234"
+          "234",
+          "243",
+          "246"
         ],
         "evalIds": [],
         "actionability": {
           "sourceKind": "story",
-          "sourceId": "228",
-          "sourcePath": "docs/stories/story-228-original-music-video-pilot.md",
+          "sourceId": "199",
+          "sourcePath": "docs/stories/story-199-casting-table-read-reference-loop.md",
           "recommendedNow": false,
           "posture": "draft",
-          "whyNow": "check-in integration: origin/main advanced 25 commits and already owns Story 215, so renumbered this pilot to 228 in an isolated current-main checkout and updated all scout/research links. Regenerated planning state/vie…",
+          "whyNow": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample.",
           "lastRelevantAction": {
-            "date": "2026-10-04",
+            "date": "2027-01-01",
             "sourceType": "story-work-log",
-            "source": "docs/stories/story-228-original-music-video-pilot.md",
-            "summary": "check-in integration: origin/main advanced 25 commits and already owns Story 215, so renumbered this pilot to 228 in an isolated current-main checkout and updated all scout/research links. Regenerated planning state/vie…"
+            "source": "docs/stories/story-199-casting-table-read-reference-loop.md",
+            "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
           },
           "storyIds": [
             "191",
@@ -1980,7 +2012,9 @@
             "202",
             "203",
             "228",
-            "234"
+            "234",
+            "243",
+            "246"
           ],
           "evalIds": []
         }
@@ -1996,7 +2030,9 @@
           "evidence": "`compromise-C7-working-memory` has no deletion signal yet.",
           "last_reviewed": "2026-04-04"
         },
-        "storyIds": [],
+        "storyIds": [
+          "241"
+        ],
         "evalIds": [
           "compromise-C7-working-memory"
         ],
@@ -2015,7 +2051,9 @@
             "source": "docs/evals/registry.yaml",
             "summary": ""
           },
-          "storyIds": [],
+          "storyIds": [
+            "241"
+          ],
           "evalIds": [
             "compromise-C7-working-memory"
           ]
@@ -13182,7 +13220,11 @@
       "blockerSummary": null,
       "blockerEvidence": null,
       "unblockCondition": null,
-      "lastWorkLogEntry": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
+      },
       "metadataSource": "frontmatter",
       "missingFrontmatterKeys": [],
       "actionability": {
@@ -13191,12 +13233,12 @@
         "sourcePath": "docs/stories/story-199-casting-table-read-reference-loop.md",
         "recommendedNow": false,
         "posture": "draft",
-        "whyNow": "",
+        "whyNow": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample.",
         "lastRelevantAction": {
-          "date": null,
-          "sourceType": "story-status",
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
           "source": "docs/stories/story-199-casting-table-read-reference-loop.md",
-          "summary": ""
+          "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
         }
       }
     },
@@ -15737,6 +15779,437 @@
           "sourceType": "story-work-log",
           "source": "docs/stories/story-240-design-study-reuse-round-inputs.md",
           "summary": "Approved fixes and revalidation. Both the manual router and automatic backfill can write the same history. Use a shared nonblocking writer lock and atomic state publication for those paths, keep polling readable and rec…"
+        }
+      }
+    },
+    {
+      "id": "241",
+      "title": "Living Record of Directorial Intent",
+      "path": "docs/stories/story-241-living-record-of-directorial-intent.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R4",
+        "R7"
+      ],
+      "specRefs": [
+        "spec:1.3",
+        "spec:4.10.7",
+        "spec:4.5",
+        "spec:5.4",
+        "spec:7.2",
+        "spec:9.1",
+        "spec:9.3"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C7"
+      ],
+      "dependsOn": [
+        "017",
+        "033",
+        "131",
+        "141"
+      ],
+      "categoryRefs": [
+        "spec:1",
+        "spec:4",
+        "spec:5",
+        "spec:7",
+        "spec:9"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "creative_direction_and_chat"
+      ],
+      "roadmapTags": [
+        "directorial-intent"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 017, 033, 131, 141. Decision records carry rationale and artifact references, but lack moment-level evidence and strength. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "241",
+        "sourcePath": "docs/stories/story-241-living-record-of-directorial-intent.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 017, 033, 131, 141. Decision records carry rationale and artifact references, but lack moment-level evidence and strength. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-241-living-record-of-directorial-intent.md",
+          "summary": "Captured the director's workflow against 017, 033, 131, 141. Decision records carry rationale and artifact references, but lack moment-level evidence and strength. Next step is the Mariner comparison above."
+        }
+      }
+    },
+    {
+      "id": "242",
+      "title": "Conversational Screenings with the AI Assistant Director",
+      "path": "docs/stories/story-242-conversational-screenings.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R13",
+        "R14",
+        "R4",
+        "R5",
+        "R7"
+      ],
+      "specRefs": [
+        "spec:10.1",
+        "spec:10.3",
+        "spec:4.5",
+        "spec:5.4",
+        "spec:9.1"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5"
+      ],
+      "dependsOn": [
+        "096",
+        "097",
+        "166",
+        "241"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:5",
+        "spec:9",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "creative_direction_and_chat"
+      ],
+      "roadmapTags": [
+        "directorial-intent"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "242",
+        "sourcePath": "docs/stories/story-242-conversational-screenings.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-242-conversational-screenings.md",
+          "summary": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above."
+        }
+      }
+    },
+    {
+      "id": "243",
+      "title": "Preserve Direction Across Renders",
+      "path": "docs/stories/story-243-preserve-direction-across-renders.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R12",
+        "R14",
+        "R15",
+        "R17",
+        "R7"
+      ],
+      "specRefs": [
+        "spec:1.3",
+        "spec:4.10.7",
+        "spec:6.3.4",
+        "spec:7.1",
+        "spec:7.2"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5",
+        "C6"
+      ],
+      "dependsOn": [
+        "166",
+        "168",
+        "241"
+      ],
+      "categoryRefs": [
+        "spec:1",
+        "spec:4",
+        "spec:6",
+        "spec:7"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "directorial-intent"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 241, 166, 168. Reference conditioning alone does not demonstrate that a loved gesture survived a new take. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "243",
+        "sourcePath": "docs/stories/story-243-preserve-direction-across-renders.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 241, 166, 168. Reference conditioning alone does not demonstrate that a loved gesture survived a new take. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-243-preserve-direction-across-renders.md",
+          "summary": "Captured the director's workflow against 241, 166, 168. Reference conditioning alone does not demonstrate that a loved gesture survived a new take. Next step is the Mariner comparison above."
+        }
+      }
+    },
+    {
+      "id": "244",
+      "title": "Direct a Radio Play from Cast Performances",
+      "path": "docs/stories/story-244-directed-radio-play.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "specRefs": [
+        "spec:10.2",
+        "spec:10.3",
+        "spec:4.10.5",
+        "spec:4.10.6",
+        "spec:7.2"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5"
+      ],
+      "dependsOn": [
+        "027",
+        "199"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "performance-first"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "244",
+        "sourcePath": "docs/stories/story-244-directed-radio-play.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-244-directed-radio-play.md",
+          "summary": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above."
+        }
+      }
+    },
+    {
+      "id": "245",
+      "title": "Editable 3D Rehearsal on the Film Timeline",
+      "path": "docs/stories/story-245-editable-3d-rehearsal.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R15",
+        "R4",
+        "R7",
+        "R8"
+      ],
+      "specRefs": [
+        "spec:10.1",
+        "spec:10.3",
+        "spec:5.4",
+        "spec:6.1",
+        "spec:6.3"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5"
+      ],
+      "dependsOn": [
+        "027",
+        "166"
+      ],
+      "categoryRefs": [
+        "spec:5",
+        "spec:6",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "performance-first"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 027, 166. A playable previz clip alone cannot demonstrate repositioning a performer and reshooting the same action. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "245",
+        "sourcePath": "docs/stories/story-245-editable-3d-rehearsal.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 027, 166. A playable previz clip alone cannot demonstrate repositioning a performer and reshooting the same action. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-245-editable-3d-rehearsal.md",
+          "summary": "Captured the director's workflow against 027, 166. A playable previz clip alone cannot demonstrate repositioning a performer and reshooting the same action. Next step is the Mariner comparison above."
+        }
+      }
+    },
+    {
+      "id": "246",
+      "title": "Finish an Animated Film in the Editable 3D Scene",
+      "path": "docs/stories/story-246-finished-3d-animation.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R14",
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "specRefs": [
+        "spec:10.3",
+        "spec:6.3",
+        "spec:7.1",
+        "spec:7.2"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C6"
+      ],
+      "dependsOn": [
+        "245"
+      ],
+      "categoryRefs": [
+        "spec:6",
+        "spec:7",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "performance-first"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270101-1055",
+        "date": "2027-01-01",
+        "summary": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "246",
+        "sourcePath": "docs/stories/story-246-finished-3d-animation.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above.",
+        "lastRelevantAction": {
+          "date": "2027-01-01",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-246-finished-3d-animation.md",
+          "summary": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above."
         }
       }
     }
@@ -18842,9 +19315,15 @@
             "233",
             "032",
             "195",
-            "234"
+            "234",
+            "241",
+            "242",
+            "243",
+            "244",
+            "245",
+            "246"
           ],
-          "stories_since_audit": 10,
+          "stories_since_audit": 16,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -18857,9 +19336,12 @@
             "144",
             "148",
             "175",
-            "178"
+            "178",
+            "199",
+            "241",
+            "242"
           ],
-          "stories_since_audit": 3,
+          "stories_since_audit": 6,
           "open_findings": [],
           "manual_priority": "normal"
         },
@@ -18891,9 +19373,14 @@
             "228",
             "032",
             "195",
-            "234"
+            "234",
+            "199",
+            "243",
+            "244",
+            "245",
+            "246"
           ],
-          "stories_since_audit": 18,
+          "stories_since_audit": 23,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -18906,7 +19393,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 66 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 69 days old against a 14-day cadence; +1 more"
     ]
   }
 }

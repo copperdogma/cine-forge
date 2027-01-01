@@ -67,6 +67,9 @@ Decide and capture the first coherent casting/table-read loop for CineForge: sha
 
 ## Acceptance Criteria
 
+- [ ] Compare candidates on the same lines, then audition pairs in context. In the Mariner elevator exchange, keep Rose fixed while swapping Mariner, then restore an earlier pairing. Preserve voice identity separately from physical casting and the chosen delivery of each line.
+- [ ] Demonstrate how selected reads and their provenance would pass to [Story 244](story-244-directed-radio-play.md). A table read remains useful on its own.
+
 - [ ] The story records the product decision: whether casting is already fully covered by the current Ideal/spec or needs an explicit Ideal/spec clarification.
 - [ ] If the Ideal/spec needs clarification, the update distinguishes vision-level preference from compromise-level implementation.
 - [ ] A first-slice proposal defines the artifact contract for voice/casting references, including source, consent/provenance, character linkage, scene linkage, and downstream use.
@@ -159,7 +162,7 @@ N/A
 
 ## Plan
 
-1. Decide whether the current Ideal/spec already captures casting strongly enough.
+1. Check the remaining spec gaps against the audition and radio play language in R8, R10 and the Ideal opening.
 2. Check current provider capability at a bounded level.
 3. Define the minimal artifact and UX slice for a future build.
 4. Promote to Pending only after the first slice is concrete.
@@ -167,3 +170,5 @@ N/A
 ## Work Log
 
 20260430-1133 - story-created: created from approved inbox triage for the Table Reads note and the casting Ideal update note. Status starts Draft because the product and capability boundary needs shaping before implementation. Next step: refine through `/build-story 199` or a focused product/spec pass.
+
+20270101-1055 — Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample.
