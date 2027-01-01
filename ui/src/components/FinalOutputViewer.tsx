@@ -1,8 +1,7 @@
-import { Link } from 'react-router-dom'
-import { Download, ExternalLink, Film, Layers3 } from 'lucide-react'
+import { FinalOutputPlayer } from '@/components/FinalOutputPlayer'
+import { Film, Layers3 } from 'lucide-react'
 import { MediaValidationViewer } from '@/components/MediaValidationViewer'
 import { Badge } from '@/components/ui/badge'
-import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import {
   asArray,
@@ -19,6 +18,7 @@ import type { ArtifactHealthDetails } from '@/lib/types'
 type FinalOutputViewerProps = {
   data: Record<string, unknown>
   projectId: string
+  cutVersion: number
   healthDetails?: ArtifactHealthDetails | null
 }
 
@@ -199,11 +199,16 @@ function validationStatusCopy(details: ArtifactHealthDetails | null | undefined)
   return details.reason ?? null
 }
 
-export function FinalOutputViewer({ data, projectId, healthDetails }: FinalOutputViewerProps) {
+export function FinalOutputViewer({ data, projectId, cutVersion, healthDetails }: FinalOutputViewerProps) {
   const finalOutput = parseFinalOutput(data)
   const videoUrl = finalOutput.videoPath
     ? getAssetFileUrl(projectId, finalOutput.videoPath)
     : null
+  const lastScene = finalOutput.includedScenes.at(-1)
+  const captureEnd = Math.min(
+    finalOutput.durationSeconds ?? Infinity,
+    lastScene?.clips.at(-1)?.outputEndSeconds ?? lastScene?.outputEndSeconds ?? Infinity,
+  )
   const includedCount = finalOutput.includedScenes.length
   const totalCount = finalOutput.totalSceneCount ?? includedCount + finalOutput.omittedScenes.length
   const validationRef =
@@ -261,40 +266,17 @@ export function FinalOutputViewer({ data, projectId, healthDetails }: FinalOutpu
         </CardHeader>
         <CardContent className="space-y-4">
           {videoUrl ? (
-            <video
-              controls
-              preload="metadata"
-              className="w-full rounded-xl border border-border bg-black"
-              src={videoUrl}
+            <FinalOutputPlayer
+              captureEnd={captureEnd}
+              key={`${projectId}:${cutVersion}`}
+              projectId={projectId}
+              cutVersion={cutVersion}
+              videoUrl={videoUrl}
+              validationDetailHref={validationDetailHref}
             />
           ) : (
             <div className="rounded-xl border border-dashed border-border px-6 py-12 text-center text-sm text-muted-foreground">
               Final output media is missing from this artifact.
-            </div>
-          )}
-
-          {videoUrl && (
-            <div className="flex flex-wrap gap-2">
-              <Button asChild variant="outline" size="sm">
-                <a href={videoUrl} target="_blank" rel="noreferrer">
-                  <ExternalLink className="h-3.5 w-3.5" />
-                  Open Media
-                </a>
-              </Button>
-              <Button asChild variant="outline" size="sm">
-                <a href={videoUrl} download="final_output.mp4">
-                  <Download className="h-3.5 w-3.5" />
-                  Download
-                </a>
-              </Button>
-              {validationDetailHref && (
-                <Button asChild variant="outline" size="sm">
-                  <Link to={validationDetailHref}>
-                    <ExternalLink className="h-3.5 w-3.5" />
-                    Validation Detail
-                  </Link>
-                </Button>
-              )}
             </div>
           )}
 
@@ -323,6 +305,14 @@ export function FinalOutputViewer({ data, projectId, healthDetails }: FinalOutpu
         />
       )}
 
+      <CutScenes finalOutput={finalOutput} />
+    </div>
+  )
+}
+
+function CutScenes({ finalOutput }: { finalOutput: FinalOutputView }) {
+  return (
+    <>
       <Card className="gap-0">
         <CardHeader className="pb-3">
           <CardTitle className="text-base">Included Scenes</CardTitle>
@@ -427,6 +417,6 @@ export function FinalOutputViewer({ data, projectId, healthDetails }: FinalOutpu
           </CardContent>
         </Card>
       )}
-    </div>
+    </>
   )
 }

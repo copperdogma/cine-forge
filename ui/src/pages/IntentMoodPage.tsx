@@ -1,26 +1,25 @@
 import { useParams } from 'react-router-dom'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { useState, useCallback } from 'react'
-import { Compass, Sparkles, Loader2, ChevronDown, ChevronRight, Check, BookOpen } from 'lucide-react'
+import { Compass, Sparkles, Loader2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { PropagatedGroupCard } from '@/components/intent/PropagatedGroupCard'
+import { Card, CardContent, CardDescription, CardTitle } from '@/components/ui/card'
 import { Separator } from '@/components/ui/separator'
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import { PageHeader } from '@/components/PageHeader'
 import { ProjectReferencesSection } from '@/components/ProjectReferencesSection'
-import { CreativeBriefPreviewCard } from '@/components/intent/CreativeBriefPreviewCard'
+import { IntentBriefSection } from '@/components/intent/IntentBriefSection'
+import { IntentBreakdownGate } from '@/components/intent/IntentBreakdownGate'
+import { DirectorChoices } from '@/components/intent/DirectorChoices'
 import { IntentTasteStackFields } from '@/components/intent/IntentTasteStackFields'
 import { VisualMediumCard } from '@/components/VisualMediumCard'
 import { toast } from 'sonner'
 import { useChatStore } from '@/lib/chat-store'
-import { getRunningRunLabel, getUserFacingRecipeName } from '@/lib/constants'
 import { useLongRunningAction } from '@/lib/use-long-running-action'
-import { useActiveProjectRun, useArtifactGroups, useProject, useProjectInputs, useStartRun } from '@/lib/hooks'
+import { useArtifactGroups, useProject } from '@/lib/hooks'
 import {
   getStylePresets,
   getIntentMood,
-  getCreativeBriefPreview,
   getScriptContext,
   suggestIntentMood,
   saveIntentMood,
@@ -29,7 +28,6 @@ import {
   type PropagationResponse,
   type PropagatedGroupResponse,
 } from '@/lib/api'
-import { startTrackedRun } from '@/lib/run-actions'
 import { cn } from '@/lib/utils'
 
 /** Concern group display config. */
@@ -52,7 +50,6 @@ export default function IntentMoodPage() {
   const { projectId } = useParams()
   const queryClient = useQueryClient()
   const { data: project } = useProject(projectId)
-  const { isRunning: hasActiveRun, recipeId: activeRecipeId } = useActiveProjectRun(projectId)
 
   // --- Deep breakdown gate ---
   const { data: artifactGroups } = useArtifactGroups(projectId)
@@ -62,10 +59,6 @@ export default function IntentMoodPage() {
   const hasBreakdownArtifacts = artifactGroups?.some(
     g => g.artifact_type === 'canonical_script' || g.artifact_type === 'script_bible' || g.artifact_type === 'scene',
   ) ?? false
-  const { data: inputs } = useProjectInputs(projectId)
-  const latestInputPath = inputs?.[inputs.length - 1]?.stored_path
-  const startRun = useStartRun()
-
   // --- Data fetching ---
   const { data: presets } = useQuery({
     queryKey: ['style-presets', projectId],
@@ -79,48 +72,12 @@ export default function IntentMoodPage() {
     enabled: !!projectId,
   })
 
-  const { data: creativeBrief, isLoading: creativeBriefLoading } = useQuery({
-    queryKey: ['creative-brief', projectId],
-    queryFn: () => getCreativeBriefPreview(projectId!),
-    enabled: !!projectId,
-  })
-
   const { data: scriptContext } = useQuery({
     queryKey: ['script-context', projectId],
     queryFn: () => getScriptContext(projectId!),
     enabled: !!projectId,
   })
   const hasScriptBreakdown = !!scriptContext || hasBreakdownArtifacts
-  const requiredRecipeId = hasScriptBreakdown ? 'world_building' : 'mvp_ingest'
-  const requiredRunLabel = hasScriptBreakdown ? 'Deep Breakdown' : 'Script Breakdown'
-  const deepBreakdownBlocked = startRun.isPending || hasActiveRun
-  const deepBreakdownLabel = startRun.isPending
-    ? `Starting ${requiredRunLabel}...`
-    : hasActiveRun
-      ? getRunningRunLabel(activeRecipeId)
-      : `Run ${requiredRunLabel}`
-  const activeRunLabel = getUserFacingRecipeName(activeRecipeId)
-  const gateTitle = hasActiveRun
-    ? `${activeRunLabel} in progress`
-    : hasScriptBreakdown
-      ? 'Deep Breakdown needed first'
-      : 'Script Breakdown needed first'
-  const gateDescription = hasActiveRun
-    ? activeRecipeId === 'mvp_ingest'
-      ? 'We are standardizing your screenplay and extracting the script foundation now. When this finishes, the next step becomes Deep Breakdown.'
-      : activeRecipeId === 'world_building'
-        ? 'We are building character, location, and world artifacts now. This page unlocks fully as soon as the run finishes.'
-        : `We are currently running ${activeRunLabel}. Additional creative controls will unlock when that run completes.`
-    : hasScriptBreakdown
-      ? 'To do that meaningfully, the system still needs your characters, locations, and story world. Run a Deep Breakdown next — it builds character bibles, location bibles, and an entity relationship graph that the creative direction can reference.'
-      : 'To do that meaningfully, the system first needs a clean script foundation. Run a Script Breakdown first — it standardizes your screenplay, extracts scenes, and builds the script context that Deep Breakdown depends on.'
-  const gateFootnote = hasActiveRun
-    ? activeRecipeId === 'world_building'
-      ? 'Building character, location, and world bibles from your screenplay'
-      : 'Standardizing your screenplay and extracting the script foundation Deep Breakdown needs'
-    : hasScriptBreakdown
-      ? 'Builds character, location, and world bibles from your screenplay'
-      : 'Standardizes your screenplay and extracts the script foundation Deep Breakdown needs'
 
   // --- Local form state ---
   const [moodTags, setMoodTags] = useState<string[]>([])
@@ -304,67 +261,16 @@ export default function IntentMoodPage() {
             value={project?.production_format ?? null}
           />
         )}
-        <Card className="border-dashed border-amber-500/30 bg-amber-500/5">
-          <CardContent className="py-8 space-y-5">
-            <div className="flex items-start gap-4">
-              <BookOpen className="h-10 w-10 text-amber-400 mt-0.5 shrink-0" />
-              <div className="space-y-3">
-                <CardTitle className="text-lg">{gateTitle}</CardTitle>
-                <CardDescription className="text-sm leading-relaxed max-w-2xl">
-                  Intent & Mood is the bridge between your <span className="text-foreground font-medium">story</span> and
-                  the <span className="text-foreground font-medium">visual film</span>. It translates your creative
-                  vision into direction for cinematography, sound, pacing, performance, and world-building.
-                </CardDescription>
-                <CardDescription className="text-sm leading-relaxed max-w-2xl">
-                  {gateDescription}
-                </CardDescription>
-                {scriptContext && (
-                  <p className="text-xs text-muted-foreground italic">
-                    Your script: &ldquo;{scriptContext.title}&rdquo; — {scriptContext.genre.toLowerCase()}, {scriptContext.tone.toLowerCase()}
-                  </p>
-                )}
-              </div>
-            </div>
-            <div className="flex flex-col items-start gap-3 pl-0 sm:flex-row sm:items-center sm:pl-14">
-              <Button
-                onClick={async () => {
-                  if (!latestInputPath) {
-                    toast.error('No script uploaded yet. Upload a screenplay first.')
-                    return
-                  }
-                  try {
-                    await startTrackedRun({
-                      projectId: projectId!,
-                      actionLabel: `Run ${requiredRunLabel}`,
-                      startRun: startRun.mutateAsync,
-                      payload: {
-                        project_id: projectId!,
-                        input_file: latestInputPath,
-                        default_model: 'claude-sonnet-4-6',
-                        recipe_id: requiredRecipeId,
-                        accept_config: true,
-                      },
-                    })
-                    toast.success(`${requiredRunLabel} started — this may take a few minutes`)
-                  } catch (err) {
-                    toast.error(err instanceof Error ? err.message : 'Failed to start run')
-                  }
-                }}
-                disabled={deepBreakdownBlocked || !latestInputPath}
-              >
-                {deepBreakdownBlocked ? (
-                  <Loader2 className="h-4 w-4 animate-spin mr-2" />
-                ) : (
-                  <BookOpen className="h-4 w-4 mr-2" />
-                )}
-                {deepBreakdownLabel}
-              </Button>
-              <span className="text-xs text-muted-foreground">
-                {gateFootnote}
-              </span>
-            </div>
-          </CardContent>
-        </Card>
+        {projectId && (
+          <>
+            <IntentBreakdownGate
+              projectId={projectId}
+              hasScriptBreakdown={hasScriptBreakdown}
+              scriptContext={scriptContext}
+            />
+            <DirectorChoices key={projectId} projectId={projectId} />
+          </>
+        )}
         {projectId && <ProjectReferencesSection projectId={projectId} />}
       </div>
     )
@@ -494,8 +400,6 @@ export default function IntentMoodPage() {
         onLookNotesChange={setLookNotes}
       />
 
-      <CreativeBriefPreviewCard brief={creativeBrief} isLoading={creativeBriefLoading} />
-
       {/* Action buttons */}
       <div className="space-y-2">
         <div className="flex flex-col gap-3 sm:flex-row">
@@ -527,6 +431,8 @@ export default function IntentMoodPage() {
         </p>
       </div>
 
+      {projectId && <IntentBriefSection projectId={projectId} />}
+
       {/* Propagation Preview */}
       {propagation && (
         <section className="space-y-4">
@@ -548,7 +454,6 @@ export default function IntentMoodPage() {
             return (
               <PropagatedGroupCard
                 key={groupId}
-                groupId={groupId}
                 label={meta.label}
                 color={meta.color}
                 group={group}
@@ -560,63 +465,5 @@ export default function IntentMoodPage() {
       )}
 
     </div>
-  )
-}
-
-/** Expandable card showing propagated concern group suggestions. */
-function PropagatedGroupCard({
-  label,
-  color,
-  group,
-  created,
-}: {
-  groupId?: string
-  label: string
-  color: string
-  group: PropagatedGroupResponse
-  created: boolean
-}) {
-  const [open, setOpen] = useState(true)
-
-  return (
-    <Collapsible open={open} onOpenChange={setOpen}>
-      <Card>
-        <CollapsibleTrigger className="w-full cursor-pointer">
-          <CardHeader className="py-3 px-4">
-            <div className="flex items-center gap-2">
-              {open ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}
-              <span className={cn('text-sm font-medium', color)}>{label}</span>
-              <div className="flex-1" />
-              {created && (
-                <Badge variant="secondary" className="text-xs gap-1">
-                  <Check className="h-3 w-3" />
-                  Draft created
-                </Badge>
-              )}
-            </div>
-          </CardHeader>
-        </CollapsibleTrigger>
-        <CollapsibleContent>
-          <CardContent className="pt-0 px-4 pb-4">
-            <p className="text-xs text-muted-foreground mb-3 italic">{group.rationale}</p>
-            <div className="space-y-2">
-              {Object.entries(group.fields).map(([field, value]) => {
-                if (field === 'user_approved' || field === 'scope' || field === 'scene_id') return null
-                return (
-                  <div key={field} className="text-sm">
-                    <span className="text-muted-foreground font-mono text-xs">
-                      {field.replace(/_/g, ' ')}:
-                    </span>
-                    <span className="ml-2 text-foreground">
-                      {typeof value === 'string' ? value : JSON.stringify(value)}
-                    </span>
-                  </div>
-                )
-              })}
-            </div>
-          </CardContent>
-        </CollapsibleContent>
-      </Card>
-    </Collapsible>
   )
 }

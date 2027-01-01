@@ -7,6 +7,7 @@ from enum import StrEnum
 
 from pydantic import BaseModel, Field
 
+from .directorial_intent import Direction
 from .models import ArtifactRef
 
 
@@ -44,6 +45,7 @@ class Suggestion(BaseModel):
 class Decision(BaseModel):
     """Immutable editorial decision artifact."""
 
+    direction: Direction | None = None
     decision_id: str = Field(min_length=1)
     decided_by: str = Field(min_length=1)  # Role ID or "human"
     summary: str = Field(min_length=1)

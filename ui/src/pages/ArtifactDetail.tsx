@@ -5,7 +5,6 @@ import {
   ArrowLeft,
   Clock,
   GitBranch,
-  Package,
   Code,
   Edit,
   Save,
@@ -18,30 +17,13 @@ import { Separator } from '@/components/ui/separator'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Textarea } from '@/components/ui/textarea'
 import { cn } from '@/lib/utils'
-import {
-  ScriptViewer,
-  StructuredDataViewer,
-  ProfileViewer,
-  SceneViewer,
-  BibleViewer,
-  EntityGraphViewer,
-  StageReviewViewer,
-  DefaultViewer,
-} from '@/components/ArtifactViewers'
-import { ProvenanceBadge } from '@/components/ProvenanceBadge'
+import { ArtifactContent } from '@/components/ArtifactContent'
+import { ArtifactMetadataCard } from '@/components/ArtifactMetadataCard'
 import { HealthBadge } from '@/components/HealthBadge'
 import { ImpactAssessmentCard } from '@/components/ImpactAssessmentCard'
 import { getArtifactMeta } from '@/lib/artifact-meta'
 import { useArtifact, useArtifactVersions, useEditArtifact } from '@/lib/hooks'
 import { ErrorState } from '@/components/StateViews'
-import { ShotPlanViewer } from '@/components/ShotPlanViewer'
-import { AiPrevizViewer } from '@/components/AiPrevizViewer'
-import { GeneratedVideoViewer } from '@/components/GeneratedVideoViewer'
-import { KeyframeViewer } from '@/components/KeyframeViewer'
-import { MediaValidationViewer } from '@/components/MediaValidationViewer'
-import { RenderPromptViewer } from '@/components/RenderPromptViewer'
-import { StoryboardViewer } from '@/components/StoryboardViewer'
-import { FinalOutputViewer } from '@/components/FinalOutputViewer'
 
 function formatTimestamp(timestamp?: string | number) {
   if (!timestamp) return 'Unknown'
@@ -79,7 +61,7 @@ export default function ArtifactDetail() {
   const navigate = useNavigate()
   const goBack = useHistoryBack(`/${projectId}/artifacts`)
   const [showRawJson, setShowRawJson] = useState(false)
-  const [isEditMode, setIsEditMode] = useState(false)
+  const [editing, setIsEditMode] = useState(false)
   const [editedJson, setEditedJson] = useState('')
   const [editRationale, setEditRationale] = useState('')
 
@@ -105,7 +87,10 @@ export default function ArtifactDetail() {
 
   const meta = getArtifactMeta(artifactType ?? '')
   const Icon = meta.icon
-  const canEditArtifact = !['render_prompt', 'ai_previz_prompt', 'media_validation'].includes(artifactType ?? '')
+  const isDirectorChoice = artifactType === 'decision' && entityId?.startsWith('direction-')
+  const canEditArtifact = !isDirectorChoice && !['render_prompt', 'ai_previz_prompt', 'media_validation'].includes(artifactType ?? '')
+
+  const isEditMode = canEditArtifact && editing
 
   // Loading state
   if (artifactLoading || versionsLoading) {
@@ -276,94 +261,6 @@ export default function ArtifactDetail() {
     }
   }
 
-  // Render appropriate viewer based on artifact type
-  function renderArtifactContent() {
-    if (!artifact?.payload) return null
-    const data = artifact.payload.data as Record<string, unknown> | undefined
-    if (!data) return null
-
-    // Show raw JSON if toggle is on
-    if (showRawJson) {
-      return <DefaultViewer data={data} />
-    }
-
-    // Route to appropriate viewer
-    switch (artifactType) {
-      case 'raw_input':
-      case 'canonical_script':
-        return <ScriptViewer data={data} projectId={projectId} />
-
-      case 'project_config':
-      case 'draft_project_config':
-        return <StructuredDataViewer data={data} />
-
-      case 'character_profile':
-      case 'character_bible':
-        return <ProfileViewer data={data} profileType="character" />
-
-      case 'location_profile':
-      case 'location_bible':
-        return <ProfileViewer data={data} profileType="location" />
-
-      case 'prop_profile':
-      case 'prop_bible':
-        return <ProfileViewer data={data} profileType="prop" />
-
-      case 'scene':
-        return <SceneViewer data={data} />
-
-      case 'bible_manifest':
-        return <BibleViewer data={data} bibleFiles={artifact.bible_files} />
-
-      case 'entity_graph':
-        return <EntityGraphViewer data={data} />
-
-      case 'stage_review':
-        return <StageReviewViewer data={data} projectId={projectId ?? ''} />
-
-      case 'shot_plan':
-        return <ShotPlanViewer data={data} />
-
-      case 'storyboard':
-        return <StoryboardViewer data={data} projectId={projectId ?? ''} />
-
-      case 'keyframe':
-        return <KeyframeViewer data={data} projectId={projectId ?? ''} />
-
-      case 'render_prompt':
-      case 'ai_previz_prompt':
-        return <RenderPromptViewer data={data} />
-
-      case 'ai_previz_video':
-        return (
-          <AiPrevizViewer
-            data={data}
-            projectId={projectId ?? ''}
-            health={artifact?.health ?? null}
-            healthDetails={healthDetails}
-          />
-        )
-
-      case 'generated_video':
-        return <GeneratedVideoViewer data={data} projectId={projectId ?? ''} />
-
-      case 'final_output':
-        return (
-          <FinalOutputViewer
-            data={data}
-            projectId={projectId ?? ''}
-            healthDetails={healthDetails}
-          />
-        )
-
-      case 'media_validation':
-        return <MediaValidationViewer data={data} projectId={projectId ?? ''} />
-
-      default:
-        return <DefaultViewer data={data} />
-    }
-  }
-
   return (
     <div className="max-w-7xl mx-auto space-y-6">
       {/* Header */}
@@ -480,73 +377,7 @@ export default function ArtifactDetail() {
             />
           )}
 
-          {/* Metadata Card */}
-          <Card>
-            <CardHeader className="pb-3">
-              <h2 className="text-sm font-semibold">Metadata</h2>
-            </CardHeader>
-            <CardContent className="space-y-3">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
-                {currentVersion?.producing_module && (
-                  <div className="flex items-start gap-2">
-                    <Package className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
-                    <div className="min-w-0 flex-1">
-                      <p className="text-xs text-muted-foreground mb-0.5">Producing Module</p>
-                      <p className="font-mono text-xs truncate">{currentVersion.producing_module}</p>
-                    </div>
-                  </div>
-                )}
-                {currentVersion?.created_at && (
-                  <div className="flex items-start gap-2">
-                    <Clock className="h-4 w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
-                    <div className="min-w-0 flex-1">
-                      <p className="text-xs text-muted-foreground mb-0.5">Created At</p>
-                      <p className="text-xs">{formatTimestamp(currentVersion.created_at)}</p>
-                    </div>
-                  </div>
-                )}
-              </div>
-
-              {currentVersion?.intent && (
-                <>
-                  <Separator />
-                  <div>
-                    <p className="text-xs text-muted-foreground mb-1">Intent</p>
-                    <p className="text-xs leading-relaxed">{currentVersion.intent}</p>
-                  </div>
-                </>
-              )}
-
-              <Separator />
-
-              {/* Provenance */}
-              <div>
-                <p className="text-xs text-muted-foreground mb-2">Provenance</p>
-                {(() => {
-                  const meta = artifact?.payload?.metadata as Record<string, unknown> | undefined
-                  return (
-                    <ProvenanceBadge
-                      model={
-                        (meta?.producing_role as string) ||
-                        (meta?.producing_module as string) ||
-                        'unknown'
-                      }
-                      confidence={
-                        typeof meta?.confidence === 'number'
-                          ? Math.round(meta.confidence * 100)
-                          : 0
-                      }
-                      rationale={
-                        (meta?.rationale as string) ||
-                        (meta?.intent as string) ||
-                        undefined
-                      }
-                    />
-                  )
-                })()}
-              </div>
-            </CardContent>
-          </Card>
+          <ArtifactMetadataCard currentVersion={currentVersion} meta={payloadMetadata} />
 
           {/* Content Card */}
           <Card>
@@ -612,7 +443,12 @@ export default function ArtifactDetail() {
                   </div>
                 </div>
               ) : (
-                renderArtifactContent()
+                <ArtifactContent
+                  artifact={artifact}
+                  projectId={projectId ?? ''}
+                  healthDetails={healthDetails}
+                  showRawJson={showRawJson}
+                />
               )}
             </CardContent>
           </Card>

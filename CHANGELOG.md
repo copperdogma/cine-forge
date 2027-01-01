@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027-01-01-01] — Remember directorial choices (Story 241)
+
+### Added
+
+- Mark moments in Final Output, replay the original performance and review project-wide direction in the director’s notebook under Intent & Mood.
+- Lock, revise, restore or branch a choice. After a recut, inspect matches and review moments that no longer have a unique home.
+
 ## [2026-12-29-01] — Reuse Design Study round inputs (Story 240)
 
 ### Added

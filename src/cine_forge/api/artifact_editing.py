@@ -41,6 +41,14 @@ def apply_artifact_edit(
 ) -> ArtifactRef:
     """Create a new artifact version with human or AI provenance."""
 
+    if artifact_type == "decision" and (
+        (entity_id or "").startswith("direction-") or data.get("direction") is not None
+    ):
+        raise ServiceError(
+            code="artifact_read_only",
+            message="Revise director choices from the director’s notebook.",
+            status_code=422,
+        )
     restriction = get_artifact_edit_restriction(artifact_type)
     if restriction is not None:
         message, hint = restriction

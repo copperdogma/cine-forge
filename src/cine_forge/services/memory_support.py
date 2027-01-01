@@ -58,7 +58,10 @@ def iter_decisions(store: ArtifactStore) -> list[tuple[ArtifactRef, Decision, da
         if ref is None:
             continue
         artifact = store.load_artifact(ref)
-        items.append((ref, Decision.model_validate(artifact.data), artifact.metadata.created_at))
+        decision = Decision.model_validate(artifact.data)
+        if decision.direction and not decision.direction.active:
+            continue
+        items.append((ref, decision, artifact.metadata.created_at))
     items.sort(key=lambda item: item[2] or datetime.min.replace(tzinfo=UTC), reverse=True)
     return items
 

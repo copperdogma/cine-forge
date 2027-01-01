@@ -221,7 +221,6 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 
 | ID | Title | Priority | Status | Blocker | Categories | Depends On | Link |
 |---|---|---|---|---|---|---|---|
-| 241 | Living Record of Directorial Intent | Medium | Draft | — | spec:1, spec:4, spec:5, spec:7, spec:9 | 017, 033, 131, 141 | [story-241](stories/story-241-living-record-of-directorial-intent.md) |
 | 242 | Conversational Screenings with the AI Assistant Director | Medium | Draft | — | spec:4, spec:5, spec:9, spec:10 | 096, 097, 166, 241 | [story-242](stories/story-242-conversational-screenings.md) |
 | 243 | Preserve Direction Across Renders | Medium | Draft | — | spec:1, spec:4, spec:6, spec:7 | 166, 168, 241 | [story-243](stories/story-243-preserve-direction-across-renders.md) |
 | 244 | Direct a Radio Play from Cast Performances | Medium | Draft | — | spec:4, spec:7, spec:10 | 027, 199 | [story-244](stories/story-244-directed-radio-play.md) |
@@ -238,6 +237,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 | 096 | \"Chat About This\" Interaction Pattern | Medium | Done | — | spec:4 | 011f, 082, 099, 126 | [story-096](stories/story-096-chat-about-this.md) |
 | 131 | Preference Learning from User Choices | Medium | Done | — | spec:1, spec:4, spec:9 | 017 | [story-131](stories/story-131-preference-learning-from-user-choices.md) |
 | 240 | Reuse and Edit Design Study Round Inputs | Medium | Done | — | spec:4, spec:5 | 121 | [story-240](stories/story-240-design-study-reuse-round-inputs.md) |
+| 241 | Living Record of Directorial Intent | Medium | Done | — | spec:1, spec:4, spec:5, spec:7, spec:9 | 017, 033, 131, 141 | [story-241](stories/story-241-living-record-of-directorial-intent.md) |
 | 014 | Role System Foundation | Unknown | Done | — | spec:1, spec:4, spec:5 | 002, 006 | [story-014](stories/story-014-role-system-foundation.md) |
 | 015 | Director and Canon Guardians | Unknown | Done | — | spec:4, spec:5 | 011, 014 | [story-015](stories/story-015-director-canon-guardians.md) |
 | 017 | Suggestion and Decision Tracking | Unknown | Done | — | spec:1, spec:4, spec:5 | 014, 015 | [story-017](stories/story-017-suggestion-decision-tracking.md) |
