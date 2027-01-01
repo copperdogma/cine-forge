@@ -7,6 +7,7 @@ from cine_forge.artifacts import ArtifactStore
 from cine_forge.schemas.directorial_intent import Evidence, Moment, Span
 from cine_forge.schemas.final_output import FinalOutputArtifact, FinalOutputIncludedClip
 from cine_forge.schemas.models import ArtifactRef
+from cine_forge.schemas.suggestion import Decision
 
 Cut = tuple[ArtifactRef, FinalOutputArtifact]
 
@@ -66,7 +67,55 @@ def capture(store: ArtifactStore, moment: Moment | None) -> Evidence | None:
     return Evidence(cut=ref, media=media, spans=spans)
 
 
-def resolve(moment: Moment, evidence: Evidence, target: Cut | None) -> Moment | None:
+def _same_choice(store: ArtifactStore, current: ArtifactRef, version: int | None) -> bool:
+    if version is None:
+        return False
+    if version == current.version:
+        return True
+    # Locking or undoing a choice creates a version without changing its direction.
+    approved = next(
+        (
+            ref
+            for ref in store.list_versions("decision", current.entity_id)
+            if ref.version == version
+        ),
+        None,
+    )
+    if not approved:
+        return False
+    before = Decision.model_validate(store.load_artifact(approved).data).direction
+    after = Decision.model_validate(store.load_artifact(current).data).direction
+    return bool(
+        before and after and before.choice == after.choice and before.evidence == after.evidence
+    )
+
+
+def _reviewed_match(
+    store: ArtifactStore, decision: ArtifactRef, current: ArtifactRef, original: ArtifactRef
+) -> bool:
+    """Follow only explicit approvals for this choice. Keep original evidence immutable."""
+    seen = set()
+    while current != original:
+        if current.key() in seen or not (current.entity_id or "").startswith("trial-"):
+            return False
+        seen.add(current.key())
+        if current not in store.list_versions("generated_video", current.entity_id):
+            return False
+        info = store.load_artifact(current).metadata.annotations
+        if not _same_choice(store, decision, info.get("preserved", {}).get(decision.entity_id)):
+            return False
+        current = ArtifactRef.model_validate(info["replaces"])
+    return True
+
+
+def resolve(
+    moment: Moment,
+    evidence: Evidence,
+    target: Cut | None,
+    *,
+    store: ArtifactStore | None = None,
+    decision: ArtifactRef | None = None,
+) -> Moment | None:
     if not target:
         return None
     ref, output = target
@@ -78,7 +127,15 @@ def resolve(moment: Moment, evidence: Evidence, target: Cut | None) -> Moment | 
         found = [
             clip
             for scene, clip in clips
-            if clip.generated_video_ref == span.clip and scene == span.scene_id
+            if scene == span.scene_id
+            and (
+                clip.generated_video_ref == span.clip
+                or (
+                    store
+                    and decision
+                    and _reviewed_match(store, decision, clip.generated_video_ref, span.clip)
+                )
+            )
         ]
         if len(found) != 1:
             return None

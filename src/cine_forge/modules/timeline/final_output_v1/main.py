@@ -2,56 +2,31 @@
 
 from __future__ import annotations
 
-import json
 import shutil
 import subprocess
 import tempfile
-from fractions import Fraction
 from pathlib import Path
 from typing import Any
 
 from cine_forge.artifacts import ArtifactStore
+from cine_forge.modules.timeline.final_output_v1.probe import (
+    _probe_duration_seconds,
+    _probe_media,
+    needs_normalization,
+)
+from cine_forge.modules.timeline.final_output_v1.selection import (
+    ClipInput,
+    _flatten_clip_inputs,
+    _resolve_scene_clips,
+    selected_entries,
+)
 from cine_forge.schemas import (
     ArtifactRef,
     FinalOutputArtifact,
-    FinalOutputIncludedClip,
-    FinalOutputIncludedScene,
-    FinalOutputOmittedScene,
-    GeneratedVideoArtifact,
     MediaFile,
-    Scene,
     Timeline,
-    TrackEntry,
     TrackManifest,
 )
-
-
-class ClipInput:
-    """Internal carrier for one physical generated-video clip."""
-
-    def __init__(
-        self,
-        *,
-        included_clip: FinalOutputIncludedClip,
-        clip_path: Path,
-        generated_video_ref: ArtifactRef,
-    ) -> None:
-        self.included_clip = included_clip
-        self.clip_path = clip_path
-        self.generated_video_ref = generated_video_ref
-
-
-class SceneClipInput:
-    """Internal carrier for one timeline scene and its generated-video clips."""
-
-    def __init__(
-        self,
-        *,
-        included_scene: FinalOutputIncludedScene,
-        clips: list[ClipInput],
-    ) -> None:
-        self.included_scene = included_scene
-        self.clips = clips
 
 
 def run_module(
@@ -70,11 +45,13 @@ def run_module(
             "final_output_v1 requires the latest track_manifest to align with the latest timeline."
         )
 
+    entries, previous_selection = selected_entries(store, track_manifest)
     included_scenes, omitted_scenes = _resolve_scene_clips(
         store=store,
         project_dir=project_dir,
         timeline=timeline,
-        track_manifest=track_manifest,
+        clip_entries=entries,
+        probe_duration=_probe_duration_seconds,
     )
     if not included_scenes:
         raise ValueError(
@@ -87,6 +64,8 @@ def run_module(
     assembled_duration, normalization_applied, normalization_notes = _assemble_output(
         clips=included_clips,
         output_path=output_path,
+        normalize=previous_selection is not None
+        and needs_normalization(_require_binary("ffprobe"), [c.clip_path for c in included_clips]),
     )
 
     final_output = FinalOutputArtifact(
@@ -108,6 +87,8 @@ def run_module(
     )
 
     lineage = [timeline_ref, track_manifest_ref]
+    if previous_selection:
+        lineage.append(previous_selection)
     lineage.extend(clip.generated_video_ref for clip in included_clips)
 
     return {
@@ -128,6 +109,7 @@ def run_module(
                     "confidence": 0.9 if not omitted_scenes else 0.82,
                     "source": "code",
                     "annotations": {
+                        **({"reviewed_selection": True} if previous_selection else {}),
                         "coverage_state": final_output.coverage_state,
                         "included_scene_count": len(final_output.included_scenes),
                         "omitted_scene_count": len(final_output.omitted_scenes),
@@ -168,206 +150,11 @@ def _load_project_track_manifest(store: ArtifactStore) -> tuple[ArtifactRef, Tra
     return track_manifest_ref, TrackManifest.model_validate(artifact.data)
 
 
-def _resolve_scene_clips(
-    *,
-    store: ArtifactStore,
-    project_dir: Path,
-    timeline: Timeline,
-    track_manifest: TrackManifest,
-) -> tuple[list[SceneClipInput], list[FinalOutputOmittedScene]]:
-    ordered_entries = sorted(timeline.entries, key=lambda entry: entry.edit_position)
-    clip_entries = _generated_video_entries(track_manifest.entries)
-    included: list[SceneClipInput] = []
-    omitted: list[FinalOutputOmittedScene] = []
-    cumulative_seconds = 0.0
-
-    for timeline_entry in ordered_entries:
-        scene = _load_scene(store, timeline_entry.scene_ref)
-        generated_entries = clip_entries.get(timeline_entry.scene_id, [])
-        if not generated_entries:
-            omitted.append(
-                FinalOutputOmittedScene(
-                    scene_id=scene.scene_id,
-                    scene_number=scene.scene_number,
-                    scene_heading=scene.heading,
-                    reason="missing_generated_video_track",
-                    detail=(
-                        "No generated_video track exists for this scene in the latest "
-                        "track manifest."
-                    ),
-                )
-            )
-            continue
-
-        scene_start_seconds = cumulative_seconds
-        scene_clips: list[ClipInput] = []
-        omit_detail: str | None = None
-        for generated_entry in generated_entries:
-            generated_video = _load_generated_video(store, generated_entry.artifact_ref)
-            if generated_video is None:
-                omit_detail = (
-                    "A generated_video artifact referenced by the track manifest "
-                    "is missing or invalid."
-                )
-                break
-
-            clip_path = project_dir / generated_video.video.relative_path
-            if not clip_path.exists():
-                omit_detail = (
-                    "A generated-video media file is missing at "
-                    f"{generated_video.video.relative_path}."
-                )
-                break
-
-            duration_seconds = _clip_duration_seconds(
-                generated_video=generated_video, clip_path=clip_path
-            )
-            included_clip = FinalOutputIncludedClip(
-                render_clip_id=generated_video.render_clip_id or generated_entry.render_clip_id,
-                generated_video_ref=generated_entry.artifact_ref,
-                clip_relative_path=generated_video.video.relative_path,
-                duration_seconds=duration_seconds,
-                scene_start_seconds=generated_video.render_clip_start_time_seconds
-                if generated_video.render_clip_start_time_seconds is not None
-                else generated_entry.start_time_seconds,
-                scene_end_seconds=generated_video.render_clip_end_time_seconds
-                if generated_video.render_clip_end_time_seconds is not None
-                else generated_entry.end_time_seconds,
-                output_start_seconds=round(cumulative_seconds, 3),
-                output_end_seconds=round(cumulative_seconds + duration_seconds, 3),
-            )
-            cumulative_seconds += duration_seconds
-            scene_clips.append(
-                ClipInput(
-                    included_clip=included_clip,
-                    clip_path=clip_path,
-                    generated_video_ref=generated_entry.artifact_ref,
-                )
-            )
-
-        if omit_detail is not None or not scene_clips:
-            cumulative_seconds = scene_start_seconds
-            omitted.append(
-                FinalOutputOmittedScene(
-                    scene_id=scene.scene_id,
-                    scene_number=scene.scene_number,
-                    scene_heading=scene.heading,
-                    reason="missing_generated_video_artifact",
-                    detail=omit_detail or "No usable generated-video clip remained.",
-                )
-            )
-            continue
-
-        included_scene = FinalOutputIncludedScene(
-            scene_id=scene.scene_id,
-            scene_number=scene.scene_number,
-            scene_heading=scene.heading,
-            generated_video_ref=scene_clips[0].generated_video_ref,
-            clip_relative_path=scene_clips[0].included_clip.clip_relative_path,
-            duration_seconds=round(cumulative_seconds - scene_start_seconds, 3),
-            output_start_seconds=round(scene_start_seconds, 3),
-            output_end_seconds=round(cumulative_seconds, 3),
-            clips=[clip.included_clip for clip in scene_clips],
-        )
-        included.append(
-            SceneClipInput(
-                included_scene=included_scene,
-                clips=scene_clips,
-            )
-        )
-
-    return included, omitted
-
-
-def _flatten_clip_inputs(included_scenes: list[SceneClipInput]) -> list[ClipInput]:
-    return [clip for scene in included_scenes for clip in scene.clips]
-
-
-def _generated_video_entries(entries: list[TrackEntry]) -> dict[str, list[TrackEntry]]:
-    generated_entries = [
-        entry
-        for entry in entries
-        if entry.track_type == "generated_video" and entry.status == "available"
-    ]
-    latest_scene_entries: dict[str, TrackEntry] = {}
-    latest_clip_entries: dict[tuple[str, str], TrackEntry] = {}
-    for entry in generated_entries:
-        if entry.render_clip_id:
-            key = (entry.scene_id, entry.render_clip_id)
-            existing = latest_clip_entries.get(key)
-            if existing is None or _newer_track_entry(entry, existing):
-                latest_clip_entries[key] = entry
-            continue
-        existing = latest_scene_entries.get(entry.scene_id)
-        if existing is None or _newer_track_entry(entry, existing):
-            latest_scene_entries[entry.scene_id] = entry
-
-    grouped_clip_entries: dict[str, list[TrackEntry]] = {}
-    for entry in latest_clip_entries.values():
-        grouped_clip_entries.setdefault(entry.scene_id, []).append(entry)
-
-    resolved: dict[str, list[TrackEntry]] = {}
-    for scene_id, clip_list in grouped_clip_entries.items():
-        resolved[scene_id] = sorted(clip_list, key=_clip_entry_sort_key)
-    for scene_id, entry in latest_scene_entries.items():
-        if scene_id not in resolved:
-            resolved[scene_id] = [entry]
-    return resolved
-
-
-def _newer_track_entry(candidate: TrackEntry, existing: TrackEntry) -> bool:
-    return (
-        candidate.priority <= existing.priority
-        and candidate.artifact_ref.version >= existing.artifact_ref.version
-    )
-
-
-def _clip_entry_sort_key(entry: TrackEntry) -> tuple[float, float, int, str]:
-    return (
-        entry.start_time_seconds if entry.start_time_seconds is not None else 0.0,
-        entry.end_time_seconds if entry.end_time_seconds is not None else 0.0,
-        entry.artifact_ref.version,
-        entry.render_clip_id or "",
-    )
-
-
-def _load_scene(store: ArtifactStore, scene_ref: ArtifactRef) -> Scene:
-    return Scene.model_validate(store.load_artifact(scene_ref).data)
-
-
-def _load_generated_video(
-    store: ArtifactStore,
-    artifact_ref: ArtifactRef,
-) -> GeneratedVideoArtifact | None:
-    try:
-        artifact = store.load_artifact(artifact_ref)
-    except FileNotFoundError:
-        return None
-    try:
-        return GeneratedVideoArtifact.model_validate(artifact.data)
-    except Exception:
-        return None
-
-
-def _clip_duration_seconds(
-    *,
-    generated_video: GeneratedVideoArtifact,
-    clip_path: Path,
-) -> float:
-    probed = _probe_duration_seconds(clip_path)
-    if probed is not None:
-        return float(probed)
-    if generated_video.video.duration_seconds is not None:
-        return float(generated_video.video.duration_seconds)
-    if generated_video.duration_seconds:
-        return float(generated_video.duration_seconds)
-    raise ValueError(f"Could not determine clip duration for {clip_path}")
-
-
 def _assemble_output(
     *,
     clips: list[ClipInput],
     output_path: Path,
+    normalize: bool = False,
 ) -> tuple[float, bool, list[str]]:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     expected_duration = round(
@@ -379,7 +166,11 @@ def _assemble_output(
         shutil.copyfile(clips[0].clip_path, output_path)
         return expected_duration, False, []
 
-    concat_error = _concat_copy([clip.clip_path for clip in clips], output_path)
+    concat_error = (
+        "Clip streams differ"
+        if normalize
+        else _concat_copy([clip.clip_path for clip in clips], output_path)
+    )
     if concat_error is None:
         copied_duration = _probe_duration_seconds(output_path)
         if copied_duration is None or _duration_matches_expected(
@@ -394,7 +185,9 @@ def _assemble_output(
         )
 
     normalization_notes = [
-        "Direct stream-copy concat failed, so CineForge normalized and re-encoded the project cut.",
+        "Different clip streams required normalization before assembly."
+        if normalize
+        else "Direct stream-copy concat failed, so CineForge normalized the project cut.",
         f"Concat detail: {concat_error}",
     ]
     normalization_notes.extend(_concat_normalized([clip.clip_path for clip in clips], output_path))
@@ -543,103 +336,6 @@ def _concat_normalized(clip_paths: list[Path], output_path: Path) -> list[str]:
         else:
             notes.append("Source clips were video-only, so the assembled output is video-only.")
     return notes
-
-
-def _probe_media(ffprobe_path: str, clip_path: Path) -> dict[str, Any]:
-    result = subprocess.run(
-        [
-            ffprobe_path,
-            "-v",
-            "error",
-            "-print_format",
-            "json",
-            "-show_format",
-            "-show_streams",
-            str(clip_path),
-        ],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    payload = json.loads(result.stdout)
-    format_data = payload.get("format") if isinstance(payload, dict) else {}
-    streams = payload.get("streams") if isinstance(payload, dict) else []
-
-    duration_seconds = _float_or_none(
-        format_data.get("duration") if isinstance(format_data, dict) else None
-    )
-    width: int | None = None
-    height: int | None = None
-    frame_rate: float | None = None
-    has_audio = False
-
-    for stream in streams if isinstance(streams, list) else []:
-        if not isinstance(stream, dict):
-            continue
-        codec_type = stream.get("codec_type")
-        if codec_type == "video" and width is None:
-            width = _int_or_none(stream.get("width"))
-            height = _int_or_none(stream.get("height"))
-            frame_rate = _frame_rate_value(
-                stream.get("avg_frame_rate") or stream.get("r_frame_rate")
-            )
-            stream_duration = _float_or_none(stream.get("duration"))
-            if duration_seconds is None and stream_duration is not None:
-                duration_seconds = stream_duration
-        elif codec_type == "audio":
-            has_audio = True
-
-    return {
-        "duration_seconds": duration_seconds,
-        "width": width,
-        "height": height,
-        "frame_rate": frame_rate,
-        "has_audio": has_audio,
-    }
-
-
-def _probe_duration_seconds(path: Path) -> float | None:
-    ffprobe_path = shutil.which("ffprobe")
-    if ffprobe_path is None:
-        return None
-    try:
-        probe = _probe_media(ffprobe_path, path)
-    except Exception:
-        return None
-    duration = probe.get("duration_seconds")
-    if isinstance(duration, float) and duration > 0:
-        return round(duration, 3)
-    return None
-
-
-def _frame_rate_value(raw: Any) -> float | None:
-    if not isinstance(raw, str) or not raw.strip():
-        return None
-    text = raw.strip()
-    if text in {"0/0", "N/A"}:
-        return None
-    try:
-        return float(Fraction(text))
-    except (ValueError, ZeroDivisionError):
-        return None
-
-
-def _float_or_none(value: Any) -> float | None:
-    if value in (None, "", "N/A"):
-        return None
-    try:
-        return float(value)
-    except (TypeError, ValueError):
-        return None
-
-
-def _int_or_none(value: Any) -> int | None:
-    if value in (None, "", "N/A"):
-        return None
-    try:
-        return int(value)
-    except (TypeError, ValueError):
-        return None
 
 
 def _require_binary(name: str) -> str:

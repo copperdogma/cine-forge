@@ -27,7 +27,11 @@ def _view(store: ArtifactStore, ref: ArtifactRef, target: Cut | None) -> ChoiceV
     assert detail is not None
     moment = detail.choice.moment
     evidence = detail.evidence
-    current = resolve(moment, evidence, target) if moment and evidence else None
+    current = (
+        resolve(moment, evidence, target, store=store, decision=ref)
+        if moment and evidence
+        else None
+    )
     return ChoiceView(
         id=record.decision_id,
         version=ref.version,

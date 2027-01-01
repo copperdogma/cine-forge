@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027-01-01-03] — Preserve direction across renders (Story 243)
+
+### Added
+
+- Compare synchronized takes, review protected moments and check neighboring cuts before replacing one clip. Switch at the same time on mobile.
+- Preview local reframing, inspect renderer inputs and limitations, retain discoveries in the notebook and restore verified previous footage.
+
 ## [2027-01-01-02] — Conversational screenings (Story 242)
 
 ### Added

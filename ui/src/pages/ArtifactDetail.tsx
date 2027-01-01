@@ -56,6 +56,14 @@ function ContentSkeleton() {
   )
 }
 
+function allowsRawEditing(type?: string, entity?: string) {
+  if (type === 'decision' && entity?.startsWith('direction-')) return false
+  return ![
+    'render_prompt', 'ai_previz_prompt', 'media_validation', 'generated_video',
+    'final_output', 'trial_plan', 'trial_video', 'render_trial', 'trial_review', 'trial_cost_receipt',
+  ].includes(type ?? '')
+}
+
 export default function ArtifactDetail() {
   const { projectId, artifactType, entityId, version } = useParams()
   const navigate = useNavigate()
@@ -87,8 +95,7 @@ export default function ArtifactDetail() {
 
   const meta = getArtifactMeta(artifactType ?? '')
   const Icon = meta.icon
-  const isDirectorChoice = artifactType === 'decision' && entityId?.startsWith('direction-')
-  const canEditArtifact = !isDirectorChoice && !['render_prompt', 'ai_previz_prompt', 'media_validation'].includes(artifactType ?? '')
+  const canEditArtifact = allowsRawEditing(artifactType, entityId)
 
   const isEditMode = canEditArtifact && editing
 

@@ -1,3 +1,4 @@
+import { RevisionPanel } from './revision/RevisionPanel'
 import { ScreeningPanel } from './screening/ScreeningPanel'
 import type { Moment } from '@/lib/directorial-intent'
 import { useRef } from 'react'
@@ -37,6 +38,7 @@ export function FinalOutputPlayer({
       />
       <ScreeningPanel scenes={scenes} captureEnd={captureEnd} projectId={projectId}
         cutVersion={cutVersion} videoRef={videoRef} />
+      <RevisionPanel projectId={projectId} cutVersion={cutVersion} videoUrl={videoUrl} videoRef={videoRef} />
       <DirectorChoices captureEnd={captureEnd} projectId={projectId} cutVersion={cutVersion} videoRef={videoRef} />
       <div className="flex flex-wrap gap-2">
         <Button asChild variant="outline" size="sm">
