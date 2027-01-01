@@ -149,6 +149,10 @@ def revise(store: ArtifactStore, key: str, request: Revision) -> ChoiceView:
     elif action == "branch":
         detail.active = detail.locked = False
         detail.branch_of = head
+    elif action == "deactivate":
+        if not detail.active:
+            raise ChoiceConflict("Already inactive.")
+        detail.active = False
     elif action == "activate":
         if detail.active:
             raise ChoiceConflict("This choice is already active.")

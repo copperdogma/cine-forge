@@ -19,6 +19,8 @@ from cine_forge.services.memory import MemoryService
 pytestmark = pytest.mark.unit
 
 ROSE = {
+    "screening_note_id": None,
+    "screening_proposal_id": None,
     "subject": "Rose",
     "intent": "Keep the glance. The pause can go.",
     "reason": "Irritation with affection underneath.",

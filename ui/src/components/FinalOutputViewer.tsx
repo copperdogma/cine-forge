@@ -267,6 +267,10 @@ export function FinalOutputViewer({ data, projectId, cutVersion, healthDetails }
         <CardContent className="space-y-4">
           {videoUrl ? (
             <FinalOutputPlayer
+              scenes={finalOutput.includedScenes.flatMap(scene =>
+                scene.outputStartSeconds !== null && scene.outputEndSeconds !== null
+                  ? [{cut_version: cutVersion, start: scene.outputStartSeconds, end: scene.outputEndSeconds}]
+                  : [])}
               captureEnd={captureEnd}
               key={`${projectId}:${cutVersion}`}
               projectId={projectId}

@@ -33,6 +33,8 @@ class ChoiceInput(Strict):
     reason: Text
     strength: Strength
     alternatives: list[Text] = Field(default_factory=list)
+    screening_note_id: Text | None = None
+    screening_proposal_id: Text | None = None
     source_turn: Text | None = None
     moment: Moment | None = None
 
@@ -61,7 +63,7 @@ class Direction(Strict):
 
 
 class Revision(Strict):
-    action: Literal["edit", "lock", "unlock", "restore", "branch", "activate"]
+    action: Literal["edit", "lock", "unlock", "restore", "branch", "activate", "deactivate"]
     expected_version: int = Field(gt=0)
     choice: ChoiceInput | None = None
     restore_version: int | None = Field(default=None, gt=0)

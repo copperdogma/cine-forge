@@ -108,6 +108,7 @@ export function ChoiceEntry({ projectId, row, all, busy, edit, save, jump, pause
         <strong className="font-medium">{c.subject}</strong>
         <Badge variant="secondary">{importance[c.strength]}</Badge>
         {row.locked && <Badge variant="outline"><LockKeyhole /> Locked</Badge>}
+        {!row.active && !row.branch_of && <Badge variant="outline">Inactive</Badge>}
         {row.branch_of && <Badge variant="outline">{row.active ? 'Active branch' : 'Inactive branch'}</Badge>}
       </div>
       <p className="whitespace-pre-wrap font-medium">{c.intent}</p>
@@ -138,7 +139,7 @@ export function ChoiceEntry({ projectId, row, all, busy, edit, save, jump, pause
             onClick={() => save({ row, revision: { action: 'branch' } })}>Branch</Button>
         ) : (
           <Button disabled={busy} variant="ghost" size="sm"
-            onClick={() => save({ row, revision: { action: 'activate' } })}>Activate branch</Button>
+            onClick={() => save({ row, revision: { action: 'activate' } })}>{row.branch_of ? 'Activate branch' : 'Restore choice'}</Button>
         )}
         <Button variant="ghost" size="sm" aria-expanded={history} onClick={() => setHistory(!history)}>
           <History />History

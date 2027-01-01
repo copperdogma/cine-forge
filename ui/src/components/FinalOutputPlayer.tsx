@@ -1,3 +1,5 @@
+import { ScreeningPanel } from './screening/ScreeningPanel'
+import type { Moment } from '@/lib/directorial-intent'
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { Download, ExternalLink } from 'lucide-react'
@@ -5,6 +7,7 @@ import { Button } from '@/components/ui/button'
 import { DirectorChoices } from '@/components/intent/DirectorChoices'
 
 type FinalOutputPlayerProps = {
+  scenes: Moment[]
   projectId: string
   captureEnd: number
   cutVersion: number
@@ -13,6 +16,7 @@ type FinalOutputPlayerProps = {
 }
 
 export function FinalOutputPlayer({
+  scenes,
   projectId,
   captureEnd,
   cutVersion,
@@ -31,6 +35,8 @@ export function FinalOutputPlayer({
         className="w-full rounded-xl border border-border bg-black"
         src={videoUrl}
       />
+      <ScreeningPanel scenes={scenes} captureEnd={captureEnd} projectId={projectId}
+        cutVersion={cutVersion} videoRef={videoRef} />
       <DirectorChoices captureEnd={captureEnd} projectId={projectId} cutVersion={cutVersion} videoRef={videoRef} />
       <div className="flex flex-wrap gap-2">
         <Button asChild variant="outline" size="sm">

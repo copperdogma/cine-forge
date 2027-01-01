@@ -15863,7 +15863,7 @@
       "id": "242",
       "title": "Conversational Screenings with the AI Assistant Director",
       "path": "docs/stories/story-242-conversational-screenings.md",
-      "status": "Draft",
+      "status": "Done",
       "priority": "Medium",
       "idealRefs": [
         "R10",
@@ -15912,9 +15912,9 @@
       "blockerEvidence": null,
       "unblockCondition": null,
       "lastWorkLogEntry": {
-        "timestamp": "20270101-1055",
+        "timestamp": "20270101-1141",
         "date": "2027-01-01",
-        "summary": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above."
+        "summary": "Validation and closure. Independent in-session review (no separate Codex chat) found that delayed transcription could inherit a newer sharing grant, busy requests could leak into a later question, and follow-ups could e…"
       },
       "metadataSource": "frontmatter",
       "missingFrontmatterKeys": [],
@@ -15923,13 +15923,13 @@
         "sourceId": "242",
         "sourcePath": "docs/stories/story-242-conversational-screenings.md",
         "recommendedNow": false,
-        "posture": "draft",
-        "whyNow": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above.",
+        "posture": "completed",
+        "whyNow": "Validation and closure. Independent in-session review (no separate Codex chat) found that delayed transcription could inherit a newer sharing grant, busy requests could leak into a later question, and follow-ups could e…",
         "lastRelevantAction": {
           "date": "2027-01-01",
           "sourceType": "story-work-log",
           "source": "docs/stories/story-242-conversational-screenings.md",
-          "summary": "Captured the director's workflow against 241, 096, 097, 166. Estimated scene durations alone cannot identify what was onscreen during a reaction. Next step is the Mariner comparison above."
+          "summary": "Validation and closure. Independent in-session review (no separate Codex chat) found that delayed transcription could inherit a newer sharing grant, busy requests could leak into a later question, and follow-ups could e…"
         }
       }
     },

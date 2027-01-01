@@ -19,6 +19,8 @@ from cine_forge.api.models import (
     StylePresetResponse,
 )
 from cine_forge.api.routers.directorial_intent import choice_router
+from cine_forge.api.routers.screening import screening_router
+from cine_forge.api.routers.screening_audio import audio_router
 from cine_forge.artifacts import ArtifactStore
 from cine_forge.presets import list_presets, load_preset
 from cine_forge.schemas import ArtifactMetadata, IntentMood, VisualCreativeBrief
@@ -54,6 +56,8 @@ def _get_store(project_id: str) -> ArtifactStore:
 
 
 router.include_router(choice_router(_get_store))
+router.include_router(screening_router(_get_store))
+router.include_router(audio_router(_get_store))
 
 
 def _intent_response(intent: IntentMood, *, version: int) -> IntentMoodResponse:

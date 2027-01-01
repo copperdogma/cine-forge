@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027-01-01-02] — Conversational screenings (Story 242)
+
+### Added
+
+- Type or record time-linked notes as the film plays or while paused. Microphone access, automatic transcription, assistant replies and still sharing are opt-in.
+- Replay moments, preview a skip, revisit a saved discussion and choose which suggestions to keep or undo in the director’s notebook.
+
 ## [2027-01-01-01] — Remember directorial choices (Story 241)
 
 ### Added

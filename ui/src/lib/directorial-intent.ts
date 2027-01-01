@@ -21,6 +21,8 @@ export interface ChoiceInput {
   reason: string
   strength: keyof typeof importance
   alternatives: string[]
+  screening_note_id?: string | null
+  screening_proposal_id?: string | null
   source_turn: string | null
   moment: Moment | null
 }
@@ -41,7 +43,7 @@ export interface ChoiceView {
   created_at: string
 }
 
-type Action = { action: 'lock' | 'unlock' | 'branch' | 'activate' }
+type Action = { action: 'lock' | 'unlock' | 'branch' | 'activate' | 'deactivate' }
   | { action: 'edit', choice: ChoiceInput }
   | { action: 'restore', restore_version: number }
 export type Change = { create: ChoiceInput } | { row: ChoiceView, revision: Action }
