@@ -570,7 +570,8 @@
           "241",
           "242",
           "243",
-          "244"
+          "244",
+          "247"
         ],
         "adrIds": [
           "ADR-002",
@@ -1013,7 +1014,8 @@
           "241",
           "243",
           "244",
-          "246"
+          "246",
+          "247"
         ],
         "adrIds": [
           "ADR-002",
@@ -1348,7 +1350,8 @@
           "242",
           "244",
           "245",
-          "246"
+          "246",
+          "247"
         ],
         "adrIds": [
           "ADR-003"
@@ -1919,7 +1922,8 @@
           "242",
           "243",
           "244",
-          "245"
+          "245",
+          "247"
         ],
         "evalIds": [
           "compromise-C5-role-modality"
@@ -1948,7 +1952,8 @@
             "242",
             "243",
             "244",
-            "245"
+            "245",
+            "247"
           ],
           "evalIds": [
             "compromise-C5-role-modality"
@@ -16212,6 +16217,74 @@
           "summary": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above."
         }
       }
+    },
+    {
+      "id": "247",
+      "title": "Interactive Table Read & Performance Capture",
+      "path": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R17",
+        "R5",
+        "R7",
+        "R8"
+      ],
+      "specRefs": [
+        "spec:10.2",
+        "spec:10.3",
+        "spec:4.10.5",
+        "spec:7.2"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5"
+      ],
+      "dependsOn": [
+        "199"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "performance-first"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270102-0941",
+        "date": "2027-01-02",
+        "summary": "Added Gillian’s flat and varied partner reads, her preferred pilot and a listening trial. Kept Cam’s unrelated voice preview separate from her requests."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "247",
+        "sourcePath": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Added Gillian’s flat and varied partner reads, her preferred pilot and a listening trial. Kept Cam’s unrelated voice preview separate from her requests.",
+        "lastRelevantAction": {
+          "date": "2027-01-02",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+          "summary": "Added Gillian’s flat and varied partner reads, her preferred pilot and a listening trial. Kept Cam’s unrelated voice preview separate from her requests."
+        }
+      }
     }
   ],
   "adrs": [
@@ -19321,9 +19394,10 @@
             "243",
             "244",
             "245",
-            "246"
+            "246",
+            "247"
           ],
-          "stories_since_audit": 16,
+          "stories_since_audit": 17,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -19378,9 +19452,10 @@
             "243",
             "244",
             "245",
-            "246"
+            "246",
+            "247"
           ],
-          "stories_since_audit": 23,
+          "stories_since_audit": 24,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -19393,7 +19468,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 69 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 70 days old against a 14-day cadence; +1 more"
     ]
   }
 }

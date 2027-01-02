@@ -48,6 +48,8 @@ legacy_system: ""
 
 Listen to the whole film with eyes closed, then direct a single line in context. The audio production can stand alone or provide timing for rehearsal and picture.
 
+[Story 247 — Interactive Table Read & Performance Capture](story-247-interactive-table-read-performance-capture.md) can supply selected human performances, cast-voice versions and cue timing for assembly here.
+
 ## Acceptance Criteria
 
 - [ ] Carry selected voices across scenes. Play the complete script with separate speech, breaths, interruptions, silences, effects, ambience and optional music. Identify missing or temporary performances and preserve source rights and provenance.

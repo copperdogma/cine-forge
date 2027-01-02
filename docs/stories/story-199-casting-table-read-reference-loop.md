@@ -65,6 +65,8 @@ Decide and capture the first coherent casting/table-read loop for CineForge: sha
 - **Measured failure mode**: no current implementation gives a creator a table-read/audition loop where voices can be tried, selected, and preserved as character/performance references.
 - **Child boundary**: first decide whether this requires an Ideal/spec update, then define a minimal first slice such as stored voice-reference artifacts plus a generated table-read sample for one scene.
 
+[Story 247 — Interactive Table Read & Performance Capture](story-247-interactive-table-read-performance-capture.md) supplies an actor-led way to record and retake lines against the cast voices selected here.
+
 ## Acceptance Criteria
 
 - [ ] Compare candidates on the same lines, then audition pairs in context. In the Mariner elevator exchange, keep Rose fixed while swapping Mariner, then restore an earlier pairing. Preserve voice identity separately from physical casting and the chosen delivery of each line.
