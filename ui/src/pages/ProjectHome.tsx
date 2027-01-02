@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, Suspense, lazy } from 'react'
 import type { RefObject } from 'react'
-import { useParams, useNavigate, useLocation } from 'react-router-dom'
-import { Film, FileText, Loader2 } from 'lucide-react'
+import { Link, useParams, useNavigate, useLocation } from 'react-router-dom'
+import { Film, FileText, Loader2, AudioLines } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { ExportModal } from '@/components/ExportModal'
 import { ProjectHomeHeader } from '@/components/ProjectHomeHeader'
@@ -160,6 +160,11 @@ function FreshImportView({ projectId }: { projectId: string }) {
         artifactGroups={state.artifactGroups}
         onExport={() => setIsExportOpen(true)}
       />
+      {state.sceneCount > 0 && (
+        <Button asChild variant="outline" size="sm" className="self-start">
+          <Link to={`/${projectId}/radio-play`}><AudioLines /> Cast voices &amp; direct a radio play</Link>
+        </Button>
+      )}
       <ScreenplayContent state={state} editorRef={editorRef} />
       <ExportModal
         isOpen={isExportOpen}

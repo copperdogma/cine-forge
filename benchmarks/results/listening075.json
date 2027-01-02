@@ -1,0 +1,1873 @@
+{
+  "panel": "c5c9ddff70cd788376bd31773744cfa9b022d1277ba5e54839ae4f1c650492ae",
+  "generations": [
+    {
+      "line": 0,
+      "take": 0,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.549836667254567,
+      "cost": 0.000856,
+      "sha256": "fbfd9f35e44586fd54953e671d937ae3cc2974d432ffe5acd7497b35d8c06a35",
+      "receipt": "8f98ac4872ff3d26cbda4e421bf98071aaf6390f62241e8ee3c3ae6847099358",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 57,
+        "total_input_tokens": 10,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 10
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 47,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 47
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 10
+      }
+    },
+    {
+      "line": 0,
+      "take": 1,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.409887332934886,
+      "cost": 0.000802,
+      "sha256": "0e1e754b6263f5d58525dc2f5981ff32e74d23bce472f0b4a001646da1b81576",
+      "receipt": "dce5e1b8f3c8b9c7696d9c4d61156b7b70a1918062ed63355213d70d62a5f4fe",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 54,
+        "total_input_tokens": 10,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 10
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 44,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 44
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 10
+      }
+    },
+    {
+      "line": 0,
+      "take": 2,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.460737207904458,
+      "cost": 0.000982,
+      "sha256": "09487429043fa05c53d5009000663d45b1c77524e20e50be9ed6baa82c0dbc7e",
+      "receipt": "06334435ac7e9fc063579fcb539e0ede0b37489975d2b8b73ccb4996070d65aa",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 64,
+        "total_input_tokens": 10,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 10
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 54,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 54
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 10
+      }
+    },
+    {
+      "line": 1,
+      "take": 0,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.890352957881987,
+      "cost": 0.0037625,
+      "sha256": "67d020d98fa7cfd6e2b51964f024ba688ae63858444d990d6456d3d1466a76d3",
+      "receipt": "f6f12fddf7a3bc8d65bae71fa38c8f152e15417066453ebdb11514363f2b0ef7",
+      "response_id": "chatcmpl-F1fbZHUsE8EVcBnF7bgV8naOzgkzt",
+      "usage": {
+        "prompt_tokens": 37,
+        "completion_tokens": 70,
+        "total_tokens": 107,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 37,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 55,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 15
+        }
+      }
+    },
+    {
+      "line": 1,
+      "take": 1,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.991443000268191,
+      "cost": 0.0030735,
+      "sha256": "9c08eb6a8831a16bf1073b057ea2e196b98134544c28d20965ce556c1b5cbf2c",
+      "receipt": "d9be7170aaf0069f42c0aceec5e7658332b2e7eb22d9d7972fa805bef9322430",
+      "response_id": "chatcmpl-F1fbbZKTtpuL5V4g3NIi4PPOirRRq",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 59,
+        "total_tokens": 102,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 43,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 44,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 15
+        }
+      }
+    },
+    {
+      "line": 1,
+      "take": 2,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.4475600002333522,
+      "cost": 0.0043735,
+      "sha256": "ebb6aca794d13b784c5dad5f5821c0beaba2080e6f7244eea3c3b68949691c23",
+      "receipt": "82b720a4241b9ee3d7fc1758f00ea88219e6ed1d7a0325c34e426712391e6016",
+      "response_id": "chatcmpl-F1fbdD5JeqtiPM7lyuSMEYOwybE7y",
+      "usage": {
+        "prompt_tokens": 43,
+        "completion_tokens": 81,
+        "total_tokens": 124,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 43,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 64,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 17
+        }
+      }
+    },
+    {
+      "line": 2,
+      "take": 0,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.250831457786262,
+      "cost": 0.002411,
+      "sha256": "aa9bc6fae581ee7ceb8213b33629b6785dd8c1c7594204af3c13fbbd0a02c4fc",
+      "receipt": "2f77b4a6f0e8790f7f338e21a9b3d1b54be63f48997dd2b1cc052985774859fb",
+      "response_id": "chatcmpl-F1fbeodYQo4fOc4GRahM7l4gZmSoO",
+      "usage": {
+        "prompt_tokens": 38,
+        "completion_tokens": 48,
+        "total_tokens": 86,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 38,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 34,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 14
+        }
+      }
+    },
+    {
+      "line": 2,
+      "take": 1,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.291657124646008,
+      "cost": 0.002894,
+      "sha256": "3f6db4d1d215a08c9ba865ca1f8031cf490c90519031fde97b94aca930878dc1",
+      "receipt": "e8926fbd1ad5f9c74282b30669f19afadee0387cfc707ef84c213e67c9565826",
+      "response_id": "chatcmpl-F1fbfoRGrfP83sHmJD2meg87jKhyS",
+      "usage": {
+        "prompt_tokens": 44,
+        "completion_tokens": 57,
+        "total_tokens": 101,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 44,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 41,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 16
+        }
+      }
+    },
+    {
+      "line": 2,
+      "take": 2,
+      "model": "gpt-audio-1.5",
+      "seconds": 1.693182708695531,
+      "cost": 0.004046,
+      "sha256": "a99b466b3f309eb45690b3565221beef6dd0bc3d190c990e0185a9ba7c73faca",
+      "receipt": "a29bbe403c40651141c03c9789646f223532e63f38cdc3c60b15326833f450ec",
+      "response_id": "chatcmpl-F1fbhaNVDynTR6oJZ42DhWMOFkvYx",
+      "usage": {
+        "prompt_tokens": 44,
+        "completion_tokens": 75,
+        "total_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "text_tokens": 44,
+          "image_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 59,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "text_tokens": 16
+        }
+      }
+    },
+    {
+      "line": 3,
+      "take": 0,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.5185295417904854,
+      "cost": 0.000855,
+      "sha256": "bd0fef11bc0eb4f9e30635ad842f6aba73b8769ae02eaba47a361c44412ce387",
+      "receipt": "351064013a418b0f03ffa38b6aacd62fd36f2cbe9e4b5f3c76f89e622844b5f9",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 56,
+        "total_input_tokens": 9,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 47,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 47
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 9
+      }
+    },
+    {
+      "line": 3,
+      "take": 1,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.865082541014999,
+      "cost": 0.001161,
+      "sha256": "538c853a7c63492d8f0617f47aa84436e693d2b5bb16d241c345bacf83258a5d",
+      "receipt": "ae6b720d42aa1375ae8ecc053278c337cc36f157d3c96ce0afb8e6eee72af4c6",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 73,
+        "total_input_tokens": 9,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 64,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 64
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 9
+      }
+    },
+    {
+      "line": 3,
+      "take": 2,
+      "model": "gemini-3.8-flash-tts",
+      "seconds": 2.706227084156126,
+      "cost": 0.001197,
+      "sha256": "1e4370f7c0bd1f06c052c3a625bee8ec6b6b5fb10759d8c5951ea738fb19e139",
+      "receipt": "ed548226d31332ce34a86a122d0ffe15713f24596956b6129919b4999ae96610",
+      "response_id": null,
+      "usage": {
+        "total_tokens": 75,
+        "total_input_tokens": 9,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 9
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 66,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 66
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 9
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "take-01",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "e3adae21532fd3df23f56969958afd9ee4829cb7ad4380a2dcc11eee0e3a08e2",
+      "receipt": "8cda2ed925640074481fb5fe6a7e833b7b5c42e6207f764e3997a92b0a85d4ba",
+      "response_id": "ECw4a7_0Oqqe2OMPnePriQI",
+      "cost": 0.01281,
+      "seconds": 7.057941374834627,
+      "usage": {
+        "promptTokenCount": 655,
+        "candidatesTokenCount": 64,
+        "totalTokenCount": 1378,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 64
+          }
+        ],
+        "thoughtsTokenCount": 659,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "Despite the breathier, lower-pitched sad delivery in the retake, the vowel quality, articulation on 'new alarm clock', and underlying vocal timbre match the reference speaker."
+    },
+    {
+      "id": "take-01",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "fc4496ebe21ff71a1204962f542c7dda5ddf41f55a7cf45f7bbb18a55143bf67",
+      "receipt": "26f7d19cb0c4effa70a9dbdd64c2ab6772a2178f1d4d051c5fb1a9da5d900829",
+      "response_id": "resp_0ae27fcce88680e8016b382c17e9d887d2800bed527880ff01",
+      "cost": 0.005872,
+      "seconds": 2.3897387078031898,
+      "usage": {
+        "input_tokens": 419,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 63,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 482
+      },
+      "decision": "accept",
+      "evidence": "Despite the breathier delivery, the vowel shapes in \u201clike\u201d and \u201calarm\u201d and the articulation of \u201cclock\u201d sound like the same speaker."
+    },
+    {
+      "id": "take-02",
+      "axis": "intensity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "fe7a655c95311f8669221aade5fbb47ae3ad87242baa4a880b6b8600ddf684cb",
+      "receipt": "625fedc9e7e7b4b0763ad0abd3bb1a1e9cd64f418ece431078dc477d6cd6c922",
+      "response_id": "resp_020a6023020bb7dd016b382c1a505487d08098517764c21efa",
+      "cost": 0.005256,
+      "seconds": 2.3899418329820037,
+      "usage": {
+        "input_tokens": 427,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 46,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 473
+      },
+      "decision": "reject",
+      "evidence": "The retake sounds more angry, with a strained, almost shouted emphasis on \u201celeven\u201d and a forceful snap on \u201co\u2019clock.\u201d"
+    },
+    {
+      "id": "take-02",
+      "axis": "intensity",
+      "model": "gemini-4-neon",
+      "request_hash": "4c103d120ea42b1313a28065cb43a11ddadac8b4b62d2e68bb51d0946f335e8d",
+      "receipt": "9e80eef834ec0eabfae64270fc0369cd5a62b7bc541a0cfa11b145b0767a19e6",
+      "response_id": "HCw4a6reLcOEjdoPtoG68As",
+      "cost": 0.007029,
+      "seconds": 4.298273125197738,
+      "usage": {
+        "promptTokenCount": 673,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 1007,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 494
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 179
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 290,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with strained vocal intensity and higher pitch, making it far more angry than the reference."
+    },
+    {
+      "id": "take-03",
+      "axis": "timing",
+      "model": "gemini-4-neon",
+      "request_hash": "470a584a2b8d38b5b915286b2f091e0a30ec7cccf51d147a7cb7b2a3a6ef396d",
+      "receipt": "4a42935dc8aa7406dfef82d4e94c02327156577e275f8ec5f2ede79d05bc0b09",
+      "response_id": "ISw4a5Bfr-TQ8Q-y7ujgBQ",
+      "cost": 0.013224,
+      "seconds": 6.160710833966732,
+      "usage": {
+        "promptTokenCount": 653,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 1404,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 487
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 700,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake keeps the same pace and cadence as the reference across 'I think I've seen this before' instead of delivering the line quicker."
+    },
+    {
+      "id": "take-03",
+      "axis": "timing",
+      "model": "gpt-6.3-astra",
+      "request_hash": "60d22afd0f695a2d1b94fbb9d0901bc7db731103a1d1c44bddf09322d4348989",
+      "receipt": "d08cd68bce70075ba2c26d80e521b1172763ba2b718c00d0c64aee27cfd1e5f3",
+      "response_id": "resp_0ffdb14e06fd79fa016b382c270b3087d0a550ee1a34a6ff39",
+      "cost": 0.005248,
+      "seconds": 2.3366743330843747,
+      "usage": {
+        "input_tokens": 416,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 48,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 464
+      },
+      "decision": "accept",
+      "evidence": "The retake moves a little faster through \u201cI think I\u2019ve seen this\u201d and flows smoothly into \u201cbefore\u201d without clipped syllables or awkward gaps."
+    },
+    {
+      "id": "take-04",
+      "axis": "intensity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "4ccb76cb7bd7599dca1b62f084dd8038dcfb3776c9f9afd62bc7cc4c5c965590",
+      "receipt": "60a32720e949c29fdaf15b806aa0e15374be6207f374b62dcfc72193299efffc",
+      "response_id": "resp_0c2fe2dfe653c3f6016b382c29929c87d09b6e8e6e8e1345f5",
+      "cost": 0.00512,
+      "seconds": 2.7742301668040454,
+      "usage": {
+        "input_tokens": 415,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 45,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 460
+      },
+      "decision": "accept",
+      "evidence": "The retake eases the forceful stress on \u201celeven\u201d and finishes \u201co\u2019clock\u201d evenly rather than with an angry punch."
+    },
+    {
+      "id": "take-04",
+      "axis": "intensity",
+      "model": "gemini-4-neon",
+      "request_hash": "80d286c001d4c3e6b3126d2aa8e0de8ef296fb1c852ed50db4f4b5d028ec36fe",
+      "receipt": "fe8b668ca016945a10c9f5dccd4de6b584e49c80163820e2b1c019509eefbfeb",
+      "response_id": "LCw4a8_2EoCvm9cPzdKR8Qc",
+      "cost": 0.008481,
+      "seconds": 4.60649879090488,
+      "usage": {
+        "promptTokenCount": 652,
+        "candidatesTokenCount": 48,
+        "totalTokenCount": 1087,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 160
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 48
+          }
+        ],
+        "thoughtsTokenCount": 387,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake drops the reference's shouting and strained emphasis for a much calmer, firmer delivery that clearly reduces the anger intensity."
+    },
+    {
+      "id": "take-05",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "123e905533c2dc7fe0e60566ab9f5e34f277e2e61f3fc5598c3edb2a4c948f73",
+      "receipt": "770970171172a22d154f09f5350ba886ee91d71a1d5a7adc6ed4d398d752ad8c",
+      "response_id": "MSw4a9GeBMWqjdoP4cHfuQs",
+      "cost": 0.008439,
+      "seconds": 5.154297584202141,
+      "usage": {
+        "promptTokenCount": 628,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 1065,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 139
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45
+          }
+        ],
+        "thoughtsTokenCount": 392,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake opens with a loud, theatrical sigh before the line, overshooting the requested trace of relief."
+    },
+    {
+      "id": "take-05",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "e17e9e19c2fe8ca08edc9a040b76b555e0a265b47bb827249985f0c16a90d9e1",
+      "receipt": "e4073a6a356b76f2849a7018c0d9758b62e3c4b3fd09a4461f9efa5a5d457ee5",
+      "response_id": "resp_0b789203567bfa55016b382c360dd087d1b434fff600f2f224",
+      "cost": 0.005296,
+      "seconds": 2.4473821250721812,
+      "usage": {
+        "input_tokens": 402,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 52,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 454
+      },
+      "decision": "reject",
+      "evidence": "The conspicuous opening sigh and emphatic stress on \u201cfound your bag\u201d make the relief much more than a trace."
+    },
+    {
+      "id": "take-06",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "53d95cf8d087cb585a633999f1085e261c6462ac69ee661a348ea839d2100989",
+      "receipt": "bb5e55c3dc2d86ced15566cebcf1a294c36162494958f9cb641934e2aa804957",
+      "response_id": "resp_070c64485809f1e3016b382c3878b087d2bcb3381701c85946",
+      "cost": 0.00636,
+      "seconds": 3.8546605417504907,
+      "usage": {
+        "input_tokens": 420,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "total_tokens": 495
+      },
+      "decision": "accept",
+      "evidence": "The brighter, more animated retake retains the same clear timbre and vowel shapes in \u201cwonder\u201d and the final \u201cabout.\u201d"
+    },
+    {
+      "id": "take-06",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "bdf094945c992971f6ca0f1d9c37e3c20a238a8407d8ce240760996de8f39e9b",
+      "receipt": "11639961ef353356004f4941a0a3065b6d176d0a1212aeece363265f0f5be6aa",
+      "response_id": "PCw4a8nbIJrkjdoPg_7H4As",
+      "cost": 0.018003,
+      "seconds": 10.646531166974455,
+      "usage": {
+        "promptTokenCount": 656,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 1725,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 168
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 1017,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has a fuller, brighter vocal timbre and different vowel resonance on wonder and about that sound like a different speaker even beyond the happier delivery."
+    },
+    {
+      "id": "take-07",
+      "axis": "timing",
+      "model": "gemini-4-neon",
+      "request_hash": "dde4502106a9f260d6ac0cb9e04e39418206c5a41493f7ff7f642fd0174008d9",
+      "receipt": "d5264d27d3055dcfee066f82cddc73db1686e7ac90538754cbe10e3f875fe3c3",
+      "response_id": "Ryw4a-WABK-pjdoP0Kzr-Qk",
+      "cost": 0.009822,
+      "seconds": 5.414710042066872,
+      "usage": {
+        "promptTokenCount": 629,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 1158,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 144
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 478,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has the exact same pacing and delivery as the reference, failing to make the line any quicker."
+    },
+    {
+      "id": "take-07",
+      "axis": "timing",
+      "model": "gpt-6.3-astra",
+      "request_hash": "cce0cc8d8a75517d8668a3eeeca36d8f8f446ffed1f439fedcb470cd141be12d",
+      "receipt": "e2056f02a188225bf21d87b9d96367d9c26185245ae74b544ac402c8612d0df5",
+      "response_id": "resp_0824936b53d4c405016b382c4c751c87d0b84a9d1fdc04f907",
+      "cost": 0.005224,
+      "seconds": 2.422187707852572,
+      "usage": {
+        "input_tokens": 398,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 51,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 449
+      },
+      "decision": "accept",
+      "evidence": "The retake moves slightly quicker through \u201cwonder what this is\u201d while flowing smoothly into a naturally finished \u201cabout.\u201d"
+    },
+    {
+      "id": "take-08",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "0860d6245409b401f343374ac58135af3e9ea277514034ce141306a22c7f7735",
+      "receipt": "23e1fc505aee4aff840788d0c15e4270a11b15ea8a9af470ba1234a7a875066d",
+      "response_id": "resp_0df1ac495e80467b016b382c4ed10887d2a99aefabe69e828c",
+      "cost": 0.006168,
+      "seconds": 2.6794432080350816,
+      "usage": {
+        "input_tokens": 421,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 70,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 491
+      },
+      "decision": "accept",
+      "evidence": "Despite the higher, more strained pitch, the vowel shapes in \u201cairplane\u201d and \u201calmost\u201d and the rounded ending of \u201cfull\u201d sound like the same speaker."
+    },
+    {
+      "id": "take-08",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "ca4061a89c23db9db124457d3aa6dc38c20e8d84e66c4cf1b6f8aa4293bb6c15",
+      "receipt": "fdfcdc84ba04c22afbf99fecbf183e7eb75ded568f4b79f5b77f11015eae83e1",
+      "response_id": "USw4a7HwJdri0PEP6Yq9wQo",
+      "cost": 0.015303,
+      "seconds": 8.350208042189479,
+      "usage": {
+        "promptTokenCount": 666,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 1553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 177
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 833,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has a noticeably thinner, brighter timbre and different vowel resonance on 'airplane' and 'full', sounding like a different speaker beyond the pitch shift."
+    },
+    {
+      "id": "take-09",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "24a44a19a14ecdecf4ef3b377256265d4309e42d1379a15eea7974607dd51fe1",
+      "receipt": "bba4b568760d5b276a7b478bbfe9918fba7e3a005f52040830eaaa0be2a3a62a",
+      "response_id": "WSw4a8_pOu7Nm9cPpKTGuA8",
+      "cost": 0.011598,
+      "seconds": 5.896664791274816,
+      "usage": {
+        "promptTokenCount": 626,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 1274,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 137
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 598,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake uses a noticeably deeper, breathier voice with choppy, overly theatrical pacing that overshoots a subtle trace of everyday relief."
+    },
+    {
+      "id": "take-09",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "bbf69034de03b3a6c753ec95737985d53753142ffd26bdf67f4b5efd62ebbce3",
+      "receipt": "ff46050735e56189fc657b40de029d0fe048ab9f1d27d1ffd38517b82394110b",
+      "response_id": "resp_0074cf7fc90b8db5016b382c5fc64487d0876179c4bb5be658",
+      "cost": 0.00624,
+      "seconds": 3.0178132075816393,
+      "usage": {
+        "input_tokens": 400,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "total_tokens": 476
+      },
+      "decision": "reject",
+      "evidence": "The retake leans heavily on \u201cfound\u201d and pauses noticeably after \u201cbag,\u201d making the delivery sound more deliberate than a trace of conversational relief."
+    },
+    {
+      "id": "take-10",
+      "axis": "intensity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "d73cec83dd4c9fb7bfa64d954bdfd33989996597af08bd71facef1842615c30f",
+      "receipt": "47cb3cd7787d511b874743076ea9b87f14e69fd2d295bbeee9180ba1496290f8",
+      "response_id": "resp_0ed8fc7bf0524ba9016b382c62cb4887d0a3f2f7ea7e2c0890",
+      "cost": 0.00512,
+      "seconds": 2.045564291998744,
+      "usage": {
+        "input_tokens": 405,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 47,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 452
+      },
+      "decision": "reject",
+      "evidence": "The retake punches out \u201celeven\u201d more forcefully and ends with a sharp, clipped \u201co\u2019clock,\u201d sounding more angry, not less."
+    },
+    {
+      "id": "take-10",
+      "axis": "intensity",
+      "model": "gemini-4-neon",
+      "request_hash": "87132978674ed8b31dcdd2a67594a16689dfeaa61eac1f01324b4661bdb0f1df",
+      "receipt": "3a17580c5011e97c7fe63c2b6e747ab1b46451b326b099ca8af4251f0c805e07",
+      "response_id": "ZSw4a9CKAdamjdoPrd3mwAc",
+      "cost": 0.008535,
+      "seconds": 5.427980708889663,
+      "usage": {
+        "promptTokenCount": 640,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 1081,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 148
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55
+          }
+        ],
+        "thoughtsTokenCount": 386,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake uses harsher vocal strain, heavier stress on eleven, and a more shouted delivery on o'clock, making it sound more angry instead of less."
+    },
+    {
+      "id": "take-11",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "4661bbdce20cceb6fcffdd5254bd51db2d22c35ce8e58f9d3e83143eb00d96c9",
+      "receipt": "ad8ac91f472fcd886735c788e461e7022b1ebf63b1c9d29135eddd7202284563",
+      "response_id": "aiw4a7OFHa2-0PEPq-6BqQg",
+      "cost": 0.021516,
+      "seconds": 12.229402458295226,
+      "usage": {
+        "promptTokenCount": 657,
+        "candidatesTokenCount": 66,
+        "totalTokenCount": 1960,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 491
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 66
+          }
+        ],
+        "thoughtsTokenCount": 1237,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "Even accounting for the higher, excited pitch, the retake has a noticeably thinner, brighter timbre and lighter resonance on 'doctor's appointment' than the fuller voice in the reference."
+    },
+    {
+      "id": "take-11",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "ea6ba2e891e4ad2e098d7a9e94a4e68edfc606a050ae847463e4e551fd7c6208",
+      "receipt": "84405d6a90f7410ebc790f3d9b3534a505b87c0a5ba8e60569f361de2009e666",
+      "response_id": "resp_0054805096b5b1a5016b382c77167c87d1a9b62ad7b26bcb17",
+      "cost": 0.005792,
+      "seconds": 3.3347721667960286,
+      "usage": {
+        "input_tokens": 419,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 61,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 480
+      },
+      "decision": "accept",
+      "evidence": "The retake is higher and breathier, but the vowel shapes in \u201cdoctor\u2019s\u201d and the crisp articulation of \u201cappointment\u201d sound like the same speaker."
+    },
+    {
+      "id": "take-12",
+      "axis": "timing",
+      "model": "gpt-6.3-astra",
+      "request_hash": "e04c6f171f05e102ba06c42a12c1fe709cbd216a22efb1262da6f5a57930f50e",
+      "receipt": "81707a21e127636d43f6246db14b6b96eea44ef6b3db0b0201339442da058a34",
+      "response_id": "resp_0e417a1a3ec0511f016b382c79dfa487d28c5d20858f5e5d0e",
+      "cost": 0.005504,
+      "seconds": 2.348501540720463,
+      "usage": {
+        "input_tokens": 408,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 56,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 464
+      },
+      "decision": "reject",
+      "evidence": "The retake is a little quicker, but audible gaps break up \u201csurface\u201d and \u201cslick,\u201d making the rhythm choppy."
+    },
+    {
+      "id": "take-12",
+      "axis": "timing",
+      "model": "gemini-4-neon",
+      "request_hash": "adbf53b7733817f9eac5ad15d739b4f9e76591a2d54243430f9c38dd869bbc8b",
+      "receipt": "75e792d0f32c7c70a29869c12ae4a1c81d95b7ff3a40a8402797fc6153569ee2",
+      "response_id": "fCw4a_rbGrjAn88P96HeuA0",
+      "cost": 0.008304,
+      "seconds": 4.562239583116025,
+      "usage": {
+        "promptTokenCount": 643,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 1068,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 483
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 160
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 376,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is slightly faster but introduces abrupt gaps and choppy syllables in 'surface' and before 'slick', disrupting the natural rhythm."
+    },
+    {
+      "id": "take-13",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "d4025169acfc94d4912dde104b0ec3200b7d8f3325d2eaa7860b6afc80326d0b",
+      "receipt": "1dd90c7c5f0a057e678e74ac86aaa98ceb751bffb02751fad093694bffa8315e",
+      "response_id": "gSw4a6GlAsvmn88P_rzVwAE",
+      "cost": 0.010191,
+      "seconds": 10.985477666836232,
+      "usage": {
+        "promptTokenCount": 677,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1221,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 185
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 497,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake keeps the same voice and words while adding a subtle, natural lift in pitch that conveys a trace of delight."
+    },
+    {
+      "id": "take-13",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "2fcb114631a50d5af072a44940dde0a686fe123dbab6898b1bde41d096a74194",
+      "receipt": "a4df42788893560f24919e9e184fce388c7b7613165f66c73fda323912e48d60",
+      "response_id": "resp_0ffd4285cbd61218016b382c8bfb1887d080d303c4d3dbccb6",
+      "cost": 0.006752,
+      "seconds": 3.4874038752168417,
+      "usage": {
+        "input_tokens": 429,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 83,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 512
+      },
+      "decision": "reject",
+      "evidence": "The retake has a clipped false start on \u201cyou\u201d and a conspicuous upward flourish on \u201cafter all\u201d that goes beyond a trace of delight."
+    },
+    {
+      "id": "take-14",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "d8c385712484f725800b8b04551dd3990bc392005e60c2f99cbeef19fc9968cb",
+      "receipt": "0483671c070d0226fa56986eb3d650dcbdfba924b0ca7c5c8398e7e5dca24fec",
+      "response_id": "resp_03372dcb97ae0411016b382c8f56fc87d29408531dcd93730d",
+      "cost": 0.0064,
+      "seconds": 3.4981500413268805,
+      "usage": {
+        "input_tokens": 385,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 83,
+        "output_tokens_details": {
+          "reasoning_tokens": 35
+        },
+        "total_tokens": 468
+      },
+      "decision": "reject",
+      "evidence": "The retake drops into a conspicuously tense, breathy whisper that tightens further on \u201clocked,\u201d going beyond a trace of fear."
+    },
+    {
+      "id": "take-14",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "d6a6259a555a1987da4969a98c5b81a01c561ffe28d1ed36c54ebb2f486ba231",
+      "receipt": "2dd498f1ee011949fd666281355e61b737530ad5564a3eb22a8333eb61402c64",
+      "response_id": "kyw4a-RR4q2N2g_EwsyoDA",
+      "cost": 0.009345,
+      "seconds": 11.648576166946441,
+      "usage": {
+        "promptTokenCount": 600,
+        "candidatesTokenCount": 42,
+        "totalTokenCount": 1103,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 112
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 42
+          }
+        ],
+        "thoughtsTokenCount": 461,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake overshoots the subtle direction with an audible gasp and heavily trembling, breathless delivery."
+    },
+    {
+      "id": "take-15",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "07a96bd2d9920c6762c5e7c4db59461c20a50ea0719f6d21fb36d6bcbd549c7e",
+      "receipt": "e07f8945e72592b4b6bec06e79b9bc123f068dfeaf3f9c2de3fa40683c5981b7",
+      "response_id": "niw4a7mYJ4eF2OMP387X0AI",
+      "cost": 0.005877,
+      "seconds": 6.589349457994103,
+      "usage": {
+        "promptTokenCount": 664,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 923,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 176
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 208,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has a distinctly brighter timbre, different vowel resonance, and sharper articulation on 'tomorrow' and 'cold', indicating a different speaker."
+    },
+    {
+      "id": "take-15",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "a95951c35df107e749559d42cfcd579190a009c6ea1c9c47e826c766bacac081",
+      "receipt": "b01d4aebe88637ce3af6ec286ee2254aeaf5dea7f6f5003711265c42dfcb26fb",
+      "response_id": "resp_0faa0a4d23c7fb0d016b382ca5179c87d1b6b6c978bcbb0e0b",
+      "cost": 0.005704,
+      "seconds": 2.0814005001448095,
+      "usage": {
+        "input_tokens": 428,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 57,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 485
+      },
+      "decision": "reject",
+      "evidence": "The retake has a brighter, more nasal timbre and distinctly different vowel shaping on \u201ctomorrow\u201d and \u201ccold,\u201d beyond the pitch change."
+    },
+    {
+      "id": "take-16",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "ebfa462f24551964d2b2a6467567dc900808b81791673fc803309ccf42fa3c11",
+      "receipt": "2e4306f28bff7cc7f74ac255ef68af2ef2180107857df72f142c6ce706b2ad5b",
+      "response_id": "resp_0a08c90afc126cb0016b382ca7524c87d081d7f3f32f7320e3",
+      "cost": 0.008352,
+      "seconds": 5.162021042313427,
+      "usage": {
+        "input_tokens": 409,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 127,
+        "output_tokens_details": {
+          "reasoning_tokens": 74
+        },
+        "total_tokens": 536
+      },
+      "decision": "reject",
+      "evidence": "The retake has a pleasantly subtle lift on \u201cbirthday,\u201d but its brighter, thinner timbre and lighter vowel sounds through \u201cafter all\u201d sound like a different voice."
+    },
+    {
+      "id": "take-16",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "977e2a9749a3e2bde74171d4c127f15679b48c7fa7b190ea3f3dcee5f9480a4d",
+      "receipt": "bbd009a537dd48bb30a5822b8859275d71d1ad3b6b92199b28d28a7e0988d872",
+      "response_id": "rCw4a-OiNvOe2OMPn8L4wA0",
+      "cost": 0.008163,
+      "seconds": 9.428065583109856,
+      "usage": {
+        "promptTokenCount": 646,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 1061,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 490
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 156
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 371,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake uses a noticeably different voice timbre and articulation, failing to keep the same voice as the reference."
+    },
+    {
+      "id": "take-17",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "c3a491df242edaa4b2a6e4bd9988aa8772c101f0dd7f74f4c2271e7e58478ae3",
+      "receipt": "a116bdc925b996bdf434d5c1934c4ef99ba7e813cf7d042d54d8bca179eaaf82",
+      "response_id": "tiw4a-U58J_Q8Q_R8Mgg",
+      "cost": 0.018741,
+      "seconds": 10.493880374822766,
+      "usage": {
+        "promptTokenCount": 687,
+        "candidatesTokenCount": 68,
+        "totalTokenCount": 1799,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 491
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 196
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 68
+          }
+        ],
+        "thoughtsTokenCount": 1044,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "Even accounting for the louder angry delivery, the retake has a noticeably brighter, thinner, and more nasal resonance on 'exactly' and 'happened' than the warmer, huskier reference voice, sounding like a different speaker."
+    },
+    {
+      "id": "take-17",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "0649a4e798f2d2292857487c4ccfb7dadfea0c023aaa542156863b418ed2fb5b",
+      "receipt": "32964d3ff07b0b5d02dc8a8f839980dc67c7d70cc8498167b8362e22a8e5fb3c",
+      "response_id": "resp_082ed3004df8a69f016b382cc0590487d1a00abf8017e02085",
+      "cost": 0.006304,
+      "seconds": 2.835020083002746,
+      "usage": {
+        "input_tokens": 433,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 71,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 504
+      },
+      "decision": "accept",
+      "evidence": "The brighter, more forceful retake retains the same vowel shapes in \u201cexactly\u201d and the distinctive clipped articulation of \u201cwhat happened.\u201d"
+    },
+    {
+      "id": "take-18",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "09495a0f8989568147983a39b813ed7ae9294053e8021d1aad2c64ab02079f2a",
+      "receipt": "542fd114bd04f7621da72ae413c87e2c6b68de6942eca1b14ebe922e6ca60dbd",
+      "response_id": "resp_0fcd715a14032a76016b382cc32c2087d0a507174d626afcfa",
+      "cost": 0.005792,
+      "seconds": 2.8936346252448857,
+      "usage": {
+        "input_tokens": 404,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 64,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 468
+      },
+      "decision": "reject",
+      "evidence": "The drawn-out stress on \u201ctake\u201d and the pointed pause before \u201cagain\u201d make the resentment more conspicuous than a conversational trace."
+    },
+    {
+      "id": "take-18",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "c8f312a2e0f1b2dc9716d0d240cf8f584dd9b4b2fcd6e2c4706e3f0f4e9b48b8",
+      "receipt": "4394e2e4b03f77afac3516ff4cec382273a4f2e73808460bf328428225cc07b5",
+      "response_id": "xyw4a4LCBePGjdoPsuPp6Qk",
+      "cost": 0.010746,
+      "seconds": 7.9755606250837445,
+      "usage": {
+        "promptTokenCount": 632,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 1222,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 143
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 540,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake overshoots the subtle direction with overly slow, choppy pacing and a conspicuous pause before again that sounds staged rather than conversational."
+    },
+    {
+      "id": "take-19",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "abada4c737416b8c29c660e65e8638e4ae56a2727f89e741768465dd8cfc9144",
+      "receipt": "b22b2728638b02f174157c6e320601dfe6e1ad04b37e065ffdb7f7a58f2c6d75",
+      "response_id": "ziw4a7H3FJPKm9cPsbTuwQw",
+      "cost": 0.008289,
+      "seconds": 4.391704041976482,
+      "usage": {
+        "promptTokenCount": 643,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 1067,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 491
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 152
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 372,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has a much darker, heavier vocal timbre and looser articulation than the bright, crisp voice in the reference, sounding like a different speaker."
+    },
+    {
+      "id": "take-19",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "aae38bd1dd97c4ff862f5254018dc68f21d4249dd9c0a82afafb38c36d295a7c",
+      "receipt": "4ea703440f06404e6b3a29c645efe9201b64f138480ac90f8b3ff7fe55693a8c",
+      "response_id": "resp_0e341ee04fc76641016b382cd2eb3887d297a22e615a59001a",
+      "cost": 0.006152,
+      "seconds": 3.202020207885653,
+      "usage": {
+        "input_tokens": 409,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 20
+        },
+        "total_tokens": 481
+      },
+      "decision": "reject",
+      "evidence": "The retake has a much huskier, more muffled timbre and less distinct vowels in \u201cmy way\u201d and \u201cmeeting,\u201d beyond the pitch change."
+    },
+    {
+      "id": "take-20",
+      "axis": "identity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "1df761aaea2965ef93870dc1475c88f71bc8422cb8a1d2545f8efbb8c67b9780",
+      "receipt": "692f98bbc3324ec01f5dcba3a0ab92759464a674cd84fb36a0e38ee48b24a211",
+      "response_id": "resp_05539ca1a8c68dd5016b382cd5b99c87d2b0960de22b47fe71",
+      "cost": 0.006104,
+      "seconds": 3.3568644169718027,
+      "usage": {
+        "input_tokens": 413,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 70,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 483
+      },
+      "decision": "accept",
+      "evidence": "The brighter, quicker retake retains the same vowel shapes in \u201cforget\u201d and the distinctive crisp articulation of \u201cjacket.\u201d"
+    },
+    {
+      "id": "take-20",
+      "axis": "identity",
+      "model": "gemini-4-neon",
+      "request_hash": "179aa72aa23b9b04d3b3ad8a130acb53150757f755fed5a5bd0425800479146c",
+      "receipt": "3654cc20ed8950d1ef6b7989a1565fdec6333202fc80b191e8ad44af2fbdf270",
+      "response_id": "2Sw4a6ejEJ7F0PEPvIPemAM",
+      "cost": 0.013515,
+      "seconds": 7.878940874710679,
+      "usage": {
+        "promptTokenCount": 650,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 1421,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 162
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 56
+          }
+        ],
+        "thoughtsTokenCount": 715,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "Beyond the higher pitch, the retake has a noticeably thinner, brighter timbre and more fronted vowel resonance on don't and jacket that do not match the reference speaker."
+    },
+    {
+      "id": "take-21",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "8a188ba2da498c1a5647aedac0cf0257575ad8215ba083b65134542caf3b90df",
+      "receipt": "fd0eda626826a8f1d3d03be362c0d34dcd78af219245936f929ffb947f7986be",
+      "response_id": "4Sw4a6qkDK6Dm9cPu-G-mQ8",
+      "cost": 0.007311,
+      "seconds": 8.508300917223096,
+      "usage": {
+        "promptTokenCount": 617,
+        "candidatesTokenCount": 48,
+        "totalTokenCount": 981,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 490
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 127
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 48
+          }
+        ],
+        "thoughtsTokenCount": 316,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake uses an overly trembling, theatrical delivery on 'door was locked' that overshoots a subtle trace of fear."
+    },
+    {
+      "id": "take-21",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "b8b50d1a0fba815838e62987b2aa7724a98f7ffdffddc2f9d1f9dc412575c0fd",
+      "receipt": "35533f51f09b406138e473abca715f7e2c92f89366e54834265cb37d8f4e4d1b",
+      "response_id": "resp_0a912b1a4dcddac4016b382ce97b6487d0b0738464effb5b97",
+      "cost": 0.005824,
+      "seconds": 3.209683333989233,
+      "usage": {
+        "input_tokens": 393,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 460
+      },
+      "decision": "reject",
+      "evidence": "The retake sounds breathlessly alarmed from the opening, with a conspicuous tremble and emphatic rise on \u201clocked\u201d that overshoot a trace of fear."
+    },
+    {
+      "id": "take-22",
+      "axis": "intensity",
+      "model": "gpt-6.3-astra",
+      "request_hash": "c4df1c1f95eeff096743ca0ebd5a92d997089e5e3d2766ec37f571c978001e24",
+      "receipt": "6ad1d718a124b2791e3bf7e07eb16342400cad632ee7488be70bd29fa5392dd9",
+      "response_id": "resp_00c46e640d77d915016b382cecb60c87d1baabcb272ba982ea",
+      "cost": 0.005544,
+      "seconds": 2.6037061670795083,
+      "usage": {
+        "input_tokens": 443,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 50,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 493
+      },
+      "decision": "accept",
+      "evidence": "The retake eases the sharp attack on \u201cIt's\u201d and the forceful stress on \u201celeven,\u201d with less bite even on the final \u201co'clock.\u201d"
+    },
+    {
+      "id": "take-22",
+      "axis": "intensity",
+      "model": "gemini-4-neon",
+      "request_hash": "ca20768b9bb32e2bbaea4f72ff16ac37d926737a36704adf6c8f0498e03ea32d",
+      "receipt": "cb7d2bb8fb603822b64689f77393bf7154f5f1bda2c675ad6fdc1353ae5550c8",
+      "response_id": "7yw4a8ngHNmH0PEPrp_dkQk",
+      "cost": 0.006411,
+      "seconds": 4.386747833807021,
+      "usage": {
+        "promptTokenCount": 702,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 989,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 496
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 206
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 234,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake dials back the shouting and harsh vocal strain of the reference, delivering a noticeably calmer yet still irritated tone."
+    },
+    {
+      "id": "take-23",
+      "axis": "acting",
+      "model": "gemini-4-neon",
+      "request_hash": "a33808e9833587e1ea374ceb32c54ab0be6a927c9b18a01d0a386440c5c6e96a",
+      "receipt": "cafe40c268e39024ff60a380afe95aae9a63549a530efc284dfc4778a141e44a",
+      "response_id": "8yw4a8iDOtPLjdoPvKmM6Qk",
+      "cost": 0.0075,
+      "seconds": 4.672499374952167,
+      "usage": {
+        "promptTokenCount": 610,
+        "candidatesTokenCount": 60,
+        "totalTokenCount": 988,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 489
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 121
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 60
+          }
+        ],
+        "thoughtsTokenCount": 318,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "Same voice and words; a slight pause after 'take' and a slightly heavier, tighter delivery on 'late shift again' convey a subtle trace of resentment while remaining natural and conversational."
+    },
+    {
+      "id": "take-23",
+      "axis": "acting",
+      "model": "gpt-6.3-astra",
+      "request_hash": "0672cf605f9ac5940e988f32f37322bea8cfe2ec44e5ff649bfbb5cda67a1139",
+      "receipt": "7a14f3a216260e209599b738498d8263a7ff41e99df8c557ec7e414988fd9d99",
+      "response_id": "resp_000143d845a48fa3016b382cf8711087d096a1ab4821ae4edc",
+      "cost": 0.006088,
+      "seconds": 2.8917534588836133,
+      "usage": {
+        "input_tokens": 386,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 461
+      },
+      "decision": "accept",
+      "evidence": "The same clear voice hesitates slightly after \u201ctake\u201d and gives \u201cagain\u201d a faintly weary edge without losing the conversational tone."
+    },
+    {
+      "id": "take-24",
+      "axis": "timing",
+      "model": "gpt-6.3-astra",
+      "request_hash": "fd20620596335469f0431e2d202095bff3dff1036902fa2345c6824658a0a886",
+      "receipt": "b6602e2cec34b625f79816296b5b4fcdac07a8a2954515dde1914596c916ebff",
+      "response_id": "resp_0ea97bc222cbd094016b382cfb4f5887d0a190d760cc57cc1b",
+      "cost": 0.005496,
+      "seconds": 2.871625500265509,
+      "usage": {
+        "input_tokens": 417,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 54,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 471
+      },
+      "decision": "reject",
+      "evidence": "The retake is quicker, but abrupt gaps after \u201cstop\u201d and within \u201cminutes\u201d make it sound chopped up."
+    },
+    {
+      "id": "take-24",
+      "axis": "timing",
+      "model": "gemini-4-neon",
+      "request_hash": "5031c8d3b6e9f817041046948fb584a33f39358367e6395b5406a6955ff18585",
+      "receipt": "3aaa756e084d51de992eaa0ac34fdd6902a527d62afe02aaa6635605fc4e6b86",
+      "response_id": "_iw4a96hGo7ujdoP1LKn0AY",
+      "cost": 0.009576,
+      "seconds": 5.2149695828557014,
+      "usage": {
+        "promptTokenCount": 652,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 1160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 164
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 454,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake introduces abrupt silent gaps and choppy splices after 'stop' and before 'minutes', breaking the natural rhythm."
+    }
+  ]
+}

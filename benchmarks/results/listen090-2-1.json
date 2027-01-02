@@ -1,0 +1,326 @@
+[
+  {
+    "clip": "8604ceada966431da5be5bf5336334e5ef4016df3dab7ee432eee0e177969263",
+    "model": "gemini-4-neon",
+    "receipt": "11df937546e2ad36774a133d9ab10a5bd47beba5755f696e2d46ab55ec852834",
+    "request_hash": "431e51447cc5a95143ac9d77f962d3be51c8003337b3cb6980a754fbd65b73e8",
+    "response_id": "i0E5a7y6MMGZ0PEP2cDlmQ8",
+    "usage": {
+      "promptTokenCount": 601,
+      "candidatesTokenCount": 127,
+      "totalTokenCount": 1242,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 518
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 83
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 127
+        }
+      ],
+      "thoughtsTokenCount": 514,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011418,
+    "seconds": 9.524201666936278,
+    "words": "reject",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "Words rejected due to a repeated word/stutter around 00:01 ('It- it stops'). Technical quality is acceptable with clear audio and no clipping, dropouts, or distortion. Plausibility is rejected because the delivery is fast and rushed with almost no pause between sentences, contradicting the brief to stay calm, clear, reassuring, and give an overwhelmed passenger room to take it in."
+  },
+  {
+    "clip": "e37ec15e0e685d63d8e820234a92daa99d2c778429e672fd0d1a7e909b600a83",
+    "model": "gemini-4-neon",
+    "receipt": "820ae9db61c8d4b8d01312e50b15ebdfb8d23948275ae5e4f684d216015fe736",
+    "request_hash": "75d961951d16687ff4cf47d95344e9edc67e30c1ce3a1d7e035d622cc269053d",
+    "response_id": "lUE5a5ePD5zWn88P186_mQw",
+    "usage": {
+      "promptTokenCount": 626,
+      "candidatesTokenCount": 74,
+      "totalTokenCount": 1204,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 524
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 102
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 74
+        }
+      ],
+      "thoughtsTokenCount": 504,
+      "serviceTier": "standard"
+    },
+    "cost": 0.010548,
+    "seconds": 9.759294624906033,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "Scripted words are spoken accurately with clean audio and no technical defects. The delivery starts tentatively on the first sentence, then shifts with a relieved breath into a warmer confirmation, fitting the brief."
+  },
+  {
+    "clip": "e80201ee6fb855b4c34dcb414960da69231ff6b779d04adac340471b5952ad05",
+    "model": "gemini-4-neon",
+    "receipt": "734afdf7be126fdeeb9b8cc946869d82e4ba51ba12604060827387e03a5ebc18",
+    "request_hash": "cb5d10276f982b378c354534b613f3f8d7cf192372310b844cbda2da8f1f1da0",
+    "response_id": "oEE5a-rlEYHdm9cPg_DlwQc",
+    "usage": {
+      "promptTokenCount": 691,
+      "candidatesTokenCount": 98,
+      "totalTokenCount": 1196,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 529
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 162
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 98
+        }
+      ],
+      "thoughtsTokenCount": 407,
+      "serviceTier": "standard"
+    },
+    "cost": 0.009648,
+    "seconds": 7.020118999760598,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "All scripted words are spoken accurately once without additions or omissions. The audio is clean with no clipping, dropouts, or distortion. The slight hesitation after 'The', audible breath before the second sentence, and slightly guarded yet matter-of-fact delivery plausibly convey trying to sound casual while letting nervousness slip through."
+  },
+  {
+    "clip": "9b6be1da76b73fe0a3011237f9d731c65e27482f1b51c36ff468f88967ba9cde",
+    "model": "gemini-4-neon",
+    "receipt": "811188291bdeb691481d4c57ae17d33d40605a09aaf921638bcf93d1593546b7",
+    "request_hash": "f513aed914a2f99fc6710c773d4b9623398281a9896d88851dd2c2b771df2f23",
+    "response_id": "pkE5a-vpA5jZjdoPpOSu4Ak",
+    "usage": {
+      "promptTokenCount": 639,
+      "candidatesTokenCount": 90,
+      "totalTokenCount": 1233,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 525
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 114
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 90
+        }
+      ],
+      "thoughtsTokenCount": 504,
+      "serviceTier": "standard"
+    },
+    "cost": 0.010827,
+    "seconds": 6.17879179213196,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker delivers the exact scripted line once with clean audio and no clipping, truncation, or distortion. The exasperated emphasis on 'moved' and 'Friday,' followed by an audible weary sigh and a flatter, controlled delivery of 'It's still in the same room,' plausibly conveys restrained frustration."
+  },
+  {
+    "clip": "2ca44ee9f31e1afabde6cbe9779e954f21e7f17408ca50fea0e8949d9db7cdb7",
+    "model": "gemini-4-neon",
+    "receipt": "4cfa0be4a2fb6297253a66342aa184b1691fb46aa64003a419078b45aee8ab7e",
+    "request_hash": "105cfa3c2904307d19b6fbe292d8f23a927dc2c751673d90f5a34f8ecb585b70",
+    "response_id": "rEE5a7n4D9uZn88P-cPHiAI",
+    "usage": {
+      "promptTokenCount": 753,
+      "candidatesTokenCount": 124,
+      "totalTokenCount": 2523,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 537
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 216
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 124
+        }
+      ],
+      "thoughtsTokenCount": 1646,
+      "serviceTier": "standard"
+    },
+    "cost": 0.028809,
+    "seconds": 14.675348666962236,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken clearly and exactly once. The recording is technically clean with no clipping, truncation, dropouts, or overt glitches. However, the delivery is completely flat, monotone, and mechanically choppy word-by-word (e.g., on 'photos on the table' and 'lake is on top'), conveying none of the audible loss or emotion required by the brief."
+  },
+  {
+    "clip": "38db037f4b1f3a4a1f8178c0463a364db11165439ea3da318b343ff907915a58",
+    "model": "gemini-4-neon",
+    "receipt": "5c0b0b368d3930d1c1b2d0bf0aadbba176f7674e5656b5feeac491602e224e3b",
+    "request_hash": "d4552e278b82dc95dd0f9cfd1e2b6ceeca72c88b565fbf335b85ea122fffa68f",
+    "response_id": "ukE5a8yzObyD0PEPoe2ekQQ",
+    "usage": {
+      "promptTokenCount": 627,
+      "candidatesTokenCount": 91,
+      "totalTokenCount": 1086,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 525
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 102
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 91
+        }
+      ],
+      "thoughtsTokenCount": 368,
+      "serviceTier": "standard"
+    },
+    "cost": 0.008766,
+    "seconds": 6.065722666680813,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "All scripted words are spoken accurately once without additions or omissions. The recording is clean with no clipping, distortion, truncation, or glitches. The delivery is brisk and slightly clipped, especially on 'I put it on your desk,' plausibly conveying an attempt to sound casual while letting subtle tension and nervousness slip through."
+  },
+  {
+    "clip": "5e8772b8ea2fc81fd08f52be383d637a041061a9c3c78bebb9d36d9f072fe65a",
+    "model": "gemini-4-neon",
+    "receipt": "b68c8f24eb66a6c2a9df3085cc00c08e799b3061764b60ef21201f28e095b4a9",
+    "request_hash": "3209a21e60ac01af56c698e6f73bb5b303c2fa3bc89d1d8d03607b3af46e22ff",
+    "response_id": "wUE5a-igBqDhjdoPsefQiAo",
+    "usage": {
+      "promptTokenCount": 666,
+      "candidatesTokenCount": 104,
+      "totalTokenCount": 1220,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 529
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 137
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 104
+        }
+      ],
+      "thoughtsTokenCount": 450,
+      "serviceTier": "standard"
+    },
+    "cost": 0.010308,
+    "seconds": 6.581991625018418,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken accurately once and the recording is technically clean without distortion or dropouts. However, the performance clearly contradicts the brief: the delivery is flat, slow, and monotone, with a heavy, weary sigh after 'list' that sounds bored or reluctant rather than genuinely delighted."
+  },
+  {
+    "clip": "cf25f04e6f766c3f3f40c0b1aa188adbf6697a61e1e9b84367760b07d91b9539",
+    "model": "gemini-4-neon",
+    "receipt": "a1f38093a4da29eba570ffaf7fac9ebb49cf7f2a21909182d58d0a66d786c4c5",
+    "request_hash": "830205d2a2c53efdfabc546237423fca6472e276d491cbca696e3040cbf138da",
+    "response_id": "x0E5a-u5Jp_j0PEPmoO74QQ",
+    "usage": {
+      "promptTokenCount": 631,
+      "candidatesTokenCount": 99,
+      "totalTokenCount": 1272,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 525
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 106
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 99
+        }
+      ],
+      "thoughtsTokenCount": 542,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011508,
+    "seconds": 6.240438332781196,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken accurately once with clean audio and no technical defects. However, the delivery clearly contradicts the brief: the speaker uses a bright, cheerful, and excited tone with an upbeat inflection on 'Friday' and enthusiastic energy on 'same room', sounding happy rather than frustrated while keeping their temper in check."
+  },
+  {
+    "clip": "22a0b2ff67e162db846334b77ec3d4750f369b0572aa6512f4905da64c42a704",
+    "model": "gemini-4-neon",
+    "receipt": "4ad1653f1c92768573e9f597f515aa0433d0b21e2635c9658728c17fc946cce9",
+    "request_hash": "a4c74dddf088fa3aba45cbb4194651086b3ba60c983f4d909565cbac3cacfb69",
+    "response_id": "zUE5a9WCOt_An88Ptp-Q-Q4",
+    "usage": {
+      "promptTokenCount": 630,
+      "candidatesTokenCount": 102,
+      "totalTokenCount": 1110,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 524
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 106
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 102
+        }
+      ],
+      "thoughtsTokenCount": 378,
+      "serviceTier": "standard"
+    },
+    "cost": 0.00909,
+    "seconds": 5.985303374938667,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "All scripted words are spoken accurately once with no additions or omissions. The recording is clean and clear with no clipping, truncation, or distortion. The actor starts quietly and tentatively on 'There's a light on upstairs,' then releases an audible sigh of relief before delivering 'I can see it from here' with a relieved, confirming tone, fitting the brief well."
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "engines": {
+    "elevenlabs/eleven-v4": "sarah",
+    "elevenlabs/eleven-v4-turbo": "sarah",
+    "gemini-3.8-flash-tts": "Kore"
+  },
+  "line": "Oh, you're here. I wasn't expecting you until tomorrow.",
+  "notes": {
+    "delighted": [
+      "Warm and delighted",
+      "Your closest friend has come home early.",
+      "Burst into delighted surprise, then welcome them with genuine warmth.",
+      "delighted, warmly surprised"
+    ],
+    "bored": [
+      "Dry and bored",
+      "This is the fourth routine appointment of a long day.",
+      "Sound dry, weary and bored. Make the effort of responding audible.",
+      "dry, bored, weary"
+    ],
+    "aloof": [
+      "Aloof",
+      "Someone wants to make up after an argument. You want distance.",
+      "Be cool and deliberately distant. Stay alert and withhold affection.",
+      "cold, aloof, dismissive"
+    ],
+    "sarcastic": [
+      "Sarcastic",
+      "They are hours late, again. Tomorrow is a pointed exaggeration.",
+      "Let the mock surprise turn into a sharp sarcastic dig on tomorrow.",
+      "sarcastic, mocking surprise"
+    ],
+    "terrified": [
+      "Terrified",
+      "The person you escaped has found your hiding place.",
+      "Let the shock catch your breath. You are terrified and struggling to speak.",
+      "terrified, trembling voice"
+    ],
+    "furious": [
+      "Furious but controlled",
+      "Someone who betrayed you just walked into your office.",
+      "Barely contain your fury. Let the anger cut through without shouting.",
+      "seething, controlled anger"
+    ],
+    "heartbroken": [
+      "Heartbroken",
+      "Your former partner is here to collect the last of their belongings.",
+      "Sound heartbroken. Your composure starts to break as the sentence ends.",
+      "heartbroken, voice breaking"
+    ],
+    "deceptive": [
+      "Nervously deceptive",
+      "You were caught searching their desk and need an excuse.",
+      "Bluff your way through an awkward lie. Let nervous hesitation give you away.",
+      "nervous, awkwardly pretending"
+    ],
+    "irritated": [
+      "Polite with irritation",
+      "A difficult guest arrived a day early. You must be a gracious host.",
+      "Keep the welcome polite throughout. Let a trace of irritation slip through at the end.",
+      "polite, thinly veiled irritation"
+    ],
+    "afraid": [
+      "Confident with fear",
+      "A dangerous rival surprised you. You need them to think you are in control.",
+      "Project calm confidence. Let one small breath or tremor betray the fear underneath.",
+      "confident, barely hiding fear"
+    ],
+    "disappointed": [
+      "Enthusiastic with disappointment",
+      "A friend has interrupted your last evening alone. You want them to feel welcome.",
+      "Greet them enthusiastically. Let a brief dip reveal disappointment, then recover the smile.",
+      "enthusiastic, masking disappointment"
+    ],
+    "flat": [
+      "Flat or emotionless",
+      "A sound check.",
+      "Read mechanically with no feeling, inflection or reaction.",
+      "monotone, emotionless"
+    ],
+    "neutral": [
+      "Neutral reference",
+      "A routine exchange at work.",
+      "Use your ordinary conversational voice. No strong emotion.",
+      "neutral, conversational"
+    ]
+  },
+  "labels": {
+    "delighted": "Warm and delighted",
+    "bored": "Dry and bored",
+    "aloof": "Aloof",
+    "sarcastic": "Sarcastic",
+    "terrified": "Terrified",
+    "furious": "Furious but controlled",
+    "heartbroken": "Heartbroken",
+    "deceptive": "Nervously deceptive",
+    "irritated": "Polite with irritation",
+    "afraid": "Confident with fear",
+    "disappointed": "Enthusiastic with disappointment",
+    "flat": "Flat or emotionless",
+    "other": "Something else",
+    "unclear": "Unclear"
+  }
+}

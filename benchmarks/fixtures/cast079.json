@@ -1,0 +1,86 @@
+{
+  "roles": [
+    "A reserved, dry-witted night watch officer. Clipped and composed. Hide strong feelings.",
+    "A warm, playful night watch officer. Easy conversational rhythm. Let feelings show."
+  ],
+  "beats": [
+    [
+      "I left the light on.",
+      "An everyday matter-of-fact observation."
+    ],
+    [
+      "Wait. The floor is moving.",
+      "Quiet urgency. Warn your partner without shouting."
+    ],
+    [
+      "You came back for me.",
+      "Reunited after danger. Let relief come through."
+    ],
+    [
+      "I left the light on.",
+      "An everyday matter-of-fact observation."
+    ]
+  ],
+  "direct": {
+    "gemini-3.8-flash-tts": [
+      "Kore",
+      "Puck"
+    ],
+    "gpt-audio-1.5": [
+      "alloy",
+      "echo"
+    ],
+    "gemini-3.8-flash-lite-tts": [
+      "Kore",
+      "Puck"
+    ]
+  },
+  "router": {
+    "inworld/inworld-tts-2": [
+      "Ashley",
+      "Blake"
+    ],
+    "bytedance-seed/seed-tts-3-0": [
+      "multi_female_audiobookkaren_v3_uranus_bigtts",
+      "multi_male_glen_v3_uranus_bigtts"
+    ],
+    "qwen/qwen-audio-3.1-tts-plus": [
+      "longanlingxin_v3.1",
+      "xunanchuan_v3.1"
+    ],
+    "elevenlabs/eleven-v4": [
+      "sarah",
+      "george"
+    ],
+    "elevenlabs/eleven-v4-turbo": [
+      "sarah",
+      "george"
+    ],
+    "minimax/speech-2.8-hd": [
+      "English_CalmWoman",
+      "English_Trustworth_Man"
+    ],
+    "microsoft/mai-voice-2.1": [
+      "en-US-Harper:MAI-Voice-2.1",
+      "en-US-Ethan:MAI-Voice-2.1"
+    ],
+    "stepfun/stepaudio-3-tts": [
+      "elegantgentle-female",
+      "soft-spoken-gentleman"
+    ]
+  },
+  "tags": [
+    [
+      "dry",
+      "quietly, urgently",
+      "relieved, understated",
+      "dry"
+    ],
+    [
+      "warmly",
+      "concerned, quietly",
+      "relieved, smiling",
+      "warmly"
+    ]
+  ]
+}

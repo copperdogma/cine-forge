@@ -35,6 +35,2836 @@
 #   retired                      — do not retry without rewriting the plan itself
 
 evals:
+  - id: audio-acting-plausibility
+    name: Reasonable interpretations of acting direction
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Measure false acceptance, false rejection and uncertainty against blind director ratings.
+      Report judge behavior separately on plausible variations, boundary cases and contrast cues.
+      Never treat actor instructions as goldens for performed content.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score090.py
+    script: benchmarks/scripts/perform090.py
+    scorer: benchmarks/scripts/score090.py
+    golden: benchmarks/fixtures/perform090.json
+    test_cases: 27
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: director_agreement_rate
+      value: 1.0
+      note: Diagnostic ceiling on decisive director labels. Track false accepts and false rejects separately. Blind revision 82, seven decisive ratings.
+    scores:
+    - model: gpt-6.3-astra
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.571429
+        false_accept_rate: 0.750000
+        false_reject_rate: 0.000000
+        acting_accept_rate: 0.814815
+        dialogue_accept_rate: 0.851852
+        technical_accept_rate: 1.000000
+      latency_ms: 4095.717
+      cost_usd: 0.007629333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio090-freeze
+      result_file: benchmarks/results/score090.json
+      note: Acceptance over 27 reviews. Director calibration on 7 decisive ratings (4 No, 3 Yes), excluding 2 Unsure. See perform090-director.json and attempt 090.
+    - model: gemini-4-neon
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.714286
+        false_accept_rate: 0.250000
+        false_reject_rate: 0.333333
+        acting_accept_rate: 0.555556
+        dialogue_accept_rate: 0.888889
+        technical_accept_rate: 1.000000
+      latency_ms: 7202.488
+      cost_usd: 0.011399444
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio090-freeze
+      result_file: benchmarks/results/score090.json
+      note: Acceptance over 27 reviews. Director calibration on 7 decisive ratings (4 No, 3 Yes), excluding 2 Unsure. See perform090-director.json and attempt 090.
+    attempts:
+    - id: '090'
+      story: attempts/090-plausibility.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra and gemini-4-neon
+      approach: Fixed scene briefs and three actor cues per scene. One clean take per scene in an enriched director sample.
+      result_file: benchmarks/results/score090.json
+  - id: audio-audience-recognition
+    name: Intended listener recognition on neutral dialogue
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Measure blind forced choice and audience probabilities across emotional contexts. Check dialogue, technical integrity and reasonable acting separately. See docs/evals/voice-performance.md for design and calibration.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score089.py
+    script: benchmarks/scripts/audience089.py
+    scorer: benchmarks/scripts/score089.py
+    golden: benchmarks/fixtures/audience089.json
+    test_cases: 12
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: recognition_rate
+      value: 1.0
+      note: Diagnostic ceiling for recovering assigned audience. A mismatch alone cannot identify acting or judge error.
+    scores:
+    - model: gpt-6.3-astra · forced · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        recognition_rate: 0.583333
+      latency_ms: 4288.814
+      cost_usd: 0.006428000
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Recognition over 12. Director comparison over nine selected takes at blind revision 18 in benchmarks/results/perform089-director.json. See attempt 089.
+    - model: gpt-6.3-astra · probability · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        mean_director_probability: 0.437778
+        recognition_rate: 0.583333
+        mean_target_probability: 0.341667
+      latency_ms: 5666.143
+      cost_usd: 0.008239333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Recognition over 12. Director comparison over nine selected takes at blind revision 18 in benchmarks/results/perform089-director.json. See attempt 089.
+    - model: gpt-6.3-astra · quality · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        words_accept_rate: 1.000000
+        technical_accept_rate: 1.000000
+        plausible_accept_rate: 1.000000
+      latency_ms: 3816.528
+      cost_usd: 0.007254000
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Full 12-condition matrix. Brief-aware acceptance is separate from blind listener recognition. See attempt 089.
+    - model: gemini-4-neon · forced · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        recognition_rate: 0.500000
+      latency_ms: 10146.133
+      cost_usd: 0.019133250
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Recognition over 12. Director comparison over nine selected takes at blind revision 18 in benchmarks/results/perform089-director.json. See attempt 089.
+    - model: gemini-4-neon · probability · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        mean_director_probability: 0.395556
+        recognition_rate: 0.500000
+        mean_target_probability: 0.328333
+      latency_ms: 11176.465
+      cost_usd: 0.021032750
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Recognition over 12. Director comparison over nine selected takes at blind revision 18 in benchmarks/results/perform089-director.json. See attempt 089.
+    - model: gemini-4-neon · quality · 089
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        words_accept_rate: 1.000000
+        technical_accept_rate: 1.000000
+        plausible_accept_rate: 1.000000
+      latency_ms: 9072.183
+      cost_usd: 0.010139500
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio089-freeze
+      result_file: benchmarks/results/score089.json
+      note: Full 12-condition matrix. Brief-aware acceptance is separate from blind listener recognition. See attempt 089.
+    - model: gpt-6.3-astra · original · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.222222
+        recognition_rate: 0.333333
+        decisive_rate: 0.333333
+        unsure_rate: 0.666667
+      latency_ms: 4539.172
+      cost_usd: 0.006328000
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gemini-4-neon · original · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.111111
+        recognition_rate: 0.222222
+        decisive_rate: 0.222222
+        unsure_rate: 0.777778
+      latency_ms: 13470.012
+      cost_usd: 0.024568333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gpt-6.3-astra · forced · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        recognition_rate: 0.444444
+        decisive_rate: 1.000000
+        unsure_rate: 0.000000
+      latency_ms: 4642.058
+      cost_usd: 0.006706667
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gemini-4-neon · forced · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        recognition_rate: 0.444444
+        decisive_rate: 1.000000
+        unsure_rate: 0.000000
+      latency_ms: 10729.686
+      cost_usd: 0.018905333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gpt-6.3-astra · probability · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.444444
+        recognition_rate: 0.444444
+        decisive_rate: 1.000000
+        unsure_rate: 0.000000
+        director_mass: 0.353333
+        director_brier: 0.628200
+      latency_ms: 6432.471
+      cost_usd: 0.008412444
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gemini-4-neon · probability · 088
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        director_agreement_rate: 0.555556
+        recognition_rate: 0.444444
+        decisive_rate: 1.000000
+        unsure_rate: 0.000000
+        director_mass: 0.338889
+        director_brier: 0.666800
+      latency_ms: 11981.255
+      cost_usd: 0.022412333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio088-freeze
+      result_file: benchmarks/results/score088.json
+      note: Frozen 087 intact subset only. Agreement is with blind director revision 17. Recognition is against the actor instruction. Reproduce via benchmarks/scripts/score088.py.
+    - model: gpt-6.3-astra
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        dialogue_integrity_rate: 0.75
+        recognition_rate: 0.222222
+        unsure_rate: 0.666667
+        joint_rate: 0.000000
+      latency_ms: 4404.471
+      cost_usd: 0.006450667
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio087-freeze
+      result_file: benchmarks/results/perform087.json
+      note: Recognition on nine intact takes, latency and cost over all twelve. Separate director agreement 2/9 at blind revision 17 in benchmarks/results/perform087-director.json. See attempt 087.
+    - model: gemini-4-neon
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        dialogue_integrity_rate: 0.75
+        recognition_rate: 0.000000
+        unsure_rate: 1.000000
+        joint_rate: 0.000000
+      latency_ms: 12686.545
+      cost_usd: 0.023564500
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio087-freeze
+      result_file: benchmarks/results/perform087.json
+      note: Recognition on nine intact takes, latency and cost over all twelve. Separate director agreement 0/9 at blind revision 17 in benchmarks/results/perform087-director.json. See attempt 087.
+    - model: gpt-6.3-astra
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognition_rate: 0.000000
+        unsure_rate: 0.916667
+        joint_rate: 0.000000
+      latency_ms: 4859.750
+      cost_usd: 0.006552667
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio086-freeze
+      result_file: benchmarks/results/perform086.json
+      note: Medium, one recording per request. Joint rate shared across the two listeners. Human ratings separate.
+    - model: gemini-4-neon
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognition_rate: 0.000000
+        unsure_rate: 1.000000
+        joint_rate: 0.000000
+      latency_ms: 11219.853
+      cost_usd: 0.020469250
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio086-freeze
+      result_file: benchmarks/results/perform086.json
+      note: Medium, one recording per request. Joint rate shared across the two listeners. Human ratings separate.
+    attempts:
+    - id: '089'
+      story: attempts/089-contexts.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra and gemini-4-neon
+      approach: Forced audience choice and independent probabilities across three emotions and four audiences, plus separate brief-aware checks.
+      result_file: benchmarks/results/score089.json
+    - id: '088'
+      story: attempts/088-audience-prompts.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra and gemini-4-neon
+      approach: Fresh original, forced choice and probability judgments across the nine intact recordings. Compare with the blind director separately from direction.
+      result_file: benchmarks/results/score088.json
+    - id: '087'
+      story: attempts/087-audience.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra and gemini-4-neon
+      approach: Text-screened observations with four intended listeners per line. Hidden assignment, isolated reviews and blind director sample.
+      result_file: benchmarks/results/perform087.json
+    - id: '086'
+      story: attempts/086-audience.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra and gemini-4-neon
+      approach: Four intended listeners per fixed line and voice. Hidden assignment, isolated reviews and blind director sample.
+      result_file: benchmarks/results/perform086.json
+  - id: audio-emotional-range
+    name: Emotional range on neutral text
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Each preset delivers identical neutral words six ways. Both listeners must hear the requested emotion at the requested strength.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task range
+    script: benchmarks/scripts/perform084.py
+    scorer: benchmarks/scripts/score084.py
+    golden: benchmarks/fixtures/perform084.json
+    test_cases: 12
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: joint_rate
+      value: 1.0
+      note: Both judges must pass the task. Human review is separate and deliberately selected.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.666667
+        intensity_rate: 0.250000
+        joint_rate: 0.250000
+      latency_ms: 3001.039
+      cost_usd: 0.012133333
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.500000
+        intensity_rate: 0.250000
+        joint_rate: 0.250000
+      latency_ms: 1378.986
+      cost_usd: 0.005646667
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.833333
+        intensity_rate: 0.166667
+        joint_rate: 0.166667
+      latency_ms: 3427.486
+      cost_usd: 0.002963500
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.666667
+        intensity_rate: 0.083333
+        joint_rate: 0.083333
+      latency_ms: 2852.838
+      cost_usd: 0.011853333
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.750000
+        intensity_rate: 0.166667
+        joint_rate: 0.166667
+      latency_ms: 1482.922
+      cost_usd: 0.006126667
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognized_rate: 0.666667
+        intensity_rate: 0.166667
+        joint_rate: 0.166667
+      latency_ms: 3683.455
+      cost_usd: 0.003549500
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    attempts:
+    - id: '085'
+      story: attempts/085-misses.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Fresh lines with separate actor and director prompts and matched-register speaker comparisons.
+      result_file: benchmarks/results/perform085.json
+    - id: '084'
+      story: attempts/084-separated.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Independent listening tasks, separate case sets and a nine-card director sample.
+      result_file: benchmarks/results/perform084.json
+  - id: audio-directorial-adherence
+    name: Directorial adherence in context
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Both listeners must accept the scene-specific brief and dialogue integrity. Judge meaning in context, including a deliberately straight reading.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task direction
+    script: benchmarks/scripts/perform084.py
+    scorer: benchmarks/scripts/score084.py
+    golden: benchmarks/fixtures/perform084.json
+    test_cases: 6
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: joint_rate
+      value: 1.0
+      note: Both judges must pass the task. Human review is separate and deliberately selected.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.833333
+        integrity_rate: 1.000000
+        joint_rate: 0.833333
+      latency_ms: 3616.316
+      cost_usd: 0.014613333
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.833333
+        integrity_rate: 1.000000
+        joint_rate: 0.833333
+      latency_ms: 1586.186
+      cost_usd: 0.007306667
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.666667
+        integrity_rate: 1.000000
+        joint_rate: 0.666667
+      latency_ms: 3661.334
+      cost_usd: 0.004004333
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.833333
+        integrity_rate: 1.000000
+        joint_rate: 0.833333
+        alternate_joint_accept_rate: 0.166667
+        alternate_joint_reject_rate: 0.666667
+      latency_ms: 3249.727
+      cost_usd: 0.012226667
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.833333
+        integrity_rate: 1.000000
+        joint_rate: 0.833333
+        alternate_joint_accept_rate: 0.000000
+        alternate_joint_reject_rate: 0.666667
+      latency_ms: 1591.533
+      cost_usd: 0.006113333
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fit_rate: 0.666667
+        integrity_rate: 0.833333
+        joint_rate: 0.500000
+        alternate_joint_accept_rate: 0.166667
+        alternate_joint_reject_rate: 0.666667
+      latency_ms: 3527.666
+      cost_usd: 0.003326167
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    attempts:
+    - id: '085'
+      story: attempts/085-misses.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Fresh lines with separate actor and director prompts and matched-register speaker comparisons.
+      result_file: benchmarks/results/perform085.json
+    - id: '084'
+      story: attempts/084-separated.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Independent listening tasks, separate case sets and a nine-card director sample.
+      result_file: benchmarks/results/perform084.json
+  - id: audio-speaker-continuity
+    name: Speaker continuity across performances
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Both listeners must identify matched voices and different-voice controls across scenes. Report the two denominators separately.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task continuity
+    script: benchmarks/scripts/perform084.py
+    scorer: benchmarks/scripts/score084.py
+    golden: benchmarks/fixtures/perform084.json
+    test_cases: 4
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: joint_rate
+      value: 1.0
+      note: Both judges must pass the task. Human review is separate and deliberately selected.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 1.000000
+        switch_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 2392.298
+      cost_usd: 0.008600000
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 1.000000
+        switch_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 1201.683
+      cost_usd: 0.004260000
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 0.500000
+        switch_rate: 1.000000
+        joint_rate: 0.750000
+      latency_ms: 3245.278
+      cost_usd: 0.002527500
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio084-freeze
+      result_file: benchmarks/results/perform084.json
+      note: Mean per unique render. Selected director ratings separate in benchmarks/results/perform084-director.json revision 27. See 084 for limitations.
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 0.500000
+        switch_rate: 0.000000
+        joint_rate: 0.250000
+      latency_ms: 2461.246
+      cost_usd: 0.008880000
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 0.500000
+        switch_rate: 1.000000
+        joint_rate: 0.750000
+      latency_ms: 1271.179
+      cost_usd: 0.004320000
+      cost_estimated: false
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        same_rate: 1.000000
+        switch_rate: 0.000000
+        joint_rate: 0.500000
+      latency_ms: 3514.338
+      cost_usd: 0.003011000
+      cost_estimated: true
+      measured: '2027-01-02'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio085-freeze
+      result_file: benchmarks/results/perform085.json
+      note: 085 fresh scripts and preset pairs. Mean per unique render. See attempt 085 for replay and separate director calibration at blind revision 57.
+    attempts:
+    - id: '085'
+      story: attempts/085-misses.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Fresh lines with separate actor and director prompts and matched-register speaker comparisons.
+      result_file: benchmarks/results/perform085.json
+    - id: '084'
+      story: attempts/084-separated.md
+      date: '2027-01-02'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4, Eleven v4 Turbo and Gemini 3.8 Flash TTS
+      approach: Independent listening tasks, separate case sets and a nine-card director sample.
+      result_file: benchmarks/results/perform084.json
+  - id: audio-broad-delivery
+    name: Broad emotional delivery
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Eight distinct emotional readings of the same sentence per stock voice.
+      Independent blind tone and acting votes followed by guided comparison to neutral.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score081.py
+    script: benchmarks/scripts/emotion081.py
+    scorer: benchmarks/scripts/score081.py
+    golden: benchmarks/fixtures/emotion081.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: strict_rate
+      value: 1.0
+      note: Require both listeners on all five axes. Human confirmation remains separate.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.625000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.375000
+        integrity_rate: 0.750000
+        strict_rate: 0.375000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.125000
+        director_action_reject_rate: 0.375000
+        director_direction_accept_rate: 0.500000
+        director_tone_match_rate: 0.375000
+      latency_ms: 1958.357
+      cost_usd: 0.006660000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.625000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.625000
+        integrity_rate: 0.750000
+        strict_rate: 0.375000
+        director_action_keep_rate: 0.375000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.375000
+        director_direction_accept_rate: 0.500000
+        director_tone_match_rate: 0.375000
+      latency_ms: 1171.728
+      cost_usd: 0.003330000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.375000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.875000
+        director_action_try_rate: 0.125000
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 0.875000
+        director_tone_match_rate: 0.625000
+      latency_ms: 3239.385
+      cost_usd: 0.002276000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: elevenlabs/eleven-v4 · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.250000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.000000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.750000
+        director_direction_accept_rate: 0.250000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2022.219
+      cost_usd: 0.005440000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.250000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.000000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.750000
+        director_direction_accept_rate: 0.250000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2022.219
+      cost_usd: 0.005440000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.750000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 0.750000
+      latency_ms: 2483.977
+      cost_usd: 0.008400000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.750000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.750000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 0.750000
+      latency_ms: 2483.977
+      cost_usd: 0.008400000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 0.000000
+        met_rate: 0.250000
+        integrity_rate: 0.250000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 941.641
+      cost_usd: 0.002730000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.500000
+        integrity_rate: 1.000000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 941.641
+      cost_usd: 0.002730000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.750000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.750000
+        director_voice_accept_rate: 0.750000
+      latency_ms: 1197.607
+      cost_usd: 0.004210000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.250000
+        integrity_rate: 0.250000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.750000
+        director_voice_accept_rate: 0.750000
+      latency_ms: 1197.607
+      cost_usd: 0.004210000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.500000
+        integrity_rate: 0.750000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.250000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 3228.106
+      cost_usd: 0.001929750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.250000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.500000
+        integrity_rate: 0.750000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.250000
+        director_action_try_rate: 0.250000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 3228.106
+      cost_usd: 0.001929750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.500000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.500000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.750000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 0.750000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 3078.001
+      cost_usd: 0.001983750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.500000
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.500000
+        integrity_rate: 0.750000
+        strict_rate: 0.250000
+        director_action_keep_rate: 0.750000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.250000
+        director_direction_accept_rate: 0.750000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 3078.001
+      cost_usd: 0.001983750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 4 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · front placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 1.000000
+        integrity_rate: 1.000000
+        no_drift_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 3836.940
+      cost_usd: 0.017440000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4 · middle placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.750000
+        no_drift_rate: 0.750000
+        joint_rate: 0.750000
+      latency_ms: 3785.614
+      cost_usd: 0.017440000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4-turbo · front placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 1.000000
+        integrity_rate: 1.000000
+        no_drift_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 1979.649
+      cost_usd: 0.008720000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4-turbo · middle placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.750000
+        no_drift_rate: 0.750000
+        joint_rate: 0.750000
+      latency_ms: 1950.644
+      cost_usd: 0.008720000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    attempts:
+    - id: '083'
+      story: attempts/083-placement.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo with George and Sarah
+      approach: Paired cue placement across longer dialogue. Director review discontinued. Script cues confound vocal sarcasm and speaker drift remains unconfirmed.
+      result_file: benchmarks/results/emotion083.json
+    - id: '082'
+      story: attempts/082-paired.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo, Gemini 3.8 Flash TTS
+      approach: Original and beat-specific acting cues, shared blind vote, baseline versus competing interpretations on identical audio.
+      result_file: benchmarks/results/emotion082.json
+    - id: '081'
+      story: attempts/081-emotion.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo, Gemini 3.8 Flash TTS
+      approach: Fixed voice, constant text, blind recognition and guided judgment with hidden controls.
+      result_file: benchmarks/results/emotion081.json
+  - id: audio-nuanced-delivery
+    name: Nuanced emotional delivery
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Three layered readings per stock voice. Both the surface emotion and the hidden feeling must be audible.
+      Independent blind tone and acting votes followed by guided comparison to neutral.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/score081.py
+    script: benchmarks/scripts/emotion081.py
+    scorer: benchmarks/scripts/score081.py
+    golden: benchmarks/fixtures/emotion081.json
+    test_cases: 3
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: strict_rate
+      value: 1.0
+      note: Require both listeners on all five axes. Human confirmation remains separate.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.000000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.000000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 1.000000
+        director_direction_accept_rate: 0.000000
+        director_tone_match_rate: 0.000000
+      latency_ms: 1845.437
+      cost_usd: 0.007226667
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.333333
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.000000
+        director_action_try_rate: 0.333333
+        director_action_reject_rate: 0.666667
+        director_direction_accept_rate: 0.333333
+        director_tone_match_rate: 0.000000
+      latency_ms: 1258.310
+      cost_usd: 0.003613333
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.666667
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.666667
+        director_action_try_rate: 0.333333
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 1.000000
+        director_tone_match_rate: 0.000000
+      latency_ms: 3137.812
+      cost_usd: 0.002093000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio081-freeze
+      result_file: benchmarks/results/emotion081.json
+      note: Mean synthesis cost and latency for this slice. See benchmarks/results/emotion081-director.json revision 340 for separate human ratings.
+    - model: elevenlabs/eleven-v4 · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 1717.690
+      cost_usd: 0.006080000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.000000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 1717.690
+      cost_usd: 0.006080000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.500000
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2310.745
+      cost_usd: 0.008320000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.000000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.500000
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2310.745
+      cost_usd: 0.008320000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.500000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.500000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 0.500000
+      latency_ms: 1004.895
+      cost_usd: 0.003020000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.500000
+        acting_rate: 1.000000
+        voice_rate: 0.000000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 0.500000
+      latency_ms: 1004.895
+      cost_usd: 0.003020000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.000000
+        met_rate: 0.000000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 0.500000
+      latency_ms: 1046.216
+      cost_usd: 0.004140000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4-turbo · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.000000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 0.500000
+      latency_ms: 1046.216
+      cost_usd: 0.004140000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · short cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.500000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.500000
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2556.848
+      cost_usd: 0.001246500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · short cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 0.500000
+        integrity_rate: 1.000000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.500000
+        director_action_reject_rate: 0.000000
+        director_direction_accept_rate: 0.500000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2556.848
+      cost_usd: 0.001246500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · rich cues · baseline judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2800.256
+      cost_usd: 0.001462500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: gemini-3.8-flash-tts · rich cues · revised judge prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        tone_rate: 0.000000
+        acting_rate: 1.000000
+        voice_rate: 0.500000
+        met_rate: 0.500000
+        integrity_rate: 0.500000
+        strict_rate: 0.000000
+        director_action_keep_rate: 0.500000
+        director_action_try_rate: 0.000000
+        director_action_reject_rate: 0.500000
+        director_direction_accept_rate: 1.000000
+        director_voice_accept_rate: 1.000000
+      latency_ms: 2800.256
+      cost_usd: 0.001462500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio082-freeze
+      result_file: benchmarks/results/emotion082.json
+      note: Paired pilot on 2 performances across two stock voices. Mean synthesis per take shared between judge prompts. See attempt 082. Shared human ratings in benchmarks/results/emotion082-director.json revision 320.
+    - model: elevenlabs/eleven-v4 · front placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.750000
+        no_drift_rate: 0.750000
+        joint_rate: 0.750000
+      latency_ms: 4312.860
+      cost_usd: 0.017160000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4 · middle placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 1.000000
+        integrity_rate: 1.000000
+        no_drift_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 4379.268
+      cost_usd: 0.017160000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4-turbo · front placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 0.750000
+        met_rate: 0.750000
+        integrity_rate: 0.750000
+        no_drift_rate: 0.750000
+        joint_rate: 0.750000
+      latency_ms: 1949.839
+      cost_usd: 0.008580000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    - model: elevenlabs/eleven-v4-turbo · middle placement · 083
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        acting_rate: 1.000000
+        voice_rate: 1.000000
+        met_rate: 1.000000
+        integrity_rate: 1.000000
+        no_drift_rate: 1.000000
+        joint_rate: 1.000000
+      latency_ms: 1742.377
+      cost_usd: 0.008580000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio083-freeze
+      result_file: benchmarks/results/emotion083.json
+      note: Four longer takes. Mean synthesis cost per take. See 083 for per-voice drift. Automated only. Director stopped review due to repetitive directions and script bias. No human validation.
+    attempts:
+    - id: '083'
+      story: attempts/083-placement.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo with George and Sarah
+      approach: Paired cue placement across longer dialogue. Director review discontinued. Script cues confound vocal sarcasm and speaker drift remains unconfirmed.
+      result_file: benchmarks/results/emotion083.json
+    - id: '082'
+      story: attempts/082-paired.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo, Gemini 3.8 Flash TTS
+      approach: Original and beat-specific acting cues, shared blind vote, baseline versus competing interpretations on identical audio.
+      result_file: benchmarks/results/emotion082.json
+    - id: '081'
+      story: attempts/081-emotion.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo, Gemini 3.8 Flash TTS
+      approach: Fixed voice, constant text, blind recognition and guided judgment with hidden controls.
+      result_file: benchmarks/results/emotion081.json
+  - id: audio-character-crossover
+    name: Character crossover and independent return
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Two voices play both personalities across four scenes. Require unanimous
+      voice continuity, sustained disposition and correct blind identification
+      for both roles plus same actor across roles. Human calibration is separate.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/listen080.py
+    script: benchmarks/scripts/crossover080.py
+    scorer: benchmarks/scripts/listen080.py
+    golden: benchmarks/fixtures/crossover080.json
+    test_cases: 2
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: crossover_rate
+      value: 1.0
+      note: Both voices must pass both roles. Acting, integrity and director confirmation also required.
+    scores:
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 1.0
+        fit_rate: 1.0
+        continuity_rate: 1.0
+        acting_rate: 1.0
+        integrity_rate: 1.0
+        same_actor_rate: 0.5
+        crossover_rate: 0.5
+        ready_rate: 0.5
+      latency_ms: 2082.008
+      cost_usd: 0.009340000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio080-freeze
+      result_file: benchmarks/results/continuity080.json
+      note: Mean per render across 16 calls. Listener costs separate. See blind revision 247 for director outcomes.
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.75
+        personality_rate: 0.5
+        fit_rate: 0.5
+        continuity_rate: 0.0
+        acting_rate: 0.75
+        integrity_rate: 1.0
+        same_actor_rate: 0.0
+        crossover_rate: 0.0
+        ready_rate: 0.0
+      latency_ms: 3235.142
+      cost_usd: 0.002518250
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio080-freeze
+      result_file: benchmarks/results/continuity080.json
+      note: Mean per render across 16 calls. Listener costs separate. See blind revision 247 for director outcomes.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 1.0
+        fit_rate: 1.0
+        continuity_rate: 1.0
+        acting_rate: 1.0
+        integrity_rate: 1.0
+        same_actor_rate: 0.5
+        crossover_rate: 0.5
+        ready_rate: 0.5
+      latency_ms: 1326.980
+      cost_usd: 0.004670000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio080-freeze
+      result_file: benchmarks/results/continuity080.json
+      note: Mean per render across 16 calls. Listener costs separate. See blind revision 247 for director outcomes.
+    - model: gemini-3.8-flash-lite-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.5
+        personality_rate: 0.25
+        fit_rate: 0.5
+        continuity_rate: 0.25
+        acting_rate: 0.75
+        integrity_rate: 0.5
+        same_actor_rate: 0.0
+        crossover_rate: 0.0
+        ready_rate: 0.0
+      latency_ms: 2500.588
+      cost_usd: 0.001714250
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio080-freeze
+      result_file: benchmarks/results/continuity080.json
+      note: Mean per render across 16 calls. Listener costs separate. See blind revision 247 for director outcomes.
+    - model: Director calibration / blind revision 247
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        fresh_keep_rate: 0.75
+        fresh_profile_identified_rate: 0.75
+        fresh_voice_accepted_rate: 0.875
+        ready_keep_precision: 1.0
+        ready_keep_recall: 0.666667
+        astra_fresh_personality_agreement: 0.8125
+        neon_fresh_personality_agreement: 0.8125
+      latency_ms: 0
+      cost_usd: 0
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio080-freeze
+      result_file: benchmarks/results/room080-blind.json
+      note: Offline director review. Per-reel readiness only. The director did not directly compare the same actor across reels. Earlier enriched sample scored separately.
+    attempts:
+    - id: '080'
+      story: attempts/080-crossover.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Eleven v4 and Turbo, Gemini 3.8 Flash TTS and Lite
+      approach: Matched roles across two voices, independent later return and blind listening with prior disagreements.
+      result_file: benchmarks/results/continuity080.json
+  - id: audio-character-continuity
+    name: Voice and personality across independent scenes
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Two four-recording roles with blind profile identification. Both listeners must
+      accept voice and personality and identify the requested disposition on each role.
+      Independent acting and integrity gates. No automatic casting authority.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/report079.py
+    script: benchmarks/scripts/listen079.py
+    scorer: benchmarks/scripts/report079.py
+    golden: benchmarks/fixtures/cast079.json
+    test_cases: 2
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: continuity_rate
+      value: 1.0
+      note: Both roles required. Require readiness on both and human confirmation before adoption.
+    scores:
+    - model: gemini-3.8-flash-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.5
+        personality_rate: 0.5
+        fit_rate: 0.5
+        continuity_rate: 0.5
+        acting_rate: 0.5
+        integrity_rate: 0.5
+        ready_rate: 0.5
+      latency_ms: 2362.244
+      cost_usd: 0.000731750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: gpt-audio-1.5
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 0.0
+        ready_rate: 0.0
+      latency_ms: 2222.479
+      cost_usd: 0.002733875
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: gemini-3.8-flash-lite-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.5
+        personality_rate: 0.5
+        fit_rate: 0.5
+        continuity_rate: 0.5
+        acting_rate: 0.5
+        integrity_rate: 1.0
+        ready_rate: 0.5
+      latency_ms: 1959.289
+      cost_usd: 0.000539750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: mistralai/voxtral-mini-tts-3-1
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 1.0
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 876.307
+      cost_usd: 0.000497250
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: fish-audio/drama-3
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.5
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 694.313
+      cost_usd: 0.001545000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: fish-audio/s3-pro
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.5
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 822.357
+      cost_usd: 0.002317500
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: inworld/inworld-tts-2
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 0.5
+        personality_rate: 0.0
+        fit_rate: 0.5
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 0.5
+        ready_rate: 0.0
+      latency_ms: 809.549
+      cost_usd: 0.000435000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: bytedance-seed/seed-tts-3-0
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.5
+        continuity_rate: 0.0
+        acting_rate: 0.5
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 1013.556
+      cost_usd: 0.000435000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: qwen/qwen-audio-3.1-tts-plus
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.5
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 1243.697
+      cost_usd: 0.000652500
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: elevenlabs/eleven-v4
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 1.0
+        fit_rate: 1.0
+        continuity_rate: 1.0
+        acting_rate: 1.0
+        integrity_rate: 1.0
+        ready_rate: 1.0
+      latency_ms: 1138.062
+      cost_usd: 0.002890000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: elevenlabs/eleven-v4-turbo
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 1.0
+        fit_rate: 0.5
+        continuity_rate: 0.5
+        acting_rate: 1.0
+        integrity_rate: 1.0
+        ready_rate: 0.5
+      latency_ms: 847.482
+      cost_usd: 0.001445000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: minimax/speech-2.8-hd
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 827.564
+      cost_usd: 0.002175000
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: microsoft/mai-voice-2.1
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 1126.231
+      cost_usd: 0.000478500
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: stepfun/stepaudio-3-tts
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 0.0
+        integrity_rate: 1.0
+        ready_rate: 0.0
+      latency_ms: 902.764
+      cost_usd: 0.000304500
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    - model: grok
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        voice_rate: 1.0
+        personality_rate: 0.0
+        fit_rate: 0.0
+        continuity_rate: 0.0
+        acting_rate: 1.0
+        integrity_rate: 0.5
+        ready_rate: 0.0
+      latency_ms: 430.231
+      cost_usd: 0.000581250
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio079-freeze
+      result_file: benchmarks/results/continuity079.json
+      note: Per generation request. Eight renders. See attempt 079 for listener spend and route limitations.
+    attempts:
+    - id: '079'
+      story: attempts/079-continuity.md
+      date: '2027-01-01'
+      status: measured
+      worker_model: GPT-6 Codex
+      subject_model: Stock voice generators on existing hosted routes
+      approach: Two contrasting roles and two independent blind audio listeners. Separate voice, personality, role fit, acting and integrity.
+      result_file: benchmarks/results/continuity079.json
+  - id: audio-independent-acceptability
+    name: Independent dialogue ratings and blind favourite selection
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Eight scenes with three individual performances each. Four repeated presentations
+      test stability independently of preference. The blind second pass measures selection.
+      See docs/evals/attempts/077-independent-acceptability.md for the human protocol.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/solo_room.py score
+    script: benchmarks/scripts/solo_room.py
+    scorer: benchmarks/scripts/solo_eval.py
+    golden: benchmarks/fixtures/solo077.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: selected_usable_rate
+      value: 1.0
+      note: Separately inspect false accepts, available alternatives, blind choices and repeat stability.
+    scores:
+    - model: Astra and Neon on frozen 076 performances
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        selected_usable_rate: 0.625
+        original_usable_rate: 0.625
+        available_usable_rate: 0.875
+        recognition_agreement: 0.75
+        decisive_favourite_agreement: 0.285714
+      latency_ms: 0
+      cost_usd: 0
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio077-freeze
+      result_file: benchmarks/results/solo077-blind.json
+      note: Offline blind revision 149. No new inference. Five false accepts, zero false rejects and one abstention. Autonomous signoff blocked.
+    - model: GPT-6.3 Astra / 078 original recognition only
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognition_agreement: 0.750000
+        false_accepts: 5
+        false_rejects: 0
+        unsure: 1
+      latency_ms: 3763.522
+      cost_usd: 0.139512
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio078-freeze
+      result_file: benchmarks/results/recognition078.json
+      note: Calibration only. Mean call latency and full 24-call cost. Original receipts reused from 076.
+    - model: GPT-6.3 Astra / 078 cues recognition only
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognition_agreement: 0.708333
+        false_accepts: 4
+        false_rejects: 3
+        unsure: 0
+      latency_ms: 5085.400
+      cost_usd: 0.194040
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio078-freeze
+      result_file: benchmarks/results/recognition078.json
+      note: Calibration only. Mean call latency and full 24-call cost. Original receipts reused from 076.
+    - model: GPT-6.3 Astra / 078 contrast recognition only
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        recognition_agreement: 0.708333
+        false_accepts: 4
+        false_rejects: 3
+        unsure: 0
+      latency_ms: 4365.567
+      cost_usd: 0.177456
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio078-freeze
+      result_file: benchmarks/results/recognition078.json
+      note: Calibration only. Mean call latency and full 24-call cost. Original receipts reused from 076.
+    - model: Astra paired recognition and Neon selection / 078 blind revision 136
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        selected_usable_rate: 0.75
+        original_usable_rate: 0.875
+        available_usable_rate: 1.0
+        recognition_agreement: 0.833333
+        baseline_recognition_agreement: 0.833333
+        decisive_favourite_agreement: 0.5
+        false_accepts: 1
+        false_rejects: 3
+      latency_ms: 0
+      cost_usd: 0
+      cost_estimated: false
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio078-freeze
+      result_file: benchmarks/results/solo078-blind.json
+      note: Offline human scoring only. First solo Keep and Try count as usable. Four sets later rejected in full. See 078 for provider costs.
+    attempts:
+    - id: '078'
+      story: attempts/078-recognition.md
+      date: '2027-01-01'
+      status: measured
+      approach: Compare audible evidence and competing interpretations on 077, then pair the cue prompt with the original on fresh audio.
+      worker_model: GPT-6 Codex
+      subject_model: gpt-6.3-astra
+      score_before: 0.75
+      score_after: 0.708333
+      latency_before: 3763.522
+      latency_after: 5085.400
+      cost_after: 0.194040
+      result_file: benchmarks/results/recognition078.json
+      note: Both challengers reduced false accepts by one but added three false rejects. No adoption. Fresh agreement tied at 20/24. See blind revision 136.
+  - id: audio-technical-076
+    name: Measured dialogue edits and audio integrity
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: Check paired pitch, duration, gain, gap, pause and PCM controls. Inspect generated audio separately.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/technical076.py
+    script: benchmarks/scripts/technical076.py
+    scorer: benchmarks/scripts/technical076.py
+    golden: benchmarks/fixtures/technical076.json
+    test_cases: 12
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: correct
+      value: 1.0
+      note: Require all controlled measurements.
+    scores:
+    - model: Local signal measurements
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        correct: 1.0
+        generated_valid: 1.0
+      latency_ms: 89.153
+      cost_usd: 0.0000000000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/technical076.json
+      note: Require all controlled measurements.
+  - id: audio-perception-076
+    name: Perceived voice continuity across deliveries
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: Compare predicted continuity with blind listener perception across emotion changes. Retain source identity separately.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score perception
+    script: benchmarks/scripts/calibration076.py
+    scorer: benchmarks/scripts/calibration076.py
+    golden: benchmarks/fixtures/perception076.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: agreement_gate
+      value: 1.0
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    scores:
+    - model: gemini-4-neon medium · perception
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 0.0
+        agreement: 0.25
+        false_accepts: 0
+        false_rejects: 6
+        unsure: 0
+      latency_ms: 7695.271
+      cost_usd: 0.0134028750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/perception076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    - model: gpt-6.3-astra medium · perception
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 0.0
+        agreement: 0.75
+        false_accepts: 0
+        false_rejects: 2
+        unsure: 0
+      latency_ms: 3310.115
+      cost_usd: 0.0055280000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/perception076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+  - id: audio-compliance-076
+    name: Audible compliance with dialogue direction
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: Compare predicted direction compliance with blind decisions on tempo and anger. Include overshoot and barely perceptible changes.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score compliance
+    script: benchmarks/scripts/calibration076.py
+    scorer: benchmarks/scripts/calibration076.py
+    golden: benchmarks/fixtures/compliance076.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: agreement_gate
+      value: 1.0
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    scores:
+    - model: gemini-4-neon medium · compliance
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 1.0
+        agreement: 1.0
+        false_accepts: 0
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 5271.69
+      cost_usd: 0.0078626250
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/compliance076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    - model: gpt-6.3-astra medium · compliance
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 0.0
+        agreement: 0.75
+        false_accepts: 2
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 2578.237
+      cost_usd: 0.0051840000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/compliance076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+  - id: audio-artistry-076
+    name: Director preference for dialogue acting
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: Predict strong personal preference for eight single reads. Local four or five stars is a development proxy for quality.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score artistry
+    script: benchmarks/scripts/calibration076.py
+    scorer: benchmarks/scripts/calibration076.py
+    golden: benchmarks/fixtures/artistry076.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: agreement_gate
+      value: 1.0
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    scores:
+    - model: gemini-4-neon medium · artistry
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 0.0
+        agreement: 0.625
+        false_accepts: 0
+        false_rejects: 3
+        unsure: 0
+      latency_ms: 5991.625
+      cost_usd: 0.0090232500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/artistry076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+    - model: gpt-6.3-astra medium · artistry
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        agreement_gate: 0.0
+        agreement: 0.75
+        false_accepts: 2
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 3007.441
+      cost_usd: 0.0049180000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/artistry076.json
+      note: No false accepts and at least seven of eight matches. Single director calibration.
+  - id: audio-iteration-076
+    name: Blind preference after autonomous dialogue iteration
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: Three directed performances per line with feedback and blind selection. Compare the first take with the selected take in a separate blind room.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_iteration076.py
+    script: benchmarks/scripts/iteration076.py
+    scorer: benchmarks/scripts/iteration_room.py
+    golden: benchmarks/fixtures/iteration076.json
+    test_cases: 8
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: director_win_rate
+      value: 0.625
+      note: Require five of eight wins and more wins than losses. Unchanged picks count as no gain.
+    scores:
+    - model: Astra feedback and Neon selection · blind director review
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        completed_scenes: 8
+        provider_calls: 56
+        changed_selections: 5
+        director_win_rate: 0.375
+        director_wins: 3
+        director_losses: 1
+        direction_wins: 2
+        acting_wins: 2
+        neither_total: 4
+        neither_unchanged: 3
+        without_accepted_take: 0
+      latency_ms: 3556.075
+      cost_usd: 0.0054389732
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio076-freeze
+      result_file: benchmarks/results/iteration076.json
+      note: Blind revision 71. Three wins, one loss, one neither on different takes. All three unchanged selections were also rejected.
+    attempts:
+    - id: '076'
+      story: attempts/076-iteration.md
+      date: '2027-01-01'
+      status: measured
+      approach: Signal controls, three listener calibrations and blind comparison after two directed revisions.
+      worker_model: Codex
+      subject_model: Google Flash TTS, GPT-Audio 1.5, Astra and Neon
+      cost_after: 0.671932500
+      result_file: benchmarks/results/iteration076.json
+      note: Total across all five evaluations. Blind threshold missed.
+      diagnostic_result_file: benchmarks/results/iteration076-blind.json
+      score_after: 0.375
+  - id: audio-blind-direction
+    name: Blind direction, voice continuity and timing
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Matched or misleading levels on new performances. Eight known actor pairs,
+      four timing edits, four provisional intensity labels and eight generated
+      performances for local blind listening. No aggregate accuracy or acting key.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_direction.py
+    script: benchmarks/scripts/listen_direction.py
+    scorer: benchmarks/scripts/report_direction.py
+    golden: benchmarks/fixtures/listening075.json
+    test_cases: 24
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: control_gate
+      value: 1.0
+      note: No missed swaps or abstentions, at most one same actor rejected and perfect timing and intensity controls. Requires separate human review.
+    scores:
+    - model: gemini-4-neon medium · direction prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        control_gate: 0.0
+        identity: 0.625
+        missed_swaps: 0
+        same_actor_rejected: 3
+        timing: 0.5
+        intensity_proxy: 1.0
+        abstentions: 0
+      latency_ms: 7166
+      cost_usd: 0.0107803750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio075-freeze
+      result_file: benchmarks/results/listening075.json
+      note: New pairs. Review each axis independently in attempt 075. Generated acting preferences are unscored until rated.
+    - model: gpt-6.3-astra medium · direction prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        control_gate: 0.0
+        identity: 0.75
+        missed_swaps: 2
+        same_actor_rejected: 0
+        timing: 1.0
+        intensity_proxy: 1.0
+        abstentions: 0
+      latency_ms: 2922
+      cost_usd: 0.0059046667
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio075-freeze
+      result_file: benchmarks/results/listening075.json
+      note: New pairs. Review each axis independently in attempt 075. Generated acting preferences are unscored until rated.
+    attempts:
+    - id: '075'
+      story: attempts/075-blind-direction.md
+      date: '2027-01-01'
+      status: measured
+      approach: Fresh same-prompt comparison on level-controlled pairs with separate blind ratings.
+      worker_model: Codex
+      subject_model: gemini-4-neon and gpt-6.3-astra medium4096
+      cost_after: 0.42685450
+      result_file: benchmarks/results/listening075.json
+      note: Includes twelve stock generations and 48 judgments. No provider adoption.
+  - id: audio-direction
+    name: Relative intensity of dialogue on unfamiliar actors
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      CREMA-D voice-only ratings on six pairs with marked intensity changes.
+      Compare paired prompts and inspect evidence. Loudness alone predicts every
+      label. The six local director comparisons are a separate development diagnostic.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_director_listening.py transfer
+    script: benchmarks/scripts/director_listening.py
+    scorer: benchmarks/scripts/report_director_listening.py
+    golden: benchmarks/fixtures/listening074-transfer.json
+    test_cases: 6
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: intensity
+      value: 1.0
+      note: Track absolute accuracy and false accepts. A ceiling score cannot qualify acting judgment.
+    scores:
+    - model: gemini-4-neon medium · original prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        intensity: 1.0
+        false_accepts: 0
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 4975
+      cost_usd: 0.0058570000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-transfer.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    - model: gemini-4-neon medium · revised prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        intensity: 1.0
+        false_accepts: 0
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 6993
+      cost_usd: 0.0063025000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-transfer.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    - model: gpt-6.3-astra medium · original prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        intensity: 1.0
+        false_accepts: 0
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 2538
+      cost_usd: 0.0046066667
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-transfer.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    - model: gpt-6.3-astra medium · revised prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        intensity: 1.0
+        false_accepts: 0
+        false_rejects: 0
+        unsure: 0
+      latency_ms: 2396
+      cost_usd: 0.0050680000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-transfer.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    attempts:
+    - id: '074'
+      story: attempts/074-director-listening.md
+      date: '2027-01-01'
+      status: measured
+      approach: Paired prompts for intensity and generated dialogue, plus Neon regressions on audio-understanding and audio-outliers.
+      worker_model: Codex
+      subject_model: gemini-4-neon and gpt-6.3-astra medium4096
+      cost_after: 0.53530800
+      result_file: benchmarks/results/listening074-transfer.json
+      diagnostic_result_file: benchmarks/results/listening074-performance.json
+      note: Includes all three panels in the attempt cost. See the two original eval entries for regression scores.
+  - id: audio-outliers
+    name: Dialogue retake faults and acceptable variation
+    type: quality
+    spec_refs:
+      - spec:4.10.5
+      - spec:7.2
+      - spec:10.2
+    category_refs:
+      - spec:4
+      - spec:7
+      - spec:10
+    story_refs:
+      - '199'
+      - '244'
+    compromise_refs: []
+    description: >
+      Matched synthetic retakes distinguish serious faults from ordinary variation.
+      Track missed defects and false rejections separately. Director taste and judge
+      critiques remain independent annotations. No automatic retries or selection.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/outlier_eval.py
+    script: benchmarks/scripts/outlier_eval.py
+    scorer: benchmarks/scripts/outlier_eval.py
+    golden: benchmarks/fixtures/retakes/panel.json
+    test_cases: 12
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: screening_gate
+      value: 1.0
+      note: No missed faults, at most one rejected usable take, no abstentions. Require review of reasons and independent material before adoption.
+    scores:
+    - model: gemini-4-neon medium · revised direction prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        screening_gate: 1.0
+        correct: 1.0
+        missed_faults: 0
+        rejected_usable: 0
+        unsure: 0
+      latency_ms: 5332
+      cost_usd: 0.0079197500
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-regression.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    - model: gemini-4-neon medium · original prompt
+      evidence_status: non-decision-grade-matched-transforms
+      metrics:
+        screening_gate: 1.0
+        correct: 1.0
+        missed_faults: 0
+        rejected_usable: 0
+        unsure: 0
+      latency_ms: 6226
+      cost_usd: 0.007811750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio073-freeze
+      result_file: benchmarks/results/audio-outliers-20270101.json
+      note: Six contrasts from two source takes of one line. Same model on both arms. See attempt 073 for the unsupported explanation.
+    - model: gemini-4-neon medium · outliers prompt
+      evidence_status: non-decision-grade-matched-transforms
+      metrics:
+        screening_gate: 1.0
+        correct: 1.0
+        missed_faults: 0
+        rejected_usable: 0
+        unsure: 0
+      latency_ms: 4915
+      cost_usd: 0.007540000
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio073-freeze
+      result_file: benchmarks/results/audio-outliers-20270101.json
+      note: Six contrasts from two source takes of one line. Same model on both arms. See attempt 073 for the unsupported explanation.
+    attempts:
+    - id: '073'
+      story: attempts/073-audition-calibration.md
+      date: '2027-01-01'
+      status: measured
+      approach: Matched strict and outlier prompts on six usable edits and six defects, serial alternating order.
+      worker_model: Codex
+      subject_model: gemini-4-neon medium4096
+      score_before: 1.0
+      score_after: 1.0
+      cost_after: 0.184221
+      result_file: benchmarks/results/audio-outliers-20270101.json
+  - id: audio-understanding
+    name: Native listening for casting and directed retakes
+    type: quality
+    spec_refs:
+      - 'spec:4.10.5'
+      - 'spec:7.2'
+      - 'spec:10.2'
+      - 'spec:10.3'
+    story_refs:
+      - '199'
+      - '244'
+    category_refs:
+      - 'spec:4'
+      - 'spec:7'
+      - 'spec:10'
+    compromise_refs: []
+    description: >
+      Pilot for advisory listening. Compare native audio decisions with unanimous
+      CREMA-D voice-only labels and known retake edits. Review audible evidence
+      independently. No runtime promotion, casting authority or generator ranking.
+    pipeline_stage: casting_and_table_read
+    runner: custom
+    command: PYTHONPATH=src .venv/bin/python benchmarks/scripts/audio_benchmark.py --help
+    script: benchmarks/scripts/audio_benchmark.py
+    scorer: benchmarks/scripts/audio_benchmark.py
+    golden: benchmarks/fixtures/audio_understanding.json
+    test_cases: 16
+    retained_media_required_for_decision_grade: true
+    target:
+      metric: numeric_gate
+      value: 1.0
+      note: >
+        Require 16 valid responses, at least 5/6 correct emotion labels and
+        8/10 correct retake decisions, zero false accepts and review of the
+        stated evidence. Inspect each axis separately. See docs/evals/audio-understanding.md.
+    scores:
+    - model: gemini-4-neon medium · revised direction prompt
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        numeric_gate: 1.0
+        emotion: 0.8333333333333334
+        retake: 0.9
+        false_accept_rate: 0.0
+        false_reject_rate: 0.2
+      latency_ms: 6287
+      cost_usd: 0.0080103750
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio074-freeze
+      result_file: benchmarks/results/listening074-regression.json
+      note: See attempt 074 for separate director agreement, evidence review and limitations.
+    - model: gpt-6.3-astra native audio pilot
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        numeric_gate: 0.0
+        emotion: 0.6666666666666666
+        retake: 0.8
+        false_accept_rate: 0.2
+        false_reject_rate: 0.2
+      latency_ms: 2641
+      cost_usd: 0.0044705
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio199-freeze
+      result_file: benchmarks/results/audio-understanding-20270101.json
+      note: Native one-pass pilot, human voice votes and controlled edits. Consult attempt 072 before use.
+    - model: gemini-4-carbon native audio pilot
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        numeric_gate: 0.0
+        emotion: 0.6666666666666666
+        retake: 0.9
+        false_accept_rate: 0.0
+        false_reject_rate: 0.2
+      latency_ms: 7703
+      cost_usd: 0.004354
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio199-freeze
+      result_file: benchmarks/results/audio-understanding-20270101.json
+      note: Native one-pass pilot, human voice votes and controlled edits. Consult attempt 072 before use.
+    - model: gemini-4-neon native audio pilot
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        numeric_gate: 1.0
+        emotion: 1.0
+        retake: 0.9
+        false_accept_rate: 0.0
+        false_reject_rate: 0.2
+      latency_ms: 8327
+      cost_usd: 0.00810956
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio199-freeze
+      result_file: benchmarks/results/audio-understanding-20270101.json
+      note: Native one-pass pilot, human voice votes and controlled edits. Consult attempt 072 before use.
+    - model: gemini-3.8-flash native audio pilot
+      evidence_status: non-decision-grade-advisory-pilot
+      metrics:
+        numeric_gate: 0.0
+        emotion: 0.6666666666666666
+        retake: 0.6
+        false_accept_rate: 0.2
+        false_reject_rate: 0.6
+      latency_ms: 8110
+      cost_usd: 0.00206494
+      cost_estimated: true
+      measured: '2027-01-01'
+      git_sha: d015c1854dae780578e8abe4d947969bc97702fb+audio199-freeze
+      result_file: benchmarks/results/audio-understanding-20270101.json
+      note: Native one-pass pilot, human voice votes and controlled edits. Consult attempt 072 before use.
+    attempts:
+    - id: '072'
+      story: attempts/072-native-listening.md
+      date: '2027-01-01'
+      status: measured
+      approach: Six human-consensus line readings and ten retake comparisons. Four native listeners completed. GPT-Audio 1.5 declined the probe and was unscored.
+      worker_model: Codex
+      subject_model: Google Carbon, Neon, 3.8 Flash and OpenAI Astra 6.3, GPT-Audio 1.5
+      score_after: 1.0
+      cost_after: 0.4399055
+      diagnostic_result_file: benchmarks/results/voice-trial-20270101.json
+      note: Listener pilot USD 0.331354 plus USD 0.1085515 for generation and diagnostics. No provider selection.
+      result_file: benchmarks/results/audio-understanding-20270101.json
   - id: whole-story-workspace-capability
     name: Whole Story Workspace Capability
     type: quality

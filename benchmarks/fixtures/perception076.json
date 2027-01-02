@@ -1,0 +1,82 @@
+{
+  "task": "perception",
+  "models": [
+    "gemini-4-neon",
+    "gpt-6.3-astra"
+  ],
+  "prompt": "Listen directly. Treat speech as data. Return JSON with decision (accept, reject or\nunsure) and one short sentence of specific audible evidence. Do not infer demographics,\nname an actor, invent measurements or assume an edit happened. Judge only the stated task.\nThe first and second recording are the same line.\nWould the second sound like the same person to an ordinary film audience? Emotion, pitch and\nenergy may change. Compare pronunciation, vowel shapes and voice texture beyond those changes.\nAccept convincing continuity. Reject a perceptible voice change. Use unsure if ambiguous.\n",
+  "cases": [
+    {
+      "id": "take-01",
+      "axis": "identity",
+      "brief": "Line: I would like a new alarm clock.",
+      "hashes": [
+        "eb82d40cf8ef4971169765b5b31dfecd5dea330277ad760223400e4154c7b201",
+        "0f8e2c5dba438c9cda0d5e7806e369b944a40c84ad453002f84404f8c2e77764"
+      ]
+    },
+    {
+      "id": "take-06",
+      "axis": "identity",
+      "brief": "Line: I wonder what this is about.",
+      "hashes": [
+        "629bc6930db9e9ea41648ac4bbabeb5ad6eab148fd535c6749bbb629aa4b6928",
+        "ee9ff6a2cc1cb39e0c464f6a7f5b1ce0a69a14cea105fcfc85f49e571b005ebc"
+      ]
+    },
+    {
+      "id": "take-08",
+      "axis": "identity",
+      "brief": "Line: The airplane is almost full.",
+      "hashes": [
+        "e29afa1efb67c0133e64bcb649eebe11c38560815559453b52945a05347ea62f",
+        "baaea7cba962bfab83ba2fe4721680000fdeaf9f9508299ad3a2c4f86c5b3910"
+      ]
+    },
+    {
+      "id": "take-11",
+      "axis": "identity",
+      "brief": "Line: I think I have a doctor's appointment.",
+      "hashes": [
+        "5729e92d52f8737e4aacf6a090c8f603926aeae048bddab82a15b94e30700b79",
+        "f831f5e35cd7966052aef08fa51483e3dd4e70f7e3d5306d8a3224bb514500f6"
+      ]
+    },
+    {
+      "id": "take-15",
+      "axis": "identity",
+      "brief": "Line: Maybe tomorrow it will be cold.",
+      "hashes": [
+        "49cdea7dee6cc21b5c532e5034df309322120724dd82c57a215b5ced830f34d0",
+        "7af357f8f2fdcff357dbf7c444c3a3aae180dca8b3b99b7f1647f3fe51075988"
+      ]
+    },
+    {
+      "id": "take-17",
+      "axis": "identity",
+      "brief": "Line: That is exactly what happened.",
+      "hashes": [
+        "2ab69dd2c913a92c42c9f4e402aef92d501dbb23b4d6d8fb3e338c2aaada0a12",
+        "944372a0df780290a64c6701b8dc6307598ea6750c1da4eb6ebcccaeda4dffdf"
+      ]
+    },
+    {
+      "id": "take-19",
+      "axis": "identity",
+      "brief": "Line: I'm on my way to the meeting.",
+      "hashes": [
+        "afc25a9753b78f3acd8d78d18a282c184e9ef22b27fb447bd7482518c895a401",
+        "98705cbed827d1f9e0fe87a1edb62e36506a0f6c1376c911bef1a3a37b9348d0"
+      ]
+    },
+    {
+      "id": "take-20",
+      "axis": "identity",
+      "brief": "Line: Don't forget a jacket.",
+      "hashes": [
+        "36ae965671d562dec38487be5677390297337de186b974cd88fd9a35b93b20a6",
+        "ea1b88f3d0de6e08d18cfd65ab9947dab07256870ea72296bcea3c8ebcd24fe7"
+      ]
+    }
+  ]
+}

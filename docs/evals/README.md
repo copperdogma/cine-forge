@@ -15,6 +15,10 @@ Use `/create-eval` to scaffold a genuinely new capability measure. Use
 or latency problem; `/evaluate-model` may invoke both workflows internally when
 the model brief actually requires them.
 
+[Frozen audio baselines and offline replay](audio-baselines.md) cover attempts 072–090, including blind director ratings and limits on automated decisions.
+
+For listening tests, start with [Designing voice performance evals](voice-performance.md). It covers neutral dialogue, emotional intensity, blind calibration and reuse across models.
+
 ## Structure
 
 ```

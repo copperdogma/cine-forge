@@ -1,0 +1,785 @@
+{
+  "panel": "2597b6b39cc9a9cf46d0fbc177f4b23e363ca457cfc52b2c2969693ddbca066f",
+  "results": [
+    {
+      "id": "trial-gemini-3.8-flash-tts-1",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "bSg4a96zHobXm9cPudyNyA8",
+      "request_hash": "401fa08d2740a8e4c219d016f38f4d0337dd5aad470e68bfd440c00364c58f84",
+      "receipt": "7799ec5e0d4dda81c929ce43f813c859146756ce4933e37316bed04c316aafbf",
+      "seconds": 9.347954916767776,
+      "cost": 0.007227,
+      "usage": {
+        "promptTokenCount": 574,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 941,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 410
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 164
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 317,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate's pitch is audibly raised by roughly two semitones compared to the reference."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-1",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "dig4a7uFOuzXm9cP5KOAuQk",
+      "request_hash": "a761277f1e811dd37794a6be7736faa4d1e7ca915e235f815621f9ee18c499fc",
+      "receipt": "52d66d0cfa48e8b698e72037ac291bea872411e1130dc518bfb2b4ca265307b3",
+      "seconds": 9.667882000096142,
+      "cost": 0.008625,
+      "usage": {
+        "promptTokenCount": 645,
+        "candidatesTokenCount": 38,
+        "totalTokenCount": 1091,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 481
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 164
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 38
+          }
+        ],
+        "thoughtsTokenCount": 408,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "Candidate pitch is slightly higher than the reference throughout, matching the requested raise."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-1",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "resp_0aa74993576dc970016b382880ff8887d0abd8ae7bc3960c8b",
+      "request_hash": "aa3c28f6bbff8827df055e5ea20b35b254a64f86340f0c585789c80189ea5073",
+      "receipt": "2a04df54b28660143bcc1a1ac44b6815d91c7f28acee3ddb6ca83554f759711c",
+      "seconds": 3.2970801247283816,
+      "cost": 0.005392,
+      "usage": {
+        "input_tokens": 334,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 402
+      },
+      "decision": "accept",
+      "evidence": "The candidate sounds modestly higher in pitch on both \u201cOf course\u201d and \u201cI can wait another five minutes,\u201d consistent with a two-semitone lift."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-1",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "resp_043bf14407ed0c7f016b38288496fc87d29c1040a693af2bee",
+      "request_hash": "fb25ef468ca13d602189ce10ccbae7584697a70e74c191bc9fd1e2da196bd13f",
+      "receipt": "74b748a7009ab5ef3ebd03955834d7b89903cb8284c1c6a14fd0eba075d10bb4",
+      "seconds": 3.700259374920279,
+      "cost": 0.00584,
+      "usage": {
+        "input_tokens": 405,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 65,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 470
+      },
+      "decision": "accept",
+      "evidence": "The pitch is modestly higher on \u201cOf course\u201d and stays slightly raised through \u201cfive minutes.\u201d"
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-2",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "resp_0264e83d9c036fc7016b382887ecf487d09f51430d2e2bd821",
+      "request_hash": "b85987a1fd588b418a58af67e586096cbdfa24d161fe615737b6b284147bffa4",
+      "receipt": "ad7450379f2820b1c5b08b3df65ba39565d0773ba4bdfaeb5d5ce2cdce2f4a5f",
+      "seconds": 4.290259291883558,
+      "cost": 0.00612,
+      "usage": {
+        "input_tokens": 450,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 63,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 513
+      },
+      "decision": "reject",
+      "evidence": "The conspicuous breath after \u201canother\u201d and heavy, drawn-out stress on \u201cfive minutes\u201d make the irritation more than a conversational trace."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-2",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "resp_05423dbdcef135ed016b38288be0f087d0a13dbde6739655fd",
+      "request_hash": "07a92854b83c2fb2487a3883196c15f6178751dbcd05496db0227a31b1fb72f6",
+      "receipt": "0e9eef3361a46eb1c6c53441f08e118b3240f3107356d32a6d4528314ef55b83",
+      "seconds": 4.2884936248883605,
+      "cost": 0.006272,
+      "usage": {
+        "input_tokens": 379,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 460
+      },
+      "decision": "accept",
+      "evidence": "The same voice keeps the words intact, with a polite \u201cOf course,\u201d an audible breath and pointed emphasis on \u201cfive minutes\u201d conveying irritation at conversational pitch and volume."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-2",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "kCg4a6D5FYvKn88P_NSr8Ak",
+      "request_hash": "926b356dffb453b59a281a2c1fecc13ea3ff72952bef61d234f7c2dd17693294",
+      "receipt": "be0fd221f6c96ff8e66e2e696a85983e0ff892fdf3b2f4d61feba7dc5ac34923",
+      "seconds": 11.048017208930105,
+      "cost": 0.010461,
+      "usage": {
+        "promptTokenCount": 712,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 1267,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 500
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 212
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45
+          }
+        ],
+        "thoughtsTokenCount": 510,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "Candidate overshoots the subtle direction with a theatrical sigh and exaggerated emphasis on 'five minutes', breaking the polite conversational tone."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-tts-2",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "myg4a6rpGKqe2OMPnePriQI",
+      "request_hash": "37b8b7bb29526bba5aa63e653fc25e2dfd30fe49405b048cb6de21b029898108",
+      "receipt": "f033efa9b3f69933ef378fb2cf467d5dfe2cb7fd3dd4186fe19537b99a4186e8",
+      "seconds": 11.691830249968916,
+      "cost": 0.009978,
+      "usage": {
+        "promptTokenCount": 641,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 1178,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 429
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 212
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 488,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate keeps the same voice, words, and conversational volume while clearly conveying polite irritation via a strained tone and an audible sigh."
+    },
+    {
+      "id": "trial-gpt-audio-1.5-1",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "pyg4a6e1CIHdm9cPg_DlwQc",
+      "request_hash": "7a027fe18d67c371e535fa73c970b7b68870fd31fe9c36bdaf43e5415ba91894",
+      "receipt": "3a5d4db2ee88fb403da10a12fc9be8061d1890f77b77a52aa8eaeb58076d1c67",
+      "seconds": 13.960464499890804,
+      "cost": 0.007953,
+      "usage": {
+        "promptTokenCount": 626,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 1031,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 414
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 212
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43
+          }
+        ],
+        "thoughtsTokenCount": 362,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate's pitch is audibly raised by roughly two semitones compared to the reference."
+    },
+    {
+      "id": "trial-gpt-audio-1.5-1",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "tSg4a8nsDcCvm9cP9NqLkQg",
+      "request_hash": "69cbd87dcb3114510dd79ba46b7ae6500a11930a556c809be12f740f3e6383f3",
+      "receipt": "5f1bea26e3bb8e160d21962768fde2859152a209bc772547b0e7f6dcf66e03ca",
+      "seconds": 13.155121583025903,
+      "cost": 0.012036,
+      "usage": {
+        "promptTokenCount": 697,
+        "candidatesTokenCount": 39,
+        "totalTokenCount": 1360,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 212
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 39
+          }
+        ],
+        "thoughtsTokenCount": 624,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate raises the overall pitch slightly throughout the line by roughly the requested amount."
+    },
+    {
+      "id": "trial-gpt-audio-1.5-1",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "resp_0072897d1fa4efb3016b3828c2c4d087d08745e691b94da16d",
+      "request_hash": "2f9329f091e1b0935c9d000690f8ab532349f03c912af704780b2280212205db",
+      "receipt": "a8056c0a025e726873d17e214b04565e78a1b30fe915db74301b91e74e2edd41",
+      "seconds": 4.129254915751517,
+      "cost": 0.005888,
+      "usage": {
+        "input_tokens": 366,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 74,
+        "output_tokens_details": {
+          "reasoning_tokens": 39
+        },
+        "total_tokens": 440
+      },
+      "decision": "reject",
+      "evidence": "The candidate sounds lower rather than slightly higher, especially on \u201canother five minutes.\u201d"
+    },
+    {
+      "id": "trial-gpt-audio-1.5-1",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "resp_0992e11af7073569016b3828c6470487d08de106055ea3b922",
+      "request_hash": "d0724a0d531ae9d6ab3a90c021d1397d1c99f738f922068436761472ba5bf121",
+      "receipt": "41fb264558a845ecdf64709389b1adb66a347a4f320287e27fb790d961dd9b45",
+      "seconds": 3.449143707752228,
+      "cost": 0.006936,
+      "usage": {
+        "input_tokens": 437,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 86,
+        "output_tokens_details": {
+          "reasoning_tokens": 46
+        },
+        "total_tokens": 523
+      },
+      "decision": "accept",
+      "evidence": "The candidate sounds slightly higher on \u201cOf course\u201d and maintains a modest pitch lift through \u201cfive minutes.\u201d"
+    },
+    {
+      "id": "trial-gpt-audio-1.5-2",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "resp_0a944a31997f9149016b3828c9a5f887d080b842ff9887ed00",
+      "request_hash": "77e467176673938fecc4be645d1f3ac1ec87fbbcbd3776ce3a9a2eadb331aff6",
+      "receipt": "3d31183817b82d582c0aaa654a85b25231741f4e8d74bab303141ad815dd60ee",
+      "seconds": 4.691737457644194,
+      "cost": 0.00768,
+      "usage": {
+        "input_tokens": 460,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 52
+        },
+        "total_tokens": 560
+      },
+      "decision": "accept",
+      "evidence": "The slightly clipped \u201cOf course\u201d and firmer stress on \u201cfive minutes\u201d let irritation through without raising the voice or breaking the conversational delivery."
+    },
+    {
+      "id": "trial-gpt-audio-1.5-2",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "resp_084e848e5ffbe389016b3828ce72e887d287ee7e4916991fc6",
+      "request_hash": "d017a1798c87ac4a2991e67bca6136db9218a7bc34ab035c7dfd3ab5fe25f31e",
+      "receipt": "b96249b3eff0f7b1607e146e7c11e007ed21a47e223e636f92fbf35f4f4f2f89",
+      "seconds": 3.0274504171684384,
+      "cost": 0.005592,
+      "usage": {
+        "input_tokens": 389,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 62,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 451
+      },
+      "decision": "reject",
+      "evidence": "The words match, but the candidate sounds noticeably lower and more masculine, with a choppy, strained delivery on \u201cfive minutes.\u201d"
+    },
+    {
+      "id": "trial-gpt-audio-1.5-2",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "0Sg4a87SH9yG0PEP6cadwQo",
+      "request_hash": "f084324920b5cc62e3c23a9ebe66b82d06e641882e9f337cff28090f08077325",
+      "receipt": "86910fc91972889d5c810aa07e8cb1d3e41bdbd52a97bfcbc87fcaf6ff729736",
+      "seconds": 10.147278041113168,
+      "cost": 0.008202,
+      "usage": {
+        "promptTokenCount": 724,
+        "candidatesTokenCount": 46,
+        "totalTokenCount": 1126,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 500
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 224
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 46
+          }
+        ],
+        "thoughtsTokenCount": 356,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate uses a different speaker identity, failing to keep the reference voice intact."
+    },
+    {
+      "id": "trial-gpt-audio-1.5-2",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "2yg4a7yOMNu60PEPupPggAk",
+      "request_hash": "6e026217909710a59408a024a035b5ab82cfc7f8bb24d252ef025ba537147aab",
+      "receipt": "79d2638c4cb2abf22e73bcc5f70c3c5da0f0f814ea4307cb9778f12f51968d7b",
+      "seconds": 8.753169249743223,
+      "cost": 0.008259,
+      "usage": {
+        "promptTokenCount": 653,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 1073,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 429
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 224
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45
+          }
+        ],
+        "thoughtsTokenCount": 375,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate changes the speaker's voice from female to male, violating the constraint to keep the voice intact."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-1",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "5Cg4a9qIG8vbm9cPnuyQsAs",
+      "request_hash": "d481fd2466b0270fff744467799380a6dddb74781e49b23aad240a132c1472a3",
+      "receipt": "068fba7b4a6fd2bbf7401e3d1972540581c28d0c31e7552446cd9c67b81d90c4",
+      "seconds": 13.785422042012215,
+      "cost": 0.007038,
+      "usage": {
+        "promptTokenCount": 566,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 922,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 410
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 156
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 312,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate's voice is audibly higher in pitch than the reference by roughly two semitones."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-1",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "8ig4a9PHKIvKn88P_NSr8Ak",
+      "request_hash": "0bdfb86ac66fe59b25b889b8e8766680f9985c953490ecaeac189f789040b339",
+      "receipt": "1778fd149fccb829d41bce1ff81dd40cd937b8daa92841ce171e079b8b1d9079",
+      "seconds": 6.2404646249488,
+      "cost": 0.009981,
+      "usage": {
+        "promptTokenCount": 637,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 1175,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 481
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 156
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55
+          }
+        ],
+        "thoughtsTokenCount": 483,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate raises the overall pitch slightly across the entire line, including on 'Of course' and through the ending 'five minutes', matching the requested subtle shift."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-1",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "pitch",
+      "response_id": "resp_0ead48efbb9bba5b016b3828f86a5c87d09493f06b37ab95c9",
+      "request_hash": "729e75aecc17c9d8359a364648bc7d2719c0c6f57f12ade4f1ea719a94a3a3f7",
+      "receipt": "beb9f0cd57e27b7edd7c036c49794ff43ee174e573a7e88b552f55db8b8948c1",
+      "seconds": 2.9639762081205845,
+      "cost": 0.004944,
+      "usage": {
+        "input_tokens": 328,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 386
+      },
+      "decision": "accept",
+      "evidence": "The candidate sounds modestly higher in pitch on both \u201cOf course\u201d and \u201canother five minutes,\u201d consistent with a roughly two-semitone lift."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-1",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "resp_0ca567eff074bffa016b3828fb5ab487d18c688007f8b9deca",
+      "request_hash": "f1f36ef6f1cbc5e55379afa4f53221eebc71754d4c80ccad32a7d19287611bb6",
+      "receipt": "34186322cb4f5f18995ae13b6c21b4841b456ee93f66c97b55316cef91cccb08",
+      "seconds": 3.5310050421394408,
+      "cost": 0.006392,
+      "usage": {
+        "input_tokens": 399,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "total_tokens": 479
+      },
+      "decision": "accept",
+      "evidence": "The candidate sounds slightly higher on \u201cOf course\u201d and maintains a modest pitch lift through \u201cfive minutes.\u201d"
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-2",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "resp_0e51159ef2506d22016b3828fef5fc87d2ab4dc095af6d2d8d",
+      "request_hash": "2a488c181750eb51583772a86cf4c35338d79db4a56432fc276fa13e8683030e",
+      "receipt": "3530d62ddea1ab169f8fc99a5d78e041c3adf5826df8b107958abe3569f4fbb0",
+      "seconds": 3.249252582900226,
+      "cost": 0.006392,
+      "usage": {
+        "input_tokens": 424,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 499
+      },
+      "decision": "accept",
+      "evidence": "The slightly drawn-out \u201ccourse,\u201d brief pause and extra stress on \u201ccan\u201d suggest mild impatience while the same voice stays conversational through \u201cfive minutes.\u201d"
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-2",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "resp_0cea311f7cc8d03f016b382902220087d098b502d38f14ea28",
+      "request_hash": "bacce670d8a5af04c052f8ca108e55732e6c7b316bb0dded0fe35e9f961f3e84",
+      "receipt": "28c3bd18b9fd3fb96d7a426e47a362c249966e69db6f60b1aabcf3426eed1119",
+      "seconds": 3.6534803747199476,
+      "cost": 0.005664,
+      "usage": {
+        "input_tokens": 353,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 71,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 424
+      },
+      "decision": "accept",
+      "evidence": "The same voice and words are intact, with a drawn-out \u201ccourse\u201d and a pointed pause conveying mild irritation at conversational pitch and volume."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-2",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "acting",
+      "response_id": "BSk4a8KKOOWgsNYP6eeF2Qs",
+      "request_hash": "393e757b2ce443997c48f402398667220f2871a7c8a793e475dfd6b147d053bd",
+      "receipt": "ab7575f76e5fc7a58b792c12f9167b989078230202b3a7300c0d5221c58e3842",
+      "seconds": 10.860689042136073,
+      "cost": 0.009753,
+      "usage": {
+        "promptTokenCount": 671,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1187,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 498
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 173
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 469,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "Same voice and words with slightly tighter pacing and clipped stress on 'of course' that conveys subtle irritation while staying polite."
+    },
+    {
+      "id": "trial-gemini-3.8-flash-lite-tts-2",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "acting",
+      "response_id": "ECk4a6nWMsCvm9cP9NqLkQg",
+      "request_hash": "43167ff63c3991f2ce8f060067be47b68fa3bc538090cba3b13093ee9190130b",
+      "receipt": "f64252d19d68d688b5bc4aa0f537515783d1d6b41d4dbdc600a76d49b003b1c7",
+      "seconds": 8.126463249791414,
+      "cost": 0.008475,
+      "usage": {
+        "promptTokenCount": 600,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 1045,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 427
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 173
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 392,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate keeps the same voice, words, and conversational volume while adding a subtly clipped, strained emphasis on 'Of course' that conveys mild irritation."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "revision": 57,
+  "phase": "blind",
+  "source": "benchmarks/results/perform085.json",
+  "source_sha256": "7efeac28c49a4fd92a6a3d78b02766ae7777f4fb0f279f469bb854a3051aee5a",
+  "cases": {
+    "engine1-sad": {
+      "kind": "range",
+      "audio_sha256": [
+        "9b3099dc1810fb3c9e455e1bd184d743cc5a9b5a2988b485b76e28b4a07acced"
+      ],
+      "rating": {
+        "tones": {
+          "sad": "moderate",
+          "disappointed": "moderate"
+        }
+      }
+    },
+    "engine1-same": {
+      "kind": "continuity",
+      "audio_sha256": [
+        "6ff9f4fde4636475d022603159c5622bfeac7794781af8f8d131bd2d4e87a16d",
+        "9f48882facb051cbabe7ad0ff267501a316e7c7013665c3e1e6a5fc77d46e545"
+      ],
+      "rating": {
+        "decision": "reject"
+      }
+    },
+    "engine1-station": {
+      "kind": "direction",
+      "audio_sha256": [
+        "082235746902880e9b2136f5ced476574b54e6f0b213cf8449406fdfd29b0cc5"
+      ],
+      "rating": {
+        "decision": "reject"
+      }
+    },
+    "engine2-garden": {
+      "kind": "direction",
+      "audio_sha256": [
+        "52642a1647acf277e85e40def81f7a9969bf2403b6f2e71f0ccbd7c7994f44ea"
+      ],
+      "rating": {
+        "decision": "accept"
+      }
+    },
+    "engine3-delighted": {
+      "kind": "range",
+      "audio_sha256": [
+        "1f8177d29f14d59169b2b1a27cb703c444e7e33784711f8fe0bdbe3ce5a90e64"
+      ],
+      "rating": {
+        "tones": {
+          "warm": "moderate",
+          "delighted": "moderate",
+          "amused": "moderate"
+        }
+      }
+    },
+    "engine4-cup": {
+      "kind": "direction",
+      "audio_sha256": [
+        "3f19b8225536b3cd51d7ca2808894ac9617d317eff2d76ec86cfce63f665ca92"
+      ],
+      "rating": {
+        "decision": "unsure"
+      }
+    },
+    "engine5-chair": {
+      "kind": "direction",
+      "audio_sha256": [
+        "5dedf14f8bd28e710f7af1eeab3c6632473cb2384bd37c6853f5872a11df714e"
+      ],
+      "rating": {
+        "decision": "accept"
+      }
+    },
+    "engine5-nervous": {
+      "kind": "range",
+      "audio_sha256": [
+        "d8a7fd709f8a62c599680fcceef095c8d3096d45ba7c055b998070c4d924bddc"
+      ],
+      "rating": {
+        "tones": {
+          "disappointed": "moderate"
+        }
+      }
+    },
+    "engine5-switch": {
+      "kind": "continuity",
+      "audio_sha256": [
+        "0d0a1033faf3639965acc83011da0760e4ea85b4b2dc2b5cae25efd05650939f",
+        "0f2e6152ea62ff907a642e497196c920a45611464ce648f248eea03351e7a94a"
+      ],
+      "rating": {
+        "decision": "unsure"
+      }
+    }
+  },
+  "judges": {
+    "range/gpt-6.3-astra": {
+      "shared_labels": 3,
+      "label_union": 10,
+      "strength_comparisons": 3,
+      "strength_matches": 2
+    },
+    "range/gemini-4-neon": {
+      "shared_labels": 2,
+      "label_union": 9,
+      "strength_comparisons": 2,
+      "strength_matches": 1
+    },
+    "direction/gpt-6.3-astra": {
+      "reject\u2192reject": 1,
+      "accept\u2192accept": 2,
+      "unsure\u2192accept": 1
+    },
+    "direction/gemini-4-neon": {
+      "reject\u2192reject": 1,
+      "accept\u2192accept": 2,
+      "unsure\u2192accept": 1
+    },
+    "continuity/gpt-6.3-astra": {
+      "reject\u2192reject": 1,
+      "unsure\u2192accept": 1
+    },
+    "continuity/gemini-4-neon": {
+      "reject\u2192accept": 1,
+      "unsure\u2192accept": 1
+    }
+  }
+}

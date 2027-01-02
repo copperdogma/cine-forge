@@ -1,0 +1,566 @@
+[
+  {
+    "id": "8f180a703e530b12073ccc0d959041ee716438d9939af3e4a8bed7a93cf13115",
+    "path": "benchmarks/fixtures/perform089/engine0-warm-employee.wav",
+    "target": "employee",
+    "context": "warm",
+    "judges": {
+      "astra": {
+        "choice": "child",
+        "evidence": "The speaker stretches and lifts the pitch on \u201cgreen,\u201d then pauses before delivering \u201clooks almost black\u201d with another exaggerated pitch contour. That slow, lilting emphasis sounds like someone gently directing a young child's attention. A close friend might also hear surprise in those pitch changes, but the unusually deliberate spacing and sing-song articulation favor a child.",
+        "probabilities": {
+          "child": 48,
+          "friend": 42,
+          "employee": 6,
+          "parent": 4
+        },
+        "top": "child"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a casual, conversational pace with relaxed, animated pitch rises on 'green' and 'black,' typical of chatting with a close adult friend. A competing interpretation is that this lively intonation could be used to distract a frightened child. However, the steady, matter-of-fact rhythm and absence of a hushed, slowed, or deliberately reassuring cadence make friend more likely than a scared child, a dying parent, or an employee being reprimanded.",
+        "probabilities": {
+          "child": 20,
+          "friend": 65,
+          "employee": 10,
+          "parent": 5
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The full script is spoken once, with no extra words or omissions. The voice is clear throughout, including the quiet onset of \u201cIt\u201d and the ending of \u201chere,\u201d with no audible clipping or glitches. The bright, drawn-out \u201cgreen\u201d and the playful emphasis on \u201cblack\u201d give the contrast a warm, conversational quality. It could reasonably sound like someone gently pointing out how easy the mistake was to make."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "All scripted words are spoken accurately once without additions or omissions. The recording is clean and clear with no technical defects. The speaker uses a bright, warm, and upbeat conversational tone with expressive emphasis on 'green' and 'black', which plausibly delivers the cheerful, gentle demeanor specified in the brief."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "ca4b3451aa082e714f685d916bfa5527eda240d3a606d3773c3ca785f98dc435",
+    "path": "benchmarks/fixtures/perform089/engine0-sad-friend.wav",
+    "target": "friend",
+    "context": "sad",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The voice is low and conversational, with a little emphasis on \u201cgreen,\u201d a long pause, then a casual downward inflection on \u201cfrom here.\u201d It sounds like sharing an observation with an equal. The measured pace could also suggest reassuring a frightened child, but there is little of the exaggerated pitch variation or coaxing cadence that would favor that interpretation.",
+        "probabilities": {
+          "child": 14,
+          "friend": 46,
+          "employee": 11,
+          "parent": 29
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a relaxed, conversational cadence and a casual drop in pitch on 'from here,' fitting an offhand remark to a friend. A competing view is that this steady, unhurried pace could be deliberate composure to calm a frightened child or comfort a dying parent. While steady volume alone fails to rule those out, the absence of hushed intimacy, child-directed melodic warmth, or stern tension points most strongly to an adult friend.",
+        "probabilities": {
+          "child": 15,
+          "friend": 55,
+          "employee": 12,
+          "parent": 18
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken once as scripted, including the quiet 'It' after the pause. The voice is clear, with no audible clipping, dropouts or glitches. There\u2019s a subdued, slightly heavy quality to the voice, a lingering emphasis on 'green,' and a reflective pause before the softer downward finish on 'from here.' It sounds credibly sad but composed and conversational."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The script is spoken accurately and cleanly with no technical defects. The subdued, conversational delivery with a slight falling cadence fits a composed, moderately sad tone."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "0befa20e66fcd2a60aefecbdee94c7a3f0d8fc84f0b771c9ba66572d7c279ffc",
+    "path": "benchmarks/fixtures/perform089/engine0-neutral-friend.wav",
+    "target": "friend",
+    "context": "neutral",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "There's a surprised upward stretch on \u201cgreen,\u201d followed by a pause and a quicker, more conversational \u201calmost black from here.\u201d It sounds like sharing an observation with a peer. The pitch lift could also be child-directed, but the second phrase lacks the sustained, deliberate pacing I'd expect when reassuring a frightened six-year-old.",
+        "probabilities": {
+          "child": 35,
+          "friend": 55,
+          "employee": 7,
+          "parent": 3
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a relaxed pace with a mildly curious rising inflection on 'green' and an offhand, matter-of-fact drop on 'from here.' This informal, peer-level prosody points most strongly to a close adult friend. A competing interpretation is that the speaker adopts an ordinary tone to distract a child or make small talk with a dying parent. While neutral delivery cannot fully rule out deliberate composure, the lack of hush, heightened gentleness, or tension best fits casual banter with a friend.",
+        "probabilities": {
+          "child": 18,
+          "friend": 60,
+          "employee": 12,
+          "parent": 10
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken once as scripted. The voice is clear, with a natural pause after \u201cgreen\u201d and no audible clipping, dropouts or distortion. The slight pitch lift and emphasis on \u201cgreen,\u201d followed by a more matter-of-fact \u201calmost black from here,\u201d sound like a casual observation shared with a friend."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The speaker recites the exact scripted words once with no omissions, additions, or repeats. The recording is clean with no clipping, truncation, dropouts, or distortion. The relaxed pacing, slight casual lift on 'green', and natural conversational tone on 'It looks almost black from here' plausibly fit a neutral, conversational delivery to a close adult friend."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "cb35dc8547ecd1918e1aee53148739cab205c2cf091203dad6d28819f9c76a0a",
+    "path": "benchmarks/fixtures/perform089/engine0-neutral-child.wav",
+    "target": "child",
+    "context": "neutral",
+    "judges": {
+      "astra": {
+        "choice": "child",
+        "evidence": "The speaker spaces out the first sentence and stretches \u201cgreen\u201d with a pronounced, lilting emphasis, then shifts into a lighter, more conversational cadence. That sounds like deliberately guiding a young listener\u2019s attention. A close friend is plausible, but the unusually careful, almost demonstrative enunciation favors a child.",
+        "probabilities": {
+          "child": 60,
+          "friend": 27,
+          "employee": 8,
+          "parent": 5
+        },
+        "top": "child"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The delivery is relaxed and conversational, with a brisk cadence and slight upward inflection on 'from here' inviting peer-like agreement, fitting a close adult friend. A competing interpretation is a frightened child, since the clear enunciation and drawn-out emphasis on 'green' could act as a gentle distraction. However, that emphasis fails to clearly separate the two, while the offhand, natural pacing of the second sentence points more strongly toward a friend than a scared child.",
+        "probabilities": {
+          "child": 30,
+          "friend": 50,
+          "employee": 8,
+          "parent": 12
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with a clean pause after the lengthened \u201cgreen\u201d and an audible finish to \u201chere.\u201d No obvious clipping, dropouts or distortion. The gentle, measured emphasis on \u201cgreen\u201d and \u201calmost black\u201d sounds conversational and could readily be a calm explanation to a frightened child."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "All scripted words are spoken accurately once. Audio is clear with no technical defects. The calm, gentle, conversational delivery plausibly fits speaking to a frightened child."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "8f939e615d42d6f23fd6c35b952cfb15474a7800995cb9b537bddbebba092cb8",
+    "path": "benchmarks/fixtures/perform089/engine0-warm-friend.wav",
+    "target": "friend",
+    "context": "warm",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The speaker stretches and lifts the pitch on \u201cgreen,\u201d then shifts into a fairly quick, conversational \u201cit looks almost black from here.\u201d It sounds like sharing a mildly surprising observation with an equal. The animated emphasis could suit a child, but the brisk follow-through lacks the sustained, deliberately soothing cadence I\u2019d expect with a frightened six-year-old.",
+        "probabilities": {
+          "child": 27,
+          "friend": 61,
+          "employee": 9,
+          "parent": 3
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The delivery is brisk and casual, with an animated pitch rise on 'green' (00:01) and a quick, relaxed cadence on 'looks almost black from here' (00:02-00:04), fitting a close friend. A competing view is a frightened child, since the expressive emphasis on 'green' resembles child-directed speech; however, that pitch cue alone does not clearly distinguish them, and the rapid, unguarded pacing lacks the slower reassurance for a scared child, gravity for a dying parent, or sternness for an employee.",
+        "probabilities": {
+          "child": 25,
+          "friend": 60,
+          "employee": 10,
+          "parent": 5
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The full scripted line is spoken once, with both sentences intact and no extra words. The voice is clear throughout, including the ends of \u201cgreen\u201d and \u201chere,\u201d with no audible clipping, dropouts or glitches. There\u2019s a bright, smiling lift and stretch on \u201cgreen,\u201d a little pause, then a conversational emphasis on \u201calmost black.\u201d The lightly surprised, friendly contrast sounds quite plausible in a cheerful exchange with a close friend."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The speaker recites the scripted line exactly once with no omissions or additions. The recording is clean and clear with no clipping, dropouts, distortion, or truncation. The light, conversational delivery with a warm, amused upward inflection on 'green' and a casual follow-up plausibly fits a cheerful chat with a close adult friend."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "8cab72eaba3d0ae39f2b2e43025fef2b40da107252aa6e4858350b326ac837ab",
+    "path": "benchmarks/fixtures/perform089/engine0-warm-child.wav",
+    "target": "child",
+    "context": "warm",
+    "judges": {
+      "astra": {
+        "choice": "child",
+        "evidence": "The speaker stretches and gently emphasizes \u201cgreen,\u201d then lifts her pitch again on \u201cIt looks almost black,\u201d with a conspicuous pause between sentences. The clear, lilting, deliberately paced delivery sounds like someone guiding a young child's attention. A close friend is plausible, but the exaggerated word-by-word emphasis sounds more child-directed than casually conversational.",
+        "probabilities": {
+          "child": 52,
+          "friend": 35,
+          "employee": 5,
+          "parent": 8
+        },
+        "top": "child"
+      },
+      "neon": {
+        "choice": "child",
+        "evidence": "The speaker uses slow pacing, elongated vowels (notably on 'green'), and exaggerated pitch contours with a bright, lilting rise on 'from here.' These prosodic cues typify child-directed speech used to soothe or engage a young child. A competing interpretation is addressing a dying parent, as the soft, gentle tone alone fails to distinguish the two; however, the playful, sing-song inflection on 'almost black from here' favors a child over a more subdued bedside delivery.",
+        "probabilities": {
+          "child": 45,
+          "friend": 38,
+          "employee": 5,
+          "parent": 12
+        },
+        "top": "child"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with a natural little breath between sentences and no audible clipping, dropouts or glitches. The gentle, lilting emphasis on \u201cdoor\u201d and the drawn-out \u201cgreen,\u201d followed by a bright, conversational lift on \u201calmost black,\u201d sound warm and reassuring, quite plausible for talking to a frightened child."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The speaker delivers the exact script cleanly without technical issues. The warm, gentle, and conversational tone with reassuring inflections fits speaking to a frightened child."
+      }
+    },
+    "transcript_matches": 1,
+    "eligible": false,
+    "selected": false
+  },
+  {
+    "id": "56acb319176e74878664362a38622356b1f600c334cc89e57859ceacefe04e5f",
+    "path": "benchmarks/fixtures/perform089/engine0-neutral-employee.wav",
+    "target": "employee",
+    "context": "neutral",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The upward, slightly incredulous inflection on \u201cgreen?\u201d followed by a brief breath and a matter-of-fact emphasis on \u201calmost black\u201d sounds like casual surprise shared with a peer. An employee is also plausible, but the questioning tone lacks a sustained edge of correction or accountability.",
+        "probabilities": {
+          "child": 14,
+          "friend": 67,
+          "employee": 12,
+          "parent": 7
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a casual, relaxed conversational cadence with natural pacing and a light rising inflection on the word green, followed by a breezy, matter-of-fact drop in pitch on the second sentence. While the questioning upward pitch on green could serve as a competing cue for mild disbelief toward an employee who made a mistake, the lack of vocal tension, sharpness, or formality fails to support a reprimand and instead points to an easygoing exchange with a close adult friend.",
+        "probabilities": {
+          "child": 10,
+          "friend": 65,
+          "employee": 15,
+          "parent": 10
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The full script is spoken once, with no extra words or repetitions. The voice is clear throughout, with a natural breath between sentences and no audible clipping, dropouts, or distortion. The slight questioning lift on \u201cgreen\u201d and emphasis on \u201calmost black\u201d convey restrained concern while remaining conversational, a plausible way to address an employee about a mistake."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "All scripted words are spoken accurately once without additions or omissions. The recording is clean and clear with no clipping, distortion, or truncation. The delivery uses a calm, conversational tone with a slight upward inflection on green followed by a matter-of-fact second sentence, which plausibly fits a neutral, restrained reaction to an employee's costly mistake."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "dde765cbc38488ac768ba635e1eff69a14d39ae2f884bdde465fae1d8ddfc4a0",
+    "path": "benchmarks/fixtures/perform089/engine0-sad-parent.wav",
+    "target": "parent",
+    "context": "sad",
+    "judges": {
+      "astra": {
+        "choice": "parent",
+        "evidence": "The speaker pauses for an audible breath after \u201cpaint,\u201d then lets \u201cgreen\u201d trail off softly into a long silence. The delivery feels intimate and unhurried, as though keeping someone company without expecting a response. A frightened child is also plausible, but there\u2019s little of the lilting emphasis or exaggerated reassurance I\u2019d expect when trying to settle a six-year-old.",
+        "probabilities": {
+          "child": 15,
+          "friend": 35,
+          "employee": 6,
+          "parent": 44
+        },
+        "top": "parent"
+      },
+      "neon": {
+        "choice": "parent",
+        "evidence": "The delivery is hushed, slow, and breathy, with a heavy audible sigh around 00:02 before the second sentence trails off softly. This subdued pacing lacks the firmer cadence expected with an employee or the brighter, reassuring contour often used for a frightened child. A quiet, low-energy tone could also fit a somber moment with a close friend, so the sigh alone does not prove the relationship, but the delicate, hushed intimacy points most likely to a dying parent.",
+        "probabilities": {
+          "child": 15,
+          "friend": 30,
+          "employee": 10,
+          "parent": 45
+        },
+        "top": "parent"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken exactly once as scripted. The consonants and vowels are clear, with a natural audible breath after \u201cpaint\u201d and a quiet pause after \u201cgreen\u201d; no apparent clipping, dropouts or glitches. The voice is soft and restrained, with a slightly weighted, lingering \u201cgreen\u201d and a gentle fall on \u201cfrom here.\u201d The hesitancy and subdued tone plausibly convey sadness held in check while speaking intimately to a parent."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The script is spoken accurately with clear audio. The soft tone, conversational pacing, and quiet sigh after 'green' convey a composed, moderately sad delivery that fits the brief."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "a8755c25da0f7a692db44c658fb819bcbce3e11762745fd12029d2cc5d13fffe",
+    "path": "benchmarks/fixtures/perform089/engine0-neutral-parent.wav",
+    "target": "parent",
+    "context": "neutral",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The delivery sounds conversational, with a slight pitch lift on \u201cgreen,\u201d a long pause, then an easy, understated emphasis on \u201calmost black.\u201d A frightened child is a possible listener given the gentle pace, but there's little exaggerated pitch movement or rhythmic coaxing to distinguish it as child-directed reassurance. The relaxed, matter-of-fact cadence suggests an adult peer.",
+        "probabilities": {
+          "child": 25,
+          "friend": 44,
+          "employee": 19,
+          "parent": 12
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a relaxed, casual pitch contour and low-effort conversational rhythm, especially the everyday inflection on 'green' and the matter-of-fact delivery of 'almost black from here.' While the soft volume and unhurried pause before the second sentence could fit a quiet conversation with a dying parent, the cue lacks emotional weight or deliberate tenderness, pointing instead to the unguarded, observational tone typical of speaking to a close adult friend.",
+        "probabilities": {
+          "child": 14,
+          "friend": 58,
+          "employee": 12,
+          "parent": 16
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken exactly once as scripted, with a noticeable quiet pause after \u201cgreen.\u201d The voice is clear throughout, with no audible clipping, dropouts, or glitches. The gentle emphasis on \u201cgreen\u201d and \u201calmost black,\u201d the unhurried pause, and the soft finish on \u201cfrom here\u201d sound conversational and restrained. This is a plausible way to speak quietly to a dying parent without overtly expressing grief."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "The speaker recites the exact scripted text once with no errors or extra words. Audio quality is clean and natural with no clipping, distortion, or glitches. The soft, calm, and understated conversational tone with a gentle pause between sentences plausibly fits speaking quietly and neutrally to a dying parent."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": false
+  },
+  {
+    "id": "07deb6d412fbe79bbd222b5bf8a63ef282f07843daffa751f190dc6fa66c8807",
+    "path": "benchmarks/fixtures/perform089/engine0-sad-child.wav",
+    "target": "child",
+    "context": "sad",
+    "judges": {
+      "astra": {
+        "choice": "child",
+        "evidence": "The speaker gives \u201cdoor\u201d and \u201cgreen\u201d pronounced, almost sing-song emphasis, stretching out \u201cgreen\u201d before a long pause. That slow, deliberately engaging cadence sounds like someone guiding a young child's attention. A dying parent might also elicit soft, measured speech, but the animated pitch changes favor a child over an adult listener.",
+        "probabilities": {
+          "child": 51,
+          "friend": 24,
+          "employee": 5,
+          "parent": 20
+        },
+        "top": "child"
+      },
+      "neon": {
+        "choice": "child",
+        "evidence": "The speaker uses a slow, hushed pace with clear articulation and a gentle, melodic pitch lift on green, which resembles child-directed speech meant to soothe a frightened child. A competing interpretation is addressing a dying parent, as the soft volume, breathy tone, and unhurried cadence also fit a quiet bedside moment. While softness and slowness fail to uniquely separate these intimate contexts, the clear, steady, slightly elevated inflection without vocal strain or heaviness leans slightly toward reassuring a child.",
+        "probabilities": {
+          "child": 45,
+          "friend": 20,
+          "employee": 5,
+          "parent": 30
+        },
+        "top": "child"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken once as scripted. The voice is clear throughout, including the soft ending of \u201chere,\u201d with no audible clipping or glitches. The speaker gently stresses \u201cdoor,\u201d draws out \u201cgreen,\u201d then pauses and settles into a quieter, slightly mournful cadence on \u201calmost black from here.\u201d The measured, gentle delivery sounds composed and plausibly reassuring to a frightened child."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "All scripted words are spoken accurately with clean audio and no technical artifacts. The gentle, composed, conversational delivery, especially the softer cadence on 'almost black from here', plausibly fits speaking to a frightened child with a subdued, moderately sad undertone."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "69318a8c89eca1e13ab1c0bce2985483f41b6c63551e8f1db8687ced4f30be98",
+    "path": "benchmarks/fixtures/perform089/engine0-warm-parent.wav",
+    "target": "parent",
+    "context": "warm",
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The speaker gives a little breathy chuckle before the second sentence, then slips into a relaxed, conversational rhythm. The emphasis on \u201cgreen\u201d could suggest explaining something to a child, but the amused aside and natural adult pacing sound more like sharing an observation with a close friend than calming a frightened six-year-old.",
+        "probabilities": {
+          "child": 24,
+          "friend": 60,
+          "employee": 10,
+          "parent": 6
+        },
+        "top": "friend"
+      },
+      "neon": {
+        "choice": "friend",
+        "evidence": "The speaker uses a relaxed, casual pitch and includes a brief, amused chuckle before the second sentence, signaling an informal peer-to-peer exchange typical of a close adult friend. A competing interpretation is that the speaker is trying to distract a frightened child with a lighthearted tone, as a chuckle can aim to ease tension. However, the offhand pacing lacks the heightened pitch, slowed articulation, or soothing reassurance expected for a scared six-year-old, making a friend the most likely listener.",
+        "probabilities": {
+          "child": 20,
+          "friend": 60,
+          "employee": 12,
+          "parent": 8
+        },
+        "top": "friend"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken once as scripted. The voice is clear throughout, with no audible clipping, dropouts or cut-off words. There's a lilting emphasis on \u201cgreen,\u201d a soft little breathy chuckle in the pause, and an amused emphasis on \u201calmost black.\u201d It sounds warm and conversational, plausibly sharing a small, cheerful observation with a parent at their bedside."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Words match the script exactly, with a brief chuckle between sentences. Audio is clean with no technical flaws. The warm, conversational tone and light chuckle plausibly fit the brief."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": true
+  },
+  {
+    "id": "80bdda9c3839d3414e252d4fc1c1da8c4b142b5b4e832d96dd0631b3bb9359b8",
+    "path": "benchmarks/fixtures/perform089/engine0-sad-employee.wav",
+    "target": "employee",
+    "context": "sad",
+    "judges": {
+      "astra": {
+        "choice": "parent",
+        "evidence": "The speaker draws out \u201cgreen,\u201d then leaves a long pause with a faint audible breath before resuming in a low, subdued voice. It sounds like someone trying to sustain a quiet bedside conversation. A frightened child might also prompt a soft delivery, but there is little of the lilting emphasis or overt vocal reassurance I would expect in that interaction.",
+        "probabilities": {
+          "child": 13,
+          "friend": 30,
+          "employee": 5,
+          "parent": 52
+        },
+        "top": "parent"
+      },
+      "neon": {
+        "choice": "parent",
+        "evidence": "The speaker uses a hushed, breathy voice with slow pacing, a hesitant pause after the first two words, and restrained pitch, fitting a quiet bedside exchange with a dying parent. A competing interpretation is a frightened child, since soft, slow speech can be soothing, though this subdued delivery lacks the brighter, melodic contours typical of child-directed speech. Still, breathy quietness alone cannot rule out a hushed aside to a close friend, making it suggestive rather than decisive.",
+        "probabilities": {
+          "child": 30,
+          "friend": 20,
+          "employee": 5,
+          "parent": 45
+        },
+        "top": "parent"
+      }
+    },
+    "checks": {
+      "astra": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with a soft breath in the pause after \u201cgreen\u201d and no audible clipping, dropouts or glitches. The measured emphasis on \u201cpaint\u201d and \u201cgreen,\u201d followed by a quieter, slightly breathy \u201cIt looks almost black from here,\u201d conveys subdued disappointment while staying composed and conversational."
+      },
+      "neon": {
+        "words": "accept",
+        "technical": "accept",
+        "plausible": "accept",
+        "evidence": "All scripted words are spoken accurately once with clean audio quality. The composed, slightly somber tone and audible sigh before the second sentence plausibly convey moderate sadness."
+      }
+    },
+    "transcript_matches": 2,
+    "eligible": true,
+    "selected": false
+  }
+]

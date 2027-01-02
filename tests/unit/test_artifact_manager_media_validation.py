@@ -35,6 +35,7 @@ def _seed_validation(
     entity_id: str,
     declared_duration_seconds: float,
     recommended_health: ArtifactHealth,
+    missing_target: bool = False,
 ) -> None:
     validation = MediaValidationArtifact(
         target=target,
@@ -69,7 +70,7 @@ def _seed_validation(
     store.save_artifact(
         artifact_type="media_validation",
         entity_id=entity_id,
-        data=validation.model_dump(mode="json"),
+        data=validation.model_dump(mode="json", exclude={"target"} if missing_target else None),
         metadata=ArtifactMetadata(
             lineage=[target_ref, *([prompt_ref] if prompt_ref else [])],
             intent="seed media validation",
@@ -456,3 +457,38 @@ def test_artifact_manager_uses_matching_final_output_validation_and_ignores_old_
     assert detail["health"] == ArtifactHealth.NEEDS_REVIEW.value
     assert detail["health_details"]["source_kind"] == "media_validation"
     assert detail["health_details"]["source_artifact_ref"]["artifact_type"] == "media_validation"
+
+
+@pytest.mark.unit
+def test_invalid_validation_does_not_break_project_browsing(tmp_path: Path) -> None:
+    seeded = seed_generated_video_project(tmp_path)
+    project_path = seeded["project_dir"]
+    store = ArtifactStore(project_dir=project_path)
+    for missing_target in (False, True):
+        _seed_validation(
+            store,
+            target=_scene_target(seeded),
+            target_ref=seeded["generated_video_ref"],
+            prompt_ref=seeded["prompt_ref"],
+            validated_media=seeded["generated_video"].video,
+            entity_id=seeded["scene_id"],
+            declared_duration_seconds=seeded["generated_video"].duration_seconds,
+            recommended_health=ArtifactHealth.VALID,
+            missing_target=missing_target,
+        )
+    ref = store.list_versions("media_validation", seeded["scene_id"])[-1]
+    before = (project_path / ref.path).read_bytes()
+    manager = _manager(project_path)
+    groups = {g["artifact_type"]: g for g in manager.list_artifact_groups("project-id")}
+    for kind in ("generated_video", "media_validation"):
+        group = groups[kind]
+        detail = manager.read_artifact(
+            "project-id", kind, seeded["scene_id"], group["latest_version"]
+        )
+        for record in (group, detail):
+            assert record["health"] == "needs_review"
+            info = record["health_details"]
+            assert info["source_kind"] == "media_validation_invalid"
+            assert "target" in info["reason"]
+            assert info["source_artifact_ref"] == ref.model_dump(mode="json")
+    assert (project_path / ref.path).read_bytes() == before

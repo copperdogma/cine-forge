@@ -1,0 +1,395 @@
+{
+  "revision": 340,
+  "phase": "guided",
+  "judges": {
+    "broad": {
+      "gpt-6.3-astra": {
+        "tone": {
+          "total": 19,
+          "matches": 11,
+          "human_unsure": 5,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 8
+        },
+        "acting": {
+          "total": 24,
+          "matches": 24,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "voice": {
+          "total": 24,
+          "matches": 23,
+          "human_unsure": 0,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "direction": {
+          "total": 21,
+          "matches": 16,
+          "human_unsure": 3,
+          "model_unsure": 1,
+          "false_accepts": 4,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        }
+      },
+      "gemini-4-neon": {
+        "tone": {
+          "total": 19,
+          "matches": 12,
+          "human_unsure": 5,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 7
+        },
+        "acting": {
+          "total": 24,
+          "matches": 24,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "voice": {
+          "total": 24,
+          "matches": 16,
+          "human_unsure": 0,
+          "model_unsure": 8,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "direction": {
+          "total": 21,
+          "matches": 10,
+          "human_unsure": 3,
+          "model_unsure": 8,
+          "false_accepts": 3,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        }
+      }
+    },
+    "nuanced": {
+      "gpt-6.3-astra": {
+        "tone": {
+          "total": 4,
+          "matches": 0,
+          "human_unsure": 5,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 4
+        },
+        "acting": {
+          "total": 9,
+          "matches": 9,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "voice": {
+          "total": 9,
+          "matches": 9,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "direction": {
+          "total": 8,
+          "matches": 3,
+          "human_unsure": 1,
+          "model_unsure": 3,
+          "false_accepts": 2,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        }
+      },
+      "gemini-4-neon": {
+        "tone": {
+          "total": 4,
+          "matches": 1,
+          "human_unsure": 5,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 3
+        },
+        "acting": {
+          "total": 9,
+          "matches": 9,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "voice": {
+          "total": 9,
+          "matches": 9,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        },
+        "direction": {
+          "total": 8,
+          "matches": 4,
+          "human_unsure": 1,
+          "model_unsure": 1,
+          "false_accepts": 3,
+          "false_rejects": 0,
+          "wrong_tone": 0
+        }
+      }
+    },
+    "requested": {
+      "broad": {
+        "director": {
+          "total": 24,
+          "identified": 11,
+          "unclear": 5,
+          "other": 0
+        },
+        "gpt-6.3-astra": {
+          "total": 24,
+          "identified": 15,
+          "unclear": 0,
+          "other": 0
+        },
+        "gemini-4-neon": {
+          "total": 24,
+          "identified": 16,
+          "unclear": 0,
+          "other": 0
+        }
+      },
+      "nuanced": {
+        "director": {
+          "total": 9,
+          "identified": 0,
+          "unclear": 5,
+          "other": 0
+        },
+        "gpt-6.3-astra": {
+          "total": 9,
+          "identified": 1,
+          "unclear": 0,
+          "other": 0
+        },
+        "gemini-4-neon": {
+          "total": 9,
+          "identified": 2,
+          "unclear": 0,
+          "other": 0
+        }
+      }
+    },
+    "actions": {
+      "broad": {
+        "keep": 14,
+        "try": 4,
+        "reject": 6
+      },
+      "nuanced": {
+        "keep": 2,
+        "try": 2,
+        "reject": 5
+      }
+    }
+  },
+  "models": {
+    "broad": {
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 8,
+        "action_keep": 3,
+        "direction_accept": 4,
+        "tone_match": 3,
+        "action_try": 2,
+        "direction_unsure": 1,
+        "action_reject": 3,
+        "direction_reject": 3
+      },
+      "elevenlabs/eleven-v4": {
+        "n": 8,
+        "action_try": 1,
+        "direction_unsure": 1,
+        "tone_match": 3,
+        "action_reject": 3,
+        "direction_reject": 3,
+        "action_keep": 4,
+        "direction_accept": 4
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 8,
+        "action_keep": 7,
+        "direction_accept": 7,
+        "tone_match": 5,
+        "action_try": 1,
+        "direction_unsure": 1
+      }
+    },
+    "nuanced": {
+      "gemini-3.8-flash-tts": {
+        "n": 3,
+        "action_keep": 2,
+        "direction_accept": 3,
+        "tone_match": 0,
+        "action_try": 1
+      },
+      "elevenlabs/eleven-v4": {
+        "n": 3,
+        "action_reject": 3,
+        "direction_reject": 2,
+        "tone_match": 0,
+        "direction_unsure": 1
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 3,
+        "action_reject": 2,
+        "direction_reject": 2,
+        "tone_match": 0,
+        "action_try": 1,
+        "direction_accept": 1
+      }
+    }
+  },
+  "totals": {
+    "elevenlabs/eleven-v4-turbo": {
+      "keep": 3,
+      "tone": 3,
+      "dir_accept": 5,
+      "unclear": 4,
+      "try": 3,
+      "dir_unsure": 1,
+      "reject": 5,
+      "dir_reject": 5
+    },
+    "elevenlabs/eleven-v4": {
+      "try": 1,
+      "tone": 3,
+      "dir_unsure": 2,
+      "unclear": 5,
+      "reject": 6,
+      "dir_reject": 5,
+      "keep": 4,
+      "dir_accept": 4
+    },
+    "gemini-3.8-flash-tts": {
+      "keep": 9,
+      "tone": 5,
+      "dir_accept": 10,
+      "unclear": 1,
+      "try": 2,
+      "dir_unsure": 1
+    }
+  },
+  "comparisons": {
+    "strict_True": {
+      "keep": 6,
+      "dir_accept": 6,
+      "reject": 2,
+      "dir_reject": 2
+    },
+    "both_True": {
+      "keep": 10,
+      "dir_accept": 11,
+      "try": 1,
+      "reject": 4,
+      "dir_reject": 4
+    },
+    "human_accept": {
+      "keep": 16,
+      "dir_accept": 19,
+      "try": 3
+    },
+    "tone_True": {
+      "keep": 9,
+      "dir_accept": 10,
+      "try": 2,
+      "dir_unsure": 1
+    },
+    "both_blind_True": {
+      "keep": 8,
+      "dir_accept": 9,
+      "try": 3,
+      "dir_unsure": 2,
+      "reject": 2,
+      "dir_reject": 2
+    },
+    "strict_False": {
+      "try": 6,
+      "dir_unsure": 4,
+      "keep": 10,
+      "dir_accept": 13,
+      "reject": 9,
+      "dir_reject": 8
+    },
+    "both_False": {
+      "try": 5,
+      "dir_unsure": 4,
+      "keep": 6,
+      "dir_accept": 8,
+      "reject": 7,
+      "dir_reject": 6
+    },
+    "human_unsure": {
+      "try": 3,
+      "dir_unsure": 4,
+      "reject": 1
+    },
+    "tone_False": {
+      "try": 4,
+      "dir_unsure": 3,
+      "keep": 7,
+      "dir_accept": 9,
+      "reject": 11,
+      "dir_reject": 10
+    },
+    "both_blind_False": {
+      "keep": 8,
+      "dir_accept": 10,
+      "reject": 9,
+      "dir_reject": 8,
+      "try": 3,
+      "dir_unsure": 2
+    },
+    "human_reject": {
+      "reject": 10,
+      "dir_reject": 10
+    }
+  },
+  "direction_false_accepts": {
+    "gpt-6.3-astra": [
+      "elevenlabs/eleven-v4 aloof",
+      "elevenlabs/eleven-v4 afraid",
+      "elevenlabs/eleven-v4-turbo afraid",
+      "elevenlabs/eleven-v4-turbo terrified",
+      "elevenlabs/eleven-v4 terrified",
+      "elevenlabs/eleven-v4-turbo deceptive"
+    ],
+    "gemini-4-neon": [
+      "elevenlabs/eleven-v4-turbo afraid",
+      "elevenlabs/eleven-v4-turbo terrified",
+      "elevenlabs/eleven-v4-turbo disappointed",
+      "elevenlabs/eleven-v4 terrified",
+      "elevenlabs/eleven-v4 irritated",
+      "elevenlabs/eleven-v4-turbo deceptive"
+    ]
+  }
+}

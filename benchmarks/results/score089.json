@@ -1,0 +1,236 @@
+{
+  "all": {
+    "n": 12,
+    "transcript_agreement": 11,
+    "eligible": 11,
+    "astra": {
+      "words": {
+        "accept": 12
+      },
+      "technical": {
+        "accept": 12
+      },
+      "plausible": {
+        "accept": 12
+      },
+      "forced": {
+        "counts": {
+          "child": 4,
+          "friend": 6,
+          "parent": 2
+        },
+        "recovered": 7
+      },
+      "probability": {
+        "counts": {
+          "child": 4,
+          "friend": 6,
+          "parent": 2
+        },
+        "recovered": 7
+      },
+      "target_mass": 0.3416666666666666
+    },
+    "neon": {
+      "words": {
+        "accept": 12
+      },
+      "technical": {
+        "accept": 12
+      },
+      "plausible": {
+        "accept": 12
+      },
+      "forced": {
+        "counts": {
+          "friend": 8,
+          "child": 2,
+          "parent": 2
+        },
+        "recovered": 6
+      },
+      "probability": {
+        "counts": {
+          "friend": 8,
+          "child": 2,
+          "parent": 2
+        },
+        "recovered": 6
+      },
+      "target_mass": 0.3283333333333333
+    }
+  },
+  "neutral": {
+    "n": 4,
+    "transcript_agreement": 4,
+    "eligible": 4,
+    "astra": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "friend": 3,
+          "child": 1
+        },
+        "recovered": 2
+      },
+      "probability": {
+        "counts": {
+          "friend": 3,
+          "child": 1
+        },
+        "recovered": 2
+      },
+      "target_mass": 0.3475
+    },
+    "neon": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "friend": 4
+        },
+        "recovered": 1
+      },
+      "probability": {
+        "counts": {
+          "friend": 4
+        },
+        "recovered": 1
+      },
+      "target_mass": 0.3025
+    }
+  },
+  "sad": {
+    "n": 4,
+    "transcript_agreement": 4,
+    "eligible": 4,
+    "astra": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "friend": 1,
+          "parent": 2,
+          "child": 1
+        },
+        "recovered": 3
+      },
+      "probability": {
+        "counts": {
+          "friend": 1,
+          "parent": 2,
+          "child": 1
+        },
+        "recovered": 3
+      },
+      "target_mass": 0.365
+    },
+    "neon": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "friend": 1,
+          "parent": 2,
+          "child": 1
+        },
+        "recovered": 3
+      },
+      "probability": {
+        "counts": {
+          "friend": 1,
+          "parent": 2,
+          "child": 1
+        },
+        "recovered": 3
+      },
+      "target_mass": 0.375
+    }
+  },
+  "warm": {
+    "n": 4,
+    "transcript_agreement": 3,
+    "eligible": 3,
+    "astra": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "child": 2,
+          "friend": 2
+        },
+        "recovered": 2
+      },
+      "probability": {
+        "counts": {
+          "child": 2,
+          "friend": 2
+        },
+        "recovered": 2
+      },
+      "target_mass": 0.3125
+    },
+    "neon": {
+      "words": {
+        "accept": 4
+      },
+      "technical": {
+        "accept": 4
+      },
+      "plausible": {
+        "accept": 4
+      },
+      "forced": {
+        "counts": {
+          "friend": 3,
+          "child": 1
+        },
+        "recovered": 2
+      },
+      "probability": {
+        "counts": {
+          "friend": 3,
+          "child": 1
+        },
+        "recovered": 2
+      },
+      "target_mass": 0.3075
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "key_sha256": "3e627bc39e1ebd92a3f9176b9876f9823ecf1ad91be2547369bf9675f5ce8002",
+  "iteration_sha256": "06a6ba6d20ec2f0c0e53699102b4e2a3bf934dadce0df27b4263f1de45d67cce",
+  "controls": [
+    {
+      "id": "pitch_semitones-retake-05",
+      "value": 2.0835099264905126,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.18916524993255734
+    },
+    {
+      "id": "pitch_semitones-retake-08",
+      "value": 10.425076669650513,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.17089537484571338
+    },
+    {
+      "id": "speed_factor-faster",
+      "value": 1.0559142322539317,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.13356741704046726
+    },
+    {
+      "id": "speed_factor-same",
+      "value": 1.0,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.13795916689559817
+    },
+    {
+      "id": "level_db-retake-03",
+      "value": -3.000001960594741,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.16686858283355832
+    },
+    {
+      "id": "level_db-same-level",
+      "value": 0.0,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.16720899986103177
+    },
+    {
+      "id": "pause_ms-retake-00",
+      "value": 260.83333333333337,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.01971020782366395
+    },
+    {
+      "id": "pause_ms-retake-06",
+      "value": 0.0,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.019179875031113625
+    },
+    {
+      "id": "gap_ms-retake-03",
+      "value": 0.0,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.021359500009566545
+    },
+    {
+      "id": "gap_ms-retake-11",
+      "value": 399.9583333333333,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.020397959277033806
+    },
+    {
+      "id": "signal-same",
+      "value": 1,
+      "decision": "accept",
+      "correct": true,
+      "seconds": 0.016108540818095207
+    },
+    {
+      "id": "signal-silence",
+      "value": 0,
+      "decision": "reject",
+      "correct": true,
+      "seconds": 0.007409208919852972
+    }
+  ],
+  "signals": [
+    {
+      "file": "scene-01-0.wav",
+      "sha256": "2b59eb54496bc2557705c679f52bb90a2dcde3ba971e1616d04c521c51ea1c73",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-01-1.wav",
+      "sha256": "6c06a68c121ac4f1964815257215c591ee4cd6103e6bac7981e76b06c34092e1",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-01-2.wav",
+      "sha256": "2d08be85d7b30b88287f4bbeca1140fe2b6f50b0d3689b4db5625ed56ed1f903",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-02-0.wav",
+      "sha256": "0cad05c29209874836c4c806ba8883adcabe47c08f74d5fdd30f43d05c6e0183",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-02-1.wav",
+      "sha256": "395c75ab10336bbad9325c68ecf46afe060fb7252e0981e8835518acfc5b72c8",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-02-2.wav",
+      "sha256": "d8dca21056f5ac49490ab59386cd783f331896195e8ed51ab2f2d0ef64436202",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-03-0.wav",
+      "sha256": "1169a12c4d08339ca5e0e2c80e3bfe693a7880d09eaf405a6749f8abd2ed7289",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-03-1.wav",
+      "sha256": "8786f589af7079c7020781904492775f53e4c3641ab2c6aabe9ce105d49b22dc",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-03-2.wav",
+      "sha256": "017d7988ebe45e9144f359808e27b8d1993bfefaf64fbea9f1b4b3877dcce48d",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-04-0.wav",
+      "sha256": "886299108a094fa187702ddff902d71f9371b5bbe6166b21da57038f07518ab1",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-04-1.wav",
+      "sha256": "432661de3c799e8698a8c29a873de519348fc304c550cb77e5358f9cbcf22042",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-04-2.wav",
+      "sha256": "9dedff141ed6a64b79055a17d15cdcdb279fd36afc0ff4005f0bb67ef5e56f01",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-05-0.wav",
+      "sha256": "fcf5cf9d15e5a577b6b0df4df6d2da87db200a38298af78fde3e05f892c4bf6b",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-05-1.wav",
+      "sha256": "0302dc617e37c34a5a01e244eb3ed00690da0e02cb14c238247c5e4aff327b5a",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-05-2.wav",
+      "sha256": "5a5c574addb5d4ad31ba7533e7b8f2207c61171cf1afd316d047ccf63f2bcb87",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-06-0.wav",
+      "sha256": "47545c70eaa678350fb43d8969ee90036c9403c16a3a97ead44a8b4886ffc68c",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-06-1.wav",
+      "sha256": "d3d7d62bd2218ef388f1a764e65ea6790390b7cab0a132bcde6aeae7c67100a0",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-06-2.wav",
+      "sha256": "29100b9198beac8bcf7dc76b503461d92238c5484dc6a5a26c4f62b6a5d2f7f8",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-07-0.wav",
+      "sha256": "a72b0549633d9d77d825114910d65e3368374a34e9c0ab6aababd64f3e7d2c5a",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-07-1.wav",
+      "sha256": "0a8226c5ed7bbbaf4b76bd89fe3a03636d96d599043e981a596cdb88b6e44e11",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-07-2.wav",
+      "sha256": "4bdfc8700cfafc436a818d2f197757397555d55607897297967d2c4823a05956",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-08-0.wav",
+      "sha256": "0420b6a1c7325a9221464fdf6c38d5e19dcbdf938517a30c5725321ffd7fd264",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-08-1.wav",
+      "sha256": "79d2ff793d22176e350749ca0c3092986f198f09078791c8d15a3b3b1f49f796",
+      "valid": true,
+      "reason": null
+    },
+    {
+      "file": "scene-08-2.wav",
+      "sha256": "6824b0028cad420b9e8b40d97cd76719dc35b03f13a75be4c713b7eec9637a5f",
+      "valid": true,
+      "reason": null
+    }
+  ],
+  "correct": 12,
+  "signal_passes": 24,
+  "mean_measurement_ms": 89.1525069406877
+}

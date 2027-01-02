@@ -760,6 +760,22 @@ artifact when this concern group is authored.
 - dialogue-delivery notes
 - blocking notes: positions and movement
 
+A director can audition the same line with different voices, compare a pair in
+context and keep one performance fixed while redirecting another. The cast
+stores a default voice independently of physical appearance. An individual
+take preserves the source line and revision, direction, recording rights or
+generation provenance and immutable audio. Changing a default leaves selected
+takes intact. Reference clips and permission to train or clone a voice require
+separate decisions.
+
+Before presenting generated dialogue, check its signal and compare it to the
+spoken text, requested change and protected choices. Use measurements for
+level, pitch and timing where reliable. A listener needs evidence of agreement
+with people on the task it judges. Preserve the earlier take when a check fails.
+Limit regeneration to the authorized attempts and spend. Surface uncertainty
+for review. Permission to synthesize a line does not authorize forwarding it
+to an independent listener.
+
 ### spec:4.10.6 — Story World
 
 The persistent world: everything that must remain coherent across the entire
@@ -767,6 +783,7 @@ project. This is CineForge's primary differentiator; no current AI tool
 adequately addresses cross-scene continuity.
 
 - character visual-design baselines
+- persistent voice references, including tone, accent, age and approved samples
 - location design baselines
 - prop design baselines
 - continuity tracking: costume state, injury state, prop state, location state
@@ -1465,10 +1482,6 @@ have not yet been incorporated into an owning category or explicitly discarded.
 Work through these as the spec evolves.
 
 ### From `docs/inbox.md` (2026-02-26)
-
-- **Voice specification for characters**: users should be able to specify
-  character voices: tone, accent, age, reference clips. Feeds into video/audio
-  generation. Needs detail under `spec:4.8` or `spec:4.10`.
 
 - **Scene-level vs shot-level video generation**: multi-shot generation is
   shifting the atomic unit from shot toward scene. Affects `spec:6` and

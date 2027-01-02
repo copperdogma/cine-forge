@@ -1,0 +1,92 @@
+{
+  "fish-audio/drama-3": {
+    "voices": [
+      "b347db033a6549378b48d00acb0d06cd",
+      "bf322df2096a46f18c579d0baa36f41d"
+    ],
+    "control": "instructions",
+    "per_byte": 1e-05,
+    "provider": "fish-audio"
+  },
+  "fish-audio/s3-pro": {
+    "voices": [
+      "b347db033a6549378b48d00acb0d06cd",
+      "bf322df2096a46f18c579d0baa36f41d"
+    ],
+    "control": "instructions",
+    "per_byte": 1.5e-05,
+    "provider": "fish-audio"
+  },
+  "inworld/inworld-tts-2": {
+    "voices": [
+      "Ashley",
+      "Blake"
+    ],
+    "control": "instructions",
+    "per_byte": 2e-05,
+    "provider": "inworld/us"
+  },
+  "bytedance-seed/seed-tts-3-0": {
+    "voices": [
+      "multi_female_audiobookkaren_v3_uranus_bigtts",
+      "multi_male_glen_v3_uranus_bigtts"
+    ],
+    "control": "instructions",
+    "per_byte": 2e-05,
+    "provider": "seed"
+  },
+  "qwen/qwen-audio-3.1-tts-plus": {
+    "voices": [
+      "longanlingxin_v3.1",
+      "xunanchuan_v3.1"
+    ],
+    "control": "instructions",
+    "per_byte": 3e-05,
+    "provider": "alibaba"
+  },
+  "elevenlabs/eleven-v4": {
+    "voices": [
+      "sarah",
+      "george"
+    ],
+    "control": "tags",
+    "per_byte": 8e-05,
+    "provider": "elevenlabs"
+  },
+  "elevenlabs/eleven-v4-turbo": {
+    "voices": [
+      "sarah",
+      "george"
+    ],
+    "control": "tags",
+    "per_byte": 4e-05,
+    "provider": "elevenlabs"
+  },
+  "minimax/speech-2.8-hd": {
+    "voices": [
+      "English_CalmWoman",
+      "English_Trustworth_Man"
+    ],
+    "control": "preset",
+    "per_byte": 0.0001,
+    "provider": "minimax"
+  },
+  "microsoft/mai-voice-2.1": {
+    "voices": [
+      "en-US-Harper:MAI-Voice-2.1",
+      "en-US-Ethan:MAI-Voice-2.1"
+    ],
+    "control": "preset",
+    "per_byte": 2.2e-05,
+    "provider": "azure"
+  },
+  "stepfun/stepaudio-3-tts": {
+    "voices": [
+      "elegantgentle-female",
+      "soft-spoken-gentleman"
+    ],
+    "control": "preset",
+    "per_byte": 1.4e-05,
+    "provider": "stepfun"
+  }
+}

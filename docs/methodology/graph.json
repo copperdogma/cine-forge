@@ -570,13 +570,33 @@
           "241",
           "242",
           "243",
-          "244"
+          "244",
+          "247"
         ],
         "adrIds": [
           "ADR-002",
           "ADR-003"
         ],
         "evalIds": [
+          "audio-acting-plausibility",
+          "audio-artistry-076",
+          "audio-audience-recognition",
+          "audio-blind-direction",
+          "audio-broad-delivery",
+          "audio-character-continuity",
+          "audio-character-crossover",
+          "audio-compliance-076",
+          "audio-direction",
+          "audio-directorial-adherence",
+          "audio-emotional-range",
+          "audio-independent-acceptability",
+          "audio-iteration-076",
+          "audio-nuanced-delivery",
+          "audio-outliers",
+          "audio-perception-076",
+          "audio-speaker-continuity",
+          "audio-technical-076",
+          "audio-understanding",
           "compromise-C5-role-modality",
           "previz-usefulness",
           "real-ai-previz-runtime"
@@ -1013,13 +1033,33 @@
           "241",
           "243",
           "244",
-          "246"
+          "246",
+          "247"
         ],
         "adrIds": [
           "ADR-002",
           "ADR-003"
         ],
         "evalIds": [
+          "audio-acting-plausibility",
+          "audio-artistry-076",
+          "audio-audience-recognition",
+          "audio-blind-direction",
+          "audio-broad-delivery",
+          "audio-character-continuity",
+          "audio-character-crossover",
+          "audio-compliance-076",
+          "audio-direction",
+          "audio-directorial-adherence",
+          "audio-emotional-range",
+          "audio-independent-acceptability",
+          "audio-iteration-076",
+          "audio-nuanced-delivery",
+          "audio-outliers",
+          "audio-perception-076",
+          "audio-speaker-continuity",
+          "audio-technical-076",
+          "audio-understanding",
           "final-render-provider-floor",
           "previz-usefulness",
           "real-ai-previz-runtime",
@@ -1348,12 +1388,32 @@
           "242",
           "244",
           "245",
-          "246"
+          "246",
+          "247"
         ],
         "adrIds": [
           "ADR-003"
         ],
         "evalIds": [
+          "audio-acting-plausibility",
+          "audio-artistry-076",
+          "audio-audience-recognition",
+          "audio-blind-direction",
+          "audio-broad-delivery",
+          "audio-character-continuity",
+          "audio-character-crossover",
+          "audio-compliance-076",
+          "audio-direction",
+          "audio-directorial-adherence",
+          "audio-emotional-range",
+          "audio-independent-acceptability",
+          "audio-iteration-076",
+          "audio-nuanced-delivery",
+          "audio-outliers",
+          "audio-perception-076",
+          "audio-speaker-continuity",
+          "audio-technical-076",
+          "audio-understanding",
           "previz-usefulness",
           "real-ai-previz-runtime",
           "runtime-final-output-validation",
@@ -1919,7 +1979,8 @@
           "242",
           "243",
           "244",
-          "245"
+          "245",
+          "247"
         ],
         "evalIds": [
           "compromise-C5-role-modality"
@@ -1948,7 +2009,8 @@
             "242",
             "243",
             "244",
-            "245"
+            "245",
+            "247"
           ],
           "evalIds": [
             "compromise-C5-role-modality"
@@ -1987,16 +2049,16 @@
         "evalIds": [],
         "actionability": {
           "sourceKind": "story",
-          "sourceId": "199",
-          "sourcePath": "docs/stories/story-199-casting-table-read-reference-loop.md",
+          "sourceId": "246",
+          "sourcePath": "docs/stories/story-246-finished-3d-animation.md",
           "recommendedNow": false,
           "posture": "draft",
-          "whyNow": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample.",
+          "whyNow": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above.",
           "lastRelevantAction": {
             "date": "2027-01-01",
             "sourceType": "story-work-log",
-            "source": "docs/stories/story-199-casting-table-read-reference-loop.md",
-            "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
+            "source": "docs/stories/story-246-finished-3d-animation.md",
+            "summary": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above."
           },
           "storyIds": [
             "191",
@@ -13167,7 +13229,7 @@
       "id": "199",
       "title": "Casting and Table Read Reference Loop",
       "path": "docs/stories/story-199-casting-table-read-reference-loop.md",
-      "status": "Draft",
+      "status": "Done",
       "priority": "Medium",
       "idealRefs": [
         "R11 (production readiness per scene)",
@@ -13221,9 +13283,9 @@
       "blockerEvidence": null,
       "unblockCondition": null,
       "lastWorkLogEntry": {
-        "timestamp": "20270101-1055",
-        "date": "2027-01-01",
-        "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
+        "timestamp": "20270102-1157",
+        "date": "2027-01-02",
+        "summary": "[087 director calibration](../evals/attempts/087-audience.md#director-calibration--2027-01-02) recorded all nine blind responses. Director recovered 6/9 intended audiences. Astra matched two, differed once and abstained…"
       },
       "metadataSource": "frontmatter",
       "missingFrontmatterKeys": [],
@@ -13232,13 +13294,13 @@
         "sourceId": "199",
         "sourcePath": "docs/stories/story-199-casting-table-read-reference-loop.md",
         "recommendedNow": false,
-        "posture": "draft",
-        "whyNow": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample.",
+        "posture": "completed",
+        "whyNow": "[087 director calibration](../evals/attempts/087-audience.md#director-calibration--2027-01-02) recorded all nine blind responses. Director recovered 6/9 intended audiences. Astra matched two, differed once and abstained…",
         "lastRelevantAction": {
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "sourceType": "story-work-log",
           "source": "docs/stories/story-199-casting-table-read-reference-loop.md",
-          "summary": "Added paired auditions and independent casting choices. The Ideal now includes audition-first direction. Confirm voice access and consent boundaries before building the sample."
+          "summary": "[087 director calibration](../evals/attempts/087-audience.md#director-calibration--2027-01-02) recorded all nine blind responses. Director recovered 6/9 intended audiences. Astra matched two, differed once and abstained…"
         }
       }
     },
@@ -16054,9 +16116,9 @@
       "blockerEvidence": null,
       "unblockCondition": null,
       "lastWorkLogEntry": {
-        "timestamp": "20270101-1055",
+        "timestamp": "20270101-1414",
         "date": "2027-01-01",
-        "summary": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above."
+        "summary": "The [director audition panel](../evals/attempts/073-audition-calibration.md) now records first impressions separately from critiques and final calls. Use the same distinction when validating real scenes with overlapping…"
       },
       "metadataSource": "frontmatter",
       "missingFrontmatterKeys": [],
@@ -16066,12 +16128,12 @@
         "sourcePath": "docs/stories/story-244-directed-radio-play.md",
         "recommendedNow": false,
         "posture": "draft",
-        "whyNow": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above.",
+        "whyNow": "The [director audition panel](../evals/attempts/073-audition-calibration.md) now records first impressions separately from critiques and final calls. Use the same distinction when validating real scenes with overlapping…",
         "lastRelevantAction": {
           "date": "2027-01-01",
           "sourceType": "story-work-log",
           "source": "docs/stories/story-244-directed-radio-play.md",
-          "summary": "Captured the director's workflow against 199, 027. Story 199 proposes one audition sample. Sustained performances across an edited film remain untested. Next step is the Mariner comparison above."
+          "summary": "The [director audition panel](../evals/attempts/073-audition-calibration.md) now records first impressions separately from critiques and final calls. Use the same distinction when validating real scenes with overlapping…"
         }
       }
     },
@@ -16212,6 +16274,74 @@
           "summary": "Captured the director's workflow against 245. A rehearsal proves staging only. Final-quality animation and export from the same scene need separate acceptance. Next step is the Mariner comparison above."
         }
       }
+    },
+    {
+      "id": "247",
+      "title": "Interactive Table Read & Performance Capture",
+      "path": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+      "status": "Draft",
+      "priority": "Medium",
+      "idealRefs": [
+        "R10",
+        "R17",
+        "R5",
+        "R7",
+        "R8"
+      ],
+      "specRefs": [
+        "spec:10.2",
+        "spec:10.3",
+        "spec:4.10.5",
+        "spec:7.2"
+      ],
+      "adrIds": [
+        "ADR-002",
+        "ADR-003"
+      ],
+      "compromiseIds": [
+        "C5"
+      ],
+      "dependsOn": [
+        "199"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "inputCoverageRefs": [],
+      "architectureDomains": [
+        "api_service_and_operator_console",
+        "generation_and_visualization"
+      ],
+      "roadmapTags": [
+        "performance-first"
+      ],
+      "legacySystem": "",
+      "blockerSummary": null,
+      "blockerEvidence": null,
+      "unblockCondition": null,
+      "lastWorkLogEntry": {
+        "timestamp": "20270102-1125",
+        "date": "2027-01-02",
+        "summary": "Added the Voice Changer v2 candidate, access limitations and required four-part transfer evaluation with the 087 audience comparison. Provider claims remain untested. No recordings submitted."
+      },
+      "metadataSource": "frontmatter",
+      "missingFrontmatterKeys": [],
+      "actionability": {
+        "sourceKind": "story",
+        "sourceId": "247",
+        "sourcePath": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+        "recommendedNow": false,
+        "posture": "draft",
+        "whyNow": "Added the Voice Changer v2 candidate, access limitations and required four-part transfer evaluation with the 087 audience comparison. Provider claims remain untested. No recordings submitted.",
+        "lastRelevantAction": {
+          "date": "2027-01-02",
+          "sourceType": "story-work-log",
+          "source": "docs/stories/story-247-interactive-table-read-performance-capture.md",
+          "summary": "Added the Voice Changer v2 candidate, access limitations and required four-part transfer evaluation with the 087 audience comparison. Provider claims remain untested. No recordings submitted."
+        }
+      }
     }
   ],
   "adrs": [
@@ -16338,6 +16468,1243 @@
     }
   ],
   "evals": [
+    {
+      "id": "audio-acting-plausibility",
+      "name": "Reasonable interpretations of acting direction",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score090.py",
+      "description": "Measure false acceptance, false rejection and uncertainty against blind director ratings. Report judge behavior separately on plausible variations, boundary cases and contrast cues. Never treat actor instructions as goldens for performed content.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-acting-plausibility",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-artistry-076",
+      "name": "Director preference for dialogue acting",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score artistry",
+      "description": "Predict strong personal preference for eight single reads. Local four or five stars is a development proxy for quality.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-artistry-076",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-audience-recognition",
+      "name": "Intended listener recognition on neutral dialogue",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score089.py",
+      "description": "Measure blind forced choice and audience probabilities across emotional contexts. Check dialogue, technical integrity and reasonable acting separately. See docs/evals/voice-performance.md for design and calibration.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-audience-recognition",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-blind-direction",
+      "name": "Blind direction, voice continuity and timing",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_direction.py",
+      "description": "Matched or misleading levels on new performances. Eight known actor pairs, four timing edits, four provisional intensity labels and eight generated performances for local blind listening. No aggregate accuracy or acting key.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-blind-direction",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-broad-delivery",
+      "name": "Broad emotional delivery",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score081.py",
+      "description": "Eight distinct emotional readings of the same sentence per stock voice. Independent blind tone and acting votes followed by guided comparison to neutral.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-broad-delivery",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-character-continuity",
+      "name": "Voice and personality across independent scenes",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/report079.py",
+      "description": "Two four-recording roles with blind profile identification. Both listeners must accept voice and personality and identify the requested disposition on each role. Independent acting and integrity gates. No automatic casting authority.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-character-continuity",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-character-crossover",
+      "name": "Character crossover and independent return",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/listen080.py",
+      "description": "Two voices play both personalities across four scenes. Require unanimous voice continuity, sustained disposition and correct blind identification for both roles plus same actor across roles. Human calibration is separate.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-character-crossover",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-compliance-076",
+      "name": "Audible compliance with dialogue direction",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score compliance",
+      "description": "Compare predicted direction compliance with blind decisions on tempo and anger. Include overshoot and barely perceptible changes.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-compliance-076",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-direction",
+      "name": "Relative intensity of dialogue on unfamiliar actors",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_director_listening.py transfer",
+      "description": "CREMA-D voice-only ratings on six pairs with marked intensity changes. Compare paired prompts and inspect evidence. Loudness alone predicts every label. The six local director comparisons are a separate development diagnostic.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-direction",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-directorial-adherence",
+      "name": "Directorial adherence in context",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task direction",
+      "description": "Both listeners must accept the scene-specific brief and dialogue integrity. Judge meaning in context, including a deliberately straight reading.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-directorial-adherence",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-emotional-range",
+      "name": "Emotional range on neutral text",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task range",
+      "description": "Each preset delivers identical neutral words six ways. Both listeners must hear the requested emotion at the requested strength.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-emotional-range",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-independent-acceptability",
+      "name": "Independent dialogue ratings and blind favourite selection",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/solo_room.py score",
+      "description": "Eight scenes with three individual performances each. Four repeated presentations test stability independently of preference. The blind second pass measures selection. See docs/evals/attempts/077-independent-acceptability.md for the human protocol.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-independent-acceptability",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-iteration-076",
+      "name": "Blind preference after autonomous dialogue iteration",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/report_iteration076.py",
+      "description": "Three directed performances per line with feedback and blind selection. Compare the first take with the selected take in a separate blind room.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-iteration-076",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-nuanced-delivery",
+      "name": "Nuanced emotional delivery",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score081.py",
+      "description": "Three layered readings per stock voice. Both the surface emotion and the hidden feeling must be audible. Independent blind tone and acting votes followed by guided comparison to neutral.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-nuanced-delivery",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-outliers",
+      "name": "Dialogue retake faults and acceptable variation",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/outlier_eval.py",
+      "description": "Matched synthetic retakes distinguish serious faults from ordinary variation. Track missed defects and false rejections separately. Director taste and judge critiques remain independent annotations. No automatic retries or selection.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-outliers",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-perception-076",
+      "name": "Perceived voice continuity across deliveries",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/calibration076.py score perception",
+      "description": "Compare predicted continuity with blind listener perception across emotion changes. Retain source identity separately.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-perception-076",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-speaker-continuity",
+      "name": "Speaker continuity across performances",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/score084.py --task continuity",
+      "description": "Both listeners must identify matched voices and different-voice controls across scenes. Report the two denominators separately.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-speaker-continuity",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-technical-076",
+      "name": "Measured dialogue edits and audio integrity",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/technical076.py",
+      "description": "Check paired pitch, duration, gain, gap, pause and PCM controls. Inspect generated audio separately.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-technical-076",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "audio-understanding",
+      "name": "Native listening for casting and directed retakes",
+      "type": "quality",
+      "command": "PYTHONPATH=src .venv/bin/python benchmarks/scripts/audio_benchmark.py --help",
+      "description": "Pilot for advisory listening. Compare native audio decisions with unanimous CREMA-D voice-only labels and known retake edits. Review audible evidence independently. No runtime promotion, casting authority or generator ranking.",
+      "path": "docs/evals/registry.yaml",
+      "specRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2",
+        "spec:10.3"
+      ],
+      "storyIds": [
+        "199",
+        "244"
+      ],
+      "categoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "compromiseIds": [],
+      "retryWhen": [],
+      "attempts": [],
+      "latestScore": null,
+      "historicalEvidenceStatus": "",
+      "excludedScoreCount": 0,
+      "declaredSpecRefs": [
+        "spec:4.10.5",
+        "spec:7.2",
+        "spec:10.2",
+        "spec:10.3"
+      ],
+      "declaredStoryIds": [
+        "199",
+        "244"
+      ],
+      "declaredCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "declaredCompromiseIds": [],
+      "missingLineageKeys": [],
+      "derivedCategoryRefs": [
+        "spec:4",
+        "spec:7",
+        "spec:10"
+      ],
+      "actionability": {
+        "sourceKind": "eval",
+        "sourceId": "audio-understanding",
+        "sourcePath": "docs/evals/registry.yaml",
+        "recommendedNow": false,
+        "posture": "no-trigger-recorded",
+        "whyNow": "",
+        "retryTriggerStatus": "none",
+        "retryWhen": [],
+        "lastRelevantAction": {
+          "date": null,
+          "sourceType": "eval-score",
+          "source": "docs/evals/registry.yaml",
+          "summary": ""
+        }
+      }
+    },
     {
       "id": "character-extraction",
       "name": "Character Extraction",
@@ -19132,8 +20499,7 @@
               "106": "Worth keeping visible, but it is less immediately executable than the current product-facing pending lane.",
               "112": "Valuable redesign candidate, but it still needs tighter scope before it should leave Draft.",
               "138": "Deliberate follow-up from Story 032. It owns configurable cost profiles, predictive model-cost comparison, and optional per-stage budget caps, but still needs tighter design before it should move to Pending.",
-              "197": "High-value reference-pack visual-fidelity lane from inbox triage, but it needs the provider/reference-pack eval ladder and decision boundary before build.",
-              "199": "Vision-level casting and table-read idea from inbox triage; preserve it for Ideal/spec shaping before implementation work."
+              "197": "High-value reference-pack visual-fidelity lane from inbox triage, but it needs the provider/reference-pack eval ladder and decision boundary before build."
             }
           },
           {
@@ -19321,9 +20687,10 @@
             "243",
             "244",
             "245",
-            "246"
+            "246",
+            "247"
           ],
-          "stories_since_audit": 16,
+          "stories_since_audit": 17,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -19378,9 +20745,10 @@
             "243",
             "244",
             "245",
-            "246"
+            "246",
+            "247"
           ],
-          "stories_since_audit": 23,
+          "stories_since_audit": 24,
           "open_findings": [],
           "manual_priority": "normal",
           "last_result": "clean",
@@ -19393,7 +20761,7 @@
     "errors": [],
     "warnings": [
       "Architecture audit domains due or carrying open findings: methodology_tooling, ingest_and_world_building, api_service_and_operator_console +1 more",
-      "UI scout freshness due: attention needed — last run 2026-10-24 is 69 days old against a 14-day cadence; +1 more"
+      "UI scout freshness due: attention needed — last run 2026-10-24 is 70 days old against a 14-day cadence; +1 more"
     ]
   }
 }

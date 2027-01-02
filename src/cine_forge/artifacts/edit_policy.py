@@ -22,6 +22,10 @@ _ARTIFACT_EDIT_RESTRICTIONS: dict[str, EditRestriction] = {
             "trial_cost_receipt",
         )
     },
+    **{
+        kind: ("Read-only performance evidence.", "Use Radio play to create a new version.")
+        for kind in ("voice_cast", "voice_take", "radio_mix", "radio_plan")
+    },
     "render_prompt": (
         "Render prompts are review-only compiled artifacts. Update upstream artifacts instead.",
         "Change the creative inputs or other upstream artifacts so CineForge recompiles "

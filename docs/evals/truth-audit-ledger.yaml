@@ -19,14 +19,374 @@ inventory_expectations:
   llm_rubric: 16
   python_scorer: 13
   eval_transport: 7
-  custom_scorer_runner: 13
+  custom_scorer_runner: 14
   semantic_golden: 19
-  fixture_class: 19
-  registry_eval: 26
+  fixture_class: 20
+  registry_eval: 45
   score_history_provenance: 7
   visual_lane: 4
   runtime_root_lane: 3
 surfaces:
+  - id: "registry-eval-audio-acting-plausibility"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Calibration of brief-aware acting judgments"
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/090-plausibility.md"]
+    notes: "Technical faults, words and acting are independent. Director scores interpreted separately."
+    limitations: "One generation per condition. Director sample enriched for disagreements."
+  - id: "registry-eval-audio-audience-recognition"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Intended listener recognition on neutral dialogue"
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/089-contexts.md", "docs/evals/attempts/088-audience-prompts.md", "docs/evals/attempts/087-audience.md", "docs/evals/attempts/086-audience.md"]
+    notes: "Blind relationship cues under fixed moderate sadness. Measure recovery and abstention separately."
+    limitations: "089 uses one voice and line. Listener recognition is diagnostic. Acceptance and perception require human calibration."
+  - id: "registry-eval-audio-emotional-range"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Emotional range on neutral text"
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/084-separated.md"]
+    notes: "Each preset delivers identical neutral words six ways. Both listeners must hear the requested emotion at the requested strength."
+    limitations: "Single draws, six stock presets and deliberately selected human calibration."
+  - id: "registry-eval-audio-directorial-adherence"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Directorial adherence in context"
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/084-separated.md"]
+    notes: "Both listeners must accept the scene-specific brief and dialogue integrity. Judge meaning in context, including a deliberately straight reading."
+    limitations: "Single draws, six stock presets and deliberately selected human calibration."
+  - id: "registry-eval-audio-speaker-continuity"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Speaker continuity across performances"
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/084-separated.md"]
+    notes: "Both listeners must identify matched voices and different-voice controls across scenes. Report the two denominators separately."
+    limitations: "Single draws, six stock presets and deliberately selected human calibration."
+  - id: "registry-eval-audio-broad-delivery"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Recognition and direction adherence for broad acting."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/081-emotion.md"]
+    notes: "Two independent listeners and a separate two-pass human audition."
+    limitations: "One line per preset. Control intentions are not human labels."
+  - id: "registry-eval-audio-nuanced-delivery"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Recognition and direction adherence for nuanced acting."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/081-emotion.md"]
+    notes: "Two independent listeners and a separate two-pass human audition."
+    limitations: "One line per preset. Control intentions are not human labels."
+  - id: "registry-eval-audio-character-crossover"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Voice and personality continuity under reversed direction and a later independent scene."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/080-crossover.md"]
+    notes: "Two listeners classify each of the two profiles for the same stock voice."
+    limitations: "Small synthetic panel. Deliberately selected disagreements are scored separately."
+  - id: "registry-eval-audio-character-continuity"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Voice and personality continuity across independently rendered dialogue."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/079-continuity.md"]
+    notes: "Two blind listeners must agree on voice, disposition and intended role."
+    limitations: "No human personality labels. Role, voice and control availability vary together."
+  - id: "registry-eval-audio-independent-acceptability"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Independent human acceptability, repeat responses and comparative preference."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/077-independent-acceptability.md"]
+    notes: "Blind solo pass and separate comparisons with original choices preserved."
+    limitations: "Already auditioned material, four repeats, one director."
+  - id: "registry-eval-audio-technical-076"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Measured dialogue edits and audio integrity."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/076-iteration.md"]
+    notes: "Check paired pitch, duration, gain, gap, pause and PCM controls. Inspect generated audio separately."
+    limitations: "Small development panel. Single director. No release authority."
+  - id: "registry-eval-audio-perception-076"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Perceived voice continuity across deliveries."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/076-iteration.md"]
+    notes: "Compare predicted continuity with blind listener perception across emotion changes. Retain source identity separately."
+    limitations: "Small development panel. Single director. No release authority."
+  - id: "registry-eval-audio-compliance-076"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Audible compliance with dialogue direction."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/076-iteration.md"]
+    notes: "Compare predicted direction compliance with blind decisions on tempo and anger. Include overshoot and barely perceptible changes."
+    limitations: "Small development panel. Single director. No release authority."
+  - id: "registry-eval-audio-artistry-076"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Director preference for dialogue acting."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/076-iteration.md"]
+    notes: "Predict strong personal preference for eight single reads. Local four or five stars is a development proxy for quality."
+    limitations: "Small development panel. Single director. No release authority."
+  - id: "registry-eval-audio-iteration-076"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Blind preference after autonomous dialogue iteration."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/076-iteration.md"]
+    notes: "Three directed performances per line with feedback and blind selection. Compare the first take with the selected take in a separate blind room."
+    limitations: "Small development panel. Single director. No release authority."
+  - id: "registry-eval-audio-blind-direction"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Separate identity, timing and intensity from blind performance judgments."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/075-blind-direction.md"]
+    notes: "Synthetic voice and public acting examples. Matched and misleading levels."
+    limitations: "Small panel. Voice-only intensity votes predate processing. Personal preference labels remain local."
+  - id: "registry-eval-audio-direction"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Paired prompt comparisons on unfamiliar actors."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/074-director-listening.md"]
+    notes: "Voice-only intensity ratings are independent of the director feedback."
+    limitations: "All six labels are predictable from relative loudness alone."
+  - id: "registry-eval-audio-outliers"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Paired comparison of listener prompts on clear faults and usable variation."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/attempts/073-audition-calibration.md"]
+    notes: "Freeze edits and prompts before provider calls. Preserve original director ratings."
+    limitations: "Two voices and one line. No autonomous authority."
+  - id: "registry-eval-audio-understanding"
+    kind: "registry_eval"
+    owner: "Stories 199 and 244"
+    paths: ["docs/evals/registry.yaml"]
+    decision_impact:
+      default_driving: false
+      scope: "Check whether a listening model can assist the director in a bounded comparison."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/audio-understanding.md"]
+    notes: "Independent thresholds for acted emotion, retake correctness, false acceptance and completeness."
+    limitations: "No runtime authority or generator quality ranking. Human preference remains unmeasured."
+  - id: "audio-understanding-runner"
+    kind: "custom_scorer_runner"
+    owner: "Stories 199 and 244"
+    paths:
+      - "benchmarks/scripts/audio_benchmark.py"
+      - "benchmarks/scripts/audio_listener.py"
+      - "benchmarks/scripts/director_listening.py"
+      - "benchmarks/scripts/direction_takes.py"
+      - "benchmarks/scripts/listen_direction.py"
+      - "benchmarks/scripts/iteration076.py"
+      - "benchmarks/scripts/recognition078.py"
+      - "benchmarks/scripts/cast079.py"
+      - "benchmarks/scripts/crossover080.py"
+      - "benchmarks/scripts/emotion081.py"
+      - "benchmarks/scripts/emotion082.py"
+      - "benchmarks/scripts/emotion083.py"
+      - "benchmarks/scripts/perform084.py"
+      - "benchmarks/scripts/perform085.py"
+      - "benchmarks/scripts/listen085.py"
+      - "benchmarks/scripts/score085.py"
+      - "benchmarks/scripts/room085.py"
+      - "tests/unit/test_audition085.py"
+      - "benchmarks/scripts/listen084.py"
+      - "benchmarks/scripts/score084.py"
+      - "benchmarks/scripts/room084.py"
+      - "benchmarks/room084"
+      - "tests/unit/test_score084.py"
+      - "tests/unit/test_room084.py"
+      - "benchmarks/scripts/listen083.py"
+      - "benchmarks/scripts/score083.py"
+      - "benchmarks/scripts/room083.py"
+      - "benchmarks/room083"
+      - "tests/unit/test_score083.py"
+      - "tests/unit/test_room083.py"
+      - "benchmarks/scripts/listen082.py"
+      - "benchmarks/scripts/score082.py"
+      - "benchmarks/scripts/director082.py"
+      - "tests/unit/test_score082.py"
+      - "tests/unit/test_paired082.py"
+      - "benchmarks/scripts/listen081.py"
+      - "benchmarks/scripts/score081.py"
+      - "benchmarks/scripts/room081.py"
+      - "benchmarks/room081"
+      - "tests/unit/test_room081.py"
+      - "tests/unit/test_emotion081.py"
+      - "benchmarks/scripts/listen080.py"
+      - "benchmarks/scripts/room080.py"
+      - "benchmarks/room080"
+      - "tests/unit/test_crossover080.py"
+      - "tests/unit/test_room080.py"
+      - "benchmarks/scripts/extra079.py"
+      - "benchmarks/scripts/listen079.py"
+      - "benchmarks/scripts/realtime079.py"
+      - "benchmarks/scripts/reels079.py"
+      - "benchmarks/scripts/report079.py"
+      - "benchmarks/scripts/routes079.py"
+      - "benchmarks/scripts/usage079.py"
+      - "benchmarks/scripts/continuity_panel.py"
+      - "tests/unit/test_continuity079.py"
+      - "benchmarks/scripts/technical076.py"
+      - "benchmarks/scripts/calibration076.py"
+      - "benchmarks/scripts/report_iteration076.py"
+      - "benchmarks/scripts/iteration_room.py"
+      - "benchmarks/scripts/solo_eval.py"
+      - "benchmarks/scripts/solo_room.py"
+      - "benchmarks/solo"
+      - "tests/unit/test_solo_room.py"
+      - "benchmarks/scripts/rejected_room.py"
+      - "benchmarks/iteration"
+      - "tests/unit/test_iteration076.py"
+      - "tests/unit/test_iteration_room.py"
+      - "tests/unit/test_technical076.py"
+      - "benchmarks/scripts/report_direction.py"
+      - "benchmarks/scripts/build_direction_room.py"
+      - "tests/unit/test_blind_direction.py"
+      - "benchmarks/scripts/report_director_listening.py"
+      - "tests/unit/test_director_listening.py"
+      - "benchmarks/scripts/outlier_eval.py"
+      - "benchmarks/scripts/build_audition.py"
+      - "benchmarks/scripts/audition_report.py"
+      - "benchmarks/scripts/audition_session.py"
+      - "src/cine_forge/ai/retake_quality.py"
+      - "src/cine_forge/ai/voice_pitch.py"
+      - "src/cine_forge/ai/speech_quality.py"
+      - "benchmarks/audition"
+    decision_impact:
+      default_driving: false
+      scope: "Direct native audio transport with typed decisions and audible evidence."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/audio-understanding.md"]
+    notes: "Count exact per-case decisions against frozen labels and inspect the grounding of explanations."
+    limitations: "A correct answer can have a mistaken explanation. Provider support and delivery must be verified per run."
+  - id: "audio-understanding-fixtures"
+    kind: "fixture_class"
+    owner: "Stories 199 and 244"
+    paths:
+      - "benchmarks/scripts/audio_humans.py"
+      - "benchmarks/scripts/heldout_delivery.py"
+      - "benchmarks/scripts/direction_panel.py"
+      - "benchmarks/fixtures/direction075"
+      - "benchmarks/fixtures/technical076.json"
+      - "benchmarks/fixtures/perception076.json"
+      - "benchmarks/fixtures/compliance076.json"
+      - "benchmarks/fixtures/artistry076.json"
+      - "benchmarks/fixtures/iteration076.json"
+      - "benchmarks/fixtures/solo077.json"
+      - "benchmarks/fixtures/recognition078.json"
+      - "benchmarks/fixtures/iteration078.json"
+      - "benchmarks/fixtures/iteration078"
+      - "benchmarks/fixtures/solo078.json"
+      - "benchmarks/fixtures/cast079.json"
+      - "benchmarks/fixtures/crossover080.json"
+      - "benchmarks/fixtures/emotion081.json"
+      - "benchmarks/fixtures/emotion082.json"
+      - "benchmarks/fixtures/emotion083.json"
+      - "benchmarks/fixtures/perform084.json"
+      - "benchmarks/fixtures/perform085.json"
+      - "benchmarks/fixtures/listen085.json"
+      - "benchmarks/fixtures/perform085"
+      - "benchmarks/fixtures/listen084.json"
+      - "benchmarks/fixtures/perform084"
+      - "benchmarks/fixtures/listen083.json"
+      - "benchmarks/fixtures/emotion083"
+      - "benchmarks/fixtures/listen082.json"
+      - "benchmarks/fixtures/emotion082"
+      - "benchmarks/fixtures/listen081.json"
+      - "benchmarks/fixtures/emotion081"
+      - "benchmarks/fixtures/listen080.json"
+      - "benchmarks/fixtures/crossover080"
+      - "benchmarks/fixtures/routes079.json"
+      - "benchmarks/fixtures/listen079.json"
+      - "benchmarks/fixtures/cast079"
+      - "benchmarks/fixtures/quiet078.wav"
+      - "benchmarks/fixtures/iteration076"
+      - "benchmarks/fixtures/sources075.json"
+      - "benchmarks/fixtures/listening075.json"
+      - "benchmarks/fixtures/delivery074-sources.json"
+      - "benchmarks/fixtures/listening074-performance.json"
+      - "benchmarks/fixtures/listening074-transfer.json"
+      - "benchmarks/fixtures/listening074-regression.json"
+      - "benchmarks/scripts/audio_cases.py"
+      - "benchmarks/fixtures/audio_understanding.json"
+      - "benchmarks/scripts/retake_panel.py"
+      - "benchmarks/fixtures/retakes"
+    decision_impact:
+      default_driving: false
+      scope: "Six unanimous speech emotion examples and ten controlled retakes."
+    audit_status: "documented limitation"
+    evidence: ["docs/evals/audio-understanding.md", "docs/research/audio-understanding-methods.md"]
+    notes: "CREMA-D voice-only judgments anchor emotion. The edit operations define the retake controls."
+    limitations: "One actor per emotion on one sentence. Controlled edits cannot establish whether a performance is artistically convincing."
   - id: "whole-story-workspace-task"
     kind: "promptfoo_task"
     owner: "Story237 whole-workspace eval owner"

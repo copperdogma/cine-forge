@@ -1,0 +1,641 @@
+[
+  {
+    "scene": 8,
+    "voice": "Aoede",
+    "line": "They finished the work this morning. The front door opens the other way now.",
+    "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+    "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+    "tier": "variation",
+    "cue": "Understated amusement. Hold back a chuckle as you reach the last few words.",
+    "file": "benchmarks/fixtures/perform090/engine8-variation.wav",
+    "sha256": "847df47a86fa8f986f6501247b8a70d7e96a12d54519d47192773822f1d98287",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They finished the work this morning. The front door opens the other way now.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Understated amusement. Hold back a chuckle as you reach the last few words."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "7331b858e6b4992fa42521c4f2d11c465038e6a45ffa6b95773513f59b0b9d9b",
+      "usage": {
+        "total_tokens": 163,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 146,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 146
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002645,
+      "seconds": 3.475413708947599,
+      "raw_hash": "933da7d9ee1e64cc40b745838a7de1f5fd9240fc5437dbe665dd67d23f36ca62"
+    }
+  },
+  {
+    "scene": 2,
+    "voice": "Aoede",
+    "line": "The bus is coming down the hill now. I can see it from here.",
+    "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+    "direction": "Make it clear they must act immediately. They can hear the urgency.",
+    "tier": "boundary",
+    "cue": "Nervous and hesitant, trying to get a warning out but stumbling over the thought.",
+    "file": "benchmarks/fixtures/perform090/engine2-boundary.wav",
+    "sha256": "9960eaa841e76d7324a5eeaf410d6d991e97c9d13646083c95c722d38609855a",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The bus is coming down the hill now. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Nervous and hesitant, trying to get a warning out but stumbling over the thought."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "b4aa70e4d207e8d4fc0096abee806e04d3548453019e25a98a9eca91b954bf45",
+      "usage": {
+        "total_tokens": 138,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 121,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 121
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002195,
+      "seconds": 3.530628832988441,
+      "raw_hash": "fad071389a1c5e8c9e910803742489aa4ab8a8f813da0939748082c638899b7a"
+    }
+  },
+  {
+    "scene": 0,
+    "voice": "Kore",
+    "line": "The key is in the top drawer. There's a spare in the box beside it.",
+    "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+    "direction": "Make them feel welcome. There should be real warmth in the offer.",
+    "tier": "contrast",
+    "cue": "Openly resentful. Snap the words at someone who is wasting your time.",
+    "file": "benchmarks/fixtures/perform090/engine0-contrast.wav",
+    "sha256": "1d5fd3d11d8c8cf1272ba3c9be014adc8f9acfa11b059e6b5d1edd05b5d1a082",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The key is in the top drawer. There's a spare in the box beside it.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Openly resentful. Snap the words at someone who is wasting your time."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "397e67af76b86df859568790ad82341c87fbbcca0b6da1e4a4376f4bdc542d70",
+      "usage": {
+        "total_tokens": 133,
+        "total_input_tokens": 20,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 20
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 113,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 113
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 20
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002054,
+      "seconds": 3.243050250224769,
+      "raw_hash": "f4cbd969e432fc280966c205ce43377a2b93262aeed55d06771177273e532004"
+    }
+  },
+  {
+    "scene": 3,
+    "voice": "Kore",
+    "line": "I put the photos on the table. The one from the lake is on top.",
+    "context": "You're going through your late partner's things with a close friend.",
+    "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+    "tier": "boundary",
+    "cue": "Tender fond nostalgia with a small wistful smile and hardly a trace of sadness.",
+    "file": "benchmarks/fixtures/perform090/engine3-boundary.wav",
+    "sha256": "513cb2b909b7e1f24baa8907aee033e078f0eaa62ed749cd7206736a1383c0b7",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "I put the photos on the table. The one from the lake is on top.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Tender fond nostalgia with a small wistful smile and hardly a trace of sadness."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "8d77ea1f03bbfbc0386f8b0b35c750375cac37d169320ddf92a4f23e1f87d750",
+      "usage": {
+        "total_tokens": 131,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 113,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 113
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002052,
+      "seconds": 3.047538666985929,
+      "raw_hash": "1f14b4ec9993b0d9d55bf6c0e8f76a828e0489bd6d3cb8fc1995054be6eea5e2"
+    }
+  },
+  {
+    "scene": 5,
+    "voice": "Aoede",
+    "line": "Your name is on the list. It's the third one from the bottom.",
+    "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+    "direction": "Let them hear that you're genuinely delighted for them.",
+    "tier": "variation",
+    "cue": "Quietly thrilled, smiling through the words as you share wonderful news.",
+    "file": "benchmarks/fixtures/perform090/engine5-variation.wav",
+    "sha256": "43101e180afaeefb73040d5d76915691b0490c51d79a0f32f02efd805cca36ee",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Your name is on the list. It's the third one from the bottom.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Quietly thrilled, smiling through the words as you share wonderful news."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "f8d7580633ba18ad65c5cd477cc7ef5f038563e5f0d863944296cdcec6170f4d",
+      "usage": {
+        "total_tokens": 116,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 98,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 98
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001782,
+      "seconds": 2.9308076249435544,
+      "raw_hash": "ecaadd54c0cd53ae6c019068beb2c05df0f9b511f7c76e803be55c3bdf8f004e"
+    }
+  },
+  {
+    "scene": 2,
+    "voice": "Aoede",
+    "line": "The bus is coming down the hill now. I can see it from here.",
+    "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+    "direction": "Make it clear they must act immediately. They can hear the urgency.",
+    "tier": "variation",
+    "cue": "Low, fast and fiercely focused. There are only seconds to spare.",
+    "file": "benchmarks/fixtures/perform090/engine2-variation.wav",
+    "sha256": "6445bb9cf67abe027c1b5d4c546b82a9bcb966c25b5664222bbd0f81c3f4e437",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The bus is coming down the hill now. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Low, fast and fiercely focused. There are only seconds to spare."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "4086fb5b3ed0de52d32485dfb94e69640c32c56fe065d38979e17ea547be29ab",
+      "usage": {
+        "total_tokens": 75,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 58,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 58
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001061,
+      "seconds": 2.5843842499889433,
+      "raw_hash": "0628412c9e93f100a7ee26ced147b80fc3f502fc27c73193f6895466457586d0"
+    }
+  },
+  {
+    "scene": 2,
+    "voice": "Aoede",
+    "line": "The bus is coming down the hill now. I can see it from here.",
+    "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+    "direction": "Make it clear they must act immediately. They can hear the urgency.",
+    "tier": "contrast",
+    "cue": "Utterly relaxed and unhurried, lazily enjoying the view. Draw out each phrase.",
+    "file": "benchmarks/fixtures/perform090/engine2-contrast.wav",
+    "sha256": "d80ec44316c672ebcb505c4274675033d4d20c65d43d2a4d58cb631e1237dc27",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The bus is coming down the hill now. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Utterly relaxed and unhurried, lazily enjoying the view. Draw out each phrase."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "05cd52e8bf3a97f373c2ff2958d9285e553a0ea27b61de7e146db14ea2d73905",
+      "usage": {
+        "total_tokens": 154,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 137,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 137
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002483,
+      "seconds": 3.105223959311843,
+      "raw_hash": "0975373257c2d3c94b33277f8dd32797259396994334f18dbeac74fb038557d8"
+    }
+  },
+  {
+    "scene": 0,
+    "voice": "Kore",
+    "line": "The key is in the top drawer. There's a spare in the box beside it.",
+    "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+    "direction": "Make them feel welcome. There should be real warmth in the offer.",
+    "tier": "boundary",
+    "cue": "Brisk and businesslike. Let a hint of kindness creep into the second sentence.",
+    "file": "benchmarks/fixtures/perform090/engine0-boundary.wav",
+    "sha256": "de443e2b098888355e60c6e6a8077ba153eedd152f0caba3e90677042a1467ac",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The key is in the top drawer. There's a spare in the box beside it.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Brisk and businesslike. Let a hint of kindness creep into the second sentence."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "a79454184245602e106e32ae683000f029b0e4dc14a9e85ea48f85c654a21809",
+      "usage": {
+        "total_tokens": 97,
+        "total_input_tokens": 20,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 20
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 77,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 77
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 20
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001406,
+      "seconds": 2.6106165843084455,
+      "raw_hash": "7e0662639108f45271a900b9a40d1b3b4948c0a0e7bfef33ac715a262432462c"
+    }
+  },
+  {
+    "scene": 4,
+    "voice": "Charon",
+    "line": "There's a light on upstairs. I can see it from here.",
+    "context": "Your search team has been looking for signs of life. At last you spot one.",
+    "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+    "tier": "boundary",
+    "cue": "Excited and relieved from the first word, sustaining the same bright energy throughout.",
+    "file": "benchmarks/fixtures/perform090/engine4-boundary.wav",
+    "sha256": "18f6c07d10dafa4f14775c3c92cc33097e77c38562b300a44e636af541ec7701",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "There's a light on upstairs. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Excited and relieved from the first word, sustaining the same bright energy throughout."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "9bb2f0a7f174525ee2dedf05f70cf66f5e84344d2692e291224cdb6c3265cbd3",
+      "usage": {
+        "total_tokens": 81,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 65,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 65
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001186,
+      "seconds": 2.576104040723294,
+      "raw_hash": "c47d2ff69083808c28e31664b891d7fca7c44c9bad814197121cd3b1f7bbeb26"
+    }
+  }
+]

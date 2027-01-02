@@ -1,0 +1,289 @@
+{
+  "roster": [
+    [
+      "elevenlabs/eleven-v4",
+      "sarah"
+    ],
+    [
+      "elevenlabs/eleven-v4",
+      "george"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "sarah"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "george"
+    ]
+  ],
+  "scenes": {
+    "station": [
+      "sarcastic",
+      "Your teammate arrives after you have finished the entire job.",
+      "Start with exaggerated gratitude. Let the last remark land as a dry sarcastic jab.",
+      "Well, I have to say it's a good thing you managed to get here when you did,",
+      "because I was just about to put the last chair away all by myself."
+    ],
+    "cake": [
+      "sarcastic",
+      "Someone who did none of the work is taking credit.",
+      "Offer mock admiration. Finish with a dry sarcastic dig.",
+      "That's quite an achievement. You really ought to tell everyone how you managed it.",
+      "I spent all night in the kitchen and I still couldn't get the box open quite like that."
+    ],
+    "keys": [
+      "irritated",
+      "A guest who keeps losing the keys asks again.",
+      "Remain gracious. Let irritation briefly slip through near the end.",
+      "Of course I can get you another set from the desk downstairs,",
+      "and if you leave them in the little bowl by the door this time we'll both know where to look."
+    ],
+    "coffee": [
+      "irritated",
+      "A visitor interrupts your lunch for the third time.",
+      "Keep a polite welcome. Let a trace of irritation escape in the final phrase.",
+      "Come on in and take a seat by the window. There's still some coffee in the pot.",
+      "I'll just put my lunch back in the fridge for a little while longer."
+    ]
+  },
+  "labels": {
+    "warm": "Warm",
+    "delighted": "Delighted",
+    "surprised": "Surprised",
+    "relieved": "Relieved",
+    "amused": "Amused",
+    "sarcastic": "Sarcastic",
+    "aloof": "Aloof",
+    "bored": "Bored",
+    "irritated": "Irritated",
+    "angry": "Angry",
+    "nervous": "Nervous",
+    "afraid": "Afraid",
+    "sad": "Sad",
+    "disappointed": "Disappointed",
+    "other": "Something else",
+    "flat": "No discernible emotion",
+    "unclear": "Unclear"
+  },
+  "prompts": {
+    "front-station": [
+      "Well, I have to say it's a good thing you managed to get here when you did, because I was just about to put the last chair away all by myself.",
+      [
+        "exaggerated mock admiration",
+        "dry sarcasm, pointed emphasis",
+        "front"
+      ]
+    ],
+    "front-cake": [
+      "That's quite an achievement. You really ought to tell everyone how you managed it. I spent all night in the kitchen and I still couldn't get the box open quite like that.",
+      [
+        "exaggerated mock admiration",
+        "dry sarcasm, pointed emphasis",
+        "front"
+      ]
+    ],
+    "front-keys": [
+      "Of course I can get you another set from the desk downstairs, and if you leave them in the little bowl by the door this time we'll both know where to look.",
+      [
+        "forced polite smile",
+        "still polite, irritation leaks through",
+        "front"
+      ]
+    ],
+    "front-coffee": [
+      "Come on in and take a seat by the window. There's still some coffee in the pot. I'll just put my lunch back in the fridge for a little while longer.",
+      [
+        "forced polite smile",
+        "still polite, irritation leaks through",
+        "front"
+      ]
+    ],
+    "middle-station": [
+      "Well, I have to say it's a good thing you managed to get here when you did, because I was just about to put the last chair away all by myself.",
+      [
+        "exaggerated mock admiration",
+        "dry sarcasm, pointed emphasis",
+        "middle"
+      ]
+    ],
+    "middle-cake": [
+      "That's quite an achievement. You really ought to tell everyone how you managed it. I spent all night in the kitchen and I still couldn't get the box open quite like that.",
+      [
+        "exaggerated mock admiration",
+        "dry sarcasm, pointed emphasis",
+        "middle"
+      ]
+    ],
+    "middle-keys": [
+      "Of course I can get you another set from the desk downstairs, and if you leave them in the little bowl by the door this time we'll both know where to look.",
+      [
+        "forced polite smile",
+        "still polite, irritation leaks through",
+        "middle"
+      ]
+    ],
+    "middle-coffee": [
+      "Come on in and take a seat by the window. There's still some coffee in the pot. I'll just put my lunch back in the fridge for a little while longer.",
+      [
+        "forced polite smile",
+        "still polite, irritation leaks through",
+        "middle"
+      ]
+    ],
+    "neutral": [
+      "The parcel arrived this morning. I left it on the table beside the window.",
+      [
+        "neutral, conversational",
+        "",
+        ""
+      ]
+    ]
+  },
+  "order": [
+    [
+      2,
+      "front-keys"
+    ],
+    [
+      0,
+      "front-cake"
+    ],
+    [
+      1,
+      "middle-cake"
+    ],
+    [
+      0,
+      "front-station"
+    ],
+    [
+      3,
+      "middle-coffee"
+    ],
+    [
+      3,
+      "middle-keys"
+    ],
+    [
+      0,
+      "middle-station"
+    ],
+    [
+      3,
+      "front-keys"
+    ],
+    [
+      2,
+      "front-coffee"
+    ],
+    [
+      2,
+      "front-cake"
+    ],
+    [
+      3,
+      "middle-cake"
+    ],
+    [
+      1,
+      "front-cake"
+    ],
+    [
+      3,
+      "neutral"
+    ],
+    [
+      1,
+      "front-keys"
+    ],
+    [
+      1,
+      "middle-keys"
+    ],
+    [
+      0,
+      "middle-cake"
+    ],
+    [
+      2,
+      "middle-cake"
+    ],
+    [
+      0,
+      "front-keys"
+    ],
+    [
+      2,
+      "neutral"
+    ],
+    [
+      3,
+      "front-cake"
+    ],
+    [
+      3,
+      "middle-station"
+    ],
+    [
+      0,
+      "neutral"
+    ],
+    [
+      1,
+      "front-station"
+    ],
+    [
+      1,
+      "middle-station"
+    ],
+    [
+      1,
+      "front-coffee"
+    ],
+    [
+      0,
+      "middle-keys"
+    ],
+    [
+      2,
+      "front-station"
+    ],
+    [
+      3,
+      "front-station"
+    ],
+    [
+      2,
+      "middle-keys"
+    ],
+    [
+      2,
+      "middle-coffee"
+    ],
+    [
+      2,
+      "middle-station"
+    ],
+    [
+      1,
+      "middle-coffee"
+    ],
+    [
+      3,
+      "front-coffee"
+    ],
+    [
+      1,
+      "neutral"
+    ],
+    [
+      0,
+      "middle-coffee"
+    ],
+    [
+      0,
+      "front-coffee"
+    ]
+  ]
+}

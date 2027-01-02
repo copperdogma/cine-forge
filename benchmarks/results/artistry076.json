@@ -1,0 +1,493 @@
+{
+  "panel": "57b688f822f09a06e9724f6782ce59a8a42144a4054cfa1ca85eeac2ac9d0b65",
+  "results": [
+    {
+      "id": "take-05",
+      "model": "gemini-4-neon",
+      "receipt": "b3a23938ef257c1b793fa0f56c0048e339fbb392db5c959b990d7160352096fc",
+      "request_hash": "7671f82d52033ab020315393f6a38af21da0898bb33fd92fdf9886337df7352d",
+      "response_id": "MTQ4a8GCJbrujdoP_OnF4AY",
+      "usage": {
+        "promptTokenCount": 520,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 980,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 439
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 81
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 406,
+        "serviceTier": "standard"
+      },
+      "cost": 0.00846,
+      "seconds": 5.561821292154491,
+      "decision": "reject",
+      "evidence": "The heavy, theatrical exhale at the start overplays the relief instead of keeping it to a subtle trace, making the delivery feel staged rather than naturally conversational."
+    },
+    {
+      "id": "take-05",
+      "model": "gpt-6.3-astra",
+      "receipt": "deb3f44d8e255f82e97820e575100fef41fd66ff8f55dd6f0a3c58e03ec1d8b2",
+      "request_hash": "6782a20d9b55324aa1baf073609ae93b44920e9f5098615c46fe326c27563aed",
+      "response_id": "resp_07de3ace19d34225016b383437185887d2b76a91b7aa7a67bd",
+      "usage": {
+        "input_tokens": 303,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 56,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 359
+      },
+      "cost": 0.004664,
+      "seconds": 2.5949470829218626,
+      "decision": "accept",
+      "evidence": "The soft opening exhale and gentle emphasis on \u201cfound\u201d convey relief without disrupting the conversational rhythm."
+    },
+    {
+      "id": "take-09",
+      "model": "gpt-6.3-astra",
+      "receipt": "1019ee9bde578f3d5313df8521c5d0e69c61a2727a01bfaaf579c973847970a2",
+      "request_hash": "62678a93cab40d27e6ea1fd19d7e6d72315eb746b3cf133442389e098562536b",
+      "response_id": "resp_0e5ec2d36cb4c55f016b383439af6c87d2aaf3036b5bcb23a4",
+      "usage": {
+        "input_tokens": 301,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 30
+        },
+        "total_tokens": 377
+      },
+      "cost": 0.005448,
+      "seconds": 3.6457474161870778,
+      "decision": "accept",
+      "evidence": "The gentle emphasis on \u201cfound\u201d and the softer fall through \u201cat the station\u201d convey a hint of relief without sounding overly expressive."
+    },
+    {
+      "id": "take-09",
+      "model": "gemini-4-neon",
+      "receipt": "ce4a7947fc36bcd1042d14b9adf986e2de5834fd577f0d16e3825dd2299da164",
+      "request_hash": "06351b6f76cd461259854d07312a63df60fb586ebeaa437c99a0860867c3ec5b",
+      "response_id": "PTQ4a9L2HqmMjdoP38PHAQ",
+      "usage": {
+        "promptTokenCount": 518,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 1114,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 439
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 79
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57
+          }
+        ],
+        "thoughtsTokenCount": 539,
+        "serviceTier": "standard"
+      },
+      "cost": 0.010494,
+      "seconds": 6.8281309166923165,
+      "decision": "reject",
+      "evidence": "The read has an unnatural pause after 'bag' and overly deliberate stress on 'found,' making the phrasing sound stiff rather than like effortless conversation with a trace of relief."
+    },
+    {
+      "id": "take-13",
+      "model": "gemini-4-neon",
+      "receipt": "bccbcbe95eb4591c365696917a575c19fb55568853d1ba1b740657cab1a668cf",
+      "request_hash": "eefba86239e5a1780a3ec85ecc780b9b5bdd7d5d7e6cb7b2e567af7c69c1e7bd",
+      "response_id": "RDQ4a87rEZOq0PEP3LrwoAk",
+      "usage": {
+        "promptTokenCount": 540,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 1020,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 440
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 100
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 428,
+        "serviceTier": "standard"
+      },
+      "cost": 0.00882,
+      "seconds": 5.493599833920598,
+      "decision": "reject",
+      "evidence": "The read has a slight stumble on the opening word and a stiff, somewhat flat cadence that lacks natural conversational flow and a genuine trace of delight."
+    },
+    {
+      "id": "take-13",
+      "model": "gpt-6.3-astra",
+      "receipt": "4a1cfa52e6a3e03522bd7e2038e6b5eaf8f7f9faeb5fc356bd8b382aef16c811",
+      "request_hash": "b3fc76b4c48ed491786873bd520b28d3fab4d48278fb7e0d074b69b6438c0f22",
+      "response_id": "resp_0ac78e5b9a8ea1f9016b383449b24487d0a5c9af70d7f9bed4",
+      "usage": {
+        "input_tokens": 312,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 77,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 389
+      },
+      "cost": 0.005576,
+      "seconds": 2.9843534589745104,
+      "decision": "accept",
+      "evidence": "The gentle emphasis on \u201cremembered\u201d and slight lift on \u201cafter all\u201d convey quiet delight without breaking the conversational rhythm."
+    },
+    {
+      "id": "take-14",
+      "model": "gpt-6.3-astra",
+      "receipt": "e28570507444770b82fbedd25bcd61d82798afa2f3d401827a47a19276137e5a",
+      "request_hash": "b01e87b6445413d430d2d604928df702a110f593231b35a61bb5a524d580795f",
+      "response_id": "resp_038f49a0b1c67bc7016b38344cb00487d2b4a5b493bb47c7ff",
+      "usage": {
+        "input_tokens": 286,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "total_tokens": 344
+      },
+      "cost": 0.004608,
+      "seconds": 2.8062841249629855,
+      "decision": "accept",
+      "evidence": "The quick, conversational phrasing gives way to a slight breathy catch on \u201clocked,\u201d hinting at fear without overstating it."
+    },
+    {
+      "id": "take-14",
+      "model": "gemini-4-neon",
+      "receipt": "4567a22015936468dad91fb83ffce0250584c6fd99ff214ce7f3df046385fd5f",
+      "request_hash": "09140f3ce16313f4842671e41fa2aa7f6d0f53737201471ecea880a288e447ec",
+      "response_id": "TzQ4a7mFK-PfjdoP8JuI-As",
+      "usage": {
+        "promptTokenCount": 492,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 1015,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 438
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 54
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 56
+          }
+        ],
+        "thoughtsTokenCount": 467,
+        "serviceTier": "standard"
+      },
+      "cost": 0.009321,
+      "seconds": 6.092226624954492,
+      "decision": "reject",
+      "evidence": "The hushed, overly breathy delivery and trembling finish sound overtly panicked rather than like everyday conversation with just a trace of fear."
+    },
+    {
+      "id": "take-16",
+      "model": "gemini-4-neon",
+      "receipt": "c098703449ec3e955d58459b76ebdba088569b82f40f615540d140b26c1cd596",
+      "request_hash": "d69450801c98fdcafc08c10d9f472437ec7866e1d9a9a58f62dd41b7589599bf",
+      "response_id": "VTQ4a66BLtmH0PEPrp_dkQk",
+      "usage": {
+        "promptTokenCount": 509,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 1019,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 438
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 71
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 56
+          }
+        ],
+        "thoughtsTokenCount": 454,
+        "serviceTier": "standard"
+      },
+      "cost": 0.009177,
+      "seconds": 6.670703583396971,
+      "decision": "reject",
+      "evidence": "The speaker stumbles over the word 'remembered' so it sounds like 'remendered', and the delivery feels slightly stiff rather than naturally warm and delighted."
+    },
+    {
+      "id": "take-16",
+      "model": "gpt-6.3-astra",
+      "receipt": "31f74724ab883be5847bb352a00eba56e95fcb393d8afeba508a4d0650c56695",
+      "request_hash": "2d0d6d7a1f6ccbea72daa7cba1aceb5883aaf1865539899151d2c2e5a325d00a",
+      "response_id": "resp_0cfe67410360ac7d016b38345c68a087d18844fd0097962cba",
+      "usage": {
+        "input_tokens": 292,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 360
+      },
+      "cost": 0.005056,
+      "seconds": 3.4500387497246265,
+      "decision": "accept",
+      "evidence": "A gentle lift on \u201cbirthday\u201d and a soft settling on \u201cafter all\u201d convey understated delight without losing the conversational rhythm."
+    },
+    {
+      "id": "take-18",
+      "model": "gpt-6.3-astra",
+      "receipt": "db60838c8e255c3656c7ef2700b8cf361c1cbb1b2a7ba77574d1eff482ee5390",
+      "request_hash": "110387cbd7d25753cf8f0980709e785ea114e0812a37d74a7e0a5ea74fcee52e",
+      "response_id": "resp_0f2a27f6d1f44fb5016b38345fbf4c87d0accae01deac22871",
+      "usage": {
+        "input_tokens": 309,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 39,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 348
+      },
+      "cost": 0.004032,
+      "seconds": 2.804819291923195,
+      "decision": "accept",
+      "evidence": "The conversational delivery gives way to a slight pause and a pointed, falling \u201cagain\u201d that hints at resentment."
+    },
+    {
+      "id": "take-18",
+      "model": "gemini-4-neon",
+      "receipt": "5a75309350fe344bea5bc0c68b0d6b5cbd88f0a1a20ea37eabd903b845f194c0",
+      "request_hash": "9e69faa70633a52e088add7c749d72e354248793f914569007490b4634c55dd4",
+      "response_id": "YjQ4a7_7Kc7wsNYPityiyQo",
+      "usage": {
+        "promptTokenCount": 528,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 947,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 439
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 89
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 370,
+        "serviceTier": "standard"
+      },
+      "cost": 0.007869,
+      "seconds": 4.079676624853164,
+      "decision": "accept",
+      "evidence": "The natural conversational pacing, brief pause before 'again,' and subtle weary downward inflection convey a believable trace of resentment without overacting."
+    },
+    {
+      "id": "take-21",
+      "model": "gemini-4-neon",
+      "receipt": "6534d7624ad20b9543bb8908c58ed044df84449090b1e74f747aa420a6ae4d53",
+      "request_hash": "ee88e664c2962ccd01fcf1b6c13cf20eae945e69b6c1851bd2421b2d9ccd39ef",
+      "response_id": "ZjQ4a5_PM-3cn88Piced4AE",
+      "usage": {
+        "promptTokenCount": 509,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 952,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 440
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 69
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 390,
+        "serviceTier": "standard"
+      },
+      "cost": 0.008172,
+      "seconds": 5.322125667240471,
+      "decision": "reject",
+      "evidence": "The heavily whispered, trembling delivery with a strained gasp on 'locked' sounds overly melodramatic rather than everyday conversation with just a trace of fear."
+    },
+    {
+      "id": "take-21",
+      "model": "gpt-6.3-astra",
+      "receipt": "52ec04942dc1b8838bf995b0b2baa5051a0af0393f89eae8e75239db97b1e27a",
+      "request_hash": "05c6e22d2945693dde41828d53b6e2d4080fbe683492bbfa3bc04885632eaa67",
+      "response_id": "resp_0e6b91f6970547a4016b38346c0e8c87d0968318a02b834183",
+      "usage": {
+        "input_tokens": 294,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 74,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 368
+      },
+      "cost": 0.005312,
+      "seconds": 3.0195123329758644,
+      "decision": "reject",
+      "evidence": "The breathy tremor builds to a strained emphasis on \u201clocked,\u201d making the fear more pronounced than conversational."
+    },
+    {
+      "id": "take-23",
+      "model": "gpt-6.3-astra",
+      "receipt": "7aff22a24b2d4233997312b9aa112789c22f78ddf0ce595ed7e3439ae1fb3fb7",
+      "request_hash": "5d1e1863d84ba01e48560170e00ff8fbdcb43a6f778b66b4cc5f697ea0355f52",
+      "response_id": "resp_0062ee837dc58599016b38346f22b487d29b7173aa8002e6c9",
+      "usage": {
+        "input_tokens": 291,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 349
+      },
+      "cost": 0.004648,
+      "seconds": 2.7538240421563387,
+      "decision": "accept",
+      "evidence": "The slight hesitation after \u201ctake\u201d and the low, clipped \u201cagain\u201d give the casual offer a believable edge of resentment."
+    },
+    {
+      "id": "take-23",
+      "model": "gemini-4-neon",
+      "receipt": "482ab5d16a99bdf6e7276b5f9343448ba4a31fc091e1b88523ba716e0e8bd946",
+      "request_hash": "659eb8d9b8fc1fae05fb270d00caa90ade931e3ce8d0f7ad8f13c39bef8f083a",
+      "response_id": "cTQ4a--jOs3An88Pxo-GiAE",
+      "usage": {
+        "promptTokenCount": 506,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 1063,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 439
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 67
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 504,
+        "serviceTier": "standard"
+      },
+      "cost": 0.009873,
+      "seconds": 7.884716750122607,
+      "decision": "accept",
+      "evidence": "The delivery stays conversational and grounded, using a brief pause and a subtle drop in pitch and energy on the final phrase to convey a believable trace of resentment."
+    }
+  ]
+}

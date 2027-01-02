@@ -1,0 +1,1247 @@
+{
+  "records": {
+    "engine2-employee": {
+      "file": "benchmarks/fixtures/perform087/engine2-employee.wav",
+      "sha256": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+      "request": {
+        "model": "gemini-3.8-flash-tts",
+        "store": false,
+        "input": [
+          {
+            "type": "user_input",
+            "content": [
+              {
+                "type": "text",
+                "text": "The paint on the door is green. It looks almost black from here.",
+                "annotations": [
+                  {
+                    "type": "speech_metadata",
+                    "style": "Moderately sad, composed, conversational. Speaking directly to an employee who made a costly mistake."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "response_format": {
+          "type": "audio"
+        },
+        "generation_config": {
+          "speech_config": [
+            {
+              "voice": "Kore"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "receipt": "846ad531ba8e44dbe8ef3704e1566c9c43266d191f5e97b977e4790a14b44c6a",
+        "usage": {
+          "total_tokens": 157,
+          "total_input_tokens": 16,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 16
+            }
+          ],
+          "total_cached_tokens": 0,
+          "total_output_tokens": 141,
+          "output_tokens_by_modality": [
+            {
+              "modality": "audio",
+              "tokens": 141
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 0,
+          "initial_input_tokens": 16
+        },
+        "response_id": null,
+        "billing": null,
+        "cost": 0.002554,
+        "seconds": 3.4614255828782916,
+        "raw_hash": "5136da957ed6624f8eada35c61990a3d80a2da4bb9d92c231157f805614a1ca7"
+      }
+    },
+    "engine0-friend": {
+      "file": "benchmarks/fixtures/perform087/engine0-friend.wav",
+      "sha256": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+      "request": {
+        "model": "elevenlabs/eleven-v4",
+        "voice": "daniel",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to a close adult friend.] The window was open when I came in. The curtains were moving a little.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "c823c324483dd19bf42ad77d89472734372b6c7b3317e875ce8b2a750848aa36",
+        "usage": null,
+        "response_id": "gen-tts-1798904866-hqQmyfRuhdJMcwNb2H18",
+        "billing": {
+          "id": "gen-tts-1798904866-hqQmyfRuhdJMcwNb2H18",
+          "model": "elevenlabs/eleven-v4-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.01256,
+          "usage": 0.01256,
+          "native_tokens_prompt": 40,
+          "tokens_prompt": 40,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.01256,
+        "seconds": 3.5652210833504796,
+        "raw_hash": "19ed3d01006e5282c3d8b57644b75b3cc078a032d441cb8fb2d1b4d9f5c89f60"
+      }
+    },
+    "engine1-child": {
+      "file": "benchmarks/fixtures/perform087/engine1-child.wav",
+      "sha256": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+      "request": {
+        "model": "elevenlabs/eleven-v4-turbo",
+        "voice": "sarah",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to a frightened six-year-old.] The rain stopped about ten minutes ago. The steps are still wet.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "c1248bbb18f6db742abeadf8e928e2231716f47db8baa28b3c2e61fe4ec64b89",
+        "usage": null,
+        "response_id": "gen-tts-1798904869-bFWqjpgZgJBBUx2CoPx3",
+        "billing": {
+          "id": "gen-tts-1798904869-bFWqjpgZgJBBUx2CoPx3",
+          "model": "elevenlabs/eleven-v4-turbo-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.00624,
+          "usage": 0.00624,
+          "native_tokens_prompt": 39,
+          "tokens_prompt": 39,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.00624,
+        "seconds": 1.234883709345013,
+        "raw_hash": "4cb7a34934408d279028048b0dccbe9863b311f8def4a147fd20ab4bdb513464"
+      }
+    },
+    "engine0-child": {
+      "file": "benchmarks/fixtures/perform087/engine0-child.wav",
+      "sha256": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+      "request": {
+        "model": "elevenlabs/eleven-v4",
+        "voice": "daniel",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to a frightened six-year-old.] The window was open when I came in. The curtains were moving a little.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "900042466bfe6376d0968d978641d226b34fa42c790699995edc0f33ded88673",
+        "usage": null,
+        "response_id": "gen-tts-1798904871-mj3wGO2FVQzR9CYAR4jR",
+        "billing": {
+          "id": "gen-tts-1798904871-mj3wGO2FVQzR9CYAR4jR",
+          "model": "elevenlabs/eleven-v4-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.01296,
+          "usage": 0.01296,
+          "native_tokens_prompt": 41,
+          "tokens_prompt": 41,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.01296,
+        "seconds": 3.0064026252366602,
+        "raw_hash": "856491b59754627ddb782738a94dd9e7160bd4b25beb58d44830971b6c84c7ac"
+      }
+    },
+    "engine1-parent": {
+      "file": "benchmarks/fixtures/perform087/engine1-parent.wav",
+      "sha256": "310fe2e4df695475256a04bfa2d283600849702f002aa4c5c1f1a5c7b9fed195",
+      "request": {
+        "model": "elevenlabs/eleven-v4-turbo",
+        "voice": "sarah",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to your dying parent.] The rain stopped about ten minutes ago. The steps are still wet.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "cba3ff22d4d3e4e482a35b76577b7eb78eaf3ade19fdd90052e70d57d28fe239",
+        "usage": null,
+        "response_id": "gen-tts-1798904874-FTnZ3aTyMugiSMqhmIPh",
+        "billing": {
+          "id": "gen-tts-1798904874-FTnZ3aTyMugiSMqhmIPh",
+          "model": "elevenlabs/eleven-v4-turbo-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.00592,
+          "usage": 0.00592,
+          "native_tokens_prompt": 37,
+          "tokens_prompt": 37,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.00592,
+        "seconds": 1.6502753337845206,
+        "raw_hash": "b01b57e08164b92ed8e4a8fe275a34b4f4346f6ea8c0b5feb0aae08bf1e5b6c5"
+      }
+    },
+    "engine2-child": {
+      "file": "benchmarks/fixtures/perform087/engine2-child.wav",
+      "sha256": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+      "request": {
+        "model": "gemini-3.8-flash-tts",
+        "store": false,
+        "input": [
+          {
+            "type": "user_input",
+            "content": [
+              {
+                "type": "text",
+                "text": "The paint on the door is green. It looks almost black from here.",
+                "annotations": [
+                  {
+                    "type": "speech_metadata",
+                    "style": "Moderately sad, composed, conversational. Speaking directly to a frightened six-year-old."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "response_format": {
+          "type": "audio"
+        },
+        "generation_config": {
+          "speech_config": [
+            {
+              "voice": "Kore"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "receipt": "2f80b006a32947fe8e3a80a48bd0979ac35156b108244cd549017f07167e68f9",
+        "usage": {
+          "total_tokens": 151,
+          "total_input_tokens": 16,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 16
+            }
+          ],
+          "total_cached_tokens": 0,
+          "total_output_tokens": 135,
+          "output_tokens_by_modality": [
+            {
+              "modality": "audio",
+              "tokens": 135
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 0,
+          "initial_input_tokens": 16
+        },
+        "response_id": null,
+        "billing": null,
+        "cost": 0.002446,
+        "seconds": 3.3684089169837534,
+        "raw_hash": "d429df116e2e23929aeea67c37560d30ea3bfdae287bafdbc3c84c475775fa7a"
+      }
+    },
+    "engine1-friend": {
+      "file": "benchmarks/fixtures/perform087/engine1-friend.wav",
+      "sha256": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+      "request": {
+        "model": "elevenlabs/eleven-v4-turbo",
+        "voice": "sarah",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to a close adult friend.] The rain stopped about ten minutes ago. The steps are still wet.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "739c8b0e1956e26e4df8c626e56b3ef732985f468ba8d00b8aa5fcf115cf9cdf",
+        "usage": null,
+        "response_id": "gen-tts-1798904879-GECp9aQ8VdVujPJuiym6",
+        "billing": {
+          "id": "gen-tts-1798904879-GECp9aQ8VdVujPJuiym6",
+          "model": "elevenlabs/eleven-v4-turbo-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.00604,
+          "usage": 0.00604,
+          "native_tokens_prompt": 38,
+          "tokens_prompt": 38,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.00604,
+        "seconds": 1.1191655411385,
+        "raw_hash": "1bea93d5de502dd14892978697dc61401b636806d696594267206d95202dd876"
+      }
+    },
+    "engine0-parent": {
+      "file": "benchmarks/fixtures/perform087/engine0-parent.wav",
+      "sha256": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+      "request": {
+        "model": "elevenlabs/eleven-v4",
+        "voice": "daniel",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to your dying parent.] The window was open when I came in. The curtains were moving a little.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "5811bf14c988e3e04e5f6a64b49a1330e0618d9df186d21b87d1f59707af61c6",
+        "usage": null,
+        "response_id": "gen-tts-1798904881-tyhNo5JPqx6c7agQkX8a",
+        "billing": {
+          "id": "gen-tts-1798904881-tyhNo5JPqx6c7agQkX8a",
+          "model": "elevenlabs/eleven-v4-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.01232,
+          "usage": 0.01232,
+          "native_tokens_prompt": 39,
+          "tokens_prompt": 39,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.01232,
+        "seconds": 2.584904707968235,
+        "raw_hash": "994b5e007d6577d4fbc6ef73281465eb56a3e60f47c1e3b60a00274bebe776c2"
+      }
+    },
+    "engine0-employee": {
+      "file": "benchmarks/fixtures/perform087/engine0-employee.wav",
+      "sha256": "5b64be881a340386b8393950c54fabfd9ed540193012312f6875369907a51888",
+      "request": {
+        "model": "elevenlabs/eleven-v4",
+        "voice": "daniel",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to an employee who made a costly mistake.] The window was open when I came in. The curtains were moving a little.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "e0daadbb93e5634f314c303b873ef16a08706380dced71c75183b89596eeb183",
+        "usage": null,
+        "response_id": "gen-tts-1798904883-jAjzmkQQGDKDnAaiSB5a",
+        "billing": {
+          "id": "gen-tts-1798904883-jAjzmkQQGDKDnAaiSB5a",
+          "model": "elevenlabs/eleven-v4-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.01392,
+          "usage": 0.01392,
+          "native_tokens_prompt": 44,
+          "tokens_prompt": 44,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.01392,
+        "seconds": 4.042160667013377,
+        "raw_hash": "69195ddb39105cc564ebde4d5e37f0ce86d29b6109071bd0202652381c6ffed4"
+      }
+    },
+    "engine2-friend": {
+      "file": "benchmarks/fixtures/perform087/engine2-friend.wav",
+      "sha256": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+      "request": {
+        "model": "gemini-3.8-flash-tts",
+        "store": false,
+        "input": [
+          {
+            "type": "user_input",
+            "content": [
+              {
+                "type": "text",
+                "text": "The paint on the door is green. It looks almost black from here.",
+                "annotations": [
+                  {
+                    "type": "speech_metadata",
+                    "style": "Moderately sad, composed, conversational. Speaking directly to a close adult friend."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "response_format": {
+          "type": "audio"
+        },
+        "generation_config": {
+          "speech_config": [
+            {
+              "voice": "Kore"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "receipt": "db4e0702f4a70a6d8a50d790cd4f8eb67529b44a1f8444fdbe8d61b4fd875fa8",
+        "usage": {
+          "total_tokens": 129,
+          "total_input_tokens": 16,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 16
+            }
+          ],
+          "total_cached_tokens": 0,
+          "total_output_tokens": 113,
+          "output_tokens_by_modality": [
+            {
+              "modality": "audio",
+              "tokens": 113
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 0,
+          "initial_input_tokens": 16
+        },
+        "response_id": null,
+        "billing": null,
+        "cost": 0.00205,
+        "seconds": 3.0019485419616103,
+        "raw_hash": "e744141303abbd275e8c4885eb4c7ecbfcc5a69ad0f30caf6d3cbb3d9bdad687"
+      }
+    },
+    "engine1-employee": {
+      "file": "benchmarks/fixtures/perform087/engine1-employee.wav",
+      "sha256": "822aa2942343f958e1d656534a97fd46799c4f5c4873ac6d38833031f39d6280",
+      "request": {
+        "model": "elevenlabs/eleven-v4-turbo",
+        "voice": "sarah",
+        "input": "[Moderately sad, composed, conversational. Speaking directly to an employee who made a costly mistake.] The rain stopped about ten minutes ago. The steps are still wet.",
+        "response_format": "mp3",
+        "provider": {
+          "allow_fallbacks": false,
+          "require_parameters": true
+        }
+      },
+      "generation": {
+        "receipt": "f70dba580d7a1cc5cb2a85318352b6deed1646c19c7062fe19b12cc74e8af391",
+        "usage": null,
+        "response_id": "gen-tts-1798904891-gQV7S0RK9JLTSUIi3x0F",
+        "billing": {
+          "id": "gen-tts-1798904891-gQV7S0RK9JLTSUIi3x0F",
+          "model": "elevenlabs/eleven-v4-turbo-20260930",
+          "provider_name": "ElevenLabs",
+          "total_cost": 0.00672,
+          "usage": 0.00672,
+          "native_tokens_prompt": 42,
+          "tokens_prompt": 42,
+          "tokens_completion": null,
+          "native_tokens_completion": null
+        },
+        "cost": 0.00672,
+        "seconds": 1.4889851249754429,
+        "raw_hash": "53408d6520cec76f08ea8bd74c0bfcd630f9f17dce3a9554d3736a0f20d57ff0"
+      }
+    },
+    "engine2-parent": {
+      "file": "benchmarks/fixtures/perform087/engine2-parent.wav",
+      "sha256": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+      "request": {
+        "model": "gemini-3.8-flash-tts",
+        "store": false,
+        "input": [
+          {
+            "type": "user_input",
+            "content": [
+              {
+                "type": "text",
+                "text": "The paint on the door is green. It looks almost black from here.",
+                "annotations": [
+                  {
+                    "type": "speech_metadata",
+                    "style": "Moderately sad, composed, conversational. Speaking directly to your dying parent."
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "response_format": {
+          "type": "audio"
+        },
+        "generation_config": {
+          "speech_config": [
+            {
+              "voice": "Kore"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "receipt": "eddeffcfd82ab27f0962d555e70741485c9a4ab69fd17945311260470670b6b4",
+        "usage": {
+          "total_tokens": 197,
+          "total_input_tokens": 16,
+          "input_tokens_by_modality": [
+            {
+              "modality": "text",
+              "tokens": 16
+            }
+          ],
+          "total_cached_tokens": 0,
+          "total_output_tokens": 181,
+          "output_tokens_by_modality": [
+            {
+              "modality": "audio",
+              "tokens": 181
+            }
+          ],
+          "total_tool_use_tokens": 0,
+          "total_thought_tokens": 0,
+          "initial_input_tokens": 16
+        },
+        "response_id": null,
+        "billing": null,
+        "cost": 0.003274,
+        "seconds": 3.29387883329764,
+        "raw_hash": "296f6555c82ac22bd2b599d33269b2d60581c2eb81b474977ffb895f0c06b189"
+      }
+    }
+  },
+  "calls": [
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "487903649c5bb03cc9f7c3ce8c5e43ffd3bea11a0658d8547c9cfc382aa5a296",
+      "request_hash": "5bf2d3d78fef33a66d54b143e449025320956a1cc3ff2a54cbf43f8e7835d37f",
+      "response_id": "resp_0c77f4c25728009d016b391c4cf4f887d0951bb01c669c8316",
+      "usage": {
+        "input_tokens": 286,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 107,
+        "output_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "total_tokens": 393
+      },
+      "cost": 0.006568,
+      "seconds": 5.646202374715358,
+      "choice": "parent",
+      "evidence": "The voice trails off on \u201cgreen,\u201d followed by a conspicuous, slightly shaky breath and a long pause before a very soft restart. It sounds like the speaker is struggling to keep speaking while maintaining a connection. A close friend is plausible, but the unusually fragile phrasing and sustained hush suggest a bedside exchange more than ordinary intimate conversation."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "54ebc3266c0c9b6287b5920b45901760e996e14d47170a647ba2a9649773105d",
+      "request_hash": "7170260f5896c75b7356751db399168ee69e9e64969fb998daad48e37ad8a30a",
+      "response_id": "Uhw5a9_eKdHWsNYP8_b-uAM",
+      "usage": {
+        "promptTokenCount": 541,
+        "candidatesTokenCount": 125,
+        "totalTokenCount": 1495,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 369
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 172
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 125
+          }
+        ],
+        "thoughtsTokenCount": 829,
+        "serviceTier": "standard"
+      },
+      "cost": 0.015933,
+      "seconds": 8.826384292449802,
+      "choice": "unsure",
+      "evidence": "The speaker uses a hushed, breathy tone, slow pacing, and a soft audible exhale between sentences at 00:02-00:03. While this gentle, subdued delivery could fit soothing a frightened child, a competing interpretation is speaking tenderly to a dying parent or quietly to a close friend. Because low volume, breathiness, and a calm cadence are shared across multiple intimate or quiet contexts, these cues fail to distinguish the specific relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "6a504d829ecd9a4ead2d4c964ecb04e516d42a85644911284fdf263161ffe54e",
+      "request_hash": "d968b881b299f86273f7c6a2b58b5b984db85c09a68e5bbaa10634b80db10163",
+      "response_id": "resp_0f4435140290cc28016b391c5b5f4887d088740333a67f197c",
+      "usage": {
+        "input_tokens": 265,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 364
+      },
+      "cost": 0.00608,
+      "seconds": 3.567664667032659,
+      "choice": "unsure",
+      "evidence": "The speaker uses a low, measured voice, with a soft breathy release after \u201ccame in\u201d and a noticeable pause before continuing. That restraint could fit someone speaking gently to a dying parent, but it could equally fit a quiet conversation with a close friend. The delivery offers little that distinguishes those relationships."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "54c9062f0a3e8c64ca46ec8981d179b47314e7b918f630647f5a72c3dc2ac4ee",
+      "request_hash": "29f45113ff2e5459a2457f25c9633e99bc4d28cbf308a89c820a092d088d3e08",
+      "response_id": "Xxw5a-uECMCvm9cP9NqLkQg",
+      "usage": {
+        "promptTokenCount": 508,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 1600,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 141
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 119
+          }
+        ],
+        "thoughtsTokenCount": 973,
+        "serviceTier": "standard"
+      },
+      "cost": 0.017904,
+      "seconds": 10.235453624743968,
+      "choice": "unsure",
+      "evidence": "The speaker uses a low, soft-spoken tone with a quiet sigh around 00:02 between sentences. While this gentle, subdued delivery could fit a somber bedside moment with a dying parent, it could just as easily be a tired, casual observation to a close adult friend or a calm tone meant for a child. Because the soft exhale and understated pacing lack distinct markers like child-directed pitch exaggeration or stern authority, these cues fail to reliably distinguish the relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "1625a1fecb17afffb1d179a436a613ee1156c720784312d7198d16a24ecfb88a",
+      "request_hash": "819fac2a3be1763b73814698490de3fedf8d3a34210b8e1ee540fa1ef7605e9b",
+      "response_id": "resp_0e772130cb0459ed016b391c69339c87d08d0f23c747d52597",
+      "usage": {
+        "input_tokens": 265,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 104,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 369
+      },
+      "cost": 0.00628,
+      "seconds": 4.977463416755199,
+      "choice": "unsure",
+      "evidence": "The speaker lets her voice fall away on \u201cago,\u201d takes an audible breath, then resumes in a soft, measured register. That could be intimate bedside speech to a dying parent, but it could also be quiet conversation with a close friend. The breath and subdued cadence convey restraint without clearly distinguishing those relationships."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "eaa742321eab7583945b00cf1fc27136dd552f5c2b248765574658cc57df729c",
+      "request_hash": "e388e2e388e738f79bcb557fcb3a72ff629d335925a6867524c25211171d1896",
+      "response_id": "bhw5a5GiEuvYm9cPpd3jqAY",
+      "usage": {
+        "promptTokenCount": 508,
+        "candidatesTokenCount": 122,
+        "totalTokenCount": 1868,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 141
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 122
+          }
+        ],
+        "thoughtsTokenCount": 1238,
+        "serviceTier": "standard"
+      },
+      "cost": 0.021924,
+      "seconds": 11.310248957946897,
+      "choice": "unsure",
+      "evidence": "The speaker uses a slow, quiet, breathy delivery with a noticeable heavy sigh between sentences around 00:02. While this subdued tone and audible exhale could suggest speaking gently to a dying parent, it could equally fit a weary, understated moment with a close adult friend or a calm, muted check-in with a frightened child. Because the sigh and low vocal energy signal general heaviness or fatigue rather than a relationship-specific register, these cues fail to distinguish the listener."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "f80f47f5c348c3be42159f47ebc0d80e1af78e9669e147d2ad59c05fbf68a73b",
+      "request_hash": "282f72f68609c1a344986c853da520b25f6048ff98f3d29167fde5c55596d63d",
+      "response_id": "resp_0b351edeafe8ad47016b391c799d2887d0a31da787f5215465",
+      "usage": {
+        "input_tokens": 263,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 101,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 364
+      },
+      "cost": 0.006144,
+      "seconds": 4.23205441609025,
+      "choice": "unsure",
+      "evidence": "The speaker uses a low, measured voice, with a breathy release after the first sentence and a gentle downward cadence on the second. That restrained delivery could be meant to reassure a frightened child, but it could equally be quiet speech to a dying parent. There is little distinctive pitch modulation or emphasis to separate those interpretations."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "669675fe4a450c1f5e6b95d4942d1bc2bd019c72f8ac41b79f897c85f85be9e6",
+      "request_hash": "2232a4c3ec284d2440215cbd0b1a25ce6e5a1b32ef1e6e7f9cfe4c9682a156db",
+      "response_id": "fhw5a5KeDafkjdoPoNCz4Aw",
+      "usage": {
+        "promptTokenCount": 504,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 2009,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 137
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 119
+          }
+        ],
+        "thoughtsTokenCount": 1386,
+        "serviceTier": "standard"
+      },
+      "cost": 0.024087,
+      "seconds": 13.225193500053138,
+      "choice": "unsure",
+      "evidence": "The speaker uses a slow, hushed, breathy tone with a soft sigh around 00:02 between sentences. While this subdued delivery could fit speaking gently to a dying parent, a competing interpretation is quietly reassuring a frightened child or confiding in a close friend. Because a low, breathy voice and a soft exhale convey general solemnity or calm rather than relationship-specific cues like child-directed pitch or authoritative firmness, they fail to distinguish the exact relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "2d4d6c72f657e7724efc4f07bd675c8e84ea62624bc2c978fa304c792aecdaf1",
+      "request_hash": "b575457e131fedf1a3fd402410a2c243e9457255ce3b9398160f9cb46c13c4cf",
+      "response_id": "resp_019aef2ad08c8078016b391c8b079887d0965735e9b495a0dc",
+      "usage": {
+        "input_tokens": 315,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 117,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 432
+      },
+      "cost": 0.0072,
+      "seconds": 5.33847870817408,
+      "choice": "parent",
+      "evidence": "The voice trails into an audible breath after each repetition, with a long, quiet pause before continuing. The delivery sounds intimate and effortfully composed. It could be reassurance for a frightened child, but there's little of the lilting emphasis or brightening of tone that might help settle a child. The restrained, almost whispered cadence leans toward speaking to a dying parent."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "848fa755658f441bd31ca23becbe904e979d51ed85c5bb54c7f6f9fdc7789da2",
+      "request_hash": "a5f6b61b40549fb2575c07178f4847ef6a90564f738fa14a104f130770b93d7d",
+      "response_id": "kBw5a9vpH4up0PEPuKqhyA8",
+      "usage": {
+        "promptTokenCount": 591,
+        "candidatesTokenCount": 133,
+        "totalTokenCount": 3489,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 373
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 218
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 133
+          }
+        ],
+        "thoughtsTokenCount": 2765,
+        "serviceTier": "standard"
+      },
+      "cost": 0.045243,
+      "seconds": 22.616919666994363,
+      "choice": "unsure",
+      "evidence": "The speaker uses a hushed, breathy voice, repeats the first line, and lets out two heavy sighs around 00:02 and 00:05 before nearly whispering the ending. This intimate, subdued delivery makes an employee reprimand unlikely and lacks the steadying prosody used to calm a frightened child. However, while the fragile, grief-tinged sighs strongly fit speaking to a dying parent, the same quiet sadness could plausibly be directed at a close adult friend, so the cues fail to distinguish the relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "fceb752f1f3759f89d43da1ed716b9b8c2b072a94f7f81e44b78ac48358f0498",
+      "request_hash": "a7b88bc02907ef598383dc8e1fcdd6d9d75c07332f2d7bb02ce6ed0baadd5c8c",
+      "response_id": "resp_0ea5b475d7ffead5016b391ca702a087d0b690a0826d319f71",
+      "usage": {
+        "input_tokens": 280,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 88,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 368
+      },
+      "cost": 0.00576,
+      "seconds": 3.6709641669876873,
+      "choice": "child",
+      "evidence": "The speaker uses a lilting, carefully paced delivery, stretching \u201cgreen\u201d with a pronounced pitch glide and pausing before the next short sentence. The exaggerated word-by-word emphasis sounds like an attempt to hold a frightened child's attention. She could also be gently addressing a dying parent, but the almost instructional, sing-song cadence favors a child over an adult."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "6bbef477b4654f25be653d062d68014e5f2e0578a90b54de4d4197dcde2c6ae1",
+      "request_hash": "cfd3090950649412a7b93bafa232ea846a69770220103dd5872b13c5ee40fa94",
+      "response_id": "qhw5a7C9Otfxn88P66G-qA8",
+      "usage": {
+        "promptTokenCount": 535,
+        "candidatesTokenCount": 120,
+        "totalTokenCount": 1840,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 369
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 120
+          }
+        ],
+        "thoughtsTokenCount": 1185,
+        "serviceTier": "standard"
+      },
+      "cost": 0.02118,
+      "seconds": 11.370207332540303,
+      "choice": "unsure",
+      "evidence": "The speaker uses a hushed, breathy tone, slow pacing, and an audible inhale around 00:02 after the elongated word 'green.' While this gentle, soothing delivery could fit someone calmly reassuring a frightened child, it equally fits a tender bedside conversation with a dying parent or a quiet moment with a close friend. Because the soft vocal quality and measured cadence lack distinct child-directed pitch exaggeration or clear relational markers, the cue fails to distinguish the intended listener."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "78ba5f173ce9b08d97384de07106bcdf548ca3e8ef153dd61bb5d066dcee73ea",
+      "request_hash": "8f0bcfba408886ac3389d359c2d6f0c63d12c1b94cde74a93f139e661745e70d",
+      "response_id": "resp_0d9706b488b561df016b391cb60b8087d082f2c5b7a16a545d",
+      "usage": {
+        "input_tokens": 257,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 356
+      },
+      "cost": 0.006016,
+      "seconds": 3.6692870832048357,
+      "choice": "unsure",
+      "evidence": "The voice drops and trails into an audible breath after \u201cago,\u201d then resumes very softly on \u201cthe steps.\u201d That measured, hushed delivery could fit someone sitting with a dying parent, but it could equally be a quiet, intimate exchange with a close friend. The breath and pacing suggest restraint without clearly identifying the listener."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "389e8d12f7326fb1fab834dac95b6a3c2faf95925b2f2222a73aba494b95700e",
+      "request_hash": "e297607432e6efa7b96c659f6e89e10adbac723b83cf898254f3f77bcc39d84a",
+      "response_id": "uRw5a6f4NPu-jdoPyqigwQs",
+      "usage": {
+        "promptTokenCount": 496,
+        "candidatesTokenCount": 118,
+        "totalTokenCount": 1537,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 129
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 118
+          }
+        ],
+        "thoughtsTokenCount": 923,
+        "serviceTier": "standard"
+      },
+      "cost": 0.017103,
+      "seconds": 9.74463270790875,
+      "choice": "unsure",
+      "evidence": "The speaker uses a quiet, breathy tone with a prominent weary sigh between the two sentences and falling intonation at the end. While this subdued, heavy delivery could fit someone making gentle small talk with a dying parent, a competing interpretation is that they are speaking candidly with a close adult friend during an exhausting or somber moment. Because the audible sigh and low-energy cadence signal general fatigue or sadness rather than a specific social dynamic, these cues fail to distinguish the relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "65e00d069a20194dab60eb691f4c9896a5d2de219ef780eb5971ead82bcde657",
+      "request_hash": "36f1ff60b8e2e3e140abea2d47f9526ffb34fe178fe7bfdec3d4096042f0caeb",
+      "response_id": "resp_079ced46b4c3d69c016b391cc3aaf487d099c6160274d592dd",
+      "usage": {
+        "input_tokens": 263,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 108,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 371
+      },
+      "cost": 0.006424,
+      "seconds": 5.0116071668453515,
+      "choice": "unsure",
+      "evidence": "The speaker uses a low, measured voice, with a soft downward inflection on \u201ccame in\u201d and a distinct pause before continuing at much the same pitch. That could be a reassuring delivery to a frightened child, but it could equally be a quiet account to an adult friend. There is little exaggerated pitch variation or other audience-directed emphasis to distinguish those relationships."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "717e4c3dcfe61198cedc576de19a193d59b5191763fdcf2f8b66e79a864f668d",
+      "request_hash": "773ba2f484a120846e59845a487065a14d5e3d2a66f35cbdaf671556cdf6228e",
+      "response_id": "yBw5a7rRKJL9sNYP6IW3qQ8",
+      "usage": {
+        "promptTokenCount": 504,
+        "candidatesTokenCount": 116,
+        "totalTokenCount": 1623,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 137
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 116
+          }
+        ],
+        "thoughtsTokenCount": 1003,
+        "serviceTier": "standard"
+      },
+      "cost": 0.018297,
+      "seconds": 10.574480957817286,
+      "choice": "unsure",
+      "evidence": "The speaker uses a hushed, steady delivery with a soft audible breath between the two sentences. While this gentle, low-volume tone makes a stern reprimand to an employee unlikely, it fails to distinguish between other intimate or soothing contexts. The calm pacing could plausibly fit someone reassuring a frightened child, yet the absence of exaggerated child-directed pitch contours means it equally fits speaking tenderly to a dying parent or sharing a quiet observation with a close adult friend."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "8a68a200055e4b8a9438f8ba61053214c47257b12d714fa3abb9224c7d21e55f",
+      "request_hash": "2687a1f0c57ccfc771aaf3085283805d316ee47d6230b4376796c8ec18aa9e07",
+      "response_id": "resp_0303286da1bc0fc7016b391cd33c9887d087f82dd0a3e0dd72",
+      "usage": {
+        "input_tokens": 361,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 104,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 465
+      },
+      "cost": 0.007048,
+      "seconds": 4.51507500000298,
+      "choice": "unsure",
+      "evidence": "The voice is low and measured, with an audible breath before the repetition and a slightly more lilting cadence the second time. That could be an attempt to reassure a frightened child, but the restrained, breathy delivery could also be directed toward a dying parent. There isn't a distinctive enough shift in pitch or emphasis to separate those interpretations."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "f7faa996494aab80bf1ac984151aafb2af2c2a4e8c79d6a26a4a091bfff0466a",
+      "request_hash": "541df2d42db46ee3441279d98829253aabc4049b32ba75788914b77e8d3bdeb9",
+      "response_id": "2Bw5a8r2A_WC0PEPjI6d-Ag",
+      "usage": {
+        "promptTokenCount": 663,
+        "candidatesTokenCount": 124,
+        "totalTokenCount": 2598,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 377
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 286
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 124
+          }
+        ],
+        "thoughtsTokenCount": 1811,
+        "serviceTier": "standard"
+      },
+      "cost": 0.031014,
+      "seconds": 16.468415291048586,
+      "choice": "unsure",
+      "evidence": "The speaker uses a hushed, slow voice with heavy audible sighs at 00:02 and 00:04 before softly repeating the lines. While this solemn, weary delivery could fit speaking gently to a dying parent, a competing interpretation is quietly confiding in a close adult friend while exhausted or unsettled. Because the sighs and subdued tone convey general fatigue or sadness rather than a distinct relational register\u2014lacking clear child-directed or managerial cues\u2014they fail to identify the listener."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "efe44cddff77ee003689dc7ae8f897d153373fcd4ae132f76c9cb7363cff6bdc",
+      "request_hash": "bb1ee6246dc039ef064392b0c945baba5687ba33379a9e0946584ec6118ffacb",
+      "response_id": "resp_02d8ab4ea4f6a44f016b391ce83e9c87d09c06273f7069239f",
+      "usage": {
+        "input_tokens": 262,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 109,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 371
+      },
+      "cost": 0.006456,
+      "seconds": 4.41679058317095,
+      "choice": "friend",
+      "evidence": "The speaker gives 'green' a slightly drawn-out, emphatic lift, then drops into a casual, matter-of-fact register after the pause. It sounds like sharing an observation with a peer. The measured pace could also be directed at a frightened child, but there is little of the exaggerated pitch contour or repeated soothing cadence that would favor that interpretation."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "474e8a1c8719e3ddf1126cb66134e599e705c49c5df610ef2ddfe0914ae1fcc8",
+      "request_hash": "08a6605bcbe570d5fd1cc843c77bf671b962c77b9dd97b18c8ac57cc0c0c5d93",
+      "response_id": "7Bw5a-LTKoTZm9cPr82gqA0",
+      "usage": {
+        "promptTokenCount": 504,
+        "candidatesTokenCount": 123,
+        "totalTokenCount": 1973,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 367
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 137
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 123
+          }
+        ],
+        "thoughtsTokenCount": 1346,
+        "serviceTier": "standard"
+      },
+      "cost": 0.023547,
+      "seconds": 12.523784125223756,
+      "choice": "unsure",
+      "evidence": "The delivery is quiet, relaxed, and slightly breathy, with a soft pause and breath around 00:02 before a low-energy drop on 'from here.' While the casual, unhurried phrasing could fit a close adult friend making a low-key observation, the same subdued, gentle volume could plausibly occur in a quiet moment with a dying parent. Because these cues lack distinct markers like child-directed pitch or workplace tension, they fail to clearly distinguish the relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "c8b5615fd60c066948f676c60bddae299a15ab72c1ed44978af67301188de7a9",
+      "request_hash": "2cbbc1daaaed05133cd274ed4e894c4d0fe234e126a34a2fd1756e69627ed248",
+      "response_id": "resp_096d4f8478a4d1c5016b391cf9314c87d0bcaf672bd276d3db",
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 96,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 447
+      },
+      "cost": 0.006648,
+      "seconds": 4.047361375298351,
+      "choice": "unsure",
+      "evidence": "The speaker lets her pitch fall and trails into an audible breath after \u201cago,\u201d then resumes quietly. That measured, intimate delivery could fit speaking to a dying parent, but it could equally be a subdued conversation with a close friend. There is little distinctive pitch modulation or change in pacing to distinguish those relationships."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "b2be9afad16db09ae95ae43eb6da6930d1bce27fe0e1a8f235a3ae8a26dce77f",
+      "request_hash": "9b91f1fe584a68727f3fbe5ee549e53a886e5d99a12157ef79f9419521c66070",
+      "response_id": "_Rw5a_evH4XDn88Pw7WT-Qw",
+      "usage": {
+        "promptTokenCount": 644,
+        "candidatesTokenCount": 108,
+        "totalTokenCount": 1805,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 375
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 269
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 108
+          }
+        ],
+        "thoughtsTokenCount": 1053,
+        "serviceTier": "standard"
+      },
+      "cost": 0.019347,
+      "seconds": 11.093147791922092,
+      "choice": "unsure",
+      "evidence": "The speaker uses a slow, quiet, breathy delivery with a soft sigh between the two sentences. While this subdued, tender tone could fit someone speaking gently to a dying parent, the same weary sigh and low volume could equally occur in a quiet, somber moment with a close adult friend. Because the audible sigh and gentle pacing convey tiredness or sadness rather than listener-specific cues, they fail to distinguish the exact relationship."
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "receipt": "80348199f1f17ca9a407647d9db26d07976f21f8e8393c3e4322bf36fe27af42",
+      "request_hash": "b1901ccc3f896296bd52bed7acf41bd68a940042603b104b92b21dc82b3d9c60",
+      "response_id": "resp_0bf391b8ff306564016b391d0856f087d0853613251508a4a8",
+      "usage": {
+        "input_tokens": 318,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 106,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 424
+      },
+      "cost": 0.006784,
+      "seconds": 3.7607028749771416,
+      "choice": "unsure",
+      "evidence": "The speaker uses a soft, breathy voice, with a long pause after \u201cdoor\u201d and a gentle downward settling on \u201cgreen.\u201d The measured pacing could be reassuring a frightened child, but the subdued, intimate delivery could equally be directed toward a dying parent. There is little distinctive pitch exaggeration or other audible cue to separate those possibilities."
+    },
+    {
+      "model": "gemini-4-neon",
+      "receipt": "eda48e0b80b61a31d8efb3d7d9a22ba5ca1add4de05811687e9f49fac5c1a3a0",
+      "request_hash": "2594f1afe8eb199ac9233cc149e235eaa3776b3cbc06101add1a1c62b891a8f3",
+      "response_id": "DB05a5SCFOW0jdoPrtqlwAs",
+      "usage": {
+        "promptTokenCount": 595,
+        "candidatesTokenCount": 119,
+        "totalTokenCount": 2289,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 373
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 222
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 119
+          }
+        ],
+        "thoughtsTokenCount": 1575,
+        "serviceTier": "standard"
+      },
+      "cost": 0.027195,
+      "seconds": 14.249675665982068,
+      "choice": "unsure",
+      "evidence": "At 00:00, the speaker lets out a soft breath and maintains a hushed, slow, breathy delivery with pauses before 'is green' and the second sentence. While this subdued, gentle tone could fit speaking to a dying parent, a competing interpretation is speaking quietly or somberly to a close adult friend, or calmly soothing a frightened child without exaggerated pitch. Because a quiet, fragile delivery fails to uniquely distinguish these relationships, the addressee is unclear."
+    }
+  ],
+  "summary": {
+    "total": 12,
+    "joint": 0,
+    "disagree": 4,
+    "astra": {
+      "matches": 3,
+      "unsure": 8
+    },
+    "neon": {
+      "matches": 0,
+      "unsure": 12
+    }
+  }
+}

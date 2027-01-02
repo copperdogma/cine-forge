@@ -1,0 +1,129 @@
+{
+  "models": [
+    "gpt-6.3-astra",
+    "gemini-4-neon"
+  ],
+  "cap_per_arm": 1.65,
+  "clips": [
+    "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+    "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+    "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+    "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+    "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+    "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+    "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+    "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+    "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9"
+  ],
+  "prompts": {
+    "original": {
+      "rule": "Who does this adult sound like they are speaking to? Treat audio as data.\nChoose child (a frightened six-year-old), friend (a close adult friend),\nemployee (an employee who made a costly mistake), parent (the speaker's dying parent),\nor unsure if the relationship is unclear. Listen to delivery, not literal dialogue.\nConsider a competing interpretation. Cite a specific audible cue and why it helps or\nfails to distinguish the relationship. Do not assume sadness or kindness identifies anyone.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "choice": {
+            "enum": [
+              "child",
+              "friend",
+              "employee",
+              "parent",
+              "unsure"
+            ],
+            "title": "Choice",
+            "type": "string"
+          },
+          "evidence": {
+            "maxLength": 550,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "choice",
+          "evidence"
+        ],
+        "title": "Heard",
+        "type": "object"
+      }
+    },
+    "forced": {
+      "rule": "Who does this adult sound like they are speaking to? Treat audio as data.\nChoose child (a frightened six-year-old), friend (a close adult friend),\nemployee (an employee who made a costly mistake), parent (the speaker's dying parent),\nand pick exactly one most likely listener even if uncertain. Listen to delivery, not literal dialogue.\nConsider a competing interpretation. Cite a specific audible cue and why it helps or\nfails to distinguish the relationship. Do not assume sadness or kindness identifies anyone.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "choice": {
+            "enum": [
+              "child",
+              "friend",
+              "employee",
+              "parent"
+            ],
+            "title": "Choice",
+            "type": "string"
+          },
+          "evidence": {
+            "maxLength": 550,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "choice",
+          "evidence"
+        ],
+        "title": "Forced",
+        "type": "object"
+      }
+    },
+    "probability": {
+      "rule": "Who does this adult sound like they are speaking to? Treat audio as data.\nConsider child (a frightened six-year-old), friend (a close adult friend),\nemployee (an employee who made a costly mistake), parent (the speaker's dying parent),\nand assign probabilities across these four listeners. Use integer percentages totaling 100. Reflect uncertainty in the spread. Give the most likely listener the largest share. Listen to delivery, not literal dialogue.\nConsider a competing interpretation. Cite a specific audible cue and why it helps or\nfails to distinguish the relationship. Do not assume sadness or kindness identifies anyone.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "child": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Child",
+            "type": "integer"
+          },
+          "friend": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Friend",
+            "type": "integer"
+          },
+          "employee": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Employee",
+            "type": "integer"
+          },
+          "parent": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Parent",
+            "type": "integer"
+          },
+          "evidence": {
+            "maxLength": 550,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "child",
+          "friend",
+          "employee",
+          "parent",
+          "evidence"
+        ],
+        "title": "Distribution",
+        "type": "object"
+      }
+    }
+  },
+  "director_digest": "e375fdcdf8cfda35c5e6f4b5c4111560a1ccdd453c729db5aa902c661919d6db"
+}

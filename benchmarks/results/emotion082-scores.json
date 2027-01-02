@@ -1,0 +1,694 @@
+{
+  "groups": {
+    "broad": {
+      "elevenlabs/eleven-v4": {
+        "short": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 0,
+              "acting": 4,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 4,
+              "acting": 4,
+              "voice": 2,
+              "met": 2,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 2,
+              "met": 2,
+              "integrity": 2
+            },
+            "cost_usd": 0.00544,
+            "latency_ms": 2022.2190625499934
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 0,
+              "acting": 4,
+              "voice": 4,
+              "met": 1,
+              "integrity": 4,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 4,
+              "acting": 4,
+              "voice": 4,
+              "met": 3,
+              "integrity": 4
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.00544,
+            "latency_ms": 2022.2190625499934
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 2,
+              "met": 2,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 2,
+              "met": 3,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 2,
+              "met": 3,
+              "integrity": 2
+            },
+            "cost_usd": 0.0084,
+            "latency_ms": 2483.9772081468254
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 3,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 4
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.0084,
+            "latency_ms": 2483.9772081468254
+          }
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "short": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 0,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 0,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 3,
+              "met": 3,
+              "integrity": 3
+            },
+            "cost_usd": 0.00273,
+            "latency_ms": 941.6407604003325
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 4,
+              "met": 2,
+              "integrity": 4,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 4,
+              "met": 3,
+              "integrity": 4
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.00273,
+            "latency_ms": 941.6407604003325
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 0,
+              "acting": 4,
+              "voice": 2,
+              "met": 3,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 2,
+              "met": 3,
+              "integrity": 3
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00421,
+            "latency_ms": 1197.6069688098505
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 0,
+              "acting": 4,
+              "voice": 2,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 2,
+              "met": 2,
+              "integrity": 2
+            },
+            "cost_usd": 0.00421,
+            "latency_ms": 1197.6069688098505
+          }
+        }
+      },
+      "gemini-3.8-flash-tts": {
+        "short": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 3,
+              "met": 2,
+              "integrity": 3,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 2,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 3
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00192975,
+            "latency_ms": 3228.106239810586
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 1,
+              "acting": 4,
+              "voice": 3,
+              "met": 2,
+              "integrity": 3,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 2,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 3
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00192975,
+            "latency_ms": 3228.106239810586
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 4,
+            "passed": {
+              "tone": 2,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 2,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 3,
+              "met": 3,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.0019837500000000003,
+            "latency_ms": 3078.000510460697
+          },
+          "revised": {
+            "n": 4,
+            "passed": {
+              "tone": 2,
+              "acting": 4,
+              "voice": 3,
+              "met": 2,
+              "integrity": 3,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 3,
+              "acting": 4,
+              "voice": 3,
+              "met": 2,
+              "integrity": 3
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.0019837500000000003,
+            "latency_ms": 3078.000510460697
+          }
+        }
+      }
+    },
+    "nuanced": {
+      "elevenlabs/eleven-v4": {
+        "short": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 2,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00608,
+            "latency_ms": 1717.6901041530073
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 0,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 2,
+              "acting": 2,
+              "voice": 2,
+              "met": 0,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.00608,
+            "latency_ms": 1717.6901041530073
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.008320000000000001,
+            "latency_ms": 2310.7449994422495
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 0,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.008320000000000001,
+            "latency_ms": 2310.7449994422495
+          }
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "short": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1,
+              "strict": 1
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00302,
+            "latency_ms": 1004.8952498473227
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 0,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 0,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.00302,
+            "latency_ms": 1004.8952498473227
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 0,
+              "met": 0,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 0,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 3,
+              "integrity": 1
+            },
+            "cost_usd": 0.00414,
+            "latency_ms": 1046.2163959164172
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 0,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 0,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 2,
+              "integrity": 0
+            },
+            "cost_usd": 0.00414,
+            "latency_ms": 1046.2163959164172
+          }
+        }
+      },
+      "gemini-3.8-flash-tts": {
+        "short": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 0,
+              "integrity": 0
+            },
+            "cost_usd": 0.0012465,
+            "latency_ms": 2556.847770465538
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 2,
+              "met": 1,
+              "integrity": 2
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 0,
+              "met": 1,
+              "integrity": 0
+            },
+            "cost_usd": 0.0012465,
+            "latency_ms": 2556.847770465538
+          }
+        },
+        "rich": {
+          "baseline": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.0014625,
+            "latency_ms": 2800.2564795315266
+          },
+          "revised": {
+            "n": 2,
+            "passed": {
+              "tone": 0,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1,
+              "strict": 0
+            },
+            "agreement": {
+              "tone": 1,
+              "acting": 2,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "uncertain_votes": {
+              "tone": 0,
+              "acting": 0,
+              "voice": 1,
+              "met": 1,
+              "integrity": 1
+            },
+            "cost_usd": 0.0014625,
+            "latency_ms": 2800.2564795315266
+          }
+        }
+      }
+    }
+  },
+  "generation_usd": 0.166498,
+  "listening_usd": 1.606419
+}

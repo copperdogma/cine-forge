@@ -1,0 +1,84 @@
+{
+  "revision": 136,
+  "scenes": 8,
+  "selected_usable_rate": 0.75,
+  "total_takes": 24,
+  "usable_scenes": 8,
+  "alternates": 2,
+  "selected_usable": 6,
+  "decisive": 4,
+  "favourite_matches": 2,
+  "favourite_previously_rejected": 0,
+  "none": 4,
+  "ties": 0,
+  "all_rejected": 0,
+  "none_despite_usable": 4,
+  "recognized": 20,
+  "recognition": {
+    "matches": 20,
+    "false_rejects": 3,
+    "false_accepts": 1
+  },
+  "qualities": {
+    "3": 7,
+    "4": 4,
+    "5": 8,
+    "1": 1,
+    "2": 4
+  },
+  "actions": {
+    "reject": 6,
+    "try": 6,
+    "keep": 12
+  },
+  "repeats": 4,
+  "retry_at_same_quality": 0,
+  "threshold_crossings": 1,
+  "repeat_action_changes": 1,
+  "repeat_quality_changes": 1,
+  "baseline_recognition": {
+    "matches": 20,
+    "false_rejects": 2,
+    "false_accepts": 2
+  },
+  "actions_by_selection": {
+    "original": {
+      "keep": 5,
+      "try": 2,
+      "reject": 1
+    },
+    "system": {
+      "keep": 3,
+      "reject": 2,
+      "try": 3
+    },
+    "choice": {
+      "keep": 4
+    },
+    "none": {
+      "keep": 1,
+      "reject": 6,
+      "try": 5
+    },
+    "favourite_sets": {
+      "keep": 11,
+      "try": 1
+    }
+  },
+  "by_generator": {
+    "gemini-3.8-flash-tts": {
+      "favourite": 4,
+      "preferred_generation_3": 3,
+      "keep": 11,
+      "preferred_generation_2": 1,
+      "try": 1
+    },
+    "gpt-audio-1.5": {
+      "reject_all": 4,
+      "keep": 1,
+      "reject": 6,
+      "try": 5
+    }
+  },
+  "changed_verdicts": 2
+}

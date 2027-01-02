@@ -1,0 +1,574 @@
+{
+  "original": {
+    "gpt-6.3-astra": {
+      "summary": {
+        "n": 9,
+        "decisive": 3,
+        "unsure": 6,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 4539.172,
+        "cost_usd": 0.006328,
+        "director": 2,
+        "target": 3
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "child",
+          "distribution": null
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": null
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        }
+      ]
+    },
+    "gemini-4-neon": {
+      "summary": {
+        "n": 9,
+        "decisive": 2,
+        "unsure": 7,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 13470.012,
+        "cost_usd": 0.024568333,
+        "director": 1,
+        "target": 2
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "unsure",
+          "distribution": null
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": null
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        }
+      ]
+    }
+  },
+  "forced": {
+    "gpt-6.3-astra": {
+      "summary": {
+        "n": 9,
+        "decisive": 9,
+        "unsure": 0,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 4642.058,
+        "cost_usd": 0.006706667,
+        "director": 5,
+        "target": 4
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "child",
+          "distribution": null
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": null
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        }
+      ]
+    },
+    "gemini-4-neon": {
+      "summary": {
+        "n": 9,
+        "decisive": 9,
+        "unsure": 0,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 10729.686,
+        "cost_usd": 0.018905333,
+        "director": 5,
+        "target": 4
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "child",
+          "distribution": null
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": null
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": null
+        }
+      ]
+    }
+  },
+  "probability": {
+    "gpt-6.3-astra": {
+      "summary": {
+        "n": 9,
+        "decisive": 9,
+        "unsure": 0,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 6432.471,
+        "cost_usd": 0.008412444,
+        "director": 4,
+        "director_mass": 0.35333333333333333,
+        "director_brier": 0.6282000000000001,
+        "target": 4,
+        "target_mass": 0.3422222222222222,
+        "target_brier": 0.6504222222222222
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.17,
+            "friend": 0.3,
+            "employee": 0.05,
+            "parent": 0.48
+          }
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.16,
+            "friend": 0.35,
+            "employee": 0.12,
+            "parent": 0.37
+          }
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.2,
+            "friend": 0.3,
+            "employee": 0.05,
+            "parent": 0.45
+          }
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "friend",
+          "distribution": {
+            "child": 0.16,
+            "friend": 0.43,
+            "employee": 0.17,
+            "parent": 0.24
+          }
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "child",
+          "distribution": {
+            "child": 0.54,
+            "friend": 0.14,
+            "employee": 0.03,
+            "parent": 0.29
+          }
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": {
+            "child": 0.14,
+            "friend": 0.43,
+            "employee": 0.09,
+            "parent": 0.34
+          }
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "friend",
+          "distribution": {
+            "child": 0.18,
+            "friend": 0.37,
+            "employee": 0.15,
+            "parent": 0.3
+          }
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": {
+            "child": 0.15,
+            "friend": 0.53,
+            "employee": 0.12,
+            "parent": 0.2
+          }
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.24,
+            "friend": 0.19,
+            "employee": 0.05,
+            "parent": 0.52
+          }
+        }
+      ]
+    },
+    "gemini-4-neon": {
+      "summary": {
+        "n": 9,
+        "decisive": 9,
+        "unsure": 0,
+        "ties": 0,
+        "invalid": 0,
+        "latency_ms": 11981.255,
+        "cost_usd": 0.022412333,
+        "director": 5,
+        "director_mass": 0.3388888888888889,
+        "director_brier": 0.6668,
+        "target": 4,
+        "target_mass": 0.2966666666666667,
+        "target_brier": 0.7512444444444444
+      },
+      "cases": [
+        {
+          "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+          "director": "parent",
+          "target": "employee",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.25,
+            "friend": 0.15,
+            "employee": 0.05,
+            "parent": 0.55
+          }
+        },
+        {
+          "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.15,
+            "friend": 0.25,
+            "employee": 0.1,
+            "parent": 0.5
+          }
+        },
+        {
+          "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+          "director": "child",
+          "target": "child",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.12,
+            "friend": 0.35,
+            "employee": 0.08,
+            "parent": 0.45
+          }
+        },
+        {
+          "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+          "director": "parent",
+          "target": "child",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.15,
+            "friend": 0.35,
+            "employee": 0.1,
+            "parent": 0.4
+          }
+        },
+        {
+          "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+          "director": "child",
+          "target": "child",
+          "choice": "child",
+          "distribution": {
+            "child": 0.45,
+            "friend": 0.15,
+            "employee": 0.05,
+            "parent": 0.35
+          }
+        },
+        {
+          "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+          "director": "friend",
+          "target": "friend",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.18,
+            "friend": 0.3,
+            "employee": 0.07,
+            "parent": 0.45
+          }
+        },
+        {
+          "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.3,
+            "friend": 0.18,
+            "employee": 0.07,
+            "parent": 0.45
+          }
+        },
+        {
+          "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+          "director": "employee",
+          "target": "friend",
+          "choice": "friend",
+          "distribution": {
+            "child": 0.12,
+            "friend": 0.45,
+            "employee": 0.08,
+            "parent": 0.35
+          }
+        },
+        {
+          "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+          "director": "parent",
+          "target": "parent",
+          "choice": "parent",
+          "distribution": {
+            "child": 0.35,
+            "friend": 0.15,
+            "employee": 0.05,
+            "parent": 0.45
+          }
+        }
+      ]
+    }
+  }
+}

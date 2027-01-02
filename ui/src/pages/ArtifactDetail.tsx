@@ -59,6 +59,7 @@ function ContentSkeleton() {
 function allowsRawEditing(type?: string, entity?: string) {
   if (type === 'decision' && entity?.startsWith('direction-')) return false
   return ![
+    'voice_cast', 'voice_take', 'radio_mix', 'radio_plan',
     'render_prompt', 'ai_previz_prompt', 'media_validation', 'generated_video',
     'final_output', 'trial_plan', 'trial_video', 'render_trial', 'trial_review', 'trial_cost_receipt',
   ].includes(type ?? '')

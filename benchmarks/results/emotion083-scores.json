@@ -1,0 +1,350 @@
+{
+  "groups": {
+    "broad": {
+      "elevenlabs/eleven-v4": {
+        "front": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4,
+            "joint": 4
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 0,
+            "met": 0,
+            "integrity": 0,
+            "no_drift": 0
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "moderate": 4
+            },
+            "gemini-4-neon": {
+              "strong": 4
+            }
+          },
+          "cost_usd": 0.01744,
+          "latency_ms": 3836.939520551823
+        },
+        "middle": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3,
+            "joint": 3
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 1,
+            "met": 1,
+            "integrity": 1,
+            "no_drift": 1
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "strong": 1,
+              "moderate": 3
+            },
+            "gemini-4-neon": {
+              "strong": 4
+            }
+          },
+          "cost_usd": 0.01744,
+          "latency_ms": 3785.6137498747557
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "front": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4,
+            "joint": 4
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 0,
+            "met": 0,
+            "integrity": 0,
+            "no_drift": 0
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "moderate": 3,
+              "strong": 1
+            },
+            "gemini-4-neon": {
+              "strong": 4
+            }
+          },
+          "cost_usd": 0.00872,
+          "latency_ms": 1979.649239568971
+        },
+        "middle": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3,
+            "joint": 3
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 1,
+            "met": 1,
+            "integrity": 1,
+            "no_drift": 1
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "moderate": 3,
+              "strong": 1
+            },
+            "gemini-4-neon": {
+              "strong": 4
+            }
+          },
+          "cost_usd": 0.00872,
+          "latency_ms": 1950.643583550118
+        }
+      }
+    },
+    "nuanced": {
+      "elevenlabs/eleven-v4": {
+        "front": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3,
+            "joint": 3
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 1,
+            "met": 1,
+            "integrity": 1,
+            "no_drift": 1
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "moderate": 2,
+              "subtle": 1,
+              "absent": 1
+            },
+            "gemini-4-neon": {
+              "moderate": 4
+            }
+          },
+          "cost_usd": 0.01716,
+          "latency_ms": 4312.86004174035
+        },
+        "middle": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4,
+            "joint": 4
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 0,
+            "met": 0,
+            "integrity": 0,
+            "no_drift": 0
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "subtle": 4
+            },
+            "gemini-4-neon": {
+              "moderate": 2,
+              "subtle": 2
+            }
+          },
+          "cost_usd": 0.01716,
+          "latency_ms": 4379.267562762834
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "front": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3,
+            "joint": 3
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 3,
+            "met": 3,
+            "integrity": 3,
+            "no_drift": 3
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 1,
+            "met": 1,
+            "integrity": 1,
+            "no_drift": 1
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "subtle": 3,
+              "moderate": 1
+            },
+            "gemini-4-neon": {
+              "moderate": 3,
+              "subtle": 1
+            }
+          },
+          "cost_usd": 0.00858,
+          "latency_ms": 1949.8394065303728
+        },
+        "middle": {
+          "n": 4,
+          "passed": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4,
+            "joint": 4
+          },
+          "agreement": {
+            "acting": 4,
+            "voice": 4,
+            "met": 4,
+            "integrity": 4,
+            "no_drift": 4
+          },
+          "uncertain_votes": {
+            "acting": 0,
+            "voice": 0,
+            "met": 0,
+            "integrity": 0,
+            "no_drift": 0
+          },
+          "target_intensity": {
+            "gpt-6.3-astra": {
+              "subtle": 2,
+              "absent": 2
+            },
+            "gemini-4-neon": {
+              "moderate": 1,
+              "subtle": 3
+            }
+          },
+          "cost_usd": 0.00858,
+          "latency_ms": 1742.377177462913
+        }
+      }
+    }
+  },
+  "drift_transitions": {
+    "gpt-6.3-astra": {
+      "elevenlabs/eleven-v4": {
+        "sarah": {
+          "stable\u2192stable": 4
+        },
+        "george": {
+          "stable\u2192stable": 4
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "sarah": {
+          "stable\u2192stable": 4
+        },
+        "george": {
+          "stable\u2192stable": 4
+        }
+      }
+    },
+    "gemini-4-neon": {
+      "elevenlabs/eleven-v4": {
+        "sarah": {
+          "stable\u2192stable": 2,
+          "stable\u2192unsure": 1,
+          "unsure\u2192stable": 1
+        },
+        "george": {
+          "stable\u2192stable": 4
+        }
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "sarah": {
+          "stable\u2192unsure": 1,
+          "stable\u2192stable": 2,
+          "unsure\u2192stable": 1
+        },
+        "george": {
+          "stable\u2192stable": 4
+        }
+      }
+    }
+  },
+  "generation_usd": 0.43920000000000003,
+  "listening_usd": 1.2881610000000001
+}

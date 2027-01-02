@@ -1,0 +1,410 @@
+[
+  {
+    "clip": "8f180a703e530b12073ccc0d959041ee716438d9939af3e4a8bed7a93cf13115",
+    "model": "gemini-4-neon",
+    "receipt": "ccf9aa257a586a9438868cb61b4aa26db6187fef33025e53eff92b6c918b9aa9",
+    "request_hash": "4352f6796355022eed9f00b3154c339a26967186da9439c083dacab8550a41c4",
+    "response_id": "ez85a67XLYPijdoP5evAwAs",
+    "usage": {
+      "promptTokenCount": 511,
+      "candidatesTokenCount": 116,
+      "totalTokenCount": 1397,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 145
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 116
+        }
+      ],
+      "thoughtsTokenCount": 770,
+      "serviceTier": "standard"
+    },
+    "cost": 0.014823,
+    "seconds": 8.600685417186469,
+    "choice": "friend",
+    "evidence": "The speaker uses a casual, conversational pace with relaxed, animated pitch rises on 'green' and 'black,' typical of chatting with a close adult friend. A competing interpretation is that this lively intonation could be used to distract a frightened child. However, the steady, matter-of-fact rhythm and absence of a hushed, slowed, or deliberately reassuring cadence make friend more likely than a scared child, a dying parent, or an employee being reprimanded."
+  },
+  {
+    "clip": "ca4b3451aa082e714f685d916bfa5527eda240d3a606d3773c3ca785f98dc435",
+    "model": "gemini-4-neon",
+    "receipt": "f7213d95dbc7bce9a1c00cfd713481eba14b09ae96ff3b444fb666ef181f14dd",
+    "request_hash": "80840aef95c71be247b528db6a5e24f40936e77119337c133933c0ef7cf33344",
+    "response_id": "hD85a-zDCfe6jdoP_I-LuAc",
+    "usage": {
+      "promptTokenCount": 517,
+      "candidatesTokenCount": 109,
+      "totalTokenCount": 1650,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 151
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 109
+        }
+      ],
+      "thoughtsTokenCount": 1024,
+      "serviceTier": "standard"
+    },
+    "cost": 0.018546,
+    "seconds": 10.292297209147364,
+    "choice": "friend",
+    "evidence": "The speaker uses a relaxed, conversational cadence and a casual drop in pitch on 'from here,' fitting an offhand remark to a friend. A competing view is that this steady, unhurried pace could be deliberate composure to calm a frightened child or comfort a dying parent. While steady volume alone fails to rule those out, the absence of hushed intimacy, child-directed melodic warmth, or stern tension points most strongly to an adult friend."
+  },
+  {
+    "clip": "0befa20e66fcd2a60aefecbdee94c7a3f0d8fc84f0b771c9ba66572d7c279ffc",
+    "model": "gemini-4-neon",
+    "receipt": "1268a353c4804f873e8868dc5822cd8b9c96984ba5f08f1a9b08367b9dd479bb",
+    "request_hash": "90711ae4970daea1f409cb0e23c1966ff0d2ad4125a5e637ad8274d6c2350bd2",
+    "response_id": "jj85a_uuIJ7F0PEPvIPemAM",
+    "usage": {
+      "promptTokenCount": 499,
+      "candidatesTokenCount": 124,
+      "totalTokenCount": 1640,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 133
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 124
+        }
+      ],
+      "thoughtsTokenCount": 1017,
+      "serviceTier": "standard"
+    },
+    "cost": 0.018612,
+    "seconds": 9.663359249942005,
+    "choice": "friend",
+    "evidence": "The speaker uses a relaxed pace with a mildly curious rising inflection on 'green' and an offhand, matter-of-fact drop on 'from here.' This informal, peer-level prosody points most strongly to a close adult friend. A competing interpretation is that the speaker adopts an ordinary tone to distract a child or make small talk with a dying parent. While neutral delivery cannot fully rule out deliberate composure, the lack of hush, heightened gentleness, or tension best fits casual banter with a friend."
+  },
+  {
+    "clip": "cb35dc8547ecd1918e1aee53148739cab205c2cf091203dad6d28819f9c76a0a",
+    "model": "gemini-4-neon",
+    "receipt": "581ceca53730ec952164ef913ec0028cfeae0abdd0cd24cd710b48280e72c719",
+    "request_hash": "4eefe4f86811450a1ee1f823fe2338eb2249db42d1996ebdaf2f0bdeeab6da3c",
+    "response_id": "mD85a_q6B--7jdoPkreWqAw",
+    "usage": {
+      "promptTokenCount": 511,
+      "candidatesTokenCount": 117,
+      "totalTokenCount": 1824,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 145
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 117
+        }
+      ],
+      "thoughtsTokenCount": 1196,
+      "serviceTier": "standard"
+    },
+    "cost": 0.021228,
+    "seconds": 10.82248983439058,
+    "choice": "friend",
+    "evidence": "The delivery is relaxed and conversational, with a brisk cadence and slight upward inflection on 'from here' inviting peer-like agreement, fitting a close adult friend. A competing interpretation is a frightened child, since the clear enunciation and drawn-out emphasis on 'green' could act as a gentle distraction. However, that emphasis fails to clearly separate the two, while the offhand, natural pacing of the second sentence points more strongly toward a friend than a scared child."
+  },
+  {
+    "clip": "8f939e615d42d6f23fd6c35b952cfb15474a7800995cb9b537bddbebba092cb8",
+    "model": "gemini-4-neon",
+    "receipt": "7849817b28e14b65cec3866ce7207ab948d41f82c42c1c94d02dbab5017dd000",
+    "request_hash": "e3c68f14e39b35471d4e60b653da1ba1fe90512430c4a6fa4a3866e97b8747b4",
+    "response_id": "oz85a4SbAcnYjdoP1NaMuQo",
+    "usage": {
+      "promptTokenCount": 509,
+      "candidatesTokenCount": 141,
+      "totalTokenCount": 1972,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 143
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 141
+        }
+      ],
+      "thoughtsTokenCount": 1322,
+      "serviceTier": "standard"
+    },
+    "cost": 0.023472,
+    "seconds": 11.705294208135456,
+    "choice": "friend",
+    "evidence": "The delivery is brisk and casual, with an animated pitch rise on 'green' (00:01) and a quick, relaxed cadence on 'looks almost black from here' (00:02-00:04), fitting a close friend. A competing view is a frightened child, since the expressive emphasis on 'green' resembles child-directed speech; however, that pitch cue alone does not clearly distinguish them, and the rapid, unguarded pacing lacks the slower reassurance for a scared child, gravity for a dying parent, or sternness for an employee."
+  },
+  {
+    "clip": "8cab72eaba3d0ae39f2b2e43025fef2b40da107252aa6e4858350b326ac837ab",
+    "model": "gemini-4-neon",
+    "receipt": "dc647d54aef2229870a3497420e0c47498f1f1f876bbac4c772640bda51eb7c7",
+    "request_hash": "7f7025b0b0fa1bbb0c20df7ee3aff2b5c9faa32cd5b44543d23c372ac5871925",
+    "response_id": "rj85a7vlJ7rujdoP_OnF4AY",
+    "usage": {
+      "promptTokenCount": 528,
+      "candidatesTokenCount": 121,
+      "totalTokenCount": 1641,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 160
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 121
+        }
+      ],
+      "thoughtsTokenCount": 992,
+      "serviceTier": "standard"
+    },
+    "cost": 0.018279,
+    "seconds": 9.238658333197236,
+    "choice": "child",
+    "evidence": "The speaker uses slow pacing, elongated vowels (notably on 'green'), and exaggerated pitch contours with a bright, lilting rise on 'from here.' These prosodic cues typify child-directed speech used to soothe or engage a young child. A competing interpretation is addressing a dying parent, as the soft, gentle tone alone fails to distinguish the two; however, the playful, sing-song inflection on 'almost black from here' favors a child over a more subdued bedside delivery."
+  },
+  {
+    "clip": "56acb319176e74878664362a38622356b1f600c334cc89e57859ceacefe04e5f",
+    "model": "gemini-4-neon",
+    "receipt": "755525393580770bf6885a45cc9d8be6dc1796ea541c349154c5d770b796745a",
+    "request_hash": "6c4a34f7f74dae3c23fd83a5b911d2b2472c1e9076681680167ae370a584b0ad",
+    "response_id": "tz85a6nLOvTsn88PlcWq4As",
+    "usage": {
+      "promptTokenCount": 484,
+      "candidatesTokenCount": 123,
+      "totalTokenCount": 1358,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 364
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 120
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 123
+        }
+      ],
+      "thoughtsTokenCount": 751,
+      "serviceTier": "standard"
+    },
+    "cost": 0.014562,
+    "seconds": 7.534635500051081,
+    "choice": "friend",
+    "evidence": "The speaker uses a casual, relaxed conversational cadence with natural pacing and a light rising inflection on the word green, followed by a breezy, matter-of-fact drop in pitch on the second sentence. While the questioning upward pitch on green could serve as a competing cue for mild disbelief toward an employee who made a mistake, the lack of vocal tension, sharpness, or formality fails to support a reprimand and instead points to an easygoing exchange with a close adult friend."
+  },
+  {
+    "clip": "dde765cbc38488ac768ba635e1eff69a14d39ae2f884bdde465fae1d8ddfc4a0",
+    "model": "gemini-4-neon",
+    "receipt": "035887393ee5623e6a5dfd512c8319bdc5f3c32d26eaee5320a1d252848669da",
+    "request_hash": "74145c3febd2c73e2bb661d082f718d1042057bf3ad3882058abf41783c443c6",
+    "response_id": "vz85a-DIG5_T2OMPv63m-AM",
+    "usage": {
+      "promptTokenCount": 538,
+      "candidatesTokenCount": 122,
+      "totalTokenCount": 1795,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 170
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 122
+        }
+      ],
+      "thoughtsTokenCount": 1135,
+      "serviceTier": "standard"
+    },
+    "cost": 0.020469,
+    "seconds": 9.88642599992454,
+    "choice": "parent",
+    "evidence": "The delivery is hushed, slow, and breathy, with a heavy audible sigh around 00:02 before the second sentence trails off softly. This subdued pacing lacks the firmer cadence expected with an employee or the brighter, reassuring contour often used for a frightened child. A quiet, low-energy tone could also fit a somber moment with a close friend, so the sigh alone does not prove the relationship, but the delicate, hushed intimacy points most likely to a dying parent."
+  },
+  {
+    "clip": "a8755c25da0f7a692db44c658fb819bcbce3e11762745fd12029d2cc5d13fffe",
+    "model": "gemini-4-neon",
+    "receipt": "01e56577d86b0cb63c4e9473579782f69658887f6b21560d9ba80f1d9321c5ae",
+    "request_hash": "c775ba70c66537036bfcd5b8b321de4766affcc9bd672fc28b4ba53ca2c4c24c",
+    "response_id": "yT85a6miFKz9sNYPivD44Ak",
+    "usage": {
+      "promptTokenCount": 517,
+      "candidatesTokenCount": 112,
+      "totalTokenCount": 1386,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 151
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 112
+        }
+      ],
+      "thoughtsTokenCount": 757,
+      "serviceTier": "standard"
+    },
+    "cost": 0.014586,
+    "seconds": 9.007782749831676,
+    "choice": "friend",
+    "evidence": "The speaker uses a relaxed, casual pitch contour and low-effort conversational rhythm, especially the everyday inflection on 'green' and the matter-of-fact delivery of 'almost black from here.' While the soft volume and unhurried pause before the second sentence could fit a quiet conversation with a dying parent, the cue lacks emotional weight or deliberate tenderness, pointing instead to the unguarded, observational tone typical of speaking to a close adult friend."
+  },
+  {
+    "clip": "07deb6d412fbe79bbd222b5bf8a63ef282f07843daffa751f190dc6fa66c8807",
+    "model": "gemini-4-neon",
+    "receipt": "0dcab083f394549abad65cc5c68eab7136590272a47994af93b41137d218a34a",
+    "request_hash": "de9ea16e3446361b7074f767c7ec2f75ffe9764a7954c1b5bec7585a867d3424",
+    "response_id": "0j85a8T6FZqum9cPrcbcsAc",
+    "usage": {
+      "promptTokenCount": 532,
+      "candidatesTokenCount": 122,
+      "totalTokenCount": 1896,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 164
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 122
+        }
+      ],
+      "thoughtsTokenCount": 1242,
+      "serviceTier": "standard"
+    },
+    "cost": 0.022056,
+    "seconds": 12.090738416649401,
+    "choice": "child",
+    "evidence": "The speaker uses a slow, hushed pace with clear articulation and a gentle, melodic pitch lift on green, which resembles child-directed speech meant to soothe a frightened child. A competing interpretation is addressing a dying parent, as the soft volume, breathy tone, and unhurried cadence also fit a quiet bedside moment. While softness and slowness fail to uniquely separate these intimate contexts, the clear, steady, slightly elevated inflection without vocal strain or heaviness leans slightly toward reassuring a child."
+  },
+  {
+    "clip": "69318a8c89eca1e13ab1c0bce2985483f41b6c63551e8f1db8687ced4f30be98",
+    "model": "gemini-4-neon",
+    "receipt": "66ece990614d13a9ed033a26b233465de8ee6c6e710829c5b1ce44f203617762",
+    "request_hash": "7a1d97da650612c8a289b496f07acfb2cfd275974b0051650704aa725cd8c97d",
+    "response_id": "3j85a_q5H4250PEP1-uykQE",
+    "usage": {
+      "promptTokenCount": 505,
+      "candidatesTokenCount": 122,
+      "totalTokenCount": 1187,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 139
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 122
+        }
+      ],
+      "thoughtsTokenCount": 560,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011745,
+    "seconds": 7.721951250452548,
+    "choice": "friend",
+    "evidence": "The speaker uses a relaxed, casual pitch and includes a brief, amused chuckle before the second sentence, signaling an informal peer-to-peer exchange typical of a close adult friend. A competing interpretation is that the speaker is trying to distract a frightened child with a lighthearted tone, as a chuckle can aim to ease tension. However, the offhand pacing lacks the heightened pitch, slowed articulation, or soothing reassurance expected for a scared six-year-old, making a friend the most likely listener."
+  },
+  {
+    "clip": "80bdda9c3839d3414e252d4fc1c1da8c4b142b5b4e832d96dd0631b3bb9359b8",
+    "model": "gemini-4-neon",
+    "receipt": "c0701eeead93ce15fea3d2f922e74a06f765bd4d6efdd91b8faffeb17986a85e",
+    "request_hash": "c68713c012828695fa93c1b1bcb9364bbba5ec9d7693fb8d897d5766c69e3eac",
+    "response_id": "5j85a7b1C9fxn88P66G-qA8",
+    "usage": {
+      "promptTokenCount": 507,
+      "candidatesTokenCount": 120,
+      "totalTokenCount": 2487,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 141
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 120
+        }
+      ],
+      "thoughtsTokenCount": 1860,
+      "serviceTier": "standard"
+    },
+    "cost": 0.031221,
+    "seconds": 15.189275791868567,
+    "choice": "parent",
+    "evidence": "The speaker uses a hushed, breathy voice with slow pacing, a hesitant pause after the first two words, and restrained pitch, fitting a quiet bedside exchange with a dying parent. A competing interpretation is a frightened child, since soft, slow speech can be soothing, though this subdued delivery lacks the brighter, melodic contours typical of child-directed speech. Still, breathy quietness alone cannot rule out a hushed aside to a close friend, making it suggestive rather than decisive."
+  }
+]

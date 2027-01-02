@@ -1,0 +1,59 @@
+{
+  "revision": 27,
+  "selected_cards": 9,
+  "judges": {
+    "range/gpt-6.3-astra": {
+      "shared_labels": 3,
+      "label_union": 11,
+      "strength_comparisons": 3,
+      "strength_matches": 1
+    },
+    "range/gemini-4-neon": {
+      "shared_labels": 2,
+      "label_union": 9,
+      "strength_comparisons": 1,
+      "strength_matches": 0
+    },
+    "direction/gpt-6.3-astra": {
+      "accept\u2192reject": 2,
+      "accept\u2192accept": 1
+    },
+    "direction/gemini-4-neon": {
+      "accept\u2192accept": 3
+    },
+    "continuity/gpt-6.3-astra": {
+      "accept\u2192accept": 1,
+      "unsure\u2192reject": 1,
+      "reject\u2192reject": 1
+    },
+    "continuity/gemini-4-neon": {
+      "accept\u2192accept": 1,
+      "unsure\u2192reject": 1,
+      "reject\u2192reject": 1
+    }
+  },
+  "range_target": {
+    "sad": {
+      "requested": "strong",
+      "heard": "moderate"
+    },
+    "delighted": {
+      "requested": "strong",
+      "heard": "strong"
+    },
+    "nervous": {
+      "requested": "subtle",
+      "heard": "absent"
+    }
+  },
+  "direction": {
+    "cover": "accept",
+    "result": "accept",
+    "radio": "accept"
+  },
+  "continuity": {
+    "same_george": "accept",
+    "same_Kore": "unsure",
+    "switch_george": "reject"
+  }
+}

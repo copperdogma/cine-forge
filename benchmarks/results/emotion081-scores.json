@@ -1,0 +1,204 @@
+{
+  "groups": {
+    "broad": {
+      "elevenlabs/eleven-v4": {
+        "n": 8,
+        "passed": {
+          "tone": 5,
+          "acting": 8,
+          "voice": 6,
+          "met": 3,
+          "integrity": 6,
+          "strict": 3
+        },
+        "agreement": {
+          "tone": 7,
+          "acting": 8,
+          "voice": 6,
+          "met": 3,
+          "integrity": 6
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 2,
+          "met": 5,
+          "integrity": 2
+        },
+        "cost_usd": 0.00666,
+        "latency_ms": 1958.3566769142635
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 8,
+        "passed": {
+          "tone": 5,
+          "acting": 8,
+          "voice": 6,
+          "met": 5,
+          "integrity": 6,
+          "strict": 3
+        },
+        "agreement": {
+          "tone": 7,
+          "acting": 8,
+          "voice": 6,
+          "met": 5,
+          "integrity": 6
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 2,
+          "met": 2,
+          "integrity": 2
+        },
+        "cost_usd": 0.00333,
+        "latency_ms": 1171.7280048760585
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 8,
+        "passed": {
+          "tone": 3,
+          "acting": 8,
+          "voice": 4,
+          "met": 4,
+          "integrity": 4,
+          "strict": 2
+        },
+        "agreement": {
+          "tone": 5,
+          "acting": 8,
+          "voice": 5,
+          "met": 4,
+          "integrity": 4
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 5,
+          "met": 4,
+          "integrity": 4
+        },
+        "cost_usd": 0.0022760000000000002,
+        "latency_ms": 3239.3848229548894
+      }
+    },
+    "nuanced": {
+      "elevenlabs/eleven-v4": {
+        "n": 3,
+        "passed": {
+          "tone": 0,
+          "acting": 3,
+          "voice": 3,
+          "met": 0,
+          "integrity": 3,
+          "strict": 0
+        },
+        "agreement": {
+          "tone": 2,
+          "acting": 3,
+          "voice": 3,
+          "met": 0,
+          "integrity": 3
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 0,
+          "met": 2,
+          "integrity": 0
+        },
+        "cost_usd": 0.007226666666666667,
+        "latency_ms": 1845.4369859149058
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 3,
+        "passed": {
+          "tone": 0,
+          "acting": 3,
+          "voice": 3,
+          "met": 1,
+          "integrity": 3,
+          "strict": 0
+        },
+        "agreement": {
+          "tone": 0,
+          "acting": 3,
+          "voice": 3,
+          "met": 1,
+          "integrity": 3
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 0,
+          "met": 2,
+          "integrity": 0
+        },
+        "cost_usd": 0.0036133333333333334,
+        "latency_ms": 1258.3101942824821
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 3,
+        "passed": {
+          "tone": 0,
+          "acting": 3,
+          "voice": 3,
+          "met": 2,
+          "integrity": 3,
+          "strict": 0
+        },
+        "agreement": {
+          "tone": 2,
+          "acting": 3,
+          "voice": 3,
+          "met": 2,
+          "integrity": 3
+        },
+        "uncertain_votes": {
+          "tone": 0,
+          "acting": 0,
+          "voice": 0,
+          "met": 1,
+          "integrity": 0
+        },
+        "cost_usd": 0.0020930000000000002,
+        "latency_ms": 3137.812444474548
+      }
+    }
+  },
+  "historical_flat_acting": {
+    "gpt-6.3-astra": {
+      "reject": 3,
+      "accept": 3
+    },
+    "gemini-4-neon": {
+      "reject": 2,
+      "unsure": 1,
+      "accept": 3
+    }
+  },
+  "assigned_flat_direction": {
+    "gpt-6.3-astra": {
+      "reject": 3
+    },
+    "gemini-4-neon": {
+      "reject": 2,
+      "unsure": 1
+    }
+  },
+  "swapped_direction": {
+    "gpt-6.3-astra": {
+      "reject": 7,
+      "accept": 1,
+      "unsure": 1
+    },
+    "gemini-4-neon": {
+      "reject": 3,
+      "unsure": 5,
+      "accept": 1
+    }
+  },
+  "generation_usd": 0.160193,
+  "listening_usd": 1.068573
+}

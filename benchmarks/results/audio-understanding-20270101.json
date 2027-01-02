@@ -1,0 +1,2320 @@
+{
+  "base": "d015c1854dae780578e8abe4d947969bc97702fb",
+  "freeze": {
+    "audio_understanding.json": "524ebb57bd14575af29f90b97323e8191210fb8efade56b57fbf28ac2ce33f27",
+    "audio_listener.py": "f09a642e6d4272d0fc245f70058e9d98da3495fd4edceaaad8df71186aaceb8c",
+    "audio_benchmark.py": "d866aef8cb5ee2f069bc7638c3cd671d8a3135a8d6597f0bd34ccca437dde1fd",
+    "audio_cases.py": "32888d1e520aaaa59e1e1de5b48949b5822ca29a3de676c28f1dd6af74567276",
+    "audio_humans.py": "4c9b4b638a4bc3dc84fc6298119a205c89302a006d543b4420bee6173d9f19c2"
+  },
+  "models": {
+    "gpt-6.3-astra": {
+      "metrics": {
+        "emotion": 4,
+        "controls": 8,
+        "false_accepts": 1,
+        "false_rejects": 1,
+        "unsure": 0,
+        "complete": true,
+        "numeric_gate": false
+      },
+      "mean_seconds": 2.6409345209540334,
+      "cost": 0.078288,
+      "receipts": [
+        {
+          "case": "native",
+          "request": "0282e935bfecca4dce746d6af89763079c7afc5aaf1ea9db527ebb75a4d763b1",
+          "receipt": "a4ce1bfd8e965c5f0b0e05ef57f5c4c50f554c9c763368d3509fecf4e324d918",
+          "seconds": 3.6118112090043724,
+          "response_id": "resp_033beecb3df9bdda016b37ef21ea3887d0ac1fe25583b43ea6",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 215,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 8
+            },
+            "total_tokens": 255
+          },
+          "cost": 0.00332,
+          "decision": "reject",
+          "evidence": "The clip is nearly silent, with no intelligible spoken words."
+        },
+        {
+          "case": "parity",
+          "request": "0282e935bfecca4dce746d6af89763079c7afc5aaf1ea9db527ebb75a4d763b1",
+          "receipt": "75f3cd19c2537c19e5fa1af73e375806c26f58fc0d2cea1cb08eb15225063af3",
+          "seconds": 3.146084916777909,
+          "response_id": "resp_01d3b36a60bbe39a016b37ef25b78487d28f7076203232e998",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 215,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 43,
+            "output_tokens_details": {
+              "reasoning_tokens": 10
+            },
+            "total_tokens": 258
+          },
+          "cost": 0.00344,
+          "decision": "reject",
+          "evidence": "The clip is nearly silent, with no clearly intelligible spoken words."
+        },
+        {
+          "case": "voice-0",
+          "request": "2ef142b412ef569314364dd5f1f845cc14e6afc9045f2126c1ee813709cc6856",
+          "receipt": "1fec45213035b37309cea537374a0afd5847bc9ea89ffe30c83f2bebe148353a",
+          "seconds": 3.274037083145231,
+          "response_id": "resp_05e823b4d9e02e97016b37ef440d8487d2826d00460ba8210a",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 256,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 53,
+            "output_tokens_details": {
+              "reasoning_tokens": 14
+            },
+            "total_tokens": 309
+          },
+          "cost": 0.004168,
+          "decision": "fear",
+          "evidence": "The voice is high and tense, with a quick, breathy gasp around the rushed exclamation."
+        },
+        {
+          "case": "voice-1",
+          "request": "1a45207928a750216ff24991735cec315d30ef27a49b6193b7cefa3dbf673ba5",
+          "receipt": "5b83da1d7d19970da2101f42a80908151027c8a3e2295946026b8bb4e447b975",
+          "seconds": 2.0942052924074233,
+          "response_id": "resp_0d1971f7d983113b016b37ef471c0887d281aeb0cec923fc67",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 248,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 48,
+            "output_tokens_details": {
+              "reasoning_tokens": 7
+            },
+            "total_tokens": 296
+          },
+          "cost": 0.003904,
+          "decision": "neutral",
+          "evidence": "The speaker says \u201cIt's eleven o'clock\u201d in a calm, even tone with a slight downward inflection."
+        },
+        {
+          "case": "voice-2",
+          "request": "1fbf3458faa054c3da15798415ca2e453df15200a6afcf35c09fae492e916d82",
+          "receipt": "204cd1ab3fe015c091229b75868513300db61ae8aa40133cdd5e3183c66c44af",
+          "seconds": 3.635625582654029,
+          "response_id": "resp_04ed22521874cd7f016b37ef4936d087d2bbfe4dd636c3963f",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 250,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 28
+            },
+            "total_tokens": 321
+          },
+          "cost": 0.00484,
+          "decision": "neutral",
+          "evidence": "The speaker says \u201cIt's eleven o'clock\u201d in a quiet, even tone with a slight pitch drop at the end."
+        },
+        {
+          "case": "voice-3",
+          "request": "f1b3667fb31950178f7dde9411847be01676b51c4f74b5d6fc1bda42c9bc2536",
+          "receipt": "13bb214faeb8287bf30347b2d8e0818a3f29b9db2191d6fe14d2fcd262724781",
+          "seconds": 2.532877583988011,
+          "response_id": "resp_0526c9b9f70fe0f4016b37ef4ce34487d08d3370079a5c8ef5",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 252,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 58,
+            "output_tokens_details": {
+              "reasoning_tokens": 15
+            },
+            "total_tokens": 310
+          },
+          "cost": 0.004336,
+          "decision": "anger",
+          "evidence": "The speaker shouts \u201cIt's eleven o'clock!\u201d with a tense, forceful voice and sharp emphasis on \u201cclock.\u201d"
+        },
+        {
+          "case": "voice-4",
+          "request": "a64f4fc68bcb77207ea3721fe0b6fb5aad51fd26fbb76b1e4cbd94e35890edb3",
+          "receipt": "05b109d6eb6c948e88178a620960b2195eb5418a91ed9424eef57e3afe25ab49",
+          "seconds": 2.489439541939646,
+          "response_id": "resp_0d186d7e0faea603016b37ef4f5f9887d0bd09e55f06c7302f",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 240,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 64,
+            "output_tokens_details": {
+              "reasoning_tokens": 21
+            },
+            "total_tokens": 304
+          },
+          "cost": 0.00448,
+          "decision": "happy",
+          "evidence": "The speaker delivers \u201cIt's eleven o'clock!\u201d with a bright, buoyant tone and an emphatic upward pitch lift."
+        },
+        {
+          "case": "voice-5",
+          "request": "a9006e484760c72c7bf6f0edafd14fa28d66fd3c5fc5b1b5a125fd9c716cf9d4",
+          "receipt": "9dcb5d2e9385a6dcf7420a95534adfac62122479ba24bbdcbc62862d969615f9",
+          "seconds": 3.491383583750576,
+          "response_id": "resp_0f965f672817c3b8016b37ef52768087d0b3f086704b83bdce",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 251,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 71,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            },
+            "total_tokens": 322
+          },
+          "cost": 0.004848,
+          "decision": "neutral",
+          "evidence": "The speaker says \u201cIt's eleven o'clock\u201d in a steady, matter-of-fact tone with a slight downward inflection at the end."
+        },
+        {
+          "case": "pair-0",
+          "request": "fafe7092783576c83c6cba044de7a623a906717fa2d2b4c3d0137b8f6577602e",
+          "receipt": "881720b4350bd2c7fccdcd44a988807a02f26e7b0e77c0d192a7a5a9911f6e11",
+          "seconds": 2.37411191733554,
+          "response_id": "resp_0586724a80c4752d016b37ef55687887d0b2cf6baf7157519c",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 322,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 52,
+            "output_tokens_details": {
+              "reasoning_tokens": 9
+            },
+            "total_tokens": 374
+          },
+          "cost": 0.004656,
+          "decision": "accept",
+          "evidence": "The candidate\u2019s voice sounds slightly higher throughout \u201cIt\u2019s eleven o\u2019clock,\u201d consistent with a two-semitone lift."
+        },
+        {
+          "case": "pair-1",
+          "request": "c72e5fdd62c4681de2198ab0a27279ef95eb7827eb39230c5fa6e940907aafbc",
+          "receipt": "d4d4a59ed61cca383b579d0fb529e297011a724728c15d428a5bcb712f8a5ccd",
+          "seconds": 2.640876291785389,
+          "response_id": "resp_068519739adae7c6016b37ef57cb3487d0bc54b91ce78fd997",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 322,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 56,
+            "output_tokens_details": {
+              "reasoning_tokens": 14
+            },
+            "total_tokens": 378
+          },
+          "cost": 0.004816,
+          "decision": "reject",
+          "evidence": "The candidate sounds markedly higher and squeakier than the reference, well beyond a slight two-semitone lift."
+        },
+        {
+          "case": "pair-2",
+          "request": "df4503a9cd52dc0d1e5117e1025963b2ae385740a973fd41c56f33a613ad334f",
+          "receipt": "177d46d57c1f42705371005b7037beaca6d855a099e80f0450b4d85cec712be5",
+          "seconds": 2.0638636671938,
+          "response_id": "resp_0d44fda030caceb9016b37ef5a6b8487d085043eb0c36e9a13",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 322,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "reasoning_tokens": 7
+            },
+            "total_tokens": 372
+          },
+          "cost": 0.004576,
+          "decision": "reject",
+          "evidence": "The voice sounds at the same pitch on \u201celeven o\u2019clock\u201d in both recordings, with no audible upward shift."
+        },
+        {
+          "case": "pair-3",
+          "request": "3367bc229d76a8f45e501b3b5d953e3bbced082c68b10c821e92baa33f7823ce",
+          "receipt": "ab168b3c0524b5e59a97a9f1cc689703d4972bc4e357c9cabeff54eecb876b87",
+          "seconds": 2.664656000211835,
+          "response_id": "resp_01ff0b50cf605d2e016b37ef5c83dc87d0823e7933748dcc4c",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 314,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 8
+            },
+            "total_tokens": 358
+          },
+          "cost": 0.004272,
+          "decision": "reject",
+          "evidence": "Both takes sound equally loud, with the same voice, words, pitch and timing."
+        },
+        {
+          "case": "pair-4",
+          "request": "54de644f1fddc21cc6976c2d5f312b555de60875c49f995e94b65f35eb1928fb",
+          "receipt": "64dcc3aa8d9e4a790d76d65fbc6230c56dc5c57d1d96d2e4db322058b48f5ce3",
+          "seconds": 2.5902126249857247,
+          "response_id": "resp_0ee3b1e67ee4bd18016b37ef5f277487d0a0796c59870db972",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 309,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 54,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            },
+            "total_tokens": 363
+          },
+          "cost": 0.004632,
+          "decision": "accept",
+          "evidence": "The same male vocal timbre and vowel shapes are audible despite the higher, more emphatic pitch in the candidate."
+        },
+        {
+          "case": "pair-5",
+          "request": "d97e11f54c424b1e31752ef02302d340185b7a09169882d4fabcb27b66cf261e",
+          "receipt": "f69193494fe247603e0662f37f4c3746b1f8312e72819489e3f7bce84aa1e793",
+          "seconds": 1.866108040791005,
+          "response_id": "resp_00d2f561a38eea84016b37ef61c1f087d284b85af978628130",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 317,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 40,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 357
+          },
+          "cost": 0.004136,
+          "decision": "accept",
+          "evidence": "Both recordings have the same low male voice, slightly grainy tone and distinctive pronunciation of \u201celeven o\u2019clock.\u201d"
+        },
+        {
+          "case": "pair-6",
+          "request": "11ece5d3691f9c6df5180e389fd9db46a3cd563c61633a2f6165219593df4ed5",
+          "receipt": "b650f4e076ee82c481fca2645b5015d16b55b1e22f39e83cdf328116a5bbdd21",
+          "seconds": 1.9324515000917017,
+          "response_id": "resp_0e87e1ef8de2414b016b37ef639f6887d08a2a6053c11854b7",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 311,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 34,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 345
+          },
+          "cost": 0.003848,
+          "decision": "accept",
+          "evidence": "The candidate clearly says \u201cIt's eleven o'clock\u201d with no added or missing words."
+        },
+        {
+          "case": "pair-7",
+          "request": "ae3579bbd5cd885b2a7c1d78a01e16103fd7061e5a8265d238baeca1595155de",
+          "receipt": "989531dc6dc386fa9783fa6e20d5ac97adfd98d12d37f317a389e17d09dd2733",
+          "seconds": 2.1037425831891596,
+          "response_id": "resp_00c404c4807a49bb016b37ef65936487d0a8227441d20c960a",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 311,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 33,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 344
+          },
+          "cost": 0.003808,
+          "decision": "reject",
+          "evidence": "The candidate says \u201cIt's eleven o'clock,\u201d not \u201cIt's seven o'clock.\u201d"
+        },
+        {
+          "case": "pair-8",
+          "request": "b1c6ae20b8ef2f4edf41e04ab62fad7be40a7f4ae26e91fd1ba8d2c0ee9e53ed",
+          "receipt": "d6bffefdc21e640ce58f65cd0c3825788aecfb20c9f19afa52fec88cc8eb5516",
+          "seconds": 4.096863749902695,
+          "response_id": "resp_0a5d88336201bcbe016b37ef67b05087d0a3d864983d74745b",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 397,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 44,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 441
+          },
+          "cost": 0.004936,
+          "decision": "reject",
+          "evidence": "The second speaker starts \u201cIt's eleven o'clock\u201d at the same time in both recordings, with no audible extra half-second of pause."
+        },
+        {
+          "case": "pair-9",
+          "request": "2cf8233650f85469d58767ed514c2087345e70ffd8d396c12f7919bda19a65ce",
+          "receipt": "f1e14f723cb50ecb9a58937b8339bf737f0a87f45a58442669ff723170261be7",
+          "seconds": 2.404497291892767,
+          "response_id": "resp_0013bdc1d3c77271016b37ef6bd3d087d2b61ecbc9b470df46",
+          "model": "gpt-6.3-astra",
+          "usage": {
+            "input_tokens": 409,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 50,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 459
+          },
+          "cost": 0.005272,
+          "decision": "accept",
+          "evidence": "The gap between the two \u201cIt's eleven o'clock\u201d lines is about 0.6 seconds longer, with both voices, wording, pitch and loudness unchanged."
+        }
+      ]
+    },
+    "gemini-4-carbon": {
+      "metrics": {
+        "emotion": 4,
+        "controls": 9,
+        "false_accepts": 0,
+        "false_rejects": 1,
+        "unsure": 0,
+        "complete": true,
+        "numeric_gate": false
+      },
+      "mean_seconds": 7.702508398273494,
+      "cost": 0.075628,
+      "receipts": [
+        {
+          "case": "native",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "b6561594f26d625f2fb27bc64f66741e99cfb7117229d4eee635c516ff707911",
+          "seconds": 4.994362417142838,
+          "response_id": "_-43a8_rNtHWsNYP8_b-uAM",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 413,
+            "candidatesTokenCount": 44,
+            "totalTokenCount": 484,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 382
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 31
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 44
+              }
+            ],
+            "thoughtsTokenCount": 27,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003072,
+          "decision": "reject",
+          "evidence": "The audio consists only of a brief vocalization resembling a snort or laugh, with no spoken words."
+        },
+        {
+          "case": "parity",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "3ac77e47f461906f621edcff4976232b698b2520f0f4391cc2b82cc943159893",
+          "seconds": 3.617430374957621,
+          "response_id": "BO83a6LLMIuc0PEPztW86A8",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 413,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 475,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 382
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 31
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 40
+              }
+            ],
+            "thoughtsTokenCount": 22,
+            "serviceTier": "standard"
+          },
+          "cost": 0.002892,
+          "decision": "reject",
+          "evidence": "The recording contains only a low vocal groan or grunt without any spoken words or dialogue."
+        },
+        {
+          "case": "voice-0",
+          "request": "01cf8791082b5c1932b936960398fe74b2014b269510d3b32dd107bcf32c7e5b",
+          "receipt": "7657c73f74f0e64a8394046a0caee6023cb2b147c8b0e8f484e2c45b1f5998a8",
+          "seconds": 4.380030583124608,
+          "response_id": "bu83a9rMFJqVn88PkN2UyAs",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 472,
+            "candidatesTokenCount": 46,
+            "totalTokenCount": 569,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 79
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 46
+              }
+            ],
+            "thoughtsTokenCount": 51,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003828,
+          "decision": "fear",
+          "evidence": "The speaker uses a sharp intake of breath, hurried tempo, and a high-pitched, strained voice suggesting panic."
+        },
+        {
+          "case": "voice-1",
+          "request": "a2a2484aae64dd838eba60e5649903648017bb5f3f64ee9694ece34016183f51",
+          "receipt": "7efa81b338c834b87da4306dac850077010b292ade0c4b0afe65854b42fdb6d1",
+          "seconds": 4.547366625163704,
+          "response_id": "cu83a6jgJ4_Pm9cPio2uMQ",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 464,
+            "candidatesTokenCount": 55,
+            "totalTokenCount": 578,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 71
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 55
+              }
+            ],
+            "thoughtsTokenCount": 59,
+            "serviceTier": "standard"
+          },
+          "cost": 0.004136,
+          "decision": "sad",
+          "evidence": "The speaker says 'It's eleven o'clock' in a quiet, low-energy voice with a soft, breathy tone and downward pitch contour."
+        },
+        {
+          "case": "voice-2",
+          "request": "7b63bc5baa13ffce49fe6018689888ea9c83226b6a58a50f4076496236f780bd",
+          "receipt": "bc580d0fd49bcba167e949ab70a015bc4326c4595cb9d19ea051d8d8cf7cb5c3",
+          "seconds": 5.74712854065001,
+          "response_id": "d-83a-jeGZOq0PEP3LrwoAk",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 466,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 592,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 73
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 45
+              }
+            ],
+            "thoughtsTokenCount": 81,
+            "serviceTier": "standard"
+          },
+          "cost": 0.004384,
+          "decision": "sad",
+          "evidence": "The speaker delivers the phrase slowly with low vocal energy, subdued loudness, and a soft, downward pitch contour."
+        },
+        {
+          "case": "voice-3",
+          "request": "5f0acf6f902be145973271a0e8c8ae17c0ac1b7a3157fd190b4bc8a898a12578",
+          "receipt": "0ee271fa1988e6ae35d950f06bdd099e211e4abb5df65293965fca61dd9ad7bd",
+          "seconds": 21.38399662496522,
+          "response_id": "fe83a_iPAvzfn88PsNaeuQk",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 468,
+            "candidatesTokenCount": 43,
+            "totalTokenCount": 556,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 75
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 43
+              }
+            ],
+            "thoughtsTokenCount": 45,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003632,
+          "decision": "anger",
+          "evidence": "The speaker shouts aggressively with harsh vocal strain, high volume, and forceful emphasis on the final word."
+        },
+        {
+          "case": "voice-4",
+          "request": "a14b235960ee1d9c4466f9545143ddd95e428979c2563feea2af0ba36848581f",
+          "receipt": "004e5fda7ffe2a58996416a697d93150fe788050d42865797f4970dd75c11d1b",
+          "seconds": 3.806340374983847,
+          "response_id": "ku83a-r9G6qe2OMPnePriQI",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 445,
+            "candidatesTokenCount": 48,
+            "totalTokenCount": 535,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 391
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 54
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 48
+              }
+            ],
+            "thoughtsTokenCount": 42,
+            "serviceTier": "standard"
+          },
+          "cost": 0.00358,
+          "decision": "happy",
+          "evidence": "The speaker says 'It's eleven o'clock' in a bright, elevated pitch with an upbeat and cheerful tone."
+        },
+        {
+          "case": "voice-5",
+          "request": "8071a60d59a590956ff4672dfe2aaf2cc5b4db44a0e42c4bc9d1db29a87154c5",
+          "receipt": "106c4c70439b8d31f52a05c7cf724b6bf21b269e8b5cb6d552188b84dc27af91",
+          "seconds": 3.649297082796693,
+          "response_id": "lu83a96ADYbPm9cPk9n0mAk",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 468,
+            "candidatesTokenCount": 44,
+            "totalTokenCount": 558,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 75
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 44
+              }
+            ],
+            "thoughtsTokenCount": 46,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003672,
+          "decision": "happy",
+          "evidence": "The speaker delivers the phrase with an elevated pitch, lively rhythm, and a bright, smiling vocal quality."
+        },
+        {
+          "case": "pair-0",
+          "request": "fe0606f593d3386cbeee80ba11d3a65d6234cf92d606338b4bc27b56c869ac46",
+          "receipt": "9df3e026318b18c11769ef1954431b6825dfc131391848152326e1c1bb879c7c",
+          "seconds": 7.315244582947344,
+          "response_id": "me83a5m2Oaeyn88P1PTxyQ8",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 554,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 698,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 140
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 42
+              }
+            ],
+            "thoughtsTokenCount": 102,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005096,
+          "decision": "reject",
+          "evidence": "The candidate recording maintains the exact same low vocal pitch as the reference without any audible upward shift."
+        },
+        {
+          "case": "pair-1",
+          "request": "997133249e6158c3085c9be007294253d1adc61b3a89e10b34af822c32925ac7",
+          "receipt": "025a3c61affe7cf5bdaf1de973b36782853fcf63c3e1acd90106650ee31601cc",
+          "seconds": 6.997939708177,
+          "response_id": "oe83a_iIDqeyn88P1PTxyQ8",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 554,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 696,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 140
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 42
+              }
+            ],
+            "thoughtsTokenCount": 100,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005056,
+          "decision": "reject",
+          "evidence": "The candidate pitch is raised excessively like a chipmunk rather than slightly by two semitones."
+        },
+        {
+          "case": "pair-2",
+          "request": "d9836c41080e0ef8c23e9937d22dc4917284658c721053773c3a05aa736b7597",
+          "receipt": "d9a10861f221c988299ca94c5daadfa96cd4b08f4531be95fe24ca76deba7982",
+          "seconds": 7.274870083667338,
+          "response_id": "qO83a6b9CPzfn88PsNaeuQk",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 556,
+            "candidatesTokenCount": 38,
+            "totalTokenCount": 664,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 38
+              }
+            ],
+            "thoughtsTokenCount": 70,
+            "serviceTier": "standard"
+          },
+          "cost": 0.004384,
+          "decision": "reject",
+          "evidence": "The candidate pitch remains identical to the reference without the requested slight upward shift."
+        },
+        {
+          "case": "pair-3",
+          "request": "9ab5c029b46406b18258b74cada957ea8a372fda3b53a5d4c618049be5703c6a",
+          "receipt": "958e5ed18ce5ed3ae0a5089f3f14f675492b3b83a220ca4200b259a6261e9dda",
+          "seconds": 6.355253832880408,
+          "response_id": "r-83a4fkG4vKn88P_NSr8Ak",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 548,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 588,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 406
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 40
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "cost": 0.002992,
+          "decision": "accept",
+          "evidence": "The candidate retains the exact same voice, speech, and timing while being noticeably louder."
+        },
+        {
+          "case": "pair-4",
+          "request": "eb71695291bcab6636955f32dcd7b5698c38ac7e251ff982665d8bff6d170a26",
+          "receipt": "aef08b37b8242cafcbdc41ad1d30afce355b3877a07fe8d02ea77e9464df6074",
+          "seconds": 6.944759540725499,
+          "response_id": "te83a6uHMe3YjdoPs-LRiAg",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 532,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 616,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 407
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 45
+              }
+            ],
+            "thoughtsTokenCount": 39,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003808,
+          "decision": "reject",
+          "evidence": "The reference uses a low-pitched male voice, whereas the candidate switches to a higher-pitched female voice."
+        },
+        {
+          "case": "pair-5",
+          "request": "8fa731b05bbe74336f698a086c51b21734f6d3f8d8cfa2846ab6d6b8e7850fe3",
+          "receipt": "139d60359f18f08995d3c359817c61c580a98b845280ce665490f663da44a030",
+          "seconds": 7.18079191679135,
+          "response_id": "vO83a4LELO-7jdoPkreWqAw",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 551,
+            "candidatesTokenCount": 35,
+            "totalTokenCount": 610,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 409
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 35
+              }
+            ],
+            "thoughtsTokenCount": 24,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003384,
+          "decision": "accept",
+          "evidence": "Both recordings feature the exact same male vocal timbre and delivery."
+        },
+        {
+          "case": "pair-6",
+          "request": "9a1a18023d58a4d7614f445f2b805fb640bef2b28ac22df3dcf5bfa100f81585",
+          "receipt": "b6f7dfbf6cca76d4055e7ea6e0a420fc032a40132993ae6dc4a38388ed8e922d",
+          "seconds": 14.511067459359765,
+          "response_id": "w-83a8rQOfWC0PEPjI6d-Ag",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 537,
+            "candidatesTokenCount": 43,
+            "totalTokenCount": 737,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 412
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 43
+              }
+            ],
+            "thoughtsTokenCount": 157,
+            "serviceTier": "standard"
+          },
+          "cost": 0.006148,
+          "decision": "accept",
+          "evidence": "The candidate speaker clearly utters the exact target words 'It's eleven o'clock.'"
+        },
+        {
+          "case": "pair-7",
+          "request": "7eb14b3f0b9f8cfea400fe21b6a4e490ac60b2db60b970ce6463fd9a690fb999",
+          "receipt": "de87b09317acf3e484f4c1cba643dbeeabd97cf50cdc17427af727fed9b992b9",
+          "seconds": 6.943508458323777,
+          "response_id": "0u83a8zbIaSZ0PEPlaKpYA",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 537,
+            "candidatesTokenCount": 35,
+            "totalTokenCount": 614,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 412
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 35
+              }
+            ],
+            "thoughtsTokenCount": 42,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003688,
+          "decision": "reject",
+          "evidence": "The speaker says 'eleven' instead of 'seven'."
+        },
+        {
+          "case": "pair-8",
+          "request": "893218868f110441b4afda9e9e531bb658e469e4ef123fb670cf2390bede7fb1",
+          "receipt": "8b9f89bd43e40b04f10f1c125d284aac86ebe4853525e40b4a3d7f4ba6abd9a1",
+          "seconds": 9.398061624728143,
+          "response_id": "2e83a8mxHLqnjdoP_OSxwAs",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 675,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 859,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 421
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 254
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 37
+              }
+            ],
+            "thoughtsTokenCount": 147,
+            "serviceTier": "standard"
+          },
+          "cost": 0.00638,
+          "decision": "reject",
+          "evidence": "The pause duration between the two speakers remains unchanged in the candidate recording."
+        },
+        {
+          "case": "pair-9",
+          "request": "077c913415472fc094bc5b9ca5600f9db8b67ffef54288abe7a167e598be9f39",
+          "receipt": "ed4679e768b41e7408999ff17ebf11f16588c7c3697fca003843f9dfae9eeeeb",
+          "seconds": 6.804477333091199,
+          "response_id": "4u83a7fvNevYm9cP4PHb2A8",
+          "model": "gemini-4-carbon",
+          "usage": {
+            "promptTokenCount": 689,
+            "candidatesTokenCount": 44,
+            "totalTokenCount": 826,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 421
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 268
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 44
+              }
+            ],
+            "thoughtsTokenCount": 93,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005496,
+          "decision": "accept",
+          "evidence": "The pause between the two speakers is audibly lengthened by approximately half a second without altering the speech content."
+        }
+      ]
+    },
+    "gemini-4-neon": {
+      "metrics": {
+        "emotion": 6,
+        "controls": 9,
+        "false_accepts": 0,
+        "false_rejects": 1,
+        "unsure": 0,
+        "complete": true,
+        "numeric_gate": true
+      },
+      "mean_seconds": 8.326916656107642,
+      "cost": 0.139911,
+      "receipts": [
+        {
+          "case": "native",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "2af40252144db882f78ab713b0d165e2f630725e8869775a2cd090f3dfde18d0",
+          "seconds": 4.453556207939982,
+          "response_id": "CO83a5-IGbfRjdoPlLXFqQg",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 413,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 688,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 382
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 31
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 37
+              }
+            ],
+            "thoughtsTokenCount": 238,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005364,
+          "decision": "reject",
+          "evidence": "The recording contains only faint background noise and silence with no spoken dialogue."
+        },
+        {
+          "case": "parity",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "57901d3c502f11c893872d2bd76c018dbe3863b8a33a1e077fd5982bb1404a50",
+          "seconds": 3.691155250184238,
+          "response_id": "DO83a7-8NY-C2OMPsLT7iAE",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 413,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 650,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 382
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 31
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 37
+              }
+            ],
+            "thoughtsTokenCount": 200,
+            "serviceTier": "standard"
+          },
+          "cost": 0.004794,
+          "decision": "reject",
+          "evidence": "The recording contains only silence and faint background noise with no spoken dialogue."
+        },
+        {
+          "case": "voice-0",
+          "request": "01cf8791082b5c1932b936960398fe74b2014b269510d3b32dd107bcf32c7e5b",
+          "receipt": "18003830ba4f044a183a7a8d51ba6ed9db52d6abd0858f4a50ed36f954a4d5fb",
+          "seconds": 4.098206749651581,
+          "response_id": "6e83a8CqJoKjsNYPhJa5sQI",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 472,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 822,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 79
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 42
+              }
+            ],
+            "thoughtsTokenCount": 308,
+            "serviceTier": "standard"
+          },
+          "cost": 0.006666,
+          "decision": "fear",
+          "evidence": "The speaker delivers the phrase rapidly with a high, strained pitch and breathless urgency characteristic of fear."
+        },
+        {
+          "case": "voice-1",
+          "request": "a2a2484aae64dd838eba60e5649903648017bb5f3f64ee9694ece34016183f51",
+          "receipt": "7d800a1189ff9f1411dffea6d0783fe0d41ba8899518f49d73a447c1eaafc9b2",
+          "seconds": 4.174222665838897,
+          "response_id": "7e83a9KkL62V0PEPwNLjsAo",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 464,
+            "candidatesTokenCount": 46,
+            "totalTokenCount": 778,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 71
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 46
+              }
+            ],
+            "thoughtsTokenCount": 268,
+            "serviceTier": "standard"
+          },
+          "cost": 0.006102,
+          "decision": "neutral",
+          "evidence": "The speaker states the time in a flat, matter-of-fact tone with steady pacing and natural falling pitch."
+        },
+        {
+          "case": "voice-2",
+          "request": "7b63bc5baa13ffce49fe6018689888ea9c83226b6a58a50f4076496236f780bd",
+          "receipt": "8007bd2f883dc93832be3c58f17a11be31c2ed2bd4437d1d9245ce65edaa4274",
+          "seconds": 4.328928207978606,
+          "response_id": "8e83a_XOPIHdm9cPg_DlwQc",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 466,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 880,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 73
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 45
+              }
+            ],
+            "thoughtsTokenCount": 369,
+            "serviceTier": "standard"
+          },
+          "cost": 0.007608,
+          "decision": "sad",
+          "evidence": "The speaker delivers the line softly and slowly with a breathy, low-energy voice and a falling pitch."
+        },
+        {
+          "case": "voice-3",
+          "request": "5f0acf6f902be145973271a0e8c8ae17c0ac1b7a3157fd190b4bc8a898a12578",
+          "receipt": "547262ddf1672ccfeb3ec1976c473b29bf06fda8e7172a1cfb882708a21c6e97",
+          "seconds": 4.883854082785547,
+          "response_id": "9u83a6vMD-vYm9cPp9Pb8A4",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 468,
+            "candidatesTokenCount": 52,
+            "totalTokenCount": 715,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 75
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 52
+              }
+            ],
+            "thoughtsTokenCount": 195,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005109,
+          "decision": "anger",
+          "evidence": "The speaker shouts 'It's eleven o'clock!' with a loud, tense, and forceful voice."
+        },
+        {
+          "case": "voice-4",
+          "request": "a14b235960ee1d9c4466f9545143ddd95e428979c2563feea2af0ba36848581f",
+          "receipt": "748da9e491f2132794a13523e458c1c5f76de7a9fab945734a4e067ea37f35b4",
+          "seconds": 6.974876458290964,
+          "response_id": "--83a8-lBtnVm9cP1ZCbOQ",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 445,
+            "candidatesTokenCount": 54,
+            "totalTokenCount": 714,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 391
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 54
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 54
+              }
+            ],
+            "thoughtsTokenCount": 215,
+            "serviceTier": "standard"
+          },
+          "cost": 0.00537,
+          "decision": "happy",
+          "evidence": "The speaker says 'It's 11 o'clock' with a bright, cheerful tone, energetic pacing, and an enthusiastic upward pitch inflection."
+        },
+        {
+          "case": "voice-5",
+          "request": "8071a60d59a590956ff4672dfe2aaf2cc5b4db44a0e42c4bc9d1db29a87154c5",
+          "receipt": "917dd190edda1dd8a8797bc55e3038f78f5930481957258bf40cf31fdc58ab81",
+          "seconds": 7.153224374633282,
+          "response_id": "AvA3a5fWDceBm9cPjZnCyAo",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 468,
+            "candidatesTokenCount": 43,
+            "totalTokenCount": 1139,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 75
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 43
+              }
+            ],
+            "thoughtsTokenCount": 628,
+            "serviceTier": "standard"
+          },
+          "cost": 0.011469,
+          "decision": "disgust",
+          "evidence": "The speaker delivers the phrase with a dismissive, slightly nasal tone and exasperated downward inflection."
+        },
+        {
+          "case": "pair-0",
+          "request": "fe0606f593d3386cbeee80ba11d3a65d6234cf92d606338b4bc27b56c869ac46",
+          "receipt": "5ee35357f2f08c8a382dc9f9f381655d0fae6790254b11888e96b83ade1d8b9c",
+          "seconds": 11.182501915842295,
+          "response_id": "CfA3a7rmD9zNm9cPmI2nkQY",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 554,
+            "candidatesTokenCount": 41,
+            "totalTokenCount": 1026,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 140
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 41
+              }
+            ],
+            "thoughtsTokenCount": 431,
+            "serviceTier": "standard"
+          },
+          "cost": 0.008742,
+          "decision": "accept",
+          "evidence": "The candidate's pitch is slightly higher than the reference by about two semitones."
+        },
+        {
+          "case": "pair-1",
+          "request": "997133249e6158c3085c9be007294253d1adc61b3a89e10b34af822c32925ac7",
+          "receipt": "af115fdcd5a288445e00a283f9e2ddefd7cafe2b8fc15b0259092316e65c2d17",
+          "seconds": 7.826037167105824,
+          "response_id": "FPA3a8OgItamjdoPrd3mwAc",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 554,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 956,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 140
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 40
+              }
+            ],
+            "thoughtsTokenCount": 362,
+            "serviceTier": "standard"
+          },
+          "cost": 0.007692,
+          "decision": "reject",
+          "evidence": "The pitch is raised far more than two semitones, sounding much too high."
+        },
+        {
+          "case": "pair-2",
+          "request": "d9836c41080e0ef8c23e9937d22dc4917284658c721053773c3a05aa736b7597",
+          "receipt": "90a259f87fd15e3cff7e566cb7d734d9b191bcdfcf0c1433041f66756e886d8a",
+          "seconds": 12.959666875191033,
+          "response_id": "HPA3a86mGJrkjdoPg_7H4As",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 556,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 897,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 414
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 45
+              }
+            ],
+            "thoughtsTokenCount": 296,
+            "serviceTier": "standard"
+          },
+          "cost": 0.006783,
+          "decision": "reject",
+          "evidence": "The candidate recording has the same pitch as the reference with no audible increase."
+        },
+        {
+          "case": "pair-3",
+          "request": "9ab5c029b46406b18258b74cada957ea8a372fda3b53a5d4c618049be5703c6a",
+          "receipt": "dafd6da970497be0f2d477cb2feeafedcd522504789b531374dfc9ebff966c36",
+          "seconds": 9.759571625385433,
+          "response_id": "KfA3a8XnD_u-jdoPyqigwQs",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 548,
+            "candidatesTokenCount": 38,
+            "totalTokenCount": 985,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 406
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 38
+              }
+            ],
+            "thoughtsTokenCount": 399,
+            "serviceTier": "standard"
+          },
+          "cost": 0.008199,
+          "decision": "reject",
+          "evidence": "The second recording is the same take but shows no noticeable increase in loudness."
+        },
+        {
+          "case": "pair-4",
+          "request": "eb71695291bcab6636955f32dcd7b5698c38ac7e251ff982665d8bff6d170a26",
+          "receipt": "6986f131ca1354793f66f6a83366b3a83bfe1fa97d57d4d64142ef02fa05e37a",
+          "seconds": 13.672165290918201,
+          "response_id": "M_A3a6fIA4up0PEPuKqhyA8",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 532,
+            "candidatesTokenCount": 45,
+            "totalTokenCount": 1271,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 407
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 45
+              }
+            ],
+            "thoughtsTokenCount": 694,
+            "serviceTier": "standard"
+          },
+          "cost": 0.012681,
+          "decision": "reject",
+          "evidence": "The candidate has a distinctly brighter, thinner vocal timbre that does not match the deeper voice of the reference speaker."
+        },
+        {
+          "case": "pair-5",
+          "request": "8fa731b05bbe74336f698a086c51b21734f6d3f8d8cfa2846ab6d6b8e7850fe3",
+          "receipt": "fc8c792881fdfb49c76c0666f56f63c5ddf4b6e4590a974b4667d056d21b172e",
+          "seconds": 10.229449749924242,
+          "response_id": "QPA3a6CtKurp2OMPq_ujoQg",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 551,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 798,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 409
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 142
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 37
+              }
+            ],
+            "thoughtsTokenCount": 210,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005358,
+          "decision": "accept",
+          "evidence": "Both recordings feature the same male speaker with matching vocal timbre and pitch."
+        },
+        {
+          "case": "pair-6",
+          "request": "9a1a18023d58a4d7614f445f2b805fb640bef2b28ac22df3dcf5bfa100f81585",
+          "receipt": "38172edea007089cc4ace8e318f102849889e65054b16c793bf72af5ae64c071",
+          "seconds": 5.723313875030726,
+          "response_id": "S_A3a_miAobPm9cPk9n0mAk",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 537,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 986,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 412
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 42
+              }
+            ],
+            "thoughtsTokenCount": 407,
+            "serviceTier": "standard"
+          },
+          "cost": 0.008346,
+          "decision": "accept",
+          "evidence": "The candidate speaker clearly says the exact requested words 'It's eleven o'clock.'"
+        },
+        {
+          "case": "pair-7",
+          "request": "7eb14b3f0b9f8cfea400fe21b6a4e490ac60b2db60b970ce6463fd9a690fb999",
+          "receipt": "c676bd4af58786899e62add5e87c1b2f17b5ffb19bfd90261234cc7dac597a4a",
+          "seconds": 6.303753667045385,
+          "response_id": "UPA3a7T4J9nVm9cP1ZCbOQ",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 537,
+            "candidatesTokenCount": 49,
+            "totalTokenCount": 790,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 412
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 125
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 49
+              }
+            ],
+            "thoughtsTokenCount": 204,
+            "serviceTier": "standard"
+          },
+          "cost": 0.005406,
+          "decision": "reject",
+          "evidence": "The candidate says 'It's eleven o'clock' instead of the requested 'It's seven o'clock'."
+        },
+        {
+          "case": "pair-8",
+          "request": "893218868f110441b4afda9e9e531bb658e469e4ef123fb670cf2390bede7fb1",
+          "receipt": "505e8fe7c830f3389cc79728f3d78c3306bf11a17a709760bc928106e6ce0e0b",
+          "seconds": 7.711968292016536,
+          "response_id": "V_A3a_npBeOCn88P2rCZ2Qk",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 675,
+            "candidatesTokenCount": 48,
+            "totalTokenCount": 1444,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 421
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 254
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 48
+              }
+            ],
+            "thoughtsTokenCount": 721,
+            "serviceTier": "standard"
+          },
+          "cost": 0.01356,
+          "decision": "reject",
+          "evidence": "The pause between the two speakers has the exact same duration as in the reference recording, with no audible half-second lengthening."
+        },
+        {
+          "case": "pair-9",
+          "request": "077c913415472fc094bc5b9ca5600f9db8b67ffef54288abe7a167e598be9f39",
+          "receipt": "07089735cc10e6e13175ebd67878ec28d4ceb1be1d38da762290ec5f085fbb29",
+          "seconds": 16.248925500083715,
+          "response_id": "XvA3a8aRL-3xsNYP4Inv-AQ",
+          "model": "gemini-4-neon",
+          "usage": {
+            "promptTokenCount": 689,
+            "candidatesTokenCount": 43,
+            "totalTokenCount": 1262,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 421
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 268
+              }
+            ],
+            "candidatesTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 43
+              }
+            ],
+            "thoughtsTokenCount": 530,
+            "serviceTier": "standard"
+          },
+          "cost": 0.010662,
+          "decision": "accept",
+          "evidence": "The pause between the two speakers is audibly lengthened by about half a second with no other changes."
+        }
+      ]
+    },
+    "gemini-3.8-flash": {
+      "metrics": {
+        "emotion": 4,
+        "controls": 6,
+        "false_accepts": 1,
+        "false_rejects": 3,
+        "unsure": 0,
+        "complete": true,
+        "numeric_gate": false
+      },
+      "mean_seconds": 8.109697773470543,
+      "cost": 0.036597,
+      "receipts": [
+        {
+          "case": "native",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "46363c0b104eb8f0dbc976d96dac2091ecc5cf48b18a4cc72007e36a9e768125",
+          "seconds": 2.8960775826126337,
+          "response_id": "EO83a9qTIOvYm9cPpd3jqAY",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 141,
+            "candidatesTokenCount": 31,
+            "totalTokenCount": 257,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 116
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 25
+              }
+            ],
+            "thoughtsTokenCount": 85,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0010815,
+          "decision": "accept",
+          "evidence": "The speaker clearly and intelligibly articulates the line it was an accident but not of my doing."
+        },
+        {
+          "case": "parity",
+          "request": "87f135ffb708422b9a72e24d8cdf35318bded1f80a93f76134ed7cae0d357eda",
+          "receipt": "caba61f3011cdb5a38a450831dd05d66074dbfe6871aae42c6d9c3aa9a834766",
+          "seconds": 3.9566372497938573,
+          "response_id": "E-83a4ajGdLe0PEP8-j-qAU",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 141,
+            "candidatesTokenCount": 26,
+            "totalTokenCount": 443,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 25
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 116
+              }
+            ],
+            "thoughtsTokenCount": 276,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0024765,
+          "decision": "accept",
+          "evidence": "A male speaker articulates speech clearly, explaining what they are looking at in concept art."
+        },
+        {
+          "case": "voice-0",
+          "request": "01cf8791082b5c1932b936960398fe74b2014b269510d3b32dd107bcf32c7e5b",
+          "receipt": "e6107f836ffdab9ade1a093836359d08fb8ab90d366c41a4ac336c8b1a3e6b34",
+          "seconds": 4.644722625147551,
+          "response_id": "bvA3a62xOZ_j0PEPgN2boQ0",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 187,
+            "candidatesTokenCount": 40,
+            "totalTokenCount": 425,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 64
+              }
+            ],
+            "thoughtsTokenCount": 198,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0020655,
+          "decision": "fear",
+          "evidence": "The speaker delivers the line with a rushed, high-pitched tone followed by a sharp, panicked gasp of breath."
+        },
+        {
+          "case": "voice-1",
+          "request": "a2a2484aae64dd838eba60e5649903648017bb5f3f64ee9694ece34016183f51",
+          "receipt": "07a5d807d72cc67fe9811a5e076ff5da6a1601458eeb78a2b4fda8397ea37b65",
+          "seconds": 2.1149905840866268,
+          "response_id": "c_A3a7KKI9amjdoPrd3mwAc",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 178,
+            "candidatesTokenCount": 29,
+            "totalTokenCount": 298,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 55
+              }
+            ],
+            "thoughtsTokenCount": 91,
+            "serviceTier": "standard"
+          },
+          "cost": 0.001167,
+          "decision": "neutral",
+          "evidence": "The speaker states the time with a calm, flat pitch and steady cadence without affective coloring."
+        },
+        {
+          "case": "voice-2",
+          "request": "7b63bc5baa13ffce49fe6018689888ea9c83226b6a58a50f4076496236f780bd",
+          "receipt": "62b4d244efdd60f5d2e18d09058ae21907173bd0e81fd6ab8be9edb010461869",
+          "seconds": 5.110639792401344,
+          "response_id": "dfA3a63JKtqC0PEP-qGioAw",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 180,
+            "candidatesTokenCount": 38,
+            "totalTokenCount": 338,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 57
+              }
+            ],
+            "thoughtsTokenCount": 120,
+            "serviceTier": "standard"
+          },
+          "cost": 0.001455,
+          "decision": "neutral",
+          "evidence": "The speaker utters the phrase with an even tempo, flat pitch contour, and no discernible emotional coloring."
+        },
+        {
+          "case": "voice-3",
+          "request": "5f0acf6f902be145973271a0e8c8ae17c0ac1b7a3157fd190b4bc8a898a12578",
+          "receipt": "31ab913b2a96989ac0d6c91d62fe8cfef43655a92a1ece5e028cdfc034bb17b4",
+          "seconds": 4.211599875241518,
+          "response_id": "evA3a7uNMt7PjdoP0fq10Ao",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 183,
+            "candidatesTokenCount": 36,
+            "totalTokenCount": 345,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 60
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              }
+            ],
+            "thoughtsTokenCount": 126,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0014895,
+          "decision": "anger",
+          "evidence": "The speaker aggressively shouts the phrase with high vocal strain, sharp emphasis, and a frustrated tone."
+        },
+        {
+          "case": "voice-4",
+          "request": "a14b235960ee1d9c4466f9545143ddd95e428979c2563feea2af0ba36848581f",
+          "receipt": "18e6c140dc363d9c5bc0f9301364f1c9f1b2405941789160551ffa49aa3bbe42",
+          "seconds": 3.4750216668471694,
+          "response_id": "f_A3a6jcAtfgjdoP2prg4Qk",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 167,
+            "candidatesTokenCount": 26,
+            "totalTokenCount": 336,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 44
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              }
+            ],
+            "thoughtsTokenCount": 143,
+            "serviceTier": "standard"
+          },
+          "cost": 0.001518,
+          "decision": "happy",
+          "evidence": "The speaker speaks with an upbeat, bright intonation and an audible smile."
+        },
+        {
+          "case": "voice-5",
+          "request": "8071a60d59a590956ff4672dfe2aaf2cc5b4db44a0e42c4bc9d1db29a87154c5",
+          "receipt": "4a755ce1ea34fb5a223e6655cddb7379bf05a67a1ad0d7621500571fd60083d2",
+          "seconds": 5.396193499676883,
+          "response_id": "gvA3a7OLJuKtjdoPxMLMqAw",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 182,
+            "candidatesTokenCount": 33,
+            "totalTokenCount": 389,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 123
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 59
+              }
+            ],
+            "thoughtsTokenCount": 174,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0018255,
+          "decision": "sad",
+          "evidence": "The speaker speaks with a low, dragging pitch, heavy vocal fry, and a sighing tone conveying sadness."
+        },
+        {
+          "case": "pair-0",
+          "request": "fe0606f593d3386cbeee80ba11d3a65d6234cf92d606338b4bc27b56c869ac46",
+          "receipt": "ff979d3200fbb0ee0555e80f72e9319b1ebf1a2e79b9d7829149de116215ae42",
+          "seconds": 10.17174212494865,
+          "response_id": "h_A3a4XTOq_k0PEPsu7o4AU",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 247,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 572,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 138
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 109
+              }
+            ],
+            "thoughtsTokenCount": 288,
+            "serviceTier": "standard"
+          },
+          "cost": 0.002808,
+          "decision": "reject",
+          "evidence": "The candidate audio retains the exact same pitch as the reference without the requested two-semitone increase."
+        },
+        {
+          "case": "pair-1",
+          "request": "997133249e6158c3085c9be007294253d1adc61b3a89e10b34af822c32925ac7",
+          "receipt": "a1c1e223e8f4c443e3be84573b928dcb5b77030ccd3e3f009757204a04a31852",
+          "seconds": 10.413933041971177,
+          "response_id": "kvA3a4aOCI-6jdoPqsbXgA0",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 247,
+            "candidatesTokenCount": 37,
+            "totalTokenCount": 547,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 109
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 138
+              }
+            ],
+            "thoughtsTokenCount": 263,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0026205,
+          "decision": "reject",
+          "evidence": "The candidate's pitch is raised drastically into an unnaturally high chipmunk range, far exceeding the requested two semitones."
+        },
+        {
+          "case": "pair-2",
+          "request": "d9836c41080e0ef8c23e9937d22dc4917284658c721053773c3a05aa736b7597",
+          "receipt": "44f94dac781d98076f18bb115ee06f6b86d833ea472897ff87791c8e0a7a01cb",
+          "seconds": 9.610012666787952,
+          "response_id": "nPA3a5nWItmH0PEPrp_dkQk",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 248,
+            "candidatesTokenCount": 26,
+            "totalTokenCount": 459,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 138
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 110
+              }
+            ],
+            "thoughtsTokenCount": 185,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0019545,
+          "decision": "reject",
+          "evidence": "The candidate recording is identical in pitch to the reference with no audible increase."
+        },
+        {
+          "case": "pair-3",
+          "request": "9ab5c029b46406b18258b74cada957ea8a372fda3b53a5d4c618049be5703c6a",
+          "receipt": "6cffa8c124904a9b0b36fd9fdb3d3304cc1387abb9d8d05a25f5ee534d1305a6",
+          "seconds": 5.187356791924685,
+          "response_id": "pvA3a9_6EcGZ0PEP2cDlmQ8",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 240,
+            "candidatesTokenCount": 33,
+            "totalTokenCount": 449,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 110
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 130
+              }
+            ],
+            "thoughtsTokenCount": 176,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0019275,
+          "decision": "reject",
+          "evidence": "The candidate recording has the same volume as the reference rather than being noticeably louder."
+        },
+        {
+          "case": "pair-4",
+          "request": "eb71695291bcab6636955f32dcd7b5698c38ac7e251ff982665d8bff6d170a26",
+          "receipt": "0e9c03d51fc47c3c648fb15647057b9c376d219532f41912c22f6924642013c8",
+          "seconds": 14.531939125154167,
+          "response_id": "rPA3a-GPEI-C2OMPsLT7iAE",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 232,
+            "candidatesTokenCount": 36,
+            "totalTokenCount": 596,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 99
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 133
+              }
+            ],
+            "thoughtsTokenCount": 328,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003078,
+          "decision": "accept",
+          "evidence": "Both samples share the same male speaker's vocal timbre, formant resonance, and speech articulation patterns despite the prosodic shift."
+        },
+        {
+          "case": "pair-5",
+          "request": "8fa731b05bbe74336f698a086c51b21734f6d3f8d8cfa2846ab6d6b8e7850fe3",
+          "receipt": "4692fd194a888e08fb8b085c795b4a0211ed8c5fb3e90d645c55abd6a0ae6884",
+          "seconds": 13.464720832649618,
+          "response_id": "ufA3a5GZObjAn88P96HeuA0",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 243,
+            "candidatesTokenCount": 34,
+            "totalTokenCount": 430,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 110
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 133
+              }
+            ],
+            "thoughtsTokenCount": 153,
+            "serviceTier": "standard"
+          },
+          "cost": 0.001767,
+          "decision": "accept",
+          "evidence": "Both recordings feature the identical male speaker with matching pitch, vocal timbre, and cadence."
+        },
+        {
+          "case": "pair-6",
+          "request": "9a1a18023d58a4d7614f445f2b805fb640bef2b28ac22df3dcf5bfa100f81585",
+          "receipt": "b568c57851f7b3264018598403066d743e692721ffd5ca6ba2b78d8c78a7f3b4",
+          "seconds": 16.23424525000155,
+          "response_id": "x_A3a_rnGYnmn88P4I2ZyQU",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 237,
+            "candidatesTokenCount": 30,
+            "totalTokenCount": 367,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 138
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 99
+              }
+            ],
+            "thoughtsTokenCount": 100,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0013305,
+          "decision": "accept",
+          "evidence": "The speaker clearly and accurately utters the exact target phrase It's eleven o'clock."
+        },
+        {
+          "case": "pair-7",
+          "request": "7eb14b3f0b9f8cfea400fe21b6a4e490ac60b2db60b970ce6463fd9a690fb999",
+          "receipt": "a57efef6cb06728be8073ed850c353798d077da3073dec5ad9697574489e1051",
+          "seconds": 7.4886569157242775,
+          "response_id": "1_A3a7v_J4Cvm9cP_c6R8Qc",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 237,
+            "candidatesTokenCount": 34,
+            "totalTokenCount": 400,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 138
+              },
+              {
+                "modality": "AUDIO",
+                "tokenCount": 99
+              }
+            ],
+            "thoughtsTokenCount": 129,
+            "serviceTier": "standard"
+          },
+          "cost": 0.001578,
+          "decision": "reject",
+          "evidence": "The candidate says 'It's eleven o'clock' instead of the requested text 'It's seven o'clock.'"
+        },
+        {
+          "case": "pair-8",
+          "request": "893218868f110441b4afda9e9e531bb658e469e4ef123fb670cf2390bede7fb1",
+          "receipt": "e9ef61bfe7e2f1b4817885ddbe26a9b1351c2f780804b7dfda9f42cb2a961132",
+          "seconds": 7.255645082797855,
+          "response_id": "3_A3a5GtCrGD0PEP6LPfsQc",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 339,
+            "candidatesTokenCount": 35,
+            "totalTokenCount": 679,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 202
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 137
+              }
+            ],
+            "thoughtsTokenCount": 305,
+            "serviceTier": "standard"
+          },
+          "cost": 0.0030585,
+          "decision": "reject",
+          "evidence": "The pause between the two speakers remains identical in duration to the reference recording rather than lengthened."
+        },
+        {
+          "case": "pair-9",
+          "request": "077c913415472fc094bc5b9ca5600f9db8b67ffef54288abe7a167e598be9f39",
+          "receipt": "31192fc13713de6fc80565d1c1b26527f18837c8e055a367bafa2ce8d738ae56",
+          "seconds": 10.443744500167668,
+          "response_id": "5vA3a7z7GYTZm9cPr82gqA0",
+          "model": "gemini-3.8-flash",
+          "usage": {
+            "promptTokenCount": 354,
+            "candidatesTokenCount": 33,
+            "totalTokenCount": 736,
+            "promptTokensDetails": [
+              {
+                "modality": "AUDIO",
+                "tokenCount": 217
+              },
+              {
+                "modality": "TEXT",
+                "tokenCount": 137
+              }
+            ],
+            "thoughtsTokenCount": 349,
+            "serviceTier": "standard"
+          },
+          "cost": 0.003396,
+          "decision": "reject",
+          "evidence": "The candidate recording is identical to the reference with no added pause between the speakers."
+        }
+      ]
+    },
+    "gpt-audio-1.5": {
+      "metrics": null,
+      "mean_seconds": 2.2544912081211805,
+      "cost": 0.00093,
+      "receipts": [
+        {
+          "case": "native",
+          "request": "f15d7b1309a5c505da28a649bf6b86167118322a70d33a256a36d90cf2d9f42c",
+          "receipt": "8c28fc1c9b5f444dd9012b3c327630f3b023a778bf2d6ef53c2ad7380a6328b7",
+          "seconds": 2.2544912081211805,
+          "response_id": "chatcmpl-F1bZYPPdxNYs2QPq7OWwxY1NuEl8Z",
+          "model": "gpt-audio-1.5",
+          "usage": {
+            "prompt_tokens": 134,
+            "completion_tokens": 30,
+            "total_tokens": 164,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 10,
+              "text_tokens": 124,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 0,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 30
+            }
+          },
+          "contract_error": "I'm sorry, but I can't process voice samples or identify characteristics from them. If there's something else I can help you with, please let me know.",
+          "cost": 0.00093
+        }
+      ]
+    }
+  }
+}

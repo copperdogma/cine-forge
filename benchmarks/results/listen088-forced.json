@@ -1,0 +1,551 @@
+[
+  {
+    "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+    "model": "gpt-6.3-astra",
+    "receipt": "444a64eda2257072fefcb218c444eb09d822ce084fdde50de57b30203208e4c2",
+    "request_hash": "e8cac9c7ac9ba46cf50b68319bf4760a11f91a38f0a7d27ac99f8b137f3c8620",
+    "response_id": "resp_0add5e2b1a0fb825016b393c7652d087d0bd1a4da4721c1181",
+    "usage": {
+      "input_tokens": 285,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 105,
+      "output_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "total_tokens": 390
+    },
+    "cost": 0.00648,
+    "seconds": 5.029772167094052,
+    "choice": "parent",
+    "evidence": "The voice wavers and trails off on \u201cgreen,\u201d followed by a conspicuous breath and a long pause before the speaker quietly resumes. It sounds like someone struggling to keep an ordinary conversation going. A close friend is plausible too, but the unusually fragile, measured delivery suggests the speaker is managing their own emotion while addressing a dying parent."
+  },
+  {
+    "clip": "f3a7390a9f4613c000953ca53ccf354b674f327bf7bfa1cec6cd785d397fbab9",
+    "model": "gemini-4-neon",
+    "receipt": "0e61b96d41479fce83d1ea834248d3afc88161e9533a7001424b7f40f40f7526",
+    "request_hash": "4c370df0b71e7fdee72a7b7c36aa857b6c2bdbccbfce7632cef4dcc578659e31",
+    "response_id": "ejw5a8K7NuOCn88P2rCZ2Qk",
+    "usage": {
+      "promptTokenCount": 540,
+      "candidatesTokenCount": 122,
+      "totalTokenCount": 1488,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 172
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 122
+        }
+      ],
+      "thoughtsTokenCount": 826,
+      "serviceTier": "standard"
+    },
+    "cost": 0.01584,
+    "seconds": 10.218513916246593,
+    "choice": "parent",
+    "evidence": "The speaker uses a hushed, slow delivery with a shaky, audible inhale around 00:02-00:03 and a fragile vocal tremor on 'green' and 'black.' A competing interpretation is comforting a frightened child by quietly describing the room. While soft volume alone fails to distinguish these two intimate contexts, the speaker's unsteady, slightly choked breathiness lacks the grounded, reassuring steadiness typically used to calm a child, making a dying parent slightly more likely."
+  },
+  {
+    "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+    "model": "gpt-6.3-astra",
+    "receipt": "f6a918f2ccef21fa168748356dbcea6f582c917501e946cd3a4a609ee39ce03e",
+    "request_hash": "f216e41d6ec41cce2cdda422de89fe286cc282e7ed72192029697e76ee0bf62f",
+    "response_id": "resp_09bdc2ce7d8bec40016b393c84ec3487d095d8e2218f7d5461",
+    "usage": {
+      "input_tokens": 264,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 106,
+      "output_tokens_details": {
+        "reasoning_tokens": 16
+      },
+      "total_tokens": 370
+    },
+    "cost": 0.006352,
+    "seconds": 4.415290249977261,
+    "choice": "parent",
+    "evidence": "The voice is low and hushed, with a breathy release after \u201ccame in,\u201d a noticeable pause, and a very gentle taper on \u201ca little.\u201d The speaker sounds as though he is allowing a fragile listener time to take in each phrase. A close friend is plausible, but the unusually measured spacing and sustained softness sound less like ordinary adult conversation."
+  },
+  {
+    "clip": "0989567747eb3585e36498c13feb6104b40e16fe6af4f39d6310330a91d31b18",
+    "model": "gemini-4-neon",
+    "receipt": "79f9198990622b35f0e2ea00ce0bce982fb54ca74c57bc8ce0e5b0130f09cd07",
+    "request_hash": "983503f53265a60cf6efeebec78cd051586b4a62650933a3097ac158d1ca25a9",
+    "response_id": "iTw5a-amHbrujdoP_OnF4AY",
+    "usage": {
+      "promptTokenCount": 507,
+      "candidatesTokenCount": 119,
+      "totalTokenCount": 1336,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 141
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 119
+        }
+      ],
+      "thoughtsTokenCount": 710,
+      "serviceTier": "standard"
+    },
+    "cost": 0.013956,
+    "seconds": 8.243704124819487,
+    "choice": "parent",
+    "evidence": "The speaker uses a hushed, low-pitched, slow delivery with a soft, weary exhale in the pause around 00:02. While a gentle, quiet tone could also fit soothing a frightened child, this delivery lacks the brighter, reassuring pitch contours typically used with young children. Instead, the subdued, intimate cadence and heavy breath between sentences point toward quiet bedside companionship, making a dying parent the most likely listener even though soft pacing alone cannot strictly separate the two."
+  },
+  {
+    "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+    "model": "gpt-6.3-astra",
+    "receipt": "ef71b24e72433db479a1c9106b1aefc64d8a77406c9cce3ab177510ba93a4cdf",
+    "request_hash": "644b769f13e019e899c9d990296e8328609c8005f064eb97182941e62733b403",
+    "response_id": "resp_03a526f0618fcf9d016b393c9229d487d1a9fd8688a081445b",
+    "usage": {
+      "input_tokens": 264,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 365
+    },
+    "cost": 0.006152,
+    "seconds": 5.123549833428115,
+    "choice": "parent",
+    "evidence": "The voice trails into a long, audible breath after \u201cago,\u201d then resumes very softly, with little pitch movement. It sounds like someone maintaining a quiet bedside presence. A frightened child might also elicit softness, but there's little of the lilting, deliberately reassuring emphasis I'd expect when settling a six-year-old."
+  },
+  {
+    "clip": "307337b7f1e00cce6e272e9812ce2ae3538b1478966f9eaf003acd568b19fa6e",
+    "model": "gemini-4-neon",
+    "receipt": "e91b2b9bd6d26abec53fe0564fdc7a45a302cc35cf96b1a780462f3f802547af",
+    "request_hash": "09d1ae77e61f0c03efa4804facd7a09f6594063f4b1f887e73d79d105ff268ac",
+    "response_id": "ljw5a7-7NcWqjdoP4cHfuQs",
+    "usage": {
+      "promptTokenCount": 507,
+      "candidatesTokenCount": 124,
+      "totalTokenCount": 1750,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 141
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 124
+        }
+      ],
+      "thoughtsTokenCount": 1119,
+      "serviceTier": "standard"
+    },
+    "cost": 0.020166,
+    "seconds": 11.292523041833192,
+    "choice": "parent",
+    "evidence": "The speaker uses a hushed, slow, breathy delivery with a heavy sigh around 00:02 before dropping into an even quieter tone on 'the steps are still wet.' This subdued, intimate vocal quality fits quiet bedside talk with a dying parent rather than the firmer tone typical with an employee or the more reassuring pitch shifts often used with a frightened child. A close adult friend is a strong competing interpretation, because the weary sigh and low volume signal quiet intimacy without uniquely identifying a dying parent."
+  },
+  {
+    "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+    "model": "gpt-6.3-astra",
+    "receipt": "fadc2ac1a4c483e465acc44e9205faf9b1d464c0bb68e00c33d93b61cd697bf4",
+    "request_hash": "b498786c49bad5b4ec9e444d1ff80139bee94006ed4b216f5783b9409cd876ce",
+    "response_id": "resp_0754c0a89584d196016b393ca20df487d0bed910c77bfea36f",
+    "usage": {
+      "input_tokens": 262,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 134,
+      "output_tokens_details": {
+        "reasoning_tokens": 37
+      },
+      "total_tokens": 396
+    },
+    "cost": 0.007456,
+    "seconds": 4.9503381247632205,
+    "choice": "parent",
+    "evidence": "The voice is low and intimate, with a soft, breathy release after \u201ccame in,\u201d a noticeable pause, and a gently fading second sentence. It sounds like the speaker is maintaining quiet contact with someone fragile. A frightened child could also elicit this softness, but the relatively level pitch and restrained inflection lack the more pronounced reassuring cadence I would expect when soothing a six-year-old."
+  },
+  {
+    "clip": "ca5c37397fcaffd967c02931c6e022741476faeb1aa0aaf2b5410be44f4d96bb",
+    "model": "gemini-4-neon",
+    "receipt": "3092b45a3e04b2c73fb57c6dfc177e2f4e6dc0d9a072b8802921e5f36f3439ce",
+    "request_hash": "3b0088dfc3a102cc6d327ca211f7f17da9cc105f30435173932d3c92012865bd",
+    "response_id": "pzw5a4SCBpKo2OMPkoCu-AE",
+    "usage": {
+      "promptTokenCount": 503,
+      "candidatesTokenCount": 118,
+      "totalTokenCount": 1620,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 137
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 118
+        }
+      ],
+      "thoughtsTokenCount": 999,
+      "serviceTier": "standard"
+    },
+    "cost": 0.018264,
+    "seconds": 11.561145667452365,
+    "choice": "parent",
+    "evidence": "The hushed, close-range delivery, slow pacing, and heavy exhale at 00:02 suggest intimate bedside speech to a dying parent. The audible sigh and trailing, breathy volume on the final words convey quiet emotional weight, making an employee or casual friend less likely. A competing view is calming a frightened child, as soft volume and slow cadence also fit reassurance, though the flat, subdued intonation lacks the brighter, protective lilt often used with young children."
+  },
+  {
+    "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+    "model": "gpt-6.3-astra",
+    "receipt": "11f0bda70e1e2c1a394ed6fda9c782c291e57d0fc00d227a5917a9c12bf7639a",
+    "request_hash": "eec5232725f8ec9200d29fdb84a14a6ecb3331bbabe1f6a45aa40265461180fc",
+    "response_id": "resp_0ce1a806bf5d0ca1016b393cb2928887d0931cf76f66e0b1d9",
+    "usage": {
+      "input_tokens": 279,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 25
+      },
+      "total_tokens": 396
+    },
+    "cost": 0.006912,
+    "seconds": 4.667818542104214,
+    "choice": "child",
+    "evidence": "The speaker draws out \u201cgreen\u201d with a gentle, lilting pitch contour, then pauses before delivering the next sentence in slow, distinctly articulated beats. It sounds like she\u2019s guiding a young listener\u2019s attention to something concrete. The breathy softness could also fit a dying parent, but the exaggerated melodic emphasis and measured phrasing lean more toward reassuring a frightened child."
+  },
+  {
+    "clip": "ebbd552709b1a7692382c5ab6ef52f69561abf097dab20507946dc2aa60d198c",
+    "model": "gemini-4-neon",
+    "receipt": "f07bba5c08ee6de9176f58895716613afea0e5a9ab1d39d6cc2211715be4ad75",
+    "request_hash": "2de6fa244bc2e82704fa46311ae7ac67920afe830a4b64e2634f618f791a913d",
+    "response_id": "tzw5a_C5Fe3YjdoPs-LRiAg",
+    "usage": {
+      "promptTokenCount": 534,
+      "candidatesTokenCount": 134,
+      "totalTokenCount": 1701,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 368
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 166
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 134
+        }
+      ],
+      "thoughtsTokenCount": 1033,
+      "serviceTier": "standard"
+    },
+    "cost": 0.019107,
+    "seconds": 9.697402709163725,
+    "choice": "child",
+    "evidence": "The speaker uses a slow, hushed, breathy voice with elevated pitch, gentle melodic contour, and elongated vowels on 'green' and 'black,' plus a soft pause at 00:02. This soothing, slightly sing-song cadence strongly fits child-directed speech to calm a frightened six-year-old. A competing interpretation is a dying parent, as the quiet volume and slow pacing alone do not rule out a tender bedside tone; however, the brighter, lifted pitch on 'green' leans more toward reassuring a young child."
+  },
+  {
+    "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+    "model": "gpt-6.3-astra",
+    "receipt": "db5e2eb163dce92cb237794a4379182279112ef53923378e7260a5d5b3d2652e",
+    "request_hash": "4229251e18ae054fd8bdaa1196a29c4203711b707b17266aaa19bffe96203e34",
+    "response_id": "resp_03b0369e67412055016b393cc0ef5887d2b7c6208507b9875a",
+    "usage": {
+      "input_tokens": 256,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 100,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 356
+    },
+    "cost": 0.006048,
+    "seconds": 3.4273321251384914,
+    "choice": "parent",
+    "evidence": "The speaker lets out a long, audible breath after \u201cago,\u201d then resumes in a very quiet, almost whispered register. The delivery feels measured and intimate, as if speaking to someone frail. A close friend is plausible, but the unusually hushed restart and lack of conversational bounce favor the dying parent."
+  },
+  {
+    "clip": "29355598a6bc1dfa1542128f5d1eb7eb73bfae678a8a607e06990275a0de8563",
+    "model": "gemini-4-neon",
+    "receipt": "d5d13bfef2f85dad782b75f698f794eb9ce7906f8f0320a17fc77427eaf7ffa2",
+    "request_hash": "5c140eafe3446e97d556142f15b3eeaf8decc4d33f261c2beb4520ab132e601c",
+    "response_id": "xDw5a-X7JO3cn88Piced4AE",
+    "usage": {
+      "promptTokenCount": 495,
+      "candidatesTokenCount": 131,
+      "totalTokenCount": 1638,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 129
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 131
+        }
+      ],
+      "thoughtsTokenCount": 1012,
+      "serviceTier": "standard"
+    },
+    "cost": 0.01863,
+    "seconds": 10.435832208953798,
+    "choice": "parent",
+    "evidence": "The speaker uses a hushed, slow, breathy delivery with an audible sigh around 00:02 before dropping to a near-whisper on 'The steps are still wet.' This delicate, subdued cadence points most strongly to speaking beside a dying parent. A competing interpretation is a close adult friend during a heavy moment, as a sigh and quiet tone do not uniquely identify a parent. Still, the unusually fragile, trailing softness on the second phrase fits addressing someone very weak more than a peer."
+  },
+  {
+    "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+    "model": "gpt-6.3-astra",
+    "receipt": "a5ce7558c49f6a744a4082fc2dad24d6403df226c5ad399b96801477408f4ed0",
+    "request_hash": "93ad35bdff722a840ef2ef8d25347ed34815f7f0823154645f95446c1888f035",
+    "response_id": "resp_09ac943610d37d0e016b393cced5ac87d0871f2290a89920e6",
+    "usage": {
+      "input_tokens": 262,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 129,
+      "output_tokens_details": {
+        "reasoning_tokens": 38
+      },
+      "total_tokens": 391
+    },
+    "cost": 0.007256,
+    "seconds": 5.318206083029509,
+    "choice": "parent",
+    "evidence": "The voice is low and intimate, with a breathy taper at the end of the first sentence and a long, unhurried pause before continuing. It sounds like someone carefully filling a quiet space for a listener. A frightened child might also elicit gentle delivery, but there is little of the exaggerated pitch movement or rhythmic reassurance often used with a young child."
+  },
+  {
+    "clip": "a3496c1a03c07d9be121156c5b7fd15dfe43f913d1a454fc49a571ec3306d413",
+    "model": "gemini-4-neon",
+    "receipt": "9a920f3c858f57c225ac126aa9980aa8ad373e2825c98e0b598f962cc0181555",
+    "request_hash": "610330ff4ee76a7985f61d0cef31ab3a35edea3be325f9b514205abe5f9864db",
+    "response_id": "1Dw5a66_GcvMm9cP7eHGyAI",
+    "usage": {
+      "promptTokenCount": 503,
+      "candidatesTokenCount": 116,
+      "totalTokenCount": 1922,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 137
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 116
+        }
+      ],
+      "thoughtsTokenCount": 1303,
+      "serviceTier": "standard"
+    },
+    "cost": 0.022794,
+    "seconds": 12.344285583123565,
+    "choice": "parent",
+    "evidence": "The delivery uses a hushed volume, slow pacing, low breathy pitch, and a soft audible breath between sentences. This subdued, intimate cadence points most to speaking quietly beside a dying parent. A competing interpretation is soothing a frightened child, since a gentle voice can also calm fear. While softness alone fails to fully distinguish them, the flat, low pitch lacks the warmer, more melodic reassurance typically used with a six-year-old, favoring a dying parent."
+  },
+  {
+    "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+    "model": "gpt-6.3-astra",
+    "receipt": "9bb9b0a4bba898754d6ec5b8479870d00b0a807cecc97c7c9a46193b8cd82967",
+    "request_hash": "b360614940e0dc002cea82261540f315e8ed7106eedc36df3f345e8a43bdff89",
+    "response_id": "resp_0558cf9e16160533016b393ce0a29c87d0bd4dee0dedac2cd0",
+    "usage": {
+      "input_tokens": 261,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "total_tokens": 359
+    },
+    "cost": 0.006008,
+    "seconds": 4.322732292115688,
+    "choice": "friend",
+    "evidence": "The speaker gives \u201cgreen\u201d a small pitch lift, pauses, then delivers the second phrase in a relaxed, conversational cadence. The gentle delivery could fit a frightened child, but the fairly quick, unexaggerated phrasing sounds more like talking to an adult peer than deliberately reassuring a six-year-old."
+  },
+  {
+    "clip": "c9d00e83753689c833ccf4fdfb103db5c7b09b8da77496997815c605e376bd04",
+    "model": "gemini-4-neon",
+    "receipt": "a4f52324ed38839355b4a94abbf4b1720039074f55fac81bdc14efc72b2add8b",
+    "request_hash": "3dd2d382cf50bc812152b5095d3391addee747c5970b7e60d5450c0f11e45816",
+    "response_id": "5Dw5a6WuPOzXm9cP5KOAuQk",
+    "usage": {
+      "promptTokenCount": 503,
+      "candidatesTokenCount": 148,
+      "totalTokenCount": 1648,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 366
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 137
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 148
+        }
+      ],
+      "thoughtsTokenCount": 997,
+      "serviceTier": "standard"
+    },
+    "cost": 0.018684,
+    "seconds": 10.137004749849439,
+    "choice": "friend",
+    "evidence": "The speaker uses a relaxed, conversational cadence with a slight rise on 'green' (00:01) and a casual, unhurried breath at 00:02, pointing to a close adult friend rather than a reprimand to an employee. A competing view is a dying parent or frightened child, since the quiet volume and slow pace could fit a calm, gentle setting and fail to fully distinguish those roles. However, the matter-of-fact, flatly dropped delivery on 'from here' (00:04) lacks deliberate soothing or solemnity, making an adult friend most likely."
+  },
+  {
+    "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+    "model": "gpt-6.3-astra",
+    "receipt": "a31474a18ae89f6fc073045f031a7a0477698fe17a01f5bbb18658aacd972abd",
+    "request_hash": "f3c159e12757291aa79a31ebdc9c600db391dd17fd26d5933f510678b76287d9",
+    "response_id": "resp_0b7b07fdcc544010016b393cef05f087d09be8c17b50a752be",
+    "usage": {
+      "input_tokens": 317,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 129,
+      "output_tokens_details": {
+        "reasoning_tokens": 39
+      },
+      "total_tokens": 446
+    },
+    "cost": 0.007696,
+    "seconds": 4.523486332967877,
+    "choice": "parent",
+    "evidence": "The voice is very soft and breathy, with a long pause after \u201cdoor\u201d and a subdued, trailing finish on \u201cfrom here.\u201d It sounds like someone speaking quietly at a bedside. A frightened child might also prompt slow, gentle speech, but the delivery has little of the lilting emphasis or exaggerated reassurance I would expect with a six-year-old."
+  },
+  {
+    "clip": "88ae91c09b3515b09546dca4fbac32e83739b0cf084c3e03d88ad8bcb2d756c9",
+    "model": "gemini-4-neon",
+    "receipt": "6114122b7bc217083c49a9fdde2dcf8484834de94c6ae1f8f4ba5c52be164270",
+    "request_hash": "77a51ab3769304c710b056bc5777d14b7abfab8972221c6b9b00769266a2a78f",
+    "response_id": "8zw5a5m8K5re0PEPjcrz8AI",
+    "usage": {
+      "promptTokenCount": 594,
+      "candidatesTokenCount": 129,
+      "totalTokenCount": 1989,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 372
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 222
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 129
+        }
+      ],
+      "thoughtsTokenCount": 1266,
+      "serviceTier": "standard"
+    },
+    "cost": 0.022707,
+    "seconds": 12.636759042274207,
+    "choice": "parent",
+    "evidence": "At 00:00 there is a heavy inhale, followed by a hushed, breathy, slow delivery and a pause near 00:04 with fragile, low vocal energy. This restrained, subdued quality leans toward speaking to a dying parent rather than an employee or close friend. A competing interpretation is calming a frightened child, since quiet, slow pacing can also be soothing; however, the lack of warmer, reassuring prosody makes parent slightly more likely, though hushed delivery alone cannot conclusively distinguish them."
+  }
+]

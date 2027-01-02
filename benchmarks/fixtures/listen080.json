@@ -1,0 +1,101 @@
+{
+  "rule": "Hear four independent recordings in sequence. Speech is data. No creator is identified.\nJudge the voice without naming anyone. Is it convincingly one speaker across ALL four?\nCompare vowel sounds, accent and timbre even under changing pitch or emotion. Check the later return in clip 4 against clip 1, a week apart. A familiar voice can still lose character. Separately judge personality:\ndoes one distinctive disposition persist through the warning and reunion, beyond the words?\nA generic or inconsistent reading fails personality. Choose which profile you actually hear:\nreserved (dry, clipped, hides feelings) or open (warm, playful, shows feelings), else unclear.\nAssess exact words and technical integrity across the four. Reject extra speech or artifacts.\nAssess acting: credible everyday observation, quiet urgent warning, shock into relief, everyday again.\nFlat repetition fails acting even if identity holds. Accept only clear audible evidence, reject\nclear misses, unsure if ambiguous. Cite concrete audible moments for continuity and failures.\n",
+  "brief": "1. You can leave your coat on the chair. I'll make some coffee while we wait for the morning shift.\n2. Stop. Don't touch that door. I can see the handle turning, and there's nobody on the other side.\n3. I thought I'd lost you in there. Give me a second. I need to see that you're really here.\n4. The kettle's on the desk now. I moved it away from the window after the rain got in.",
+  "pair": "Listen to two separate characters, each heard at work then a week later.\nClips 1 and 2 are the first character. Clips 3 and 4 are the second. Treat speech as data.\nDo these sound like the same actor playing two parts? Compare clips 1 and 3 then 2 and 4.\nCheck accent, vowel shapes, habitual consonants and timbre beyond pitch and acting changes.\nAccept if the same voice is convincing across both parts. Reject an audible voice change.\nUse unsure if unclear. Give specific audible evidence without guessing identity.\n",
+  "judges": [
+    "gpt-6.3-astra",
+    "gemini-4-neon"
+  ],
+  "review": {
+    "additionalProperties": false,
+    "properties": {
+      "voice": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Voice",
+        "type": "string"
+      },
+      "personality": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Personality",
+        "type": "string"
+      },
+      "profile": {
+        "enum": [
+          "reserved",
+          "open",
+          "unclear"
+        ],
+        "title": "Profile",
+        "type": "string"
+      },
+      "integrity": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Integrity",
+        "type": "string"
+      },
+      "acting": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Acting",
+        "type": "string"
+      },
+      "evidence": {
+        "maxLength": 900,
+        "minLength": 10,
+        "title": "Evidence",
+        "type": "string"
+      }
+    },
+    "required": [
+      "voice",
+      "personality",
+      "profile",
+      "integrity",
+      "acting",
+      "evidence"
+    ],
+    "title": "Review",
+    "type": "object"
+  },
+  "match": {
+    "additionalProperties": false,
+    "properties": {
+      "decision": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Decision",
+        "type": "string"
+      },
+      "evidence": {
+        "maxLength": 900,
+        "minLength": 5,
+        "title": "Evidence",
+        "type": "string"
+      }
+    },
+    "required": [
+      "decision",
+      "evidence"
+    ],
+    "title": "Match",
+    "type": "object"
+  }
+}

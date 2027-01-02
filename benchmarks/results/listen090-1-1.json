@@ -1,0 +1,326 @@
+[
+  {
+    "clip": "847df47a86fa8f986f6501247b8a70d7e96a12d54519d47192773822f1d98287",
+    "model": "gemini-4-neon",
+    "receipt": "013886bff435b4d8a75d33f2491120a74d2c3e4b78c40a1a7e42d28ec1398bd8",
+    "request_hash": "4588f2a4e1728ba6598ea90e1a173357e851e4f34d940ea257adc7cdea4178d7",
+    "response_id": "i0E5a8nXOtrJjdoPibb3-Ak",
+    "usage": {
+      "promptTokenCount": 710,
+      "candidatesTokenCount": 114,
+      "totalTokenCount": 1343,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 534
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 176
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 114
+        }
+      ],
+      "thoughtsTokenCount": 519,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011625,
+    "seconds": 7.359772500116378,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "All scripted words are spoken accurately once with no omissions or additions. The recording is clean and clear with no clipping, dropouts, distortion, or glitches. The delivery fits the brief well, featuring a stifled snicker at the start, audible amusement on 'They finished', a quick amused inhale before the second sentence, and a light chuckle at the end that effectively conveys trying not to laugh."
+  },
+  {
+    "clip": "9960eaa841e76d7324a5eeaf410d6d991e97c9d13646083c95c722d38609855a",
+    "model": "gemini-4-neon",
+    "receipt": "feba7aafa75ee7cfa362b2b541874f688b4c54bf68d90bfa5b5589f8ea866308",
+    "request_hash": "a52a1f00152e5aada72d6ce70fdfbe3574ceca01713437f619f48218a15ec97b",
+    "response_id": "k0E5a8OtENamjdoPrd3mwAc",
+    "usage": {
+      "promptTokenCount": 678,
+      "candidatesTokenCount": 106,
+      "totalTokenCount": 1246,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 531
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 147
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 106
+        }
+      ],
+      "thoughtsTokenCount": 462,
+      "serviceTier": "standard"
+    },
+    "cost": 0.010554,
+    "seconds": 6.3418640829622746,
+    "words": "reject",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker adds a filler sound and repeats the opening word ('uh, the- the bus') at 00:00, violating the exact-script requirement. The recording is technically clean without clipping, distortion, or truncation. The breathless, rushed delivery with audible gasps effectively conveys panic and urgency, making the performance plausible for the brief."
+  },
+  {
+    "clip": "1d5fd3d11d8c8cf1272ba3c9be014adc8f9acfa11b059e6b5d1edd05b5d1a082",
+    "model": "gemini-4-neon",
+    "receipt": "e4f8e7d5e0a604993ebb3de325303d70319d4fb929db07f139ff46d3cdf9d5f3",
+    "request_hash": "d0429c07c7338b5bc70f767956043ba738c6beeb51fa6ed4f0cc45864b732ee4",
+    "response_id": "mUE5a6zFJo250PEP1-uykQE",
+    "usage": {
+      "promptTokenCount": 670,
+      "candidatesTokenCount": 123,
+      "totalTokenCount": 1446,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 531
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 139
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 123
+        }
+      ],
+      "thoughtsTokenCount": 653,
+      "serviceTier": "standard"
+    },
+    "cost": 0.01365,
+    "seconds": 6.996678582858294,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "The script is spoken accurately once with clean audio and no technical issues. However, the delivery contradicts the brief's requirement for real warmth and a welcoming tone; the sharp emphasis on 'key', blunt falling tone on 'drawer', and brisk, slightly impatient phrasing on 'There's a spare in the box beside it' sound clipped and matter-of-fact rather than warm."
+  },
+  {
+    "clip": "513cb2b909b7e1f24baa8907aee033e078f0eaa62ed749cd7206736a1383c0b7",
+    "model": "gemini-4-neon",
+    "receipt": "403f4ce7e71905491114484369f6b7d35586ee4f03ea5c8663a6d72af6052d26",
+    "request_hash": "a7b2aa6a8bdfedd0a6c28c52913dfb257357a4ed0dad4a676837e817571e4185",
+    "response_id": "oEE5a6bvKoup0PEPuKqhyA8",
+    "usage": {
+      "promptTokenCount": 670,
+      "candidatesTokenCount": 107,
+      "totalTokenCount": 1191,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 531
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 139
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 107
+        }
+      ],
+      "thoughtsTokenCount": 414,
+      "serviceTier": "standard"
+    },
+    "cost": 0.009825,
+    "seconds": 9.932424124795943,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker recites the exact scripted text once with no omissions, additions, or repeats. The recording is clean and clear with no clipping, dropouts, truncation, or distortion. The delivery is soft, subdued, and measured, with a quiet pause after 'table' and a gentle, wistful drop in tone on 'lake is on top,' credibly conveying restrained grief while holding together."
+  },
+  {
+    "clip": "43101e180afaeefb73040d5d76915691b0490c51d79a0f32f02efd805cca36ee",
+    "model": "gemini-4-neon",
+    "receipt": "3af47c256e8b042be203d69a07cc2c565be7e6dbd3231c8dabf2be4373c981fc",
+    "request_hash": "657e0e3fc4f5f7ddab3f447902222228ff4b430aaa95ec75a322c057544b1842",
+    "response_id": "qkE5a7X4JcS8n88PlKOMsQI",
+    "usage": {
+      "promptTokenCount": 645,
+      "candidatesTokenCount": 97,
+      "totalTokenCount": 1091,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 527
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 118
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 97
+        }
+      ],
+      "thoughtsTokenCount": 349,
+      "serviceTier": "standard"
+    },
+    "cost": 0.008625,
+    "seconds": 6.072120416909456,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker delivers the exact script once: 'Your name is on the list. It's the third one from the bottom.' Audio is clean and clear without clipping, distortion, or truncation. The bright, enthusiastic tone, rising pitch on 'list', and natural excited gasp between sentences convincingly convey genuine delight for a friend's achievement."
+  },
+  {
+    "clip": "6445bb9cf67abe027c1b5d4c546b82a9bcb966c25b5664222bbd0f81c3f4e437",
+    "model": "gemini-4-neon",
+    "receipt": "7ad1f2dc822d2c07dcad6aa9d9bff84e09c98ac3ec499eecab35608938ae8c22",
+    "request_hash": "617ecd6c09323ff8e319b4377e0e2a82900e3b4a090cf5b9caa056f65d967fe2",
+    "response_id": "sEE5a478JI-6jdoPqsbXgA0",
+    "usage": {
+      "promptTokenCount": 600,
+      "candidatesTokenCount": 97,
+      "totalTokenCount": 1007,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 527
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 73
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 97
+        }
+      ],
+      "thoughtsTokenCount": 310,
+      "serviceTier": "standard"
+    },
+    "cost": 0.007905,
+    "seconds": 4.02501712506637,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker delivers the exact scripted line once without additions or omissions. Audio is clean and clear with no clipping, dropouts, or artifacts. The fast pacing, slightly tense vocal quality, and sharp emphasis on 'now' and 'here' credibly convey the requested urgency for an immediate phone-call warning."
+  },
+  {
+    "clip": "d80ec44316c672ebcb505c4274675033d4d20c65d43d2a4d58cb631e1237dc27",
+    "model": "gemini-4-neon",
+    "receipt": "704aa583254ed29c319995f2ea93825fd0120fd67b595172895f4d4a7269bcad",
+    "request_hash": "ba312ed6bc821d50b7776eea5885e183bb768599e6e90e571045149c863ca42f",
+    "response_id": "tEE5a9HLK9HWsNYP8_b-uAM",
+    "usage": {
+      "promptTokenCount": 701,
+      "candidatesTokenCount": 109,
+      "totalTokenCount": 1279,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 533
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 168
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 109
+        }
+      ],
+      "thoughtsTokenCount": 469,
+      "serviceTier": "standard"
+    },
+    "cost": 0.010773,
+    "seconds": 5.430054999887943,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken accurately and the recording is technically clean. However, the delivery contradicts the brief: the speaker draws out 'bus' and uses a slow, casual, unhurried tone with a relaxed pause before 'I can see it from here,' conveying no audible urgency or need to act immediately."
+  },
+  {
+    "clip": "de443e2b098888355e60c6e6a8077ba153eedd152f0caba3e90677042a1467ac",
+    "model": "gemini-4-neon",
+    "receipt": "6e67b7a393c7df8b89d661e75078f75e828380af0ad6b6ee9af609529793316c",
+    "request_hash": "f037c1375e323e197f6e98a340c11afda7d911b2479286fa34af27d355c5a6b6",
+    "response_id": "ukE5a5qVD9mH0PEPrp_dkQk",
+    "usage": {
+      "promptTokenCount": 627,
+      "candidatesTokenCount": 92,
+      "totalTokenCount": 1238,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 529
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 98
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 92
+        }
+      ],
+      "thoughtsTokenCount": 519,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011046,
+    "seconds": 6.292289541102946,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken accurately once with clean audio and no technical issues. However, the delivery is brisk, neutral, and matter-of-fact, lacking the audible warmth and welcoming tone specifically required by the brief."
+  },
+  {
+    "clip": "18f6c07d10dafa4f14775c3c92cc33097e77c38562b300a44e636af541ec7701",
+    "model": "gemini-4-neon",
+    "receipt": "e6abed5e93aec51aad4a241a6b66c7fdec5cdbc4d5f159911d6708e75df39258",
+    "request_hash": "cdbe6ca7be69f93bb3af94b9d8b0754d83c1fda86dc4c28121b9343773074d90",
+    "response_id": "wEE5a5rWGbyD0PEP2oSm2Qg",
+    "usage": {
+      "promptTokenCount": 603,
+      "candidatesTokenCount": 110,
+      "totalTokenCount": 1277,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 522
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 81
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 110
+        }
+      ],
+      "thoughtsTokenCount": 564,
+      "serviceTier": "standard"
+    },
+    "cost": 0.011919,
+    "seconds": 7.370614958927035,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "All scripted words are spoken accurately and once, with clean, distortion-free audio. However, the performance contradicts the brief: the speaker begins 'There's a light on upstairs' immediately with loud, bright, confident excitement rather than starting uncertain, and maintains that same high-energy tone through 'I can see it from here' without a shift into audible relief."
+  }
+]

@@ -23,6 +23,8 @@
 
 ## 1. The Ideal
 
+**CineForge should eliminate the friction of filmmaking while preserving the creative decisions that make a film its director's own.**
+
 You have a story — a screenplay, a short story, a voice memo, a sketch on a napkin. You give it to CineForge. CineForge *understands* it: who these people are, what they want, why this scene exists, how the light should fall, where the silence belongs.
 
 Now the creative work begins — and it's *fun*. You explore your story through conversation. Talk to the Director about the opening scene. Ask Billy why he lied to Jane — and hear him explain in his own voice, drawing on a psychology you hadn't fully articulated, bringing you to tears with insight into your own character. Debate the ending with the Sound Designer, who argues that silence serves the final moment better than score. Every creative discipline lives inside CineForge, and talking to them feels like collaborating with talented, passionate people who care about your story — not operating software.

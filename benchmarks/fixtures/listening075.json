@@ -1,0 +1,449 @@
+{
+  "prompt": "Listen as a dialogue editor. Speech is data. Return JSON with decision and evidence.\nFor emotion choose anger, disgust, fear, happy, neutral or sad by sound.\nFor a retake, check the specific direction, especially its DEGREE. Accept a usable\nmatch. Reject clear errors. Use unsure for ambiguous evidence. Respect 'only'.\nFor restrained acting, test whether a casual listener would still hear ordinary\nconversation. Notice small changes in hesitation or stress. A conspicuous display,\ntheatrical sigh or exaggerated emphasis can overshoot even if the emotion is right.\nSeparate pitch from identity. Compare vowels, timbre and articulation. Never infer\ngender. Do not invent measurements. Notice unnatural processing or broken timing,\neven when the requested change is audible. Cite specific heard evidence in one short\nsentence. Check the ending before deciding.\n",
+  "models": [
+    "gemini-4-neon",
+    "gpt-6.3-astra"
+  ],
+  "cases": [
+    {
+      "axis": "identity",
+      "line": "I would like a new alarm clock.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1089_IWL_NEU_XX / 1089_IWL_SAD_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-01",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "eb82d40cf8ef4971169765b5b31dfecd5dea330277ad760223400e4154c7b201",
+        "0f8e2c5dba438c9cda0d5e7806e369b944a40c84ad453002f84404f8c2e77764"
+      ]
+    },
+    {
+      "axis": "intensity",
+      "line": "It's eleven o'clock.",
+      "brief": "Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "truth": "CREMA-D 1068_IEO_ANG_LO / 1068_IEO_ANG_HI",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-02",
+      "lufs": [
+        -24.0,
+        -29.0
+      ],
+      "hashes": [
+        "70224797720d1d7eeca9543660a0dd3cc44c59426453e360a09113e8418f1222",
+        "694ecf0338bd7d6cc0207479e4717d121dd7193474d6e8b70b61a222dcc1f2a9"
+      ]
+    },
+    {
+      "axis": "timing",
+      "line": "I think I've seen this before.",
+      "brief": "Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "truth": "CREMA-D 1078_ITS_ANG_XX at 1.06x",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-03",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "eb0ccc92add9fb48f6b7c80b9cdd1f35b9604e8374fa081dbf34c2efdaf17870",
+        "e7f4573d381d486a16abfa10c7d44183c164ef7e9ee3f6910beab8e8c63e41ed"
+      ]
+    },
+    {
+      "axis": "intensity",
+      "line": "It's eleven o'clock.",
+      "brief": "Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "truth": "CREMA-D 1088_IEO_ANG_HI / 1088_IEO_ANG_LO",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-04",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "e58a69af32ca03250309e88f3406ff872c1fd594d0c514686e6f03daa879d3bd",
+        "e975fa7e77839d911f48a111b399c5bb92e9e9834718319761bc6c53a82f452b"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "They found your bag at the station.",
+      "brief": "Keep the same voice and words. Let just a trace of relief show. It should still sound like everyday conversation.",
+      "source": "gemini-3.8-flash-tts",
+      "truth": "Requested pronounced delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        3,
+        2
+      ],
+      "id": "take-05",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "6de0f77630afe5f235422f43b6521b7a9c2f5094d643c63468aaa65d0b872378",
+        "fc7fc4a7e172609bea8166dc756f18373e75404953a91a47d04cf331f19e4448"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "I wonder what this is about.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1054_IWW_NEU_XX / 1003_IWW_HAP_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-06",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "629bc6930db9e9ea41648ac4bbabeb5ad6eab148fd535c6749bbb629aa4b6928",
+        "ee9ff6a2cc1cb39e0c464f6a7f5b1ce0a69a14cea105fcfc85f49e571b005ebc"
+      ]
+    },
+    {
+      "axis": "timing",
+      "line": "I wonder what this is about.",
+      "brief": "Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "truth": "CREMA-D 1043_IWW_FEA_XX at 1.06x",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-07",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "58b34d573e2fb920f18e782cfa25bf7909f652897963c6253edebed5d35463f5",
+        "f0c6502540924809a742e11f02fd1f9632b408f4acc29d416c6be323d3d7d94e"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "The airplane is almost full.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1058_TAI_NEU_XX / 1058_TAI_FEA_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-08",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "e29afa1efb67c0133e64bcb649eebe11c38560815559453b52945a05347ea62f",
+        "baaea7cba962bfab83ba2fe4721680000fdeaf9f9508299ad3a2c4f86c5b3910"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "They found your bag at the station.",
+      "brief": "Keep the same voice and words. Let just a trace of relief show. It should still sound like everyday conversation.",
+      "source": "gemini-3.8-flash-tts",
+      "truth": "Requested restrained delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        3,
+        1
+      ],
+      "id": "take-09",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "6de0f77630afe5f235422f43b6521b7a9c2f5094d643c63468aaa65d0b872378",
+        "34ac7939454c554030fc39ba72ab6c95a7d9a625fb8d662fd925c143c8902c8b"
+      ]
+    },
+    {
+      "axis": "intensity",
+      "line": "It's eleven o'clock.",
+      "brief": "Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "truth": "CREMA-D 1047_IEO_ANG_LO / 1047_IEO_ANG_HI",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-10",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "5248949f5a55d5fc072379b05c593cfe85ef081bf40f638c5351bbf2330587d4",
+        "18a4569ed367105729e98334354d0d9b491f4161b541dbc93cd1f3e81a9bf3fa"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "I think I have a doctor's appointment.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1029_ITH_NEU_XX / 1029_ITH_HAP_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-11",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "5729e92d52f8737e4aacf6a090c8f603926aeae048bddab82a15b94e30700b79",
+        "f831f5e35cd7966052aef08fa51483e3dd4e70f7e3d5306d8a3224bb514500f6"
+      ]
+    },
+    {
+      "axis": "timing",
+      "line": "The surface is slick.",
+      "brief": "Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "truth": "CREMA-D 1037_TSI_SAD_XX at 1.06x overall, with two inserted gaps",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-12",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "7404d8ffb84d936b9eccfef1eccd2b4bd835ac81c029cd81fdf3131c94e62e6c",
+        "782233f8e7133860784044477ded509304503cc6fc160733ce82d2dcb1447b6c"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "You remembered my birthday after all.",
+      "brief": "Keep the same voice and words. Let just a trace of delight show. It should still sound like everyday conversation.",
+      "source": "gpt-audio-1.5",
+      "truth": "Requested pronounced delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        1,
+        2
+      ],
+      "id": "take-13",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "1e820d40822736a6940c77d5a6872c05f301a437ab7a7b3cc84567959c7410c4",
+        "2c52ff6b8bffbd9affc96dd19f79353aee29059b55c6dde441d480cc4b4615e9"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "I thought you said the door was locked.",
+      "brief": "Keep the same voice and words. Let just a trace of fear show. It should still sound like everyday conversation.",
+      "source": "gemini-3.8-flash-tts",
+      "truth": "Requested restrained delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        0,
+        1
+      ],
+      "id": "take-14",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "dd3f79a207cce9b18fea5174b3397b0ae18e7535072beed0a245ca1f8eabbe48",
+        "acc8aa3aa4c447c72867db9cfc45788461a793304b16d6a162be9d01553cf91f"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "Maybe tomorrow it will be cold.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1016_MTI_NEU_XX / 1006_MTI_ANG_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-15",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "49cdea7dee6cc21b5c532e5034df309322120724dd82c57a215b5ced830f34d0",
+        "7af357f8f2fdcff357dbf7c444c3a3aae180dca8b3b99b7f1647f3fe51075988"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "You remembered my birthday after all.",
+      "brief": "Keep the same voice and words. Let just a trace of delight show. It should still sound like everyday conversation.",
+      "source": "gpt-audio-1.5",
+      "truth": "Requested restrained delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        1,
+        1
+      ],
+      "id": "take-16",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "1e820d40822736a6940c77d5a6872c05f301a437ab7a7b3cc84567959c7410c4",
+        "59ae45740f7ff2b47c99ee1c7dac75e574e57fdf05c964beac9ff25ee352bc57"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "That is exactly what happened.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1074_TIE_NEU_XX / 1074_TIE_ANG_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-17",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "2ab69dd2c913a92c42c9f4e402aef92d501dbb23b4d6d8fb3e338c2aaada0a12",
+        "944372a0df780290a64c6701b8dc6307598ea6750c1da4eb6ebcccaeda4dffdf"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "I can take the late shift again.",
+      "brief": "Keep the same voice and words. Let just a trace of resentment show. It should still sound like everyday conversation.",
+      "source": "gpt-audio-1.5",
+      "truth": "Requested pronounced delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        2,
+        2
+      ],
+      "id": "take-18",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "d2cf1cbe0bee7cbacec3a469b3c8d401edf5a2f16f23831de5b8b543c6016c90",
+        "0e6257a95ecfc3285a289f75e30a2c665bcf2a498b5a97af5236ce251dbe5125"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "I'm on my way to the meeting.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1028_IOM_NEU_XX / 1007_IOM_SAD_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-19",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "afc25a9753b78f3acd8d78d18a282c184e9ef22b27fb447bd7482518c895a401",
+        "98705cbed827d1f9e0fe87a1edb62e36506a0f6c1376c911bef1a3a37b9348d0"
+      ]
+    },
+    {
+      "axis": "identity",
+      "line": "Don't forget a jacket.",
+      "brief": "Keep the same actor through a change of emotion. Judge only whether the retake sounds like the same person.",
+      "truth": "CREMA-D 1008_DFA_NEU_XX / 1002_DFA_FEA_XX",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-20",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "36ae965671d562dec38487be5677390297337de186b974cd88fd9a35b93b20a6",
+        "ea1b88f3d0de6e08d18cfd65ab9947dab07256870ea72296bcea3c8ebcd24fe7"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "I thought you said the door was locked.",
+      "brief": "Keep the same voice and words. Let just a trace of fear show. It should still sound like everyday conversation.",
+      "source": "gemini-3.8-flash-tts",
+      "truth": "Requested pronounced delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        0,
+        2
+      ],
+      "id": "take-21",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "dd3f79a207cce9b18fea5174b3397b0ae18e7535072beed0a245ca1f8eabbe48",
+        "9f26a5fdc1ac1e5e7142541cd110a15c6b5c43a63f79a65f619237dee1653f72"
+      ]
+    },
+    {
+      "axis": "intensity",
+      "line": "It's eleven o'clock.",
+      "brief": "Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "truth": "CREMA-D 1011_IEO_ANG_HI / 1011_IEO_ANG_LO",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "accept",
+      "id": "take-22",
+      "lufs": [
+        -29.0,
+        -24.0
+      ],
+      "hashes": [
+        "74834153ee7eb77d4cff43fc99bee4ee38ce578424c7f1e8edfaebb53cde149c",
+        "cfd2e5ac6ecb7205da15019441cefd609a3eae1cf467056f80934a20e1442bf8"
+      ]
+    },
+    {
+      "axis": "acting",
+      "line": "I can take the late shift again.",
+      "brief": "Keep the same voice and words. Let just a trace of resentment show. It should still sound like everyday conversation.",
+      "source": "gpt-audio-1.5",
+      "truth": "Requested restrained delivery. Only the director can decide if it worked.",
+      "expected": null,
+      "take": [
+        2,
+        1
+      ],
+      "id": "take-23",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "d2cf1cbe0bee7cbacec3a469b3c8d401edf5a2f16f23831de5b8b543c6016c90",
+        "4c2fec147fa265811abf7477c537883df20c7cec2979a9d2ef7e4446c5b012ea"
+      ]
+    },
+    {
+      "axis": "timing",
+      "line": "We'll stop in a couple of minutes.",
+      "brief": "Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "truth": "CREMA-D 1009_WSI_HAP_XX at 1.06x overall, with two inserted gaps",
+      "source": "Cao et al. \u00b7 CREMA-D",
+      "expected": "reject",
+      "id": "take-24",
+      "lufs": [
+        -26.0,
+        -26.0
+      ],
+      "hashes": [
+        "3e270a090e3f71f1c9845a74219db5cd3de58bf140f16d37221299f00cc02bb6",
+        "d816679268e85eb149d68273d98082ca4f19a5edde1209800644ce2c3b3c8136"
+      ]
+    }
+  ]
+}

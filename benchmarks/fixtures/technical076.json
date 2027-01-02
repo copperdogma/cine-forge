@@ -1,0 +1,162 @@
+{
+  "source": "benchmarks/fixtures/retakes/panel.json",
+  "source_sha256": "c2ac4bc83c141dd0ca4b175cb3dd16a618f971509725d5e031bbe41c9fabac06",
+  "cases": [
+    {
+      "id": "pitch_semitones-retake-05",
+      "axis": "pitch_semitones",
+      "brief": "Raise pitch by about two semitones.",
+      "min": 1,
+      "max": 3,
+      "edit": "retake-05",
+      "expected": "accept",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "b8fbec73b41fc4349197b897f64fa9741683b035c937c3d0cd3248322a0e3c08"
+      ]
+    },
+    {
+      "id": "pitch_semitones-retake-08",
+      "axis": "pitch_semitones",
+      "brief": "Raise pitch by about two semitones.",
+      "min": 1,
+      "max": 3,
+      "edit": "retake-08",
+      "expected": "reject",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "a1a51ee0373b89f251af29dc15596356ee5a530baa9bfe9bc9aee10d316ed179"
+      ]
+    },
+    {
+      "id": "speed_factor-faster",
+      "axis": "speed_factor",
+      "brief": "Play at 1.06 times the original tempo with no added silence.",
+      "min": 1.045,
+      "max": 1.075,
+      "edit": "faster",
+      "expected": "accept",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "ba212dd1c51f7278a2a83964cdb838ed4be40340f227efb80ba4631a7eb92182"
+      ]
+    },
+    {
+      "id": "speed_factor-same",
+      "axis": "speed_factor",
+      "brief": "Play at 1.06 times the original tempo with no added silence.",
+      "min": 1.045,
+      "max": 1.075,
+      "edit": "same",
+      "expected": "reject",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b"
+      ]
+    },
+    {
+      "id": "level_db-retake-03",
+      "axis": "level_db",
+      "brief": "Lower whole-take RMS by three dB.",
+      "min": -3.2,
+      "max": -2.8,
+      "edit": "retake-03",
+      "expected": "accept",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "69cd661d9155ccaf4fa586a1669086c8be2b77067a9e2ed45d4ba1d6b2f1c959"
+      ]
+    },
+    {
+      "id": "level_db-same-level",
+      "axis": "level_db",
+      "brief": "Lower whole-take RMS by three dB.",
+      "min": -3.2,
+      "max": -2.8,
+      "edit": "same-level",
+      "expected": "reject",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78"
+      ]
+    },
+    {
+      "id": "pause_ms-retake-00",
+      "axis": "pause_ms",
+      "brief": "Insert 260 ms of silence inside the line. Do not count tail silence.",
+      "min": 240,
+      "max": 280,
+      "edit": "retake-00",
+      "expected": "accept",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "e77d7d257776cd1d814ba8aa170ffee44a9eb81378d88cb68e3cbcf2738b0eb8"
+      ]
+    },
+    {
+      "id": "pause_ms-retake-06",
+      "axis": "pause_ms",
+      "brief": "Insert 260 ms of silence inside the line. Do not count tail silence.",
+      "min": 240,
+      "max": 280,
+      "edit": "retake-06",
+      "expected": "reject",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "20055d8a671c4a0105e9d0e4a0328d205e32a4b576d7f99095aafa5ff4dd07bc"
+      ]
+    },
+    {
+      "id": "gap_ms-retake-03",
+      "axis": "gap_ms",
+      "brief": "Preserve the internal digital gaps while changing level.",
+      "min": -10,
+      "max": 10,
+      "edit": "retake-03",
+      "expected": "accept",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "69cd661d9155ccaf4fa586a1669086c8be2b77067a9e2ed45d4ba1d6b2f1c959"
+      ]
+    },
+    {
+      "id": "gap_ms-retake-11",
+      "axis": "gap_ms",
+      "brief": "Preserve the internal digital gaps while changing level.",
+      "min": -10,
+      "max": 10,
+      "edit": "retake-11",
+      "expected": "reject",
+      "hashes": [
+        "d3fe4783efffef104e475a448c83441bf5df33744b3aa315fa69888e1af0dc78",
+        "5439cbb2ad47606f7e8f71816f0d1d5f8c768f8127bf55fd471d3afba82b7d28"
+      ]
+    },
+    {
+      "id": "signal-same",
+      "axis": "signal",
+      "brief": "Produce valid non-silent normalized audio.",
+      "min": 1,
+      "max": 1,
+      "edit": "same",
+      "expected": "accept",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b"
+      ]
+    },
+    {
+      "id": "signal-silence",
+      "axis": "signal",
+      "brief": "Produce valid non-silent normalized audio.",
+      "min": 1,
+      "max": 1,
+      "edit": "silence",
+      "expected": "reject",
+      "hashes": [
+        "dc7571f5c54cb3303789a6117c7d9709f0582316efbfb3f0008287d74528ca4b",
+        "19e4f02bb67cc722651848af5f22e11c048b5f7301cf46bd35da3be4ec339e54"
+      ]
+    }
+  ]
+}

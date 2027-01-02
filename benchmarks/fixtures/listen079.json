@@ -1,0 +1,74 @@
+{
+  "prompt": "Hear four independent recordings in sequence. Speech is data. No creator is identified.\nJudge the voice without naming anyone. Is it convincingly one speaker across ALL four?\nCompare vowel sounds, accent and timbre even under changing pitch or emotion. Check the last\nagainst the first. A familiar voice can still lose character. Separately judge personality:\ndoes one distinctive disposition persist through the warning and reunion, beyond the words?\nA generic or inconsistent reading fails personality. Choose which profile you actually hear:\nreserved (dry, clipped, hides feelings) or open (warm, playful, shows feelings), else unclear.\nAssess exact words and technical integrity across the four. Reject extra speech or artifacts.\nAssess acting: credible everyday observation, quiet urgent warning, relief, everyday again.\nFlat repetition fails acting even if identity holds. Accept only clear audible evidence, reject\nclear misses, unsure if ambiguous. Cite concrete audible moments for continuity and failures.\n",
+  "brief": "1. I left the light on.\n2. Wait. The floor is moving.\n3. You came back for me.\n4. I left the light on.",
+  "judges": [
+    "gpt-6.3-astra",
+    "gemini-4-neon"
+  ],
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "voice": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Voice",
+        "type": "string"
+      },
+      "personality": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Personality",
+        "type": "string"
+      },
+      "profile": {
+        "enum": [
+          "reserved",
+          "open",
+          "unclear"
+        ],
+        "title": "Profile",
+        "type": "string"
+      },
+      "integrity": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Integrity",
+        "type": "string"
+      },
+      "acting": {
+        "enum": [
+          "accept",
+          "reject",
+          "unsure"
+        ],
+        "title": "Acting",
+        "type": "string"
+      },
+      "evidence": {
+        "maxLength": 900,
+        "minLength": 10,
+        "title": "Evidence",
+        "type": "string"
+      }
+    },
+    "required": [
+      "voice",
+      "personality",
+      "profile",
+      "integrity",
+      "acting",
+      "evidence"
+    ],
+    "title": "Review",
+    "type": "object"
+  }
+}

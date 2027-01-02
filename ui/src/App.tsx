@@ -7,6 +7,7 @@ import AppShell from '@/components/AppShell'
 import Landing from '@/pages/Landing'
 import NewProject from '@/pages/NewProject'
 import ProjectHome from '@/pages/ProjectHome'
+import RadioPlay from '@/pages/RadioPlay'
 import ProjectRun from '@/pages/ProjectRun'
 import ProjectRuns from '@/pages/ProjectRuns'
 import RunDetail from '@/pages/RunDetail'
@@ -45,6 +46,7 @@ export default function App() {
                 {/* Project-scoped routes (wrapped in AppShell) */}
                 <Route path="/:projectId" element={<AppShell />}>
                   <Route index element={<ProjectHome />} />
+                  <Route path="radio-play" element={<RadioPlay />} />
 
                   {/* Intent & Mood */}
                   <Route path="intent" element={<IntentMoodPage />} />

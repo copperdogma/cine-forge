@@ -1,0 +1,281 @@
+{
+  "blind_revision": 247,
+  "judges": {
+    "fresh": {
+      "gpt-6.3-astra": {
+        "voice": {
+          "total": 15,
+          "matches": 14,
+          "human_unsure": 1,
+          "model_unsure": 0,
+          "false_accepts": 1,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "personality": {
+          "total": 16,
+          "matches": 13,
+          "human_unsure": 0,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 2,
+          "wrong_profile": 0
+        },
+        "profile": {
+          "total": 15,
+          "matches": 9,
+          "human_unsure": 1,
+          "model_unsure": 3,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 3
+        },
+        "acting": {
+          "total": 14,
+          "matches": 14,
+          "human_unsure": 2,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "integrity": {
+          "total": 16,
+          "matches": 15,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 1,
+          "wrong_profile": 0
+        }
+      },
+      "gemini-4-neon": {
+        "voice": {
+          "total": 15,
+          "matches": 13,
+          "human_unsure": 1,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 1,
+          "wrong_profile": 0
+        },
+        "personality": {
+          "total": 16,
+          "matches": 13,
+          "human_unsure": 0,
+          "model_unsure": 2,
+          "false_accepts": 0,
+          "false_rejects": 1,
+          "wrong_profile": 0
+        },
+        "profile": {
+          "total": 15,
+          "matches": 12,
+          "human_unsure": 1,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 2
+        },
+        "acting": {
+          "total": 14,
+          "matches": 13,
+          "human_unsure": 2,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "integrity": {
+          "total": 16,
+          "matches": 15,
+          "human_unsure": 0,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        }
+      }
+    },
+    "calibration": {
+      "gpt-6.3-astra": {
+        "voice": {
+          "total": 7,
+          "matches": 7,
+          "human_unsure": 1,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "personality": {
+          "total": 7,
+          "matches": 3,
+          "human_unsure": 1,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 4,
+          "wrong_profile": 0
+        },
+        "profile": {
+          "total": 5,
+          "matches": 1,
+          "human_unsure": 3,
+          "model_unsure": 2,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 2
+        },
+        "acting": {
+          "total": 6,
+          "matches": 4,
+          "human_unsure": 2,
+          "model_unsure": 0,
+          "false_accepts": 2,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "integrity": {
+          "total": 8,
+          "matches": 8,
+          "human_unsure": 0,
+          "model_unsure": 0,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        }
+      },
+      "gemini-4-neon": {
+        "voice": {
+          "total": 7,
+          "matches": 6,
+          "human_unsure": 1,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "personality": {
+          "total": 7,
+          "matches": 6,
+          "human_unsure": 1,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "profile": {
+          "total": 5,
+          "matches": 2,
+          "human_unsure": 3,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 2
+        },
+        "acting": {
+          "total": 6,
+          "matches": 3,
+          "human_unsure": 2,
+          "model_unsure": 1,
+          "false_accepts": 2,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        },
+        "integrity": {
+          "total": 8,
+          "matches": 7,
+          "human_unsure": 0,
+          "model_unsure": 1,
+          "false_accepts": 0,
+          "false_rejects": 0,
+          "wrong_profile": 0
+        }
+      }
+    },
+    "actions": {
+      "fresh": {
+        "keep": 12,
+        "try": 2,
+        "reject": 2
+      },
+      "calibration": {
+        "keep": 2,
+        "try": 0,
+        "reject": 6
+      }
+    }
+  },
+  "fresh_models": {
+    "elevenlabs/eleven-v4-turbo": {
+      "keep": 4,
+      "voice_accept": 4,
+      "personality_accept": 4,
+      "fit": 3
+    },
+    "gemini-3.8-flash-tts": {
+      "try": 1,
+      "voice_accept": 3,
+      "personality_accept": 4,
+      "fit": 4,
+      "keep": 2,
+      "reject": 1,
+      "voice_unsure": 1
+    },
+    "elevenlabs/eleven-v4": {
+      "keep": 4,
+      "voice_accept": 4,
+      "personality_accept": 4,
+      "fit": 2
+    },
+    "gemini-3.8-flash-lite-tts": {
+      "keep": 2,
+      "voice_accept": 3,
+      "personality_accept": 4,
+      "fit": 3,
+      "reject": 1,
+      "voice_reject": 1,
+      "try": 1
+    }
+  },
+  "fresh_profiles": {
+    "reserved": {
+      "reserved": 4,
+      "unclear": 1,
+      "open": 3
+    },
+    "open": {
+      "open": 8
+    }
+  },
+  "disputed_prior_personality": {
+    "gpt-6.3-astra": {
+      "uncertain_human": 1,
+      "match": 1,
+      "miss": 4
+    },
+    "gemini-4-neon": {
+      "uncertain_human": 1,
+      "abstain": 1,
+      "match": 4
+    }
+  },
+  "fresh_gate": {
+    "continuity_True": {
+      "keep": 9
+    },
+    "ready_True": {
+      "keep": 8
+    },
+    "continuity_False": {
+      "try": 2,
+      "keep": 3,
+      "reject": 2
+    },
+    "ready_False": {
+      "try": 2,
+      "keep": 4,
+      "reject": 2
+    }
+  }
+}

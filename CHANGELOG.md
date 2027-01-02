@@ -1,5 +1,16 @@
 # Changelog
 
+## [2027-01-02-01] — Cast and direct a table read (Story 199)
+
+### Added
+
+- Audition stock voices or authorized recordings, compare actors in context, choose individual takes and restore earlier pairings. Generated readings include dialogue, sound and direction checks with an optional single retry.
+- Preserve 19 audio evaluation baselines, director feedback and replay instructions.
+
+### Fixed
+
+- Projects with malformed video validation records open with the affected media flagged for review.
+
 ## [2027-01-01-03] — Preserve direction across renders (Story 243)
 
 ### Added

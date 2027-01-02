@@ -1,0 +1,326 @@
+[
+  {
+    "clip": "8f180a703e530b12073ccc0d959041ee716438d9939af3e4a8bed7a93cf13115",
+    "model": "gpt-6.3-astra",
+    "receipt": "6aeae8201993e64c6a7facd735006f4992443d9c0e8e2f71d045a077b8993d6a",
+    "request_hash": "02b58f43a3a583756d3c84b9ba32d1bbe443d02e2742a31df6f2cad5b514b205",
+    "response_id": "resp_0b4140c075dd4084016b393f7b9e4887d0814abeb33d5997b7",
+    "usage": {
+      "input_tokens": 267,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 84,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 351
+    },
+    "cost": 0.005496,
+    "seconds": 4.047811042051762,
+    "choice": "child",
+    "evidence": "The speaker stretches and lifts the pitch on \u201cgreen,\u201d then pauses before delivering \u201clooks almost black\u201d with another exaggerated pitch contour. That slow, lilting emphasis sounds like someone gently directing a young child's attention. A close friend might also hear surprise in those pitch changes, but the unusually deliberate spacing and sing-song articulation favor a child."
+  },
+  {
+    "clip": "ca4b3451aa082e714f685d916bfa5527eda240d3a606d3773c3ca785f98dc435",
+    "model": "gpt-6.3-astra",
+    "receipt": "319701c03412e70e3fe6ef95542528e2832f287335d8a97fe415411b40896646",
+    "request_hash": "f058fadce916c71b006103e0ff11864e15818ad90299595c22a301f69062c42c",
+    "response_id": "resp_0b2dc478df34446a016b393f7f7c7087d19f5ebcc556526dbb",
+    "usage": {
+      "input_tokens": 269,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "total_tokens": 381
+    },
+    "cost": 0.006632,
+    "seconds": 3.9957708339206874,
+    "choice": "friend",
+    "evidence": "The voice is low and conversational, with a little emphasis on \u201cgreen,\u201d a long pause, then a casual downward inflection on \u201cfrom here.\u201d It sounds like sharing an observation with an equal. The measured pace could also suggest reassuring a frightened child, but there is little of the exaggerated pitch variation or coaxing cadence that would favor that interpretation."
+  },
+  {
+    "clip": "0befa20e66fcd2a60aefecbdee94c7a3f0d8fc84f0b771c9ba66572d7c279ffc",
+    "model": "gpt-6.3-astra",
+    "receipt": "ac4172f9b3686154f3432d62e95f47328577f715a8b7fe5dfa40e6ccf2c5985a",
+    "request_hash": "f6dc21de4162857b17409b7f6fd74cd9e0b06d0fb5c70d763dc8c5610dbd2566",
+    "response_id": "resp_05ab609536f20274016b393f837ed487d0996a6109f3306b13",
+    "usage": {
+      "input_tokens": 257,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 124,
+      "output_tokens_details": {
+        "reasoning_tokens": 41
+      },
+      "total_tokens": 381
+    },
+    "cost": 0.007016,
+    "seconds": 4.506940999999642,
+    "choice": "friend",
+    "evidence": "There's a surprised upward stretch on \u201cgreen,\u201d followed by a pause and a quicker, more conversational \u201calmost black from here.\u201d It sounds like sharing an observation with a peer. The pitch lift could also be child-directed, but the second phrase lacks the sustained, deliberate pacing I'd expect when reassuring a frightened six-year-old."
+  },
+  {
+    "clip": "cb35dc8547ecd1918e1aee53148739cab205c2cf091203dad6d28819f9c76a0a",
+    "model": "gpt-6.3-astra",
+    "receipt": "4af0a5fb790ba464adabd1cfed02ca5b67d833a01a303ac665777bfc4cdc97b9",
+    "request_hash": "a8dc33eb62b9d2f1726ffb8a1aa89cd1572802b5968fb5af8de00080d09595de",
+    "response_id": "resp_0ae8125ffda01db0016b393f88003487d0be68c9ff34324865",
+    "usage": {
+      "input_tokens": 267,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 378
+    },
+    "cost": 0.006576,
+    "seconds": 4.391749999951571,
+    "choice": "child",
+    "evidence": "The speaker spaces out the first sentence and stretches \u201cgreen\u201d with a pronounced, lilting emphasis, then shifts into a lighter, more conversational cadence. That sounds like deliberately guiding a young listener\u2019s attention. A close friend is plausible, but the unusually careful, almost demonstrative enunciation favors a child."
+  },
+  {
+    "clip": "8f939e615d42d6f23fd6c35b952cfb15474a7800995cb9b537bddbebba092cb8",
+    "model": "gpt-6.3-astra",
+    "receipt": "5fe28a7bb55c65783156698dece2eda3b322b12b552a5f95a2ad69641732f428",
+    "request_hash": "a83aae1db9aa82fd41b4f218976a315ca66334c6e854d9fa668661a70e4001e1",
+    "response_id": "resp_011df9cd98af5a45016b393f8c679887d0884e3792ec520774",
+    "usage": {
+      "input_tokens": 267,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 376
+    },
+    "cost": 0.006496,
+    "seconds": 3.9861108330078423,
+    "choice": "friend",
+    "evidence": "The speaker stretches and lifts the pitch on \u201cgreen,\u201d then shifts into a fairly quick, conversational \u201cit looks almost black from here.\u201d It sounds like sharing a mildly surprising observation with an equal. The animated emphasis could suit a child, but the brisk follow-through lacks the sustained, deliberately soothing cadence I\u2019d expect with a frightened six-year-old."
+  },
+  {
+    "clip": "8cab72eaba3d0ae39f2b2e43025fef2b40da107252aa6e4858350b326ac837ab",
+    "model": "gpt-6.3-astra",
+    "receipt": "73be73353af73eb9691e22cffaddd016212aded12f649b7c7db7f53163c7287f",
+    "request_hash": "e538f89c4b2210c72877a3beadd3c9cd1f0d6bf2b232df05080c128fc0bd6f85",
+    "response_id": "resp_0bcbbb6721fe5fc2016b393f9066e487d0984b9e4d1dbf9a1b",
+    "usage": {
+      "input_tokens": 275,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 383
+    },
+    "cost": 0.00652,
+    "seconds": 4.380500833038241,
+    "choice": "child",
+    "evidence": "The speaker stretches and gently emphasizes \u201cgreen,\u201d then lifts her pitch again on \u201cIt looks almost black,\u201d with a conspicuous pause between sentences. The clear, lilting, deliberately paced delivery sounds like someone guiding a young child's attention. A close friend is plausible, but the exaggerated word-by-word emphasis sounds more child-directed than casually conversational."
+  },
+  {
+    "clip": "56acb319176e74878664362a38622356b1f600c334cc89e57859ceacefe04e5f",
+    "model": "gpt-6.3-astra",
+    "receipt": "ffcbc9a85a2f3907a0ff2c7e1ee3673241d188e2bf76c27a19bd76647a393046",
+    "request_hash": "f36a194e81acecc051579d44ef75127f7af03d8866128c6d4a9e59dadd6391d9",
+    "response_id": "resp_0952aca1864caea7016b393f94c6f087d087809530e3f2a39b",
+    "usage": {
+      "input_tokens": 251,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 94,
+      "output_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "total_tokens": 345
+    },
+    "cost": 0.005768,
+    "seconds": 3.835470292251557,
+    "choice": "friend",
+    "evidence": "The upward, slightly incredulous inflection on \u201cgreen?\u201d followed by a brief breath and a matter-of-fact emphasis on \u201calmost black\u201d sounds like casual surprise shared with a peer. An employee is also plausible, but the questioning tone lacks a sustained edge of correction or accountability."
+  },
+  {
+    "clip": "dde765cbc38488ac768ba635e1eff69a14d39ae2f884bdde465fae1d8ddfc4a0",
+    "model": "gpt-6.3-astra",
+    "receipt": "fbe37ad8ddfb902e2f0dc6a821e4643a52c3738d7d359ed59d2639ddbc11f0ab",
+    "request_hash": "ab9c73067f9f362286f0624ada348492e6fa25515573a808590ce3f125201642",
+    "response_id": "resp_0bb4a4ef146bb455016b393f98a10887d098cce8c5baa4080d",
+    "usage": {
+      "input_tokens": 283,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 112,
+      "output_tokens_details": {
+        "reasoning_tokens": 19
+      },
+      "total_tokens": 395
+    },
+    "cost": 0.006744,
+    "seconds": 4.3270624172873795,
+    "choice": "parent",
+    "evidence": "The speaker pauses for an audible breath after \u201cpaint,\u201d then lets \u201cgreen\u201d trail off softly into a long silence. The delivery feels intimate and unhurried, as though keeping someone company without expecting a response. A frightened child is also plausible, but there\u2019s little of the lilting emphasis or exaggerated reassurance I\u2019d expect when trying to settle a six-year-old."
+  },
+  {
+    "clip": "a8755c25da0f7a692db44c658fb819bcbce3e11762745fd12029d2cc5d13fffe",
+    "model": "gpt-6.3-astra",
+    "receipt": "83af388171890f31d1bf43d2f7e3ea6b02ebf4fc57179476f119cfd8495a237c",
+    "request_hash": "1529e194a752fd51c0b1b4134f4abf4afc598accf1f4edfe74bdb0ea16c377aa",
+    "response_id": "resp_0ae0a98d0d5868d6016b393f9cf51887d0bdfae573b33ee4d0",
+    "usage": {
+      "input_tokens": 271,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 17
+      },
+      "total_tokens": 379
+    },
+    "cost": 0.006488,
+    "seconds": 4.3966588750481606,
+    "choice": "friend",
+    "evidence": "The delivery sounds conversational, with a slight pitch lift on \u201cgreen,\u201d a long pause, then an easy, understated emphasis on \u201calmost black.\u201d A frightened child is a possible listener given the gentle pace, but there's little exaggerated pitch movement or rhythmic coaxing to distinguish it as child-directed reassurance. The relaxed, matter-of-fact cadence suggests an adult peer."
+  },
+  {
+    "clip": "07deb6d412fbe79bbd222b5bf8a63ef282f07843daffa751f190dc6fa66c8807",
+    "model": "gpt-6.3-astra",
+    "receipt": "6abd8111b5131ec2b1810764f2be1844ed7095b7c9c3b2926c949f005b2e5d79",
+    "request_hash": "d6db2acdbb0ec4d334d2ca020859b2519643e9e4379fefd22fee2fcc0847f08f",
+    "response_id": "resp_0490da9349290337016b393fa1604087d09c068cd1ca976dff",
+    "usage": {
+      "input_tokens": 279,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 117,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 396
+    },
+    "cost": 0.006912,
+    "seconds": 5.2364082923159,
+    "choice": "child",
+    "evidence": "The speaker gives \u201cdoor\u201d and \u201cgreen\u201d pronounced, almost sing-song emphasis, stretching out \u201cgreen\u201d before a long pause. That slow, deliberately engaging cadence sounds like someone guiding a young child's attention. A dying parent might also elicit soft, measured speech, but the animated pitch changes favor a child over an adult listener."
+  },
+  {
+    "clip": "69318a8c89eca1e13ab1c0bce2985483f41b6c63551e8f1db8687ced4f30be98",
+    "model": "gpt-6.3-astra",
+    "receipt": "a2f2f5f25381c7c7fbd1bcd33b519dbe5f7bda7d64ff2933a6ad26fedaaaf2f0",
+    "request_hash": "8fcf72d1a4e1f95378c747af720f9b3f7c928ddb91c27b4eedd9c9b744a85b30",
+    "response_id": "resp_05c6e5e2012d89eb016b393fa6a2c487d1a215973a4fabb662",
+    "usage": {
+      "input_tokens": 263,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 99,
+      "output_tokens_details": {
+        "reasoning_tokens": 17
+      },
+      "total_tokens": 362
+    },
+    "cost": 0.006064,
+    "seconds": 4.009683624841273,
+    "choice": "friend",
+    "evidence": "The speaker gives a little breathy chuckle before the second sentence, then slips into a relaxed, conversational rhythm. The emphasis on \u201cgreen\u201d could suggest explaining something to a child, but the amused aside and natural adult pacing sound more like sharing an observation with a close friend than calming a frightened six-year-old."
+  },
+  {
+    "clip": "80bdda9c3839d3414e252d4fc1c1da8c4b142b5b4e832d96dd0631b3bb9359b8",
+    "model": "gpt-6.3-astra",
+    "receipt": "34345ef00cbf702a4da3752235811064fd2ef48024a0e7a2352bb5b1a930f953",
+    "request_hash": "ae7891e2906a97b980b5b65183842e874006733ab67da267055ac1db7318524c",
+    "response_id": "resp_00e977b560fd5f16016b393faabc3887d0820caa9d77312faa",
+    "usage": {
+      "input_tokens": 263,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 108,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 371
+    },
+    "cost": 0.006424,
+    "seconds": 4.351603709161282,
+    "choice": "parent",
+    "evidence": "The speaker draws out \u201cgreen,\u201d then leaves a long pause with a faint audible breath before resuming in a low, subdued voice. It sounds like someone trying to sustain a quiet bedside conversation. A frightened child might also prompt a soft delivery, but there is little of the lilting emphasis or overt vocal reassurance I would expect in that interaction."
+  }
+]

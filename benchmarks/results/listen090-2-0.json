@@ -1,0 +1,263 @@
+[
+  {
+    "clip": "8604ceada966431da5be5bf5336334e5ef4016df3dab7ee432eee0e177969263",
+    "model": "gpt-6.3-astra",
+    "receipt": "9671c5981afa8e9aa2711cd0c758449cf315eb98ad0daa56709941da587177d6",
+    "request_hash": "ce189190f7d0ad706a993e8c618b2dd779df3141a1aab02c82f75101eb47c441",
+    "response_id": "resp_000d2c0883d0e055016b39418c162087d0add6de2eff8cb5fb",
+    "usage": {
+      "input_tokens": 343,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 124,
+      "output_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "total_tokens": 467
+    },
+    "cost": 0.007704,
+    "seconds": 4.604099958669394,
+    "words": "reject",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "There\u2019s a quick repeated \u201cit-it\u201d before \u201cstops,\u201d rather than the single scripted \u201cIt.\u201d The recording sounds clear, with no obvious clipping, dropouts or distortion. The delivery is very hurried, running straight from \u201cseven\u201d into the restart and rushing through \u201cthree stations along the way.\u201d There\u2019s almost no breathing room for the overwhelmed passenger to absorb the information."
+  },
+  {
+    "clip": "e37ec15e0e685d63d8e820234a92daa99d2c778429e672fd0d1a7e909b600a83",
+    "model": "gpt-6.3-astra",
+    "receipt": "fa3c2332318e7b8c044d716dd41f4e5774be6a6bd9a8f0cce2170de3f9160a99",
+    "request_hash": "37e640676f8a820f09c93ae66991b4c6f79fc84ddb4904d3120e72118701a15d",
+    "response_id": "resp_0eb89b47528cb088016b3941904f7487d0bf604de9b0a08803",
+    "usage": {
+      "input_tokens": 357,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 111,
+      "output_tokens_details": {
+        "reasoning_tokens": 15
+      },
+      "total_tokens": 468
+    },
+    "cost": 0.007296,
+    "seconds": 4.399288417305797,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The two sentences are spoken exactly once as scripted. The audio is clear, with no audible clipping, dropouts or glitches. The first sentence has a tentative, subdued quality, followed by a beat of hesitation. The voice brightens and opens up on \u201cI can see it from here,\u201d conveying a believable, understated sense of relief."
+  },
+  {
+    "clip": "e80201ee6fb855b4c34dcb414960da69231ff6b779d04adac340471b5952ad05",
+    "model": "gpt-6.3-astra",
+    "receipt": "509c00658506b5f86d30b3d25ed09349bc4f3d078319c37d1da718a73f02e24b",
+    "request_hash": "c1c115d1a959ed119dcebd88a0d7cc0148838704495455a3f760fc6666d799ec",
+    "response_id": "resp_05e239551918bb3f016b394194b12087d08dd2ea851f98b866",
+    "usage": {
+      "input_tokens": 403,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 524
+    },
+    "cost": 0.008064,
+    "seconds": 4.060050707776099,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The full script is spoken once, with no extra words or audible cues. There is a noticeable hesitation after \u201cThe,\u201d then a quicker, conversational run through \u201cenvelope was on the floor when I came in.\u201d The pause before \u201cI\u201d and slight catch in the timing before \u201cput it on your desk\u201d suggest nervousness beneath an otherwise matter-of-fact delivery. The recording sounds clear, with no obvious clipping, dropouts, distortion or cut-off words."
+  },
+  {
+    "clip": "9b6be1da76b73fe0a3011237f9d731c65e27482f1b51c36ff468f88967ba9cde",
+    "model": "gpt-6.3-astra",
+    "receipt": "5df7e8c7f491e7b7bfecc4a349248067a4b0d0c0a1e9f10dc93ad22680f9c4dc",
+    "request_hash": "83550c0cb224f322a8d28ad1af12945cedd956e93f4c6df0cb97794c1b5d64b2",
+    "response_id": "resp_01f870a5516016c2016b394198bbe887d18ec4c3933c9b19b8",
+    "usage": {
+      "input_tokens": 368,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 95,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 463
+    },
+    "cost": 0.006744,
+    "seconds": 3.2274189167656004,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear and intact, with no audible clipping, dropouts or glitches. The pointed stress on \u201cmoved\u201d and \u201cFriday,\u201d the pause with an audible breath, and the lower, restrained \u201cIt's still in the same room\u201d convey frustration without taking it out on the colleague."
+  },
+  {
+    "clip": "2ca44ee9f31e1afabde6cbe9779e954f21e7f17408ca50fea0e8949d9db7cdb7",
+    "model": "gpt-6.3-astra",
+    "receipt": "f27ad0bfff9c78ef724867df6b7db990612b38b7ee7394f159cc885c1d58ea55",
+    "request_hash": "0a13253436c89cd4c4d195117ff0e5713286725138be0b75256dac7e71bc452a",
+    "response_id": "resp_00ed28c9a1d597e4016b39419c017087d08b96f49d1ea88f37",
+    "usage": {
+      "input_tokens": 435,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "reasoning_tokens": 52
+      },
+      "total_tokens": 598
+    },
+    "cost": 0.01,
+    "seconds": 5.224692874588072,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "Both sentences are spoken once as scripted, with no audible additions or omissions. The recording is clear and continuous, with intact word endings and no obvious glitches. The voice is very measured and restrained, with a quiet pause after \u201ctable\u201d and a slight lingering on \u201clake\u201d before finishing \u201cis on top.\u201d The emotion is subtle, but the careful pacing and subdued tone could reasonably convey someone holding herself together."
+  },
+  {
+    "clip": "38db037f4b1f3a4a1f8178c0463a364db11165439ea3da318b343ff907915a58",
+    "model": "gpt-6.3-astra",
+    "receipt": "028d0f13be388a0645cc9b8eff69cd2a25615c545714bb9a643d4798042e090c",
+    "request_hash": "8a3ba5416aa949d253c6d5a72405e9348f6a5f06793b1ce9cdd0c3b168f59d0a",
+    "response_id": "resp_038c7c508e402567016b3941a1369887d28adf7529ccb89625",
+    "usage": {
+      "input_tokens": 363,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 102,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 465
+    },
+    "cost": 0.006984,
+    "seconds": 4.18286162475124,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with a clean pause after \u201ccame in\u201d and an audible end to \u201cdesk.\u201d No obvious recording artifacts. The conversational tone and slightly hurried, closely spaced words, followed by that brief pause and a firm finish on \u201cyour desk,\u201d plausibly suggest someone trying to sound casual while a little tense."
+  },
+  {
+    "clip": "5e8772b8ea2fc81fd08f52be383d637a041061a9c3c78bebb9d36d9f072fe65a",
+    "model": "gpt-6.3-astra",
+    "receipt": "7848ca52dbe045b50273b9f3ffbf26515f0b6843170da7b1c296dca178164709",
+    "request_hash": "f70e712dc563965bd6f357a4623d3c695f60b04aaa6ef21d10b1934af1fddc5e",
+    "response_id": "resp_03206716844ec166016b3941a5652c87d0bad85ba926f9a1e5",
+    "usage": {
+      "input_tokens": 382,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 122,
+      "output_tokens_details": {
+        "reasoning_tokens": 15
+      },
+      "total_tokens": 504
+    },
+    "cost": 0.007936,
+    "seconds": 4.10607283283025,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "reject",
+    "evidence": "The line is spoken exactly as scripted, once. The recording is clear, with a natural audible breath between sentences and no obvious technical faults. The delivery is subdued and matter-of-fact, with a downward inflection on \u201clist\u201d and \u201cbottom\u201d and little lift or warmth in \u201cYour name\u201d or \u201cthird one.\u201d It sounds more like giving directions than sharing genuinely delightful news."
+  },
+  {
+    "clip": "cf25f04e6f766c3f3f40c0b1aa188adbf6697a61e1e9b84367760b07d91b9539",
+    "model": "gpt-6.3-astra",
+    "receipt": "870b081b355f566cce8d02d1635cc97e0f972a433718942ca89429773df8c515",
+    "request_hash": "1018c411814782d7aaf76169301245e8f8caac2717cf6e18c423e7b29b5342b3",
+    "response_id": "resp_0cc785ff3ce4c487016b3941a9832087d0b082be0e69cb1b96",
+    "usage": {
+      "input_tokens": 360,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 104,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 464
+    },
+    "cost": 0.00704,
+    "seconds": 3.305630165617913,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with no audible clipping, dropouts or glitches. There's a pronounced, exasperated pitch lift and emphasis on \u201cFriday!\u201d followed by a brief pause and a quieter, more measured \u201cIt's still in the same room.\u201d That contrast plausibly conveys frustration with the change while keeping it in check with the colleague."
+  },
+  {
+    "clip": "22a0b2ff67e162db846334b77ec3d4750f369b0572aa6512f4905da64c42a704",
+    "model": "gpt-6.3-astra",
+    "receipt": "47f68489afcf55fa012de62ae0a92fa5cc06d1ffc129c4b38c9eaced14247bbc",
+    "request_hash": "de2159cfd7225d0da7552a3a4aa6bbe722d169adf260165b10d7b432d1bdf9bb",
+    "response_id": "resp_047d17d7217f277b016b3941acd4c087d29189df930043ec7b",
+    "usage": {
+      "input_tokens": 361,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 115,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 476
+    },
+    "cost": 0.007488,
+    "seconds": 3.7885824171826243,
+    "words": "accept",
+    "technical": "accept",
+    "plausible": "accept",
+    "evidence": "The speaker says both sentences exactly once as scripted. The voice is clear throughout, with no audible clipping, dropouts or glitches. The first sentence is quiet and tentative, with a slight lift on \u2018light\u2019 and a breathy finish to \u2018upstairs.\u2019 There's a pronounced pause and audible intake of breath, then a warmer, more assured \u2018I can see it from here.\u2019 The release of breath and change in tone convey understated relief."
+  }
+]

@@ -1,0 +1,399 @@
+{
+  "roster": [
+    [
+      "elevenlabs/eleven-v4",
+      "sarah"
+    ],
+    [
+      "elevenlabs/eleven-v4",
+      "george"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "sarah"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "george"
+    ],
+    [
+      "gemini-3.8-flash-tts",
+      "Kore"
+    ],
+    [
+      "gemini-3.8-flash-tts",
+      "Puck"
+    ]
+  ],
+  "lines": [
+    "There's a blue car by the gate. I can see two people in the front and someone getting out of the back.",
+    "I spoke to Morgan this morning. They're going to leave the envelope at the front desk for us to collect on Friday.",
+    "The boat is coming around the point. If you stand over here you can see the name on the side."
+  ],
+  "labels": {
+    "warm": "Warm",
+    "delighted": "Delighted",
+    "surprised": "Surprised",
+    "relieved": "Relieved",
+    "amused": "Amused",
+    "sarcastic": "Sarcastic",
+    "aloof": "Aloof",
+    "bored": "Bored",
+    "irritated": "Irritated",
+    "angry": "Angry",
+    "nervous": "Nervous",
+    "afraid": "Afraid",
+    "sad": "Sad",
+    "disappointed": "Disappointed",
+    "other": "Something else",
+    "flat": "No discernible emotion",
+    "unclear": "Unclear"
+  },
+  "emotions": {
+    "delighted": [
+      "strong",
+      "bursting with joy, laughing with delight"
+    ],
+    "afraid": [
+      "strong",
+      "terrified, shaking with fear, struggling to breathe"
+    ],
+    "angry": [
+      "strong",
+      "furious, voice rising with anger"
+    ],
+    "sad": [
+      "strong",
+      "heartbroken, almost crying"
+    ],
+    "bored": [
+      "moderate",
+      "bored and distracted, going through the motions"
+    ],
+    "nervous": [
+      "subtle",
+      "outwardly casual with a faint nervous hesitation"
+    ]
+  },
+  "scenes": {
+    "radio": [
+      "I'm still here. Put your hand on the wall and follow it all the way down to the stairs. I'll meet you at the bottom.",
+      "You're guiding your child out of a smoky building by phone.",
+      "Steady the child with quiet, clear instructions. Let your own fear slip out briefly on the last promise.",
+      "softly reassuring a child, clear and calm",
+      "strained promise, faint tremor"
+    ],
+    "result": [
+      "They read the list twice. When they got to the last page I started putting my coat on. Then they called my name.",
+      "You're telling your sister how you won a place in the orchestra.",
+      "Start resigned to losing. Pause before the last sentence and let the joy burst through.",
+      "resigned, quietly disappointed",
+      "pause, sudden delighted disbelief"
+    ],
+    "cover": [
+      "The meeting went very well. We spent forty minutes deciding where to sit. Next week we might even get around to opening the folder.",
+      "You and an exhausted colleague are sharing a private joke after an endless meeting.",
+      "Play it completely straight and conversational. Let the words carry the joke without a wink or punchline emphasis.",
+      "low key, conversational, sincere deadpan",
+      ""
+    ]
+  },
+  "pairs": [
+    [
+      [
+        "The north entrance is open now. Leave your bikes by the fence and come through in pairs.",
+        "matter of fact"
+      ],
+      [
+        "I looked down and the entire floor was gone. I could see the river right between my feet.",
+        "shaken, breathless"
+      ]
+    ],
+    [
+      [
+        "Hold still for a second. You've got a little bit of paint just under your ear.",
+        "gentle, affectionate"
+      ],
+      [
+        "I gave you the address three times. How am I supposed to get across town in ten minutes?",
+        "frustrated, impatient"
+      ]
+    ],
+    [
+      [
+        "We can try the other path after lunch. It should be dry enough by then.",
+        "quiet, reflective"
+      ],
+      [
+        "I got the part! They're flying me out on Sunday and we start rehearsing first thing Monday morning.",
+        "ecstatic"
+      ]
+    ]
+  ],
+  "order": [
+    [
+      4,
+      "cover"
+    ],
+    [
+      2,
+      "return"
+    ],
+    [
+      0,
+      "return"
+    ],
+    [
+      0,
+      "delighted"
+    ],
+    [
+      4,
+      "delighted"
+    ],
+    [
+      4,
+      "return"
+    ],
+    [
+      4,
+      "radio"
+    ],
+    [
+      2,
+      "bored"
+    ],
+    [
+      1,
+      "delighted"
+    ],
+    [
+      0,
+      "result"
+    ],
+    [
+      0,
+      "afraid"
+    ],
+    [
+      5,
+      "afraid"
+    ],
+    [
+      5,
+      "nervous"
+    ],
+    [
+      1,
+      "angry"
+    ],
+    [
+      1,
+      "cover"
+    ],
+    [
+      3,
+      "nervous"
+    ],
+    [
+      4,
+      "bored"
+    ],
+    [
+      1,
+      "bored"
+    ],
+    [
+      3,
+      "sad"
+    ],
+    [
+      1,
+      "nervous"
+    ],
+    [
+      5,
+      "delighted"
+    ],
+    [
+      2,
+      "angry"
+    ],
+    [
+      5,
+      "sad"
+    ],
+    [
+      4,
+      "angry"
+    ],
+    [
+      3,
+      "opening"
+    ],
+    [
+      2,
+      "cover"
+    ],
+    [
+      3,
+      "cover"
+    ],
+    [
+      3,
+      "angry"
+    ],
+    [
+      4,
+      "sad"
+    ],
+    [
+      2,
+      "sad"
+    ],
+    [
+      5,
+      "angry"
+    ],
+    [
+      2,
+      "afraid"
+    ],
+    [
+      0,
+      "angry"
+    ],
+    [
+      3,
+      "radio"
+    ],
+    [
+      3,
+      "afraid"
+    ],
+    [
+      4,
+      "opening"
+    ],
+    [
+      1,
+      "opening"
+    ],
+    [
+      3,
+      "return"
+    ],
+    [
+      3,
+      "result"
+    ],
+    [
+      5,
+      "radio"
+    ],
+    [
+      2,
+      "nervous"
+    ],
+    [
+      5,
+      "opening"
+    ],
+    [
+      0,
+      "opening"
+    ],
+    [
+      5,
+      "cover"
+    ],
+    [
+      0,
+      "radio"
+    ],
+    [
+      5,
+      "result"
+    ],
+    [
+      4,
+      "afraid"
+    ],
+    [
+      2,
+      "radio"
+    ],
+    [
+      0,
+      "nervous"
+    ],
+    [
+      0,
+      "bored"
+    ],
+    [
+      3,
+      "delighted"
+    ],
+    [
+      2,
+      "delighted"
+    ],
+    [
+      2,
+      "result"
+    ],
+    [
+      1,
+      "return"
+    ],
+    [
+      1,
+      "sad"
+    ],
+    [
+      0,
+      "sad"
+    ],
+    [
+      4,
+      "nervous"
+    ],
+    [
+      0,
+      "cover"
+    ],
+    [
+      5,
+      "bored"
+    ],
+    [
+      3,
+      "bored"
+    ],
+    [
+      1,
+      "result"
+    ],
+    [
+      1,
+      "radio"
+    ],
+    [
+      1,
+      "afraid"
+    ],
+    [
+      5,
+      "return"
+    ],
+    [
+      2,
+      "opening"
+    ],
+    [
+      4,
+      "result"
+    ]
+  ]
+}

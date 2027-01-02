@@ -1,0 +1,34 @@
+{
+  "revision": 82,
+  "phase": "blind",
+  "source_sha256": "13e1001668cc15986efe2647491bff9e26c94087cded843c3e86a5aac1e840e4",
+  "cases": {
+    "18f6c07d10dafa4f14775c3c92cc33097e77c38562b300a44e636af541ec7701": "accept",
+    "2ca44ee9f31e1afabde6cbe9779e954f21e7f17408ca50fea0e8949d9db7cdb7": "reject",
+    "6445bb9cf67abe027c1b5d4c546b82a9bcb966c25b5664222bbd0f81c3f4e437": "unsure",
+    "72e8428c4108e10c0ce9eb0102bbd13dc580f5dc276848d598b802fa1dcd1e7a": "reject",
+    "7753ab25faf8da95433174e27eea501ceedb021e941429ebde086deb8490fe50": "reject",
+    "cbf42e347f925aada1f277c285db79a54a642882ec517855de0811b17af07991": "accept",
+    "cf25f04e6f766c3f3f40c0b1aa188adbf6697a61e1e9b84367760b07d91b9539": "reject",
+    "de443e2b098888355e60c6e6a8077ba153eedd152f0caba3e90677042a1467ac": "unsure",
+    "e80201ee6fb855b4c34dcb414960da69231ff6b779d04adac340471b5952ad05": "accept"
+  },
+  "scores": {
+    "Astra": {
+      "total": 7,
+      "matches": 4,
+      "human_unsure": 2,
+      "model_unsure": 0,
+      "false_accepts": 3,
+      "false_rejects": 0
+    },
+    "Neon": {
+      "total": 7,
+      "matches": 5,
+      "human_unsure": 2,
+      "model_unsure": 0,
+      "false_accepts": 1,
+      "false_rejects": 1
+    }
+  }
+}

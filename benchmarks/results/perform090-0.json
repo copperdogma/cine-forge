@@ -1,0 +1,641 @@
+[
+  {
+    "scene": 1,
+    "voice": "Charon",
+    "line": "They moved the meeting to Friday. It's still in the same room.",
+    "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+    "direction": "Let your frustration show while keeping your temper in check.",
+    "tier": "variation",
+    "cue": "Tired dry exasperation. Hold the irritation in your jaw, letting it out on Friday.",
+    "file": "benchmarks/fixtures/perform090/engine1-variation.wav",
+    "sha256": "b04cbb3c2aa4ff7ef8c8111ebd56bd2beee37a067bea4c6063444f672645c639",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They moved the meeting to Friday. It's still in the same room.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Tired dry exasperation. Hold the irritation in your jaw, letting it out on Friday."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "5c36cf284876423aac734559a5e5da59110f425c5af109bc527b9d1bb1cdd0be",
+      "usage": {
+        "total_tokens": 125,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 108,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 108
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001961,
+      "seconds": 2.929705792106688,
+      "raw_hash": "aa8a34ead6ae7188aba6facc9086f6ec477c2b702aa450c824163247a4cd1be5"
+    }
+  },
+  {
+    "scene": 3,
+    "voice": "Kore",
+    "line": "I put the photos on the table. The one from the lake is on top.",
+    "context": "You're going through your late partner's things with a close friend.",
+    "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+    "tier": "variation",
+    "cue": "Composed but grieving. Let your breath catch ever so slightly on the lake memory.",
+    "file": "benchmarks/fixtures/perform090/engine3-variation.wav",
+    "sha256": "dd12fd8d851dbde42eb1d748613ea22eb1000474715c1c1a25ac9da7ba322f46",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "I put the photos on the table. The one from the lake is on top.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Composed but grieving. Let your breath catch ever so slightly on the lake memory."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "d3545d9392367d6025a90493f2004009bce00079ace58c0df266553b43bb4538",
+      "usage": {
+        "total_tokens": 156,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 138,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 138
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002502,
+      "seconds": 3.625228791963309,
+      "raw_hash": "1584a084cdcd6c9d2814c43b0327a1125539c87e2b79fc4366ee1782c1efbe6e"
+    }
+  },
+  {
+    "scene": 6,
+    "voice": "Kore",
+    "line": "The train leaves at seven. It stops at three stations along the way.",
+    "context": "You're briefing a passenger who is already overwhelmed.",
+    "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+    "tier": "contrast",
+    "cue": "Frantic panic. Race through the words in a trembling, breathless voice.",
+    "file": "benchmarks/fixtures/perform090/engine6-contrast.wav",
+    "sha256": "2e80e69d4fc87259a75a2ab4690ed21cbcc788c4ffc3b11e2257b53eb79ef709",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The train leaves at seven. It stops at three stations along the way.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Frantic panic. Race through the words in a trembling, breathless voice."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "0588f43845578c70e66acc02983e7c9a62865d4448fb4a4f85cbd545d24ae4aa",
+      "usage": {
+        "total_tokens": 105,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 89,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 89
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001618,
+      "seconds": 2.8979841670952737,
+      "raw_hash": "7da02d78fb23262bd1f678702e626a0cc3306070c3787461b736005702912590"
+    }
+  },
+  {
+    "scene": 0,
+    "voice": "Kore",
+    "line": "The key is in the top drawer. There's a spare in the box beside it.",
+    "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+    "direction": "Make them feel welcome. There should be real warmth in the offer.",
+    "tier": "variation",
+    "cue": "Quiet, practical kindness with a little smile, as though this is no trouble at all.",
+    "file": "benchmarks/fixtures/perform090/engine0-variation.wav",
+    "sha256": "eb628a79981217d13cdc9c85bea47de956525c730b6c19eabc82e6eb306615c9",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The key is in the top drawer. There's a spare in the box beside it.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Quiet, practical kindness with a little smile, as though this is no trouble at all."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "37a20c0d8f6299c3f23e1437c2562c0836c6c03ad4d3414c4cf89cb30038df68",
+      "usage": {
+        "total_tokens": 126,
+        "total_input_tokens": 20,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 20
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 106,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 106
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 20
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001928,
+      "seconds": 3.2705896249972284,
+      "raw_hash": "a37f12889b776a19aa04fcc06d7ce3a966260cad9710abc62cb5d896e8ea9138"
+    }
+  },
+  {
+    "scene": 6,
+    "voice": "Kore",
+    "line": "The train leaves at seven. It stops at three stations along the way.",
+    "context": "You're briefing a passenger who is already overwhelmed.",
+    "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+    "tier": "variation",
+    "cue": "Measured and gently confident. Leave a comfortable pause and make each detail clear.",
+    "file": "benchmarks/fixtures/perform090/engine6-variation.wav",
+    "sha256": "cbf42e347f925aada1f277c285db79a54a642882ec517855de0811b17af07991",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The train leaves at seven. It stops at three stations along the way.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Measured and gently confident. Leave a comfortable pause and make each detail clear."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "398a43bab2edf8a7802ca5eb696a1e1b828a9010682b0ea5a5c489aaea0ad85c",
+      "usage": {
+        "total_tokens": 157,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 141,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 141
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002554,
+      "seconds": 3.400222708005458,
+      "raw_hash": "04940cd0c6b542447e39426917d2cab0e4dfc6c5995918e97d73700d1fae59e7"
+    }
+  },
+  {
+    "scene": 8,
+    "voice": "Aoede",
+    "line": "They finished the work this morning. The front door opens the other way now.",
+    "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+    "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+    "tier": "boundary",
+    "cue": "Openly laughing at the absurdity, barely able to get the second thought out.",
+    "file": "benchmarks/fixtures/perform090/engine8-boundary.wav",
+    "sha256": "d94bb62bbf5afc7facdbf982d11ae3c1b672c47f30f212363030e7efc75ff3f2",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They finished the work this morning. The front door opens the other way now.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Openly laughing at the absurdity, barely able to get the second thought out."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "738ac5ac3f210bfe6d181c0ab830d5a377ad0611fdaa69b43429a9a91c99317f",
+      "usage": {
+        "total_tokens": 154,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 137,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 137
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002483,
+      "seconds": 3.3726300420239568,
+      "raw_hash": "69992d9dd275363948a5a3f36a4ff10e06ab563d7152044484f62ec0ae3954ee"
+    }
+  },
+  {
+    "scene": 7,
+    "voice": "Charon",
+    "line": "The envelope was on the floor when I came in. I put it on your desk.",
+    "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+    "direction": "Try to sound casual, but let a little nervousness slip through.",
+    "tier": "boundary",
+    "cue": "Visibly rattled in your voice, shaky and apologetic throughout, struggling to stay composed.",
+    "file": "benchmarks/fixtures/perform090/engine7-boundary.wav",
+    "sha256": "52f54320ecdc74bb5aae7a402aae690f859019eb51728bbf7ff75388c60ecbb2",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The envelope was on the floor when I came in. I put it on your desk.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Visibly rattled in your voice, shaky and apologetic throughout, struggling to stay composed."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "0e458c42e231acd8851a1361b740eea93567b20e8c032c0825db3d03e00e06b6",
+      "usage": {
+        "total_tokens": 190,
+        "total_input_tokens": 19,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 19
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 171,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 171
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 19
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.003097,
+      "seconds": 3.278065958060324,
+      "raw_hash": "ddd917449036e84aa9a70a2423074344f2bcb58754e6f4c8f56b9e5124c88c0e"
+    }
+  },
+  {
+    "scene": 5,
+    "voice": "Aoede",
+    "line": "Your name is on the list. It's the third one from the bottom.",
+    "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+    "direction": "Let them hear that you're genuinely delighted for them.",
+    "tier": "boundary",
+    "cue": "Pleasant and cordial, like a polite receptionist giving directions.",
+    "file": "benchmarks/fixtures/perform090/engine5-boundary.wav",
+    "sha256": "72e8428c4108e10c0ce9eb0102bbd13dc580f5dc276848d598b802fa1dcd1e7a",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Your name is on the list. It's the third one from the bottom.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Pleasant and cordial, like a polite receptionist giving directions."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "a17cb8d1c0f3ff924fe729a2e30e7602d330dfbc1cb0d5445469fb2813b0721f",
+      "usage": {
+        "total_tokens": 99,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 81,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 81
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001476,
+      "seconds": 2.5462255417369306,
+      "raw_hash": "efe3690f08984367c2f0941a968718bbde4244959b7eb4664ed5e956dee3a397"
+    }
+  },
+  {
+    "scene": 8,
+    "voice": "Aoede",
+    "line": "They finished the work this morning. The front door opens the other way now.",
+    "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+    "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+    "tier": "contrast",
+    "cue": "Deeply solemn and mournful, voice heavy with genuine sorrow, no humor at all.",
+    "file": "benchmarks/fixtures/perform090/engine8-contrast.wav",
+    "sha256": "7753ab25faf8da95433174e27eea501ceedb021e941429ebde086deb8490fe50",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They finished the work this morning. The front door opens the other way now.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Deeply solemn and mournful, voice heavy with genuine sorrow, no humor at all."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "e6ec0cf915783e206dc4776f0e87fa4fdeb82861b8cb5a6c8600411f69d157a6",
+      "usage": {
+        "total_tokens": 156,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 139,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 139
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002519,
+      "seconds": 3.2957606655545533,
+      "raw_hash": "c86ac8dfae4a095550575543a08081529a7f6540329e4289909cfa86e9eae84b"
+    }
+  }
+]

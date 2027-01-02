@@ -28,6 +28,7 @@ baseline methodology package already exists. It is separate from
    - relevant methodology category (`docs/methodology/state.yaml` or generated
      dashboard view)
    - linked ADRs / design docs
+   - For audio and acting tasks, read [Designing voice performance evals](../evals/voice-performance.md) before writing scripts or scoring rubrics.
 
 2. `[judgment]` Classify the eval.
    - `quality` vs `compromise`

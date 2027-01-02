@@ -1,0 +1,493 @@
+{
+  "panel": "4e336f3d0822d0c5eef965e7fa93c056baa67885ec613fb1033f614af472e17d",
+  "results": [
+    {
+      "id": "take-01",
+      "model": "gemini-4-neon",
+      "receipt": "0620a90c8805b63f0ec36a5468e6095da6b229a402ab916d8f52dada8bff223a",
+      "request_hash": "29e735d2a8ee65bf501c55106320b141d3397d2c8a99724a9224115b64267232",
+      "response_id": "mjM4a6C2FY2f2OMP8KLGkQs",
+      "usage": {
+        "promptTokenCount": 571,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 1798,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 405
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 1174,
+        "serviceTier": "standard"
+      },
+      "cost": 0.020118,
+      "seconds": 11.21659812470898,
+      "decision": "reject",
+      "evidence": "The second recording has a huskier vocal texture and stronger rhoticity on 'alarm' compared to the brighter, crisper articulation in the first."
+    },
+    {
+      "id": "take-01",
+      "model": "gpt-6.3-astra",
+      "receipt": "90cf9bdf89c799a1eba368678c670577f97cc6c03f373fe723b88419a288927d",
+      "request_hash": "43d7630898e5c8f0110c1461709cc6965868c804e925a0712a6833d6dbf5c8df",
+      "response_id": "resp_01c901b1356dab54016b3833a6515c87d2a55bb755714bde5e",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 70,
+        "output_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "total_tokens": 401
+      },
+      "cost": 0.005448,
+      "seconds": 3.679457124788314,
+      "decision": "accept",
+      "evidence": "The second is breathier, but the vowel shapes in \u201clike,\u201d \u201cnew,\u201d and \u201calarm clock\u201d and the underlying voice texture sound consistent."
+    },
+    {
+      "id": "take-06",
+      "model": "gpt-6.3-astra",
+      "receipt": "c3083afecd82ee765bccf9f2f58f12b7b233869c83b29d147ec9d130f25d4d56",
+      "request_hash": "968a87c75c3ee0435de8835fc52bd183059f2801e6c92022147fd606566bbc42",
+      "response_id": "resp_03d5addbee35f6e7016b3833a909e087d0893a95ef026cab3f",
+      "usage": {
+        "input_tokens": 332,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 83,
+        "output_tokens_details": {
+          "reasoning_tokens": 37
+        },
+        "total_tokens": 415
+      },
+      "cost": 0.005976,
+      "seconds": 3.492214874830097,
+      "decision": "reject",
+      "evidence": "The second voice has a brighter, more nasal ring and a wider vowel in \u201cabout\u201d than the softer, more muted first voice."
+    },
+    {
+      "id": "take-06",
+      "model": "gemini-4-neon",
+      "receipt": "b10a44ee3e9f5efa7fd104777891c3ad239be32237a27192c8adfd021b938e18",
+      "request_hash": "fdd691b5e84fdec14eae2f6ec377fbdaa54c058b29be0945cefb5c4f8d0edb2f",
+      "response_id": "rDM4a5mEMZOq0PEP3LrwoAk",
+      "usage": {
+        "promptTokenCount": 572,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 1802,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 404
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 168
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 67
+          }
+        ],
+        "thoughtsTokenCount": 1163,
+        "serviceTier": "standard"
+      },
+      "cost": 0.020166,
+      "seconds": 11.359276124741882,
+      "decision": "reject",
+      "evidence": "The second recording has a fuller, warmer vocal resonance and heavier timbre on 'I wonder' and 'about' compared to the lighter, slightly breathier voice texture in the first recording."
+    },
+    {
+      "id": "take-08",
+      "model": "gemini-4-neon",
+      "receipt": "cc5a796f1b100cb098d4a4e9f43573d44eed40032bd0c92741ab79a5aaf89465",
+      "request_hash": "2bf00aae10f2d8c54ef680787af5c543cbd3d6b25c87758255cc462c2a61bcf7",
+      "response_id": "uDM4a-_sCp_j0PEPgN2boQ0",
+      "usage": {
+        "promptTokenCount": 582,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 1326,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 405
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 177
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "thoughtsTokenCount": 685,
+        "serviceTier": "standard"
+      },
+      "cost": 0.012906,
+      "seconds": 8.106973374728113,
+      "decision": "reject",
+      "evidence": "The first recording has a fuller, warmer resonance and relaxed articulation, while the second has a noticeably thinner, sharper vocal texture and brighter formant quality beyond the change in pitch and energy."
+    },
+    {
+      "id": "take-08",
+      "model": "gpt-6.3-astra",
+      "receipt": "b2f7b66302ffcbaf7104419e4ca27216b8fcbcc5a0bf20585cfe7e0fd92b98cd",
+      "request_hash": "d19c1e10ac17d5749443729347d66c87a72e140fa54a2d061e2d51a23e4f7de0",
+      "response_id": "resp_00cabe78c7f29326016b3833c05f2c87d0abc992d62279249b",
+      "usage": {
+        "input_tokens": 333,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 69,
+        "output_tokens_details": {
+          "reasoning_tokens": 20
+        },
+        "total_tokens": 402
+      },
+      "cost": 0.005424,
+      "seconds": 3.3986059580929577,
+      "decision": "accept",
+      "evidence": "Both have the same stretched vowels in \u201cairplane\u201d and \u201calmost\u201d and a similar airy texture, despite the higher, more animated second delivery."
+    },
+    {
+      "id": "take-11",
+      "model": "gpt-6.3-astra",
+      "receipt": "bf19bf1bf74069bbaa090aab619d4a914b478b7c20ea641854a8dead98934a42",
+      "request_hash": "fe34a85bab2c6c6c4b1ca5dea059691a2b2a7f31fe88db418f0ff678cf051509",
+      "response_id": "resp_090b865683398e48016b3833c3825887d18e06ba3d869eba8e",
+      "usage": {
+        "input_tokens": 331,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 26
+        },
+        "total_tokens": 403
+      },
+      "cost": 0.005528,
+      "seconds": 3.173710917122662,
+      "decision": "accept",
+      "evidence": "Both have a similar slightly nasal ring and matching vowel shapes in \u201cdoctor\u2019s appointment,\u201d despite the second\u2019s brighter, breathier delivery."
+    },
+    {
+      "id": "take-11",
+      "model": "gemini-4-neon",
+      "receipt": "1d74b0933cc7467b0709f73d0f43e75b0c35e9b9a538b1ee8962e3b11bd8c64d",
+      "request_hash": "a573b22ee9e6330faf2fa743df281db238599e4472e53acecebe162032fb01aa",
+      "response_id": "xjM4a-eJNoGNm9cP9KyXmQw",
+      "usage": {
+        "promptTokenCount": 573,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 1240,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 407
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "thoughtsTokenCount": 608,
+        "serviceTier": "standard"
+      },
+      "cost": 0.011724,
+      "seconds": 6.251057332847267,
+      "decision": "reject",
+      "evidence": "Beyond the higher pitch and excited delivery, the second clip has a noticeably brighter, thinner vocal texture and sharper vowel articulation on doctor's appointment."
+    },
+    {
+      "id": "take-15",
+      "model": "gemini-4-neon",
+      "receipt": "5ae9752a8de75e36db2bcdac0876ca4566ba3bc7fea1bbfaefdbb640f7967d8a",
+      "request_hash": "f05f17efc7a80db066fc9bec01db54846bbfc1b5d24b123219f36792516f1994",
+      "response_id": "zTM4a8LtCJzV0PEPvqe7yQo",
+      "usage": {
+        "promptTokenCount": 580,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 882,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 404
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 176
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 249,
+        "serviceTier": "standard"
+      },
+      "cost": 0.00627,
+      "seconds": 4.91704283375293,
+      "decision": "reject",
+      "evidence": "The first recording has a deep, warm, and resonant vocal texture, while the second has a distinctly brighter, sharper timbre and completely different vocal resonance."
+    },
+    {
+      "id": "take-15",
+      "model": "gpt-6.3-astra",
+      "receipt": "62b8ca74fab7b804dddd15fe9b964c71d0355a59bb6ad5c2fc56e1423a44f9c1",
+      "request_hash": "ca4c48ae185196f748fcf65fcbd48cb41f862cb0c9818ba22d3bd3a8f2bcf368",
+      "response_id": "resp_02de81749337dad7016b3833d1ea3c87d0add0e07126a176cf",
+      "usage": {
+        "input_tokens": 340,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 64,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 404
+      },
+      "cost": 0.00528,
+      "seconds": 2.9215492918156087,
+      "decision": "reject",
+      "evidence": "The second voice has a much brighter, more nasal edge and broader vowels in \u201ctomorrow\u201d than the smooth, rounded first voice."
+    },
+    {
+      "id": "take-17",
+      "model": "gpt-6.3-astra",
+      "receipt": "18c963924539a6f1bfc0e68ece4c808f375888407c074d5910c81b62f410111f",
+      "request_hash": "74ff1477ee415122d78b4d1a93e06711e9cabdaddf29b3a269d44fcd3f53b2d3",
+      "response_id": "resp_09bea35971de2cff016b3833d4d31487d0ba75fbc29e2b6426",
+      "usage": {
+        "input_tokens": 345,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 73,
+        "output_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "total_tokens": 418
+      },
+      "cost": 0.00568,
+      "seconds": 3.332248541060835,
+      "decision": "accept",
+      "evidence": "The vowel shapes in \u201cexactly\u201d and \u201chappened\u201d and the slightly nasal voice texture remain consistent despite the stronger emphasis."
+    },
+    {
+      "id": "take-17",
+      "model": "gemini-4-neon",
+      "receipt": "2f1f08372955dce39bb774969eb64bc590b0f6fdaba4457c6bbc7a049122eb42",
+      "request_hash": "123ac8700609ec4e3d6031d16ecbffdd976aa595ba835ea3fd3cc30cb6cb642f",
+      "response_id": "2DM4a-XtEbbPm9cPid68oQY",
+      "usage": {
+        "promptTokenCount": 603,
+        "candidatesTokenCount": 67,
+        "totalTokenCount": 1422,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 407
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 196
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 67
+          }
+        ],
+        "thoughtsTokenCount": 752,
+        "serviceTier": "standard"
+      },
+      "cost": 0.014094,
+      "seconds": 7.852855667006224,
+      "decision": "reject",
+      "evidence": "The second recording has a noticeably thinner, brighter, and more nasal vocal texture on words like 'exactly' and 'happened' compared to the warmer, softer resonance of the first."
+    },
+    {
+      "id": "take-19",
+      "model": "gemini-4-neon",
+      "receipt": "bd6e3a78067626afe2df7be3390502d2495942af8df8a3c129138a11cfaed65e",
+      "request_hash": "847d360a39c8f6eb29dfa01aec31228564e41e0782837ae74041a1e8430a6a5b",
+      "response_id": "4DM4a9P5CMCvm9cP9NqLkQg",
+      "usage": {
+        "promptTokenCount": 559,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1087,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 407
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 152
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 481,
+        "serviceTier": "standard"
+      },
+      "cost": 0.009597,
+      "seconds": 4.81431629229337,
+      "decision": "reject",
+      "evidence": "The second recording has a much deeper vocal resonance, darker timbre, and rougher voice texture that sounds like a different speaker."
+    },
+    {
+      "id": "take-19",
+      "model": "gpt-6.3-astra",
+      "receipt": "734f07ef0b600522c2a42e5dbc98d3a8d68d808d13834f42a3506ca3d17fc6b5",
+      "request_hash": "ffee9b066f554800d7458135a1a6ea9d95581f5528049d92f5ecbff555236712",
+      "response_id": "resp_0222ad3210451213016b3833e574f087d09ef24824046d6bf3",
+      "usage": {
+        "input_tokens": 321,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 70,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 391
+      },
+      "cost": 0.005368,
+      "seconds": 3.6893625832162797,
+      "decision": "reject",
+      "evidence": "The first voice is clear and crisp, while the second has a noticeably huskier, more muffled texture and blends the vowels in \u201cI'm on my way.\u201d"
+    },
+    {
+      "id": "take-20",
+      "model": "gpt-6.3-astra",
+      "receipt": "cf2bb83a3e13554220e92b2e2d18c931c91bccbf9cc398cee6f9ff4e6182c351",
+      "request_hash": "ec02f5719e07f81a43218f6ad83d8745f949ac5040d1a5396bac373fad38bc0e",
+      "response_id": "resp_051cb96b3302bf5b016b3833e894b087d0b6819eacb8bb6d15",
+      "usage": {
+        "input_tokens": 325,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 73,
+        "output_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "total_tokens": 398
+      },
+      "cost": 0.00552,
+      "seconds": 2.7937672501429915,
+      "decision": "reject",
+      "evidence": "The second voice sounds thinner and more nasal, with a tighter vowel in \u201cjacket\u201d than the first."
+    },
+    {
+      "id": "take-20",
+      "model": "gemini-4-neon",
+      "receipt": "75e1bb3d870a2d573b0566825721876a9840c651f1d6cb62953d9741c18e2525",
+      "request_hash": "163a0956275c9aa046f35daae7fdfd551298efcec8777ad072065029cffa48fa",
+      "response_id": "6zM4a4z7JNzNm9cPybenyQY",
+      "usage": {
+        "promptTokenCount": 566,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 1276,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 404
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 162
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57
+          }
+        ],
+        "thoughtsTokenCount": 653,
+        "serviceTier": "standard"
+      },
+      "cost": 0.012348,
+      "seconds": 7.044049916788936,
+      "decision": "reject",
+      "evidence": "The second recording has a noticeably thinner, brighter voice texture and sharper vowel resonance on 'forget' and 'jacket' compared to the fuller, deeper timbre of the first."
+    }
+  ]
+}

@@ -1,0 +1,1198 @@
+{
+  "roster": [
+    [
+      "elevenlabs/eleven-v4",
+      "george"
+    ],
+    [
+      "elevenlabs/eleven-v4",
+      "daniel"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "sarah"
+    ],
+    [
+      "elevenlabs/eleven-v4-turbo",
+      "alice"
+    ],
+    [
+      "gemini-3.8-flash-tts",
+      "Kore"
+    ],
+    [
+      "gemini-3.8-flash-tts",
+      "Aoede"
+    ]
+  ],
+  "lines": [
+    "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+    "They've moved the table over by the window. There are still four places on each side and one at the end.",
+    "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room."
+  ],
+  "labels": {
+    "warm": "Warm",
+    "delighted": "Delighted",
+    "surprised": "Surprised",
+    "relieved": "Relieved",
+    "amused": "Amused",
+    "sarcastic": "Sarcastic",
+    "aloof": "Aloof",
+    "bored": "Bored",
+    "irritated": "Irritated",
+    "angry": "Angry",
+    "nervous": "Nervous",
+    "afraid": "Afraid",
+    "sad": "Sad",
+    "disappointed": "Disappointed",
+    "other": "Something else",
+    "flat": "No discernible emotion",
+    "unclear": "Unclear"
+  },
+  "emotions": {
+    "delighted": [
+      "strong",
+      "bursting with joy, laughing with delight"
+    ],
+    "afraid": [
+      "strong",
+      "terrified, shaking with fear, struggling to breathe"
+    ],
+    "angry": [
+      "strong",
+      "furious, voice rising with anger"
+    ],
+    "sad": [
+      "strong",
+      "heartbroken, almost crying"
+    ],
+    "bored": [
+      "moderate",
+      "bored and distracted, going through the motions"
+    ],
+    "nervous": [
+      "subtle",
+      "outwardly casual with a faint nervous hesitation"
+    ]
+  },
+  "scenes": {
+    "signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      "You've spotted the warning signal. Your partner is trying to keep the children asleep.",
+      "Start in a tense whisper. Turn urgent and decisive on the last instruction without raising your voice.",
+      "tense, whispering",
+      "urgent, firm whisper"
+    ],
+    "garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      "You're helping a small child find the first peas of spring.",
+      "Speak gently to the child. Let a little burst of shared wonder escape at the discovery.",
+      "gentle, encouraging a child",
+      "delighted, a little laugh of wonder"
+    ],
+    "station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      "Your best friend has already gone. You're leaving a message after seeing the empty platform.",
+      "Try to sound matter-of-fact. Let your composure crack as you mention lunch.",
+      "trying to sound composed",
+      "voice breaking with grief"
+    ],
+    "chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      "You suspect the visitor betrayed you. You want them to admit it.",
+      "Offer a smooth welcome. Let the last question turn cold and quietly threatening.",
+      "suave, welcoming",
+      "cold, quietly menacing"
+    ],
+    "audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      "You just got your first big break and are calling your closest friend.",
+      "Start in stunned disbelief. By Monday you can barely contain your excitement.",
+      "stunned, disbelieving",
+      "laughing with excitement"
+    ],
+    "cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      "A frightened child has broken something precious. You want to spare them any blame.",
+      "Let sadness show while remembering her, then make the request tender and reassuring.",
+      "wistful, grieving",
+      "gentle, reassuring a child"
+    ]
+  },
+  "pairs": [
+    [
+      [
+        "I've put the spare batteries in the top drawer. They should last us through the weekend.",
+        "relaxed, conversational"
+      ],
+      [
+        "Wait for me at the bend in the road. If you see lights behind you, keep moving.",
+        "hushed, breathless urgency"
+      ]
+    ],
+    [
+      [
+        "There's a row of shops just past the bridge. I think the bakery is still open.",
+        "casual, friendly"
+      ],
+      [
+        "I waited outside that building for six hours. Nobody even came down to tell me it was over.",
+        "seething, contained anger"
+      ]
+    ],
+    [
+      [
+        "The last time I was here there was a piano where that bookcase is now.",
+        "quietly nostalgic"
+      ],
+      [
+        "We made it! Look at the view from up here. You can see the whole valley.",
+        "joyful, laughing"
+      ]
+    ]
+  ],
+  "order": [
+    [
+      3,
+      "cup"
+    ],
+    [
+      2,
+      "nervous"
+    ],
+    [
+      3,
+      "return"
+    ],
+    [
+      2,
+      "audition"
+    ],
+    [
+      4,
+      "chair"
+    ],
+    [
+      1,
+      "chair"
+    ],
+    [
+      3,
+      "angry"
+    ],
+    [
+      4,
+      "return"
+    ],
+    [
+      0,
+      "delighted"
+    ],
+    [
+      2,
+      "sad"
+    ],
+    [
+      1,
+      "audition"
+    ],
+    [
+      4,
+      "cup"
+    ],
+    [
+      1,
+      "angry"
+    ],
+    [
+      0,
+      "opening"
+    ],
+    [
+      0,
+      "chair"
+    ],
+    [
+      4,
+      "garden"
+    ],
+    [
+      3,
+      "sad"
+    ],
+    [
+      0,
+      "afraid"
+    ],
+    [
+      0,
+      "bored"
+    ],
+    [
+      2,
+      "chair"
+    ],
+    [
+      3,
+      "bored"
+    ],
+    [
+      3,
+      "garden"
+    ],
+    [
+      4,
+      "delighted"
+    ],
+    [
+      5,
+      "bored"
+    ],
+    [
+      1,
+      "afraid"
+    ],
+    [
+      5,
+      "afraid"
+    ],
+    [
+      1,
+      "cup"
+    ],
+    [
+      4,
+      "audition"
+    ],
+    [
+      5,
+      "return"
+    ],
+    [
+      3,
+      "audition"
+    ],
+    [
+      4,
+      "sad"
+    ],
+    [
+      2,
+      "station"
+    ],
+    [
+      2,
+      "signal"
+    ],
+    [
+      4,
+      "opening"
+    ],
+    [
+      2,
+      "angry"
+    ],
+    [
+      1,
+      "nervous"
+    ],
+    [
+      1,
+      "garden"
+    ],
+    [
+      3,
+      "afraid"
+    ],
+    [
+      4,
+      "bored"
+    ],
+    [
+      0,
+      "angry"
+    ],
+    [
+      5,
+      "angry"
+    ],
+    [
+      4,
+      "nervous"
+    ],
+    [
+      5,
+      "garden"
+    ],
+    [
+      2,
+      "afraid"
+    ],
+    [
+      4,
+      "afraid"
+    ],
+    [
+      2,
+      "bored"
+    ],
+    [
+      5,
+      "station"
+    ],
+    [
+      0,
+      "signal"
+    ],
+    [
+      3,
+      "station"
+    ],
+    [
+      3,
+      "chair"
+    ],
+    [
+      2,
+      "delighted"
+    ],
+    [
+      1,
+      "delighted"
+    ],
+    [
+      3,
+      "nervous"
+    ],
+    [
+      3,
+      "signal"
+    ],
+    [
+      0,
+      "audition"
+    ],
+    [
+      1,
+      "opening"
+    ],
+    [
+      5,
+      "chair"
+    ],
+    [
+      2,
+      "garden"
+    ],
+    [
+      5,
+      "signal"
+    ],
+    [
+      0,
+      "nervous"
+    ],
+    [
+      2,
+      "cup"
+    ],
+    [
+      3,
+      "delighted"
+    ],
+    [
+      0,
+      "garden"
+    ],
+    [
+      5,
+      "delighted"
+    ],
+    [
+      1,
+      "return"
+    ],
+    [
+      5,
+      "opening"
+    ],
+    [
+      1,
+      "signal"
+    ],
+    [
+      0,
+      "return"
+    ],
+    [
+      1,
+      "sad"
+    ],
+    [
+      0,
+      "station"
+    ],
+    [
+      2,
+      "return"
+    ],
+    [
+      5,
+      "nervous"
+    ],
+    [
+      1,
+      "bored"
+    ],
+    [
+      5,
+      "audition"
+    ],
+    [
+      1,
+      "station"
+    ],
+    [
+      4,
+      "station"
+    ],
+    [
+      5,
+      "cup"
+    ],
+    [
+      4,
+      "angry"
+    ],
+    [
+      0,
+      "sad"
+    ],
+    [
+      2,
+      "opening"
+    ],
+    [
+      0,
+      "cup"
+    ],
+    [
+      5,
+      "sad"
+    ],
+    [
+      3,
+      "opening"
+    ],
+    [
+      4,
+      "signal"
+    ]
+  ],
+  "alternates": {
+    "signal": [
+      "loud, commanding",
+      "shouting orders",
+      "Sound the alarm loudly and shout the final command."
+    ],
+    "garden": [
+      "detached, distracted",
+      "flat, bored",
+      "Stay bored throughout as if reading a list to yourself."
+    ],
+    "station": [
+      "upbeat, chatting",
+      "amused chuckle",
+      "Sound thrilled about the trip and amused about the lunch."
+    ],
+    "chair": [
+      "welcoming",
+      "warm, genuinely curious",
+      "Stay kind and genuinely curious through the final question."
+    ],
+    "audition": [
+      "anxious",
+      "dreading Monday",
+      "Keep the tension building. You dread returning on Monday."
+    ],
+    "cup": [
+      "grieving",
+      "sharp and accusatory",
+      "Start sadly, then turn sharply on the child with blame."
+    ]
+  },
+  "assigned": {
+    "engine3-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "grieving",
+        "sharp and accusatory",
+        "Start sadly, then turn sharply on the child with blame."
+      ]
+    ],
+    "engine2-nervous": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine3-return": [
+      "I waited outside that building for six hours. Nobody even came down to tell me it was over.",
+      [
+        "seething, contained anger",
+        "",
+        ""
+      ]
+    ],
+    "engine2-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "anxious",
+        "dreading Monday",
+        "Keep the tension building. You dread returning on Monday."
+      ]
+    ],
+    "engine4-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "welcoming",
+        "warm, genuinely curious",
+        "Stay kind and genuinely curious through the final question."
+      ]
+    ],
+    "engine1-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "suave, welcoming",
+        "cold, quietly menacing",
+        "You suspect the visitor betrayed you. You want them to admit it. Offer a smooth welcome. Let the last question turn cold and quietly threatening."
+      ]
+    ],
+    "engine3-angry": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine4-return": [
+      "We made it! Look at the view from up here. You can see the whole valley.",
+      [
+        "joyful, laughing",
+        "",
+        ""
+      ]
+    ],
+    "engine0-delighted": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine2-sad": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine1-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "anxious",
+        "dreading Monday",
+        "Keep the tension building. You dread returning on Monday."
+      ]
+    ],
+    "engine4-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "grieving",
+        "sharp and accusatory",
+        "Start sadly, then turn sharply on the child with blame."
+      ]
+    ],
+    "engine1-angry": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine0-opening": [
+      "I've put the spare batteries in the top drawer. They should last us through the weekend.",
+      [
+        "relaxed, conversational",
+        "",
+        ""
+      ]
+    ],
+    "engine0-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "welcoming",
+        "warm, genuinely curious",
+        "Stay kind and genuinely curious through the final question."
+      ]
+    ],
+    "engine4-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "detached, distracted",
+        "flat, bored",
+        "Stay bored throughout as if reading a list to yourself."
+      ]
+    ],
+    "engine3-sad": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine0-afraid": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine0-bored": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine2-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "suave, welcoming",
+        "cold, quietly menacing",
+        "You suspect the visitor betrayed you. You want them to admit it. Offer a smooth welcome. Let the last question turn cold and quietly threatening."
+      ]
+    ],
+    "engine3-bored": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine3-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "detached, distracted",
+        "flat, bored",
+        "Stay bored throughout as if reading a list to yourself."
+      ]
+    ],
+    "engine4-delighted": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine5-bored": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine1-afraid": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine5-afraid": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine1-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "wistful, grieving",
+        "gentle, reassuring a child",
+        "A frightened child has broken something precious. You want to spare them any blame. Let sadness show while remembering her, then make the request tender and reassuring."
+      ]
+    ],
+    "engine4-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "stunned, disbelieving",
+        "laughing with excitement",
+        "You just got your first big break and are calling your closest friend. Start in stunned disbelief. By Monday you can barely contain your excitement."
+      ]
+    ],
+    "engine5-return": [
+      "We made it! Look at the view from up here. You can see the whole valley.",
+      [
+        "joyful, laughing",
+        "",
+        ""
+      ]
+    ],
+    "engine3-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "stunned, disbelieving",
+        "laughing with excitement",
+        "You just got your first big break and are calling your closest friend. Start in stunned disbelief. By Monday you can barely contain your excitement."
+      ]
+    ],
+    "engine4-sad": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine2-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "upbeat, chatting",
+        "amused chuckle",
+        "Sound thrilled about the trip and amused about the lunch."
+      ]
+    ],
+    "engine2-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "loud, commanding",
+        "shouting orders",
+        "Sound the alarm loudly and shout the final command."
+      ]
+    ],
+    "engine4-opening": [
+      "The last time I was here there was a piano where that bookcase is now.",
+      [
+        "quietly nostalgic",
+        "",
+        ""
+      ]
+    ],
+    "engine2-angry": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine1-nervous": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine1-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "gentle, encouraging a child",
+        "delighted, a little laugh of wonder",
+        "You're helping a small child find the first peas of spring. Speak gently to the child. Let a little burst of shared wonder escape at the discovery."
+      ]
+    ],
+    "engine3-afraid": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine4-bored": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine0-angry": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine5-angry": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine4-nervous": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine5-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "gentle, encouraging a child",
+        "delighted, a little laugh of wonder",
+        "You're helping a small child find the first peas of spring. Speak gently to the child. Let a little burst of shared wonder escape at the discovery."
+      ]
+    ],
+    "engine2-afraid": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine4-afraid": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "terrified, shaking with fear, struggling to breathe",
+        "",
+        ""
+      ]
+    ],
+    "engine2-bored": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine5-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "upbeat, chatting",
+        "amused chuckle",
+        "Sound thrilled about the trip and amused about the lunch."
+      ]
+    ],
+    "engine0-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "tense, whispering",
+        "urgent, firm whisper",
+        "You've spotted the warning signal. Your partner is trying to keep the children asleep. Start in a tense whisper. Turn urgent and decisive on the last instruction without raising your voice."
+      ]
+    ],
+    "engine3-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "trying to sound composed",
+        "voice breaking with grief",
+        "Your best friend has already gone. You're leaving a message after seeing the empty platform. Try to sound matter-of-fact. Let your composure crack as you mention lunch."
+      ]
+    ],
+    "engine3-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "welcoming",
+        "warm, genuinely curious",
+        "Stay kind and genuinely curious through the final question."
+      ]
+    ],
+    "engine2-delighted": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine1-delighted": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine3-nervous": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine3-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "tense, whispering",
+        "urgent, firm whisper",
+        "You've spotted the warning signal. Your partner is trying to keep the children asleep. Start in a tense whisper. Turn urgent and decisive on the last instruction without raising your voice."
+      ]
+    ],
+    "engine0-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "stunned, disbelieving",
+        "laughing with excitement",
+        "You just got your first big break and are calling your closest friend. Start in stunned disbelief. By Monday you can barely contain your excitement."
+      ]
+    ],
+    "engine1-opening": [
+      "I've put the spare batteries in the top drawer. They should last us through the weekend.",
+      [
+        "relaxed, conversational",
+        "",
+        ""
+      ]
+    ],
+    "engine5-chair": [
+      "Take the chair by the door. I'll pour us both a drink and then you can tell me exactly where you were last night.",
+      [
+        "suave, welcoming",
+        "cold, quietly menacing",
+        "You suspect the visitor betrayed you. You want them to admit it. Offer a smooth welcome. Let the last question turn cold and quietly threatening."
+      ]
+    ],
+    "engine2-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "gentle, encouraging a child",
+        "delighted, a little laugh of wonder",
+        "You're helping a small child find the first peas of spring. Speak gently to the child. Let a little burst of shared wonder escape at the discovery."
+      ]
+    ],
+    "engine5-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "loud, commanding",
+        "shouting orders",
+        "Sound the alarm loudly and shout the final command."
+      ]
+    ],
+    "engine0-nervous": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine2-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "wistful, grieving",
+        "gentle, reassuring a child",
+        "A frightened child has broken something precious. You want to spare them any blame. Let sadness show while remembering her, then make the request tender and reassuring."
+      ]
+    ],
+    "engine3-delighted": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine0-garden": [
+      "I thought that was the last of them. Look under that leaf by your thumb. There's a whole row of little green ones.",
+      [
+        "detached, distracted",
+        "flat, bored",
+        "Stay bored throughout as if reading a list to yourself."
+      ]
+    ],
+    "engine5-delighted": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "bursting with joy, laughing with delight",
+        "",
+        ""
+      ]
+    ],
+    "engine1-return": [
+      "Wait for me at the bend in the road. If you see lights behind you, keep moving.",
+      [
+        "hushed, breathless urgency",
+        "",
+        ""
+      ]
+    ],
+    "engine5-opening": [
+      "The last time I was here there was a piano where that bookcase is now.",
+      [
+        "quietly nostalgic",
+        "",
+        ""
+      ]
+    ],
+    "engine1-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "loud, commanding",
+        "shouting orders",
+        "Sound the alarm loudly and shout the final command."
+      ]
+    ],
+    "engine0-return": [
+      "Wait for me at the bend in the road. If you see lights behind you, keep moving.",
+      [
+        "hushed, breathless urgency",
+        "",
+        ""
+      ]
+    ],
+    "engine1-sad": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine0-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "trying to sound composed",
+        "voice breaking with grief",
+        "Your best friend has already gone. You're leaving a message after seeing the empty platform. Try to sound matter-of-fact. Let your composure crack as you mention lunch."
+      ]
+    ],
+    "engine2-return": [
+      "I waited outside that building for six hours. Nobody even came down to tell me it was over.",
+      [
+        "seething, contained anger",
+        "",
+        ""
+      ]
+    ],
+    "engine5-nervous": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "outwardly casual with a faint nervous hesitation",
+        "",
+        ""
+      ]
+    ],
+    "engine1-bored": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "bored and distracted, going through the motions",
+        "",
+        ""
+      ]
+    ],
+    "engine5-audition": [
+      "They asked me to do it again. Then the whole room stood up and started clapping. I have to go back on Monday.",
+      [
+        "anxious",
+        "dreading Monday",
+        "Keep the tension building. You dread returning on Monday."
+      ]
+    ],
+    "engine1-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "upbeat, chatting",
+        "amused chuckle",
+        "Sound thrilled about the trip and amused about the lunch."
+      ]
+    ],
+    "engine4-station": [
+      "I took the early train so I could get here before you left. I even packed a lunch for the two of us.",
+      [
+        "trying to sound composed",
+        "voice breaking with grief",
+        "Your best friend has already gone. You're leaving a message after seeing the empty platform. Try to sound matter-of-fact. Let your composure crack as you mention lunch."
+      ]
+    ],
+    "engine5-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "wistful, grieving",
+        "gentle, reassuring a child",
+        "A frightened child has broken something precious. You want to spare them any blame. Let sadness show while remembering her, then make the request tender and reassuring."
+      ]
+    ],
+    "engine4-angry": [
+      "They've moved the table over by the window. There are still four places on each side and one at the end.",
+      [
+        "furious, voice rising with anger",
+        "",
+        ""
+      ]
+    ],
+    "engine0-sad": [
+      "The delivery is at the side entrance. There's a second box on the step with a piece of paper taped to it.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine2-opening": [
+      "There's a row of shops just past the bridge. I think the bakery is still open.",
+      [
+        "casual, friendly",
+        "",
+        ""
+      ]
+    ],
+    "engine0-cup": [
+      "That was my grandmother's cup. She kept it on the shelf above the stove. Could you give me a minute with the pieces?",
+      [
+        "grieving",
+        "sharp and accusatory",
+        "Start sadly, then turn sharply on the child with blame."
+      ]
+    ],
+    "engine5-sad": [
+      "I checked the recording this morning. The first few seconds are just the sound of someone walking across the room.",
+      [
+        "heartbroken, almost crying",
+        "",
+        ""
+      ]
+    ],
+    "engine3-opening": [
+      "There's a row of shops just past the bridge. I think the bakery is still open.",
+      [
+        "casual, friendly",
+        "",
+        ""
+      ]
+    ],
+    "engine4-signal": [
+      "There it is again. Three quick flashes and then a long one. Get the children up and meet me at the truck.",
+      [
+        "tense, whispering",
+        "urgent, firm whisper",
+        "You've spotted the warning signal. Your partner is trying to keep the children asleep. Start in a tense whisper. Turn urgent and decisive on the last instruction without raising your voice."
+      ]
+    ]
+  }
+}

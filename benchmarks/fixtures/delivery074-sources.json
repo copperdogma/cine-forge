@@ -1,0 +1,324 @@
+{
+  "attribution": "Cao et al., CREMA-D (2014), doi:10.1109/TAFFC.2014.2336244",
+  "database_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "contents_license": "https://opendatacommons.org/licenses/dbcl/1-0/",
+  "readme": "https://raw.githubusercontent.com/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/README.md",
+  "votes_source": "https://raw.githubusercontent.com/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/processedResults/tabulatedVotes.csv",
+  "votes_sha256": "774d9d759cb5caf2542758a39eca8c0f1d2777f9987ff5d5adf8066d192f377b",
+  "sentence": "It's eleven o'clock.",
+  "notes": "1079 has a faint opening thump (LO) and background vocal sound (HI).",
+  "clips": [
+    {
+      "file": "00.wav",
+      "clip": "1044_IEO_ANG_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1044_IEO_ANG_HI.mp3",
+      "source_sha256": "837987d10659c487e1482ffad5aa500d83ecbb3b4165f23db16aac5839d57eab",
+      "sha256": "603e073580e2fe6686a031759d3e11d70860221ee735dd03cd99f6ae09e71d3c",
+      "duration_seconds": 3.2130625,
+      "votes_row": "103517",
+      "voice_votes": {
+        "anger": 8,
+        "disgust": 1,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 9,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 93.0,
+        "meanEmoRespNorm": 93.6864965022097,
+        "medianEmoResp": 97.0,
+        "meanAngerResp": 92.625,
+        "meanAngerRespNorm": 93.4591063177949
+      }
+    },
+    {
+      "file": "01.wav",
+      "clip": "1044_IEO_ANG_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1044_IEO_ANG_LO.mp3",
+      "source_sha256": "81c183d13041bb2b5c1dcd846aebaf47070eb19c3db256fff6b714bff18bab75",
+      "sha256": "c5dcb7d7dd8bc9a4478fc5b69c0337bf36885ebce4fd9405523ce2d908fd8a9f",
+      "duration_seconds": 2.978,
+      "votes_row": "103515",
+      "voice_votes": {
+        "anger": 8,
+        "disgust": 1,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 1,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 62.3,
+        "meanEmoRespNorm": 56.8698817904573,
+        "medianEmoResp": 62.5,
+        "meanAngerResp": 63.5,
+        "meanAngerRespNorm": 57.5260314833547
+      }
+    },
+    {
+      "file": "02.wav",
+      "clip": "1038_IEO_ANG_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1038_IEO_ANG_LO.mp3",
+      "source_sha256": "48e5e2b7ff64fee8ffd4f28ceb4411bbcf55d55accea2bf6fa922afe1ff4229b",
+      "sha256": "ccb251dc54105c89c474465391b91026272f2aeb8fbe427901ebce10bf8777ed",
+      "duration_seconds": 2.0636875,
+      "votes_row": "103023",
+      "voice_votes": {
+        "anger": 5,
+        "disgust": 1,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 2,
+        "sad": 0
+      },
+      "count": 8,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 40.125,
+        "meanEmoRespNorm": 36.2515083879514,
+        "medianEmoResp": 32.0,
+        "meanAngerResp": 53.0,
+        "meanAngerRespNorm": 49.4559644473586
+      }
+    },
+    {
+      "file": "03.wav",
+      "clip": "1038_IEO_ANG_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1038_IEO_ANG_HI.mp3",
+      "source_sha256": "6271bf41b3a8a3bff1843070eea23716482e7ecb8712178ec82cc34913e8588f",
+      "sha256": "850070b2da7dc6745fea43e53f306eb7cb1f506e891e48ce9cf48a9a89f9445b",
+      "duration_seconds": 3.0824375,
+      "votes_row": "103025",
+      "voice_votes": {
+        "anger": 7,
+        "disgust": 3,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 80.1,
+        "meanEmoRespNorm": 81.3040493578211,
+        "medianEmoResp": 86.0,
+        "meanAngerResp": 86.5714285714286,
+        "meanAngerRespNorm": 89.5392823639566
+      }
+    },
+    {
+      "file": "04.wav",
+      "clip": "1079_IEO_HAP_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1079_IEO_HAP_LO.mp3",
+      "source_sha256": "bc36c869143fa05b5a44f04cc4d4d18de44c53aa2e6ddd4741b6a4593af10143",
+      "sha256": "da28694afe68726ef2c8163aa0930c36e9ec90daa3859996d5e436ff7c3787f4",
+      "duration_seconds": 1.619625,
+      "votes_row": "106378",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 1,
+        "happy": 6,
+        "neutral": 3,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "happy",
+      "intensity": {
+        "meanEmoResp": 50.1,
+        "meanEmoRespNorm": 42.9575008047553,
+        "medianEmoResp": 49.0,
+        "meanHappyResp": 32.3333333333333,
+        "meanHappyRespNorm": 21.1517019022687
+      }
+    },
+    {
+      "file": "05.wav",
+      "clip": "1079_IEO_HAP_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1079_IEO_HAP_HI.mp3",
+      "source_sha256": "b371b1fbe3d6faa4ffe85cf87beaf401daa67a2ec7a73f79809db6cd7590b9d9",
+      "sha256": "ddeb6f60a3aeee34b0278b21c625f52cde2bb747b4b519823be234cf871a2e3f",
+      "duration_seconds": 1.9069375,
+      "votes_row": "106380",
+      "voice_votes": {
+        "anger": 3,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 7,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "happy",
+      "intensity": {
+        "meanEmoResp": 68.0,
+        "meanEmoRespNorm": 65.6660812580598,
+        "medianEmoResp": 67.5,
+        "meanHappyResp": 68.7142857142857,
+        "meanHappyRespNorm": 66.2876791081526
+      }
+    },
+    {
+      "file": "06.wav",
+      "clip": "1004_IEO_ANG_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1004_IEO_ANG_HI.mp3",
+      "source_sha256": "483d61f7bacec551eee3d33176b9c7e1ed6ecb2dca692fa6e85d967d453cb5fd",
+      "sha256": "0577e337b811aabb31c9f1d932400d948435d6b982308c8e939321b46fd98f74",
+      "duration_seconds": 4.049,
+      "votes_row": "100255",
+      "voice_votes": {
+        "anger": 10,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 85.1,
+        "meanEmoRespNorm": 89.9722857709441,
+        "medianEmoResp": 93.0,
+        "meanAngerResp": 85.1,
+        "meanAngerRespNorm": 89.9722857709441
+      }
+    },
+    {
+      "file": "07.wav",
+      "clip": "1004_IEO_ANG_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1004_IEO_ANG_LO.mp3",
+      "source_sha256": "8d18c83683ba607f4501a777af994ef3e20fd13123a27d7b884a184d26de604a",
+      "sha256": "f14f7bb130dfedddbca13b6a5453c79df85f2a716ee18e986edbe6f3c2ec9c21",
+      "duration_seconds": 2.71675,
+      "votes_row": "100253",
+      "voice_votes": {
+        "anger": 7,
+        "disgust": 4,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 11,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 55.2727272727273,
+        "meanEmoRespNorm": 49.1077758831632,
+        "medianEmoResp": 54.0,
+        "meanAngerResp": 46.8571428571429,
+        "meanAngerRespNorm": 41.0194541842583
+      }
+    },
+    {
+      "file": "08.wav",
+      "clip": "1086_IEO_ANG_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1086_IEO_ANG_LO.mp3",
+      "source_sha256": "16b33e9d4ae79a6b18810c6559e80a6cf8f5a23a52e670009cb71948d273aa79",
+      "sha256": "6a4617f2bd6371f511b3e2dc3c87ba817c0c9e77ccf3b76c64e556a1a9859186",
+      "duration_seconds": 2.847375,
+      "votes_row": "106958",
+      "voice_votes": {
+        "anger": 6,
+        "disgust": 3,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 1,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 51.7,
+        "meanEmoRespNorm": 45.5716863900999,
+        "medianEmoResp": 51.0,
+        "meanAngerResp": 48.5,
+        "meanAngerRespNorm": 36.6285463002109
+      }
+    },
+    {
+      "file": "09.wav",
+      "clip": "1086_IEO_ANG_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1086_IEO_ANG_HI.mp3",
+      "source_sha256": "12920b7661d8e8b1a1d87a3da1f9f4b25ad0fc4e6b38d915939e160ad05b0263",
+      "sha256": "2559e1c6b812708a0dc6986901370c8c1b0f8bba250578ad158ca85aee77ddca",
+      "duration_seconds": 2.481625,
+      "votes_row": "106960",
+      "voice_votes": {
+        "anger": 8,
+        "disgust": 1,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 9,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 83.5555555555556,
+        "meanEmoRespNorm": 82.2734025306688,
+        "medianEmoResp": 78.0,
+        "meanAngerResp": 84.25,
+        "meanAngerRespNorm": 83.0795558689805
+      }
+    },
+    {
+      "file": "10.wav",
+      "clip": "1064_IEO_ANG_HI",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1064_IEO_ANG_HI.mp3",
+      "source_sha256": "6add3e5b2b03bab6461239f05f2191e50bc59c6c42d21573cb4ddaf94750e029",
+      "sha256": "fe6d4102a0b66a767fe67bbe711375b39b17e4fa207494162eca12f590d6a261",
+      "duration_seconds": 3.3698125,
+      "votes_row": "105157",
+      "voice_votes": {
+        "anger": 9,
+        "disgust": 1,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 92.1,
+        "meanEmoRespNorm": 93.8612410181464,
+        "medianEmoResp": 92.0,
+        "meanAngerResp": 92.5555555555556,
+        "meanAngerRespNorm": 94.5680455757182
+      }
+    },
+    {
+      "file": "11.wav",
+      "clip": "1064_IEO_ANG_LO",
+      "source": "https://media.githubusercontent.com/media/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/AudioMP3/1064_IEO_ANG_LO.mp3",
+      "source_sha256": "03fb9846aef3628c8b055e96bdd3d60d2bcb09950050f19f29704cce1fe6a44b",
+      "sha256": "c390ae9cfdf1f4bd18c6036b510491b4d5f30ad5336e9dc533351d771dc02e89",
+      "duration_seconds": 2.40325,
+      "votes_row": "105155",
+      "voice_votes": {
+        "anger": 9,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 1,
+        "sad": 0
+      },
+      "count": 10,
+      "emotion": "anger",
+      "intensity": {
+        "meanEmoResp": 56.0,
+        "meanEmoRespNorm": 50.6949687487017,
+        "medianEmoResp": 57.0,
+        "meanAngerResp": 55.4444444444444,
+        "meanAngerRespNorm": 49.2570359834059
+      }
+    }
+  ]
+}

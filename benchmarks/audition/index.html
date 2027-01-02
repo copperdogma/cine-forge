@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CineForge · Audition room</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><span aria-hidden="true">▮▏▮</span> CineForge <small> / Audition room</small></div>
+<div class="tools"><span id="status" role="status"></span>
+<button id="overview">Summary</button><button id="export">Export ratings</button>
+<button id="restore" hidden>Import</button><input id="file" type="file" accept=".json" hidden></div>
+</div></header>
+<main>
+<div id="alert" aria-live="assertive"></div>
+<div class="nav"><select id="queue" aria-label="Audition queue"></select>
+<div id="progress"></div><button id="back" aria-label="Previous case">←</button>
+<button id="next" aria-label="Next case">→</button></div>
+<div id="rail"></div>
+<div id="screen"></div>
+<footer>Private listening session · Your ratings stay on this computer.
+<details><summary>About this panel</summary>
+<p>Compare each retake with its original. A usable take may still be one you would change. Level differences are intentional. Start at a comfortable volume.</p>
+<p>Human performances from Cao et al., CREMA-D (2014) · <a href="https://doi.org/10.1109/TAFFC.2014.2336244">source</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> · <a href="https://opendatacommons.org/licenses/dbcl/1-0/">DbCL</a>. The other clips use AI stock voices. No casting decision or generation is made here.</p>
+</details></footer>
+</main>
+<dialog id="summary"><button class="right" onclick="this.parentElement.close()">Close</button><div id="stats"></div></dialog>
+<script>const data=/*DATA*/;
+/*SCRIPT*/</script>
+</body></html>

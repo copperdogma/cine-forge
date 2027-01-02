@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CineForge · Character audition</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><span aria-hidden="true">▮▏▮</span> CineForge <small> / Audition room</small></div>
+<div class="tools"><span id="status" role="status">Loading…</span>
+<button id="overview" disabled>Summary</button><button id="export" disabled>Export ratings</button></div>
+</div></header>
+<main>
+<div id="alert" role="alert"></div>
+<div id="room" hidden>
+<div class="nav"><select id="queue" aria-label="Jump to reel"></select>
+<div id="progress"></div><button id="back" aria-label="Previous reel">←</button>
+<button id="next" aria-label="Next reel">→</button></div>
+<div id="rail"></div>
+<div class="grid">
+<section class="listening">
+<div id="eyebrow" class="eyebrow"></div>
+<h1 id="title"></h1>
+<p class="guide">Listen to all four moments. Does the officer sound like the same person from one scene to the next?</p>
+<div class="row listen">
+<button id="playAll" class="primary">▶ Play all</button>
+<button id="loop" aria-pressed="false">↻ Loop</button>
+<span class="hint">Use keys 1–4 for individual lines.</span>
+</div>
+<p id="playError" role="alert"></p>
+<div id="players"></div>
+<div id="answer"></div>
+</section>
+<section class="panel">
+<div id="questions"></div>
+<label for="note">Listening notes <span class="hint">· optional</span></label>
+<textarea id="note" rows="2" maxlength="3000" placeholder="Where did you hear a change?"></textarea>
+<div class="between actions"><span class="hint" id="editHint"></span><button id="advance" class="primary">Save &amp; next →</button></div>
+</section>
+</div>
+<footer>Private listening session · Your ratings stay on this computer.
+<span id="phaseHint"></span></footer>
+</div>
+</main>
+<dialog id="summary" aria-labelledby="heading"><button class="right" id="close">Close</button>
+<h2 id="heading">Session summary</h2><div id="stats"></div></dialog>
+<script>/*SCRIPT*/</script>
+</body></html>

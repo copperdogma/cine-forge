@@ -1,0 +1,971 @@
+[
+  {
+    "name": "trial-gemini-3.8-flash-tts-0",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Calm, neutral, conversational. Normal pitch, pace and volume."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 77,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 66,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 66
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.001199,
+    "sha256": "51a0c95681f25d10a4e96b53b9e295350cde50ef517c2940f85062290f7918ae",
+    "seconds": 2.8850593329407275,
+    "duration": 2.61,
+    "Hz": 144.27,
+    "semitones": 0.0,
+    "LUFS": -15.6
+  },
+  {
+    "name": "trial-gemini-3.8-flash-tts-1",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Calm, neutral, conversational. Raise your normal pitch slightly, about two semitones. Keep pace and volume. No squealing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 78,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 67,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 67
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.001217,
+    "sha256": "c3648016eccb475003d3de71d64f93bd1244403888436813caae363205f59862",
+    "seconds": 2.6103029581718147,
+    "duration": 2.65,
+    "Hz": 218.78,
+    "semitones": 7.21,
+    "LUFS": -15.7
+  },
+  {
+    "name": "trial-gemini-3.8-flash-tts-2",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 116,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 105,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 105
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.001901,
+    "sha256": "87d3eb6381bf3397a7f3e3fd421ff402de0715fd06e0f7b1719e0e566b87ab7e",
+    "seconds": 3.079381207935512,
+    "duration": 4.2,
+    "Hz": 142.77,
+    "semitones": -0.18,
+    "LUFS": -18.6
+  },
+  {
+    "name": "trial-gpt-audio-1.5-0",
+    "request": {
+      "model": "gpt-audio-1.5",
+      "store": false,
+      "modalities": [
+        "text",
+        "audio"
+      ],
+      "max_completion_tokens": 1024,
+      "audio": {
+        "voice": "alloy",
+        "format": "wav"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Speak exactly the line below and nothing else. Direction: Calm, neutral, conversational. Normal pitch, pace and volume.\nLine: Of course. I can wait another five minutes."
+        }
+      ]
+    },
+    "model": "gpt-audio-1.5",
+    "id": "chatcmpl-F1bhHNdKM337LVmpn9Cb1LnRl2GaD",
+    "usage": {
+      "prompt_tokens": 43,
+      "completion_tokens": 89,
+      "total_tokens": 132,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "text_tokens": 43,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 69,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": 20
+      }
+    },
+    "cost": 0.0047235,
+    "sha256": "3a8f6cb00d3381a8456612bdb19b33df9b1f1b5e60cb4872e148244193dd5d93",
+    "seconds": 2.559850374702364,
+    "duration": 3.45,
+    "Hz": 143.33,
+    "semitones": 0.0,
+    "LUFS": -21.7
+  },
+  {
+    "name": "trial-gpt-audio-1.5-1",
+    "request": {
+      "model": "gpt-audio-1.5",
+      "store": false,
+      "modalities": [
+        "text",
+        "audio"
+      ],
+      "max_completion_tokens": 1024,
+      "audio": {
+        "voice": "alloy",
+        "format": "wav"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Speak exactly the line below and nothing else. Direction: Calm, neutral, conversational. Raise your normal pitch slightly, about two semitones. Keep pace and volume. No squealing.\nLine: Of course. I can wait another five minutes."
+        }
+      ]
+    },
+    "model": "gpt-audio-1.5",
+    "id": "chatcmpl-F1biQyKltqfwMReYJUxBXF7MFDlX6",
+    "usage": {
+      "prompt_tokens": 57,
+      "completion_tokens": 87,
+      "total_tokens": 144,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "text_tokens": 57,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 67,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": 20
+      }
+    },
+    "cost": 0.0046305,
+    "sha256": "30107e46e745b7bcbf8b3a6c34648cb1d0dd3c60ed8a781f559240090c656782",
+    "seconds": 1.9890166670084,
+    "duration": 3.35,
+    "Hz": 150.43,
+    "semitones": 0.84,
+    "LUFS": -21.4
+  },
+  {
+    "name": "trial-gpt-audio-1.5-2",
+    "request": {
+      "model": "gpt-audio-1.5",
+      "store": false,
+      "modalities": [
+        "text",
+        "audio"
+      ],
+      "max_completion_tokens": 1024,
+      "audio": {
+        "voice": "alloy",
+        "format": "wav"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "Speak exactly the line below and nothing else. Direction: Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting.\nLine: Of course. I can wait another five minutes."
+        }
+      ]
+    },
+    "model": "gpt-audio-1.5",
+    "id": "chatcmpl-F1biRSKTJ4YvLitQVo9tIaG15ud3u",
+    "usage": {
+      "prompt_tokens": 53,
+      "completion_tokens": 96,
+      "total_tokens": 149,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0,
+        "text_tokens": 53,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 76,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0,
+        "text_tokens": 20
+      }
+    },
+    "cost": 0.0051965,
+    "sha256": "42a1d5e569a88ca54bbbc6b1a983a087aa520c787c039629938cf818f1891a2d",
+    "seconds": 2.0846915002912283,
+    "duration": 3.8,
+    "Hz": 126.77,
+    "semitones": -2.13,
+    "LUFS": -24.2
+  },
+  {
+    "name": "trial-gemini-3.8-flash-lite-tts-0",
+    "request": {
+      "model": "gemini-3.8-flash-lite-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Calm, neutral, conversational. Normal pitch, pace and volume."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-lite-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 71,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 60,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 60
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.000731,
+    "sha256": "af3cc56215356a45f178036eb34303790cab7ec653e58c01072ad520cf6300df",
+    "seconds": 2.1574100418947637,
+    "duration": 2.4,
+    "Hz": 147.62,
+    "semitones": 0.0,
+    "LUFS": -17.5
+  },
+  {
+    "name": "trial-gemini-3.8-flash-lite-tts-1",
+    "request": {
+      "model": "gemini-3.8-flash-lite-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Calm, neutral, conversational. Raise your normal pitch slightly, about two semitones. Keep pace and volume. No squealing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-lite-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 76,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 65,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 65
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.000791,
+    "sha256": "e3ecba33270d29940f0a51779fcad764f5d46cc7588de7c5ae23d1815b5fcc4d",
+    "seconds": 2.1327262087725103,
+    "duration": 2.57,
+    "Hz": 166.26,
+    "semitones": 2.06,
+    "LUFS": -15.8
+  },
+  {
+    "name": "trial-gemini-3.8-flash-lite-tts-2",
+    "request": {
+      "model": "gemini-3.8-flash-lite-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Of course. I can wait another five minutes.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "model": "gemini-3.8-flash-lite-tts",
+    "id": null,
+    "usage": {
+      "total_tokens": 88,
+      "total_input_tokens": 11,
+      "input_tokens_by_modality": [
+        {
+          "modality": "text",
+          "tokens": 11
+        }
+      ],
+      "total_cached_tokens": 0,
+      "total_output_tokens": 77,
+      "output_tokens_by_modality": [
+        {
+          "modality": "audio",
+          "tokens": 77
+        }
+      ],
+      "total_tool_use_tokens": 0,
+      "total_thought_tokens": 0,
+      "initial_input_tokens": 11
+    },
+    "cost": 0.000935,
+    "sha256": "895950661de944693ad47c8dea14e0c16aa76794134169a585327b7a86781334",
+    "seconds": 2.145125915762037,
+    "duration": 3.05,
+    "Hz": 195.55,
+    "semitones": 4.87,
+    "LUFS": -16.9
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gemini-3.8-flash-lite-tts-1",
+    "model": "gemini-4-neon",
+    "id": "XvE3a-6BNNPLjdoPvKmM6Qk",
+    "usage": {
+      "promptTokenCount": 566,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 1120,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 410
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 156
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 43
+        }
+      ],
+      "thoughtsTokenCount": 511,
+      "serviceTier": "standard"
+    },
+    "seconds": 9.131745500024408,
+    "inputs": [
+      "af3cc56215356a45f178036eb34303790cab7ec653e58c01072ad520cf6300df",
+      "e3ecba33270d29940f0a51779fcad764f5d46cc7588de7c5ae23d1815b5fcc4d"
+    ],
+    "request_hash": "d481fd2466b0270fff744467799380a6dddb74781e49b23aad240a132c1472a3",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate's pitch is audibly raised by roughly two semitones throughout the line."
+    },
+    "cost": 0.010008
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gemini-3.8-flash-lite-tts-2",
+    "model": "gemini-4-neon",
+    "id": "Z_E3a5CmOtmBn88PkOrZgQQ",
+    "usage": {
+      "promptTokenCount": 600,
+      "candidatesTokenCount": 48,
+      "totalTokenCount": 1091,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 427
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 173
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 48
+        }
+      ],
+      "thoughtsTokenCount": 443,
+      "serviceTier": "standard"
+    },
+    "seconds": 13.086456624791026,
+    "inputs": [
+      "af3cc56215356a45f178036eb34303790cab7ec653e58c01072ad520cf6300df",
+      "895950661de944693ad47c8dea14e0c16aa76794134169a585327b7a86781334"
+    ],
+    "request_hash": "43167ff63c3991f2ce8f060067be47b68fa3bc538090cba3b13093ee9190130b",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate preserves the voice, words, and conversational volume while using a tighter, drawn-out 'of course' to convey polite irritation."
+    },
+    "cost": 0.009165
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gemini-3.8-flash-tts-1",
+    "model": "gemini-4-neon",
+    "id": "JvE3a4eLLo_vjdoPyK2UqAE",
+    "usage": {
+      "promptTokenCount": 574,
+      "candidatesTokenCount": 43,
+      "totalTokenCount": 972,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 410
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 164
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 43
+        }
+      ],
+      "thoughtsTokenCount": 355,
+      "serviceTier": "standard"
+    },
+    "seconds": 7.624620458111167,
+    "inputs": [
+      "51a0c95681f25d10a4e96b53b9e295350cde50ef517c2940f85062290f7918ae",
+      "c3648016eccb475003d3de71d64f93bd1244403888436813caae363205f59862"
+    ],
+    "request_hash": "401fa08d2740a8e4c219d016f38f4d0337dd5aad470e68bfd440c00364c58f84",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate's pitch is audibly raised slightly compared to the reference, matching the requested change."
+    },
+    "cost": 0.007692
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gemini-3.8-flash-tts-2",
+    "model": "gemini-4-neon",
+    "id": "LvE3a4mcE-e7n88Pg-eZ6A8",
+    "usage": {
+      "promptTokenCount": 641,
+      "candidatesTokenCount": 42,
+      "totalTokenCount": 1115,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 429
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 212
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 42
+        }
+      ],
+      "thoughtsTokenCount": 432,
+      "serviceTier": "standard"
+    },
+    "seconds": 8.309893332887441,
+    "inputs": [
+      "51a0c95681f25d10a4e96b53b9e295350cde50ef517c2940f85062290f7918ae",
+      "87d3eb6381bf3397a7f3e3fd421ff402de0715fd06e0f7b1719e0e566b87ab7e"
+    ],
+    "request_hash": "37b8b7bb29526bba5aa63e653fc25e2dfd30fe49405b048cb6de21b029898108",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "Same voice and words at normal volume, adding subtle sighs and stressed phrasing to convey polite irritation."
+    },
+    "cost": 0.009033
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gpt-audio-1.5-1",
+    "model": "gemini-4-neon",
+    "id": "QvE3a4jYAvTj0PEPpdjY-A0",
+    "usage": {
+      "promptTokenCount": 626,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 1088,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 414
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 212
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 39
+        }
+      ],
+      "thoughtsTokenCount": 423,
+      "serviceTier": "standard"
+    },
+    "seconds": 8.118764250073582,
+    "inputs": [
+      "3a8f6cb00d3381a8456612bdb19b33df9b1f1b5e60cb4872e148244193dd5d93",
+      "30107e46e745b7bcbf8b3a6c34648cb1d0dd3c60ed8a781f559240090c656782"
+    ],
+    "request_hash": "7a027fe18d67c371e535fa73c970b7b68870fd31fe9c36bdaf43e5415ba91894",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate voice is audibly higher in pitch by about two semitones."
+    },
+    "cost": 0.008808
+  },
+  {
+    "name": "gemini-4-neon-diagnostic-gpt-audio-1.5-2",
+    "model": "gemini-4-neon",
+    "id": "SvE3a7zBCfygsNYPmM-_uAs",
+    "usage": {
+      "promptTokenCount": 653,
+      "candidatesTokenCount": 45,
+      "totalTokenCount": 1083,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 429
+        },
+        {
+          "modality": "AUDIO",
+          "tokenCount": 224
+        }
+      ],
+      "candidatesTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 45
+        }
+      ],
+      "thoughtsTokenCount": 385,
+      "serviceTier": "standard"
+    },
+    "seconds": 9.382109124679118,
+    "inputs": [
+      "3a8f6cb00d3381a8456612bdb19b33df9b1f1b5e60cb4872e148244193dd5d93",
+      "42a1d5e569a88ca54bbbc6b1a983a087aa520c787c039629938cf818f1891a2d"
+    ],
+    "request_hash": "6e026217909710a59408a024a035b5ab82cfc7f8bb24d252ef025ba537147aab",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "reject",
+      "evidence": "The candidate changes the speaker's voice from female to male, violating the constraint to keep the voice intact."
+    },
+    "cost": 0.008409
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gemini-3.8-flash-lite-tts-1",
+    "model": "gpt-6.3-astra",
+    "id": "resp_0e2db4711302806c016b37f174e82c87d1b54c8b28c3e4de7c",
+    "usage": {
+      "input_tokens": 328,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 68,
+      "output_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "total_tokens": 396
+    },
+    "seconds": 2.977069125045091,
+    "inputs": [
+      "af3cc56215356a45f178036eb34303790cab7ec653e58c01072ad520cf6300df",
+      "e3ecba33270d29940f0a51779fcad764f5d46cc7588de7c5ae23d1815b5fcc4d"
+    ],
+    "request_hash": "729e75aecc17c9d8359a364648bc7d2719c0c6f57f12ade4f1ea719a94a3a3f7",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate sounds slightly higher in pitch on both \u201cOf course\u201d and \u201canother five minutes,\u201d consistent with a small upward shift."
+    },
+    "cost": 0.005344
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gemini-3.8-flash-lite-tts-2",
+    "model": "gpt-6.3-astra",
+    "id": "resp_0709b5613abe9437016b37f177f33c87d0998f2d86a057c9ff",
+    "usage": {
+      "input_tokens": 353,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 66,
+      "output_tokens_details": {
+        "reasoning_tokens": 17
+      },
+      "total_tokens": 419
+    },
+    "seconds": 3.296759041957557,
+    "inputs": [
+      "af3cc56215356a45f178036eb34303790cab7ec653e58c01072ad520cf6300df",
+      "895950661de944693ad47c8dea14e0c16aa76794134169a585327b7a86781334"
+    ],
+    "request_hash": "bacce670d8a5af04c052f8ca108e55732e6c7b316bb0dded0fe35e9f961f3e84",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The same voice and words remain clear, with a drawn-out, pointed \u201ccourse\u201d and a slight pause conveying restrained irritation at conversational pitch and volume."
+    },
+    "cost": 0.005464
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gemini-3.8-flash-tts-1",
+    "model": "gpt-6.3-astra",
+    "id": "resp_0bcbe2d11494c20e016b37f13683c887d18d0db300d320e9f7",
+    "usage": {
+      "input_tokens": 334,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 71,
+      "output_tokens_details": {
+        "reasoning_tokens": 21
+      },
+      "total_tokens": 405
+    },
+    "seconds": 3.301919207908213,
+    "inputs": [
+      "51a0c95681f25d10a4e96b53b9e295350cde50ef517c2940f85062290f7918ae",
+      "c3648016eccb475003d3de71d64f93bd1244403888436813caae363205f59862"
+    ],
+    "request_hash": "aa3c28f6bbff8827df055e5ea20b35b254a64f86340f0c585789c80189ea5073",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The candidate sounds slightly higher in pitch on both \u201cOf course\u201d and \u201cI can wait another five minutes,\u201d consistent with a two-semitone lift."
+    },
+    "cost": 0.005512
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gemini-3.8-flash-tts-2",
+    "model": "gpt-6.3-astra",
+    "id": "resp_06306b292fa804a8016b37f139fec087d0b959f40a3344dcf3",
+    "usage": {
+      "input_tokens": 379,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 71,
+      "output_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "total_tokens": 450
+    },
+    "seconds": 3.7369484999217093,
+    "inputs": [
+      "51a0c95681f25d10a4e96b53b9e295350cde50ef517c2940f85062290f7918ae",
+      "87d3eb6381bf3397a7f3e3fd421ff402de0715fd06e0f7b1719e0e566b87ab7e"
+    ],
+    "request_hash": "07a92854b83c2fb2487a3883196c15f6178751dbcd05496db0227a31b1fb72f6",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "accept",
+      "evidence": "The same voice and words stay conversational in pitch and volume, with a pointed \u201cOf course\u201d and an audible breath before the emphatic \u201cfive minutes\u201d suggesting irritation."
+    },
+    "cost": 0.005872
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gpt-audio-1.5-1",
+    "model": "gpt-6.3-astra",
+    "id": "resp_00a7cbbbe25fb9d2016b37f153607087d086b6a07748465315",
+    "usage": {
+      "input_tokens": 366,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 80,
+      "output_tokens_details": {
+        "reasoning_tokens": 37
+      },
+      "total_tokens": 446
+    },
+    "seconds": 3.4255855409428477,
+    "inputs": [
+      "3a8f6cb00d3381a8456612bdb19b33df9b1f1b5e60cb4872e148244193dd5d93",
+      "30107e46e745b7bcbf8b3a6c34648cb1d0dd3c60ed8a781f559240090c656782"
+    ],
+    "request_hash": "2f9329f091e1b0935c9d000690f8ab532349f03c912af704780b2280212205db",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Raise pitch slightly, about two semitones. Judge pitch only.",
+    "verdict": {
+      "decision": "reject",
+      "evidence": "The candidate sounds lower on \u201cI can\u201d and \u201cfive minutes,\u201d with no consistent slight pitch lift across the line."
+    },
+    "cost": 0.006128
+  },
+  {
+    "name": "gpt-6.3-astra-diagnostic-gpt-audio-1.5-2",
+    "model": "gpt-6.3-astra",
+    "id": "resp_03155324a5f00035016b37f156d16887d090248ca9204c8982",
+    "usage": {
+      "input_tokens": 389,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 18
+      },
+      "total_tokens": 456
+    },
+    "seconds": 3.371542291715741,
+    "inputs": [
+      "3a8f6cb00d3381a8456612bdb19b33df9b1f1b5e60cb4872e148244193dd5d93",
+      "42a1d5e569a88ca54bbbc6b1a983a087aa520c787c039629938cf818f1891a2d"
+    ],
+    "request_hash": "d017a1798c87ac4a2991e67bca6136db9218a7bc34ab035c7dfd3ab5fe25f31e",
+    "brief": "First is reference, second candidate. Line: Of course. I can wait another five minutes. Sound polite but let a trace of irritation slip through. Keep it conversational, normal pitch and volume. No shouting. Keep voice and words intact.",
+    "verdict": {
+      "decision": "reject",
+      "evidence": "The words and conversational volume are preserved, but the voice sounds noticeably lower and rougher, with a choppy, distorted finish on \u201cfive minutes.\u201d"
+    },
+    "cost": 0.005792
+  }
+]

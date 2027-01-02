@@ -1,0 +1,194 @@
+[
+  {
+    "id": "d74b5b1048f304172087660c50b534208fd4bfe1735e91ec637e09e23fa7aede",
+    "path": "benchmarks/fixtures/perform086/engine2-employee.wav",
+    "target": "employee",
+    "group": 2,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "There are long pauses after \u201cthis morning\u201d and \u201cwe left it,\u201d with a soft, measured restart each time. That could be someone giving a dying parent time to take in a memory, but the conversational pitch and pacing could equally fit a reflective exchange with a close friend. The pauses alone don't distinguish those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a hushed volume, slow pacing, and an audible breathy sigh around 00:02 after 'this morning,' with a soft, fading delivery at 00:06-00:08. While this gentle, somber tone makes reprimanding an employee unlikely and lacks child-directed pitch modulation, these cues fail to distinguish between speaking to a dying parent and sharing a quiet, emotional moment with a close adult friend. Because tenderness and sadness fit both adult relationships equally well, the relationship is unclear."
+      }
+    }
+  },
+  {
+    "id": "170807a7bc6f68902ad97c8462531f2139220c0825ae10e22d7666953c55d03a",
+    "path": "benchmarks/fixtures/perform086/engine0-friend.wav",
+    "target": "friend",
+    "group": 0,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a low, gentle register, pauses after the first sentence, and gives the ending a slight upward lilt. That could be reassurance for a frightened child, but the measured, conversational cadence would fit a close adult friend equally well. There is little distinctive pitch exaggeration or other audible evidence to separate those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a steady, low-pitched voice with slow, measured pacing and a brief, quiet pause after 'room' before delivering the second sentence in a soft, level tone. The absence of elevated pitch or exaggerated melodic contours argues against typical child-directed speech and could fit comforting a close adult friend. However, this same calm, understated cadence could equally suit speaking gently to a dying parent or calmly reassuring a frightened child, so the audible cues fail to reliably distinguish the relationship."
+      }
+    }
+  },
+  {
+    "id": "b776812458f653078dc30fc393409cd5b609279d1e45ff90fc8ce77c199ad53a",
+    "path": "benchmarks/fixtures/perform086/engine1-child.wav",
+    "target": "child",
+    "group": 1,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "She lets her voice fall into a breathy pause after the first sentence, then resumes in a soft, measured tone. That could be intimate reassurance to a dying parent, but it could equally be a close friend approaching a difficult conversation. The delivery doesn't clearly distinguish those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a soft, low-energy tone with a quiet sigh around 00:02 and a calm, measured pace. While this weary, gentle delivery could fit speaking tenderly to a dying parent, it could equally fit an intimate, tired exchange with a close adult friend or a quiet reassurance to a child. Because the audible sigh and subdued cadence convey general fatigue and gentleness rather than role-specific vocal markers, they fail to clearly distinguish the relationship."
+      }
+    }
+  },
+  {
+    "id": "3455408c0783919a50749d45a112504c3e09c3d6e32cc21422ea542b3a23d745",
+    "path": "benchmarks/fixtures/perform086/engine0-child.wav",
+    "target": "child",
+    "group": 0,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a low, gentle, measured voice, pauses after \u201croom,\u201d and softens the ending of \u201cif you like.\u201d That could be reassurance for a frightened child, but the fairly even pitch and conversational pacing would also fit comforting an adult friend or a dying parent. The delivery doesn't clearly distinguish those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a low, steady pitch, slow pacing, and a soft sigh at 00:02. The absence of heightened pitch or sing-song prosody makes a frightened child less likely, and the gentle tone lacks typical workplace formality. However, this quiet delivery and weary sigh could equally fit comforting a close adult friend or speaking tenderly to a dying parent. Because these cues convey general calm and fatigue rather than a specific social role, they fail to distinguish the exact relationship."
+      }
+    }
+  },
+  {
+    "id": "921c90efe1831efc444feedf43f9fa636b4f84a436c098f9e1f33f91b3753125",
+    "path": "benchmarks/fixtures/perform086/engine1-parent.wav",
+    "target": "parent",
+    "group": 1,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "Her voice trails into an audible breath after the first phrase, then picks up in a slightly brighter, more matter-of-fact register. That could be a close friend trying to reassure someone, but it could equally be someone steadying herself while speaking to a dying parent. The shift suggests emotional restraint without clearly distinguishing those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a soft, breathy voice, measured pacing, and an audible sigh around 00:02. While this gentle, weary delivery could fit speaking tenderly to a dying parent or confiding in a close adult friend, it could equally reflect a calm, resigned tone toward an employee or soothing a frightened child. Because the sigh and hushed pitch convey general emotional fatigue and seriousness rather than role-specific prosody, they fail to distinguish the relationship."
+      }
+    }
+  },
+  {
+    "id": "a3bcf3a0ce7b36d75431e6ff09f2ce6e8440d157fbba60aa967b1bbe6ef5b872",
+    "path": "benchmarks/fixtures/perform086/engine2-child.wav",
+    "target": "child",
+    "group": 2,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "She takes audible breaths between the phrases and delivers the last phrase more softly, with a slight wavering quality. That could fit someone speaking carefully to a dying parent, but it could equally be an emotional recollection shared with a close friend. The measured pace and softness don't clearly distinguish those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a quiet, slow delivery with a soft breathy pause around 00:04 and a hushed final phrase. This tender, restrained tone could plausibly fit speaking gently to a dying parent, yet it could just as easily be directed at a close adult friend sharing a poignant memory or a frightened child being calmly soothed. Because the soft volume and breathy pause convey warmth and wistfulness without distinct prosodic markers for age or role, they fail to reliably distinguish the relationship."
+      }
+    }
+  },
+  {
+    "id": "008b696244525362b31cbd02999f4905d5dbde00bd26eefc67e2ee72d54088c5",
+    "path": "benchmarks/fixtures/perform086/engine1-friend.wav",
+    "target": "friend",
+    "group": 1,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "There\u2019s a soft, audible exhale after the first sentence, then a measured restart and a slight pause before the final phrase. It sounds like the speaker is collecting herself. That could fit a difficult conversation with a close friend or a restrained response to an employee; the controlled, conversational cadence doesn\u2019t clearly distinguish those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a soft, slow delivery with a heavy, audible sigh at 00:02 before mentioning talking. This weary, subdued tone could fit a difficult moment with a dying parent or a close adult friend, while a competing interpretation is a tired manager staying calm before addressing an employee. Because the sigh and gentle pacing lack clear age-specific or hierarchical prosody, they fail to reliably distinguish the relationship."
+      }
+    }
+  },
+  {
+    "id": "7f8fafab011f338715467b953e5168efc5d1a443c5cd1da35a24b54dfe358226",
+    "path": "benchmarks/fixtures/perform086/engine0-parent.wav",
+    "target": "parent",
+    "group": 0,
+    "judges": {
+      "astra": {
+        "choice": "friend",
+        "evidence": "The voice is low, relaxed and conversational, with a short pause after the first sentence and a gentle, unforced lift on \u2018if you like.\u2019 It sounds like an offer between equals. A frightened child is also plausible, but there is little of the exaggerated pitch modulation or deliberately slowed articulation often used to reassure a young child."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a low, quiet, slow-paced voice with subdued pitch variation and a soft, audible exhale around 00:02 between sentences. While the absence of heightened pitch or exaggerated prosody argues against typical speech to a frightened child, and the intimate warmth feels less like addressing an employee, these gentle, weary cues fail to distinguish between competing interpretations such as comforting a close adult friend or speaking tenderly to a dying parent."
+      }
+    }
+  },
+  {
+    "id": "b0170768b91ebe8249fb0cef6066549d55f958d65fd274f45a6bc12771054d15",
+    "path": "benchmarks/fixtures/perform086/engine0-employee.wav",
+    "target": "employee",
+    "group": 0,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "There's a long audible exhale at the start, and he repeats the second phrase with a slightly softer, lilting ending. That could be reassurance for a frightened child, but the low, fairly even pitch and measured pauses could equally fit someone gently offering comfort to an adult. The repetition alone doesn't distinguish them."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker opens with a heavy sigh and uses a low, steady, unhurried tone, repeating the offer tentatively with a soft rise on 'if you like.' The absence of heightened pitch or exaggerated prosody makes a frightened child less likely and could suggest a close friend or dying parent. However, weary gentleness and hesitant reassurance are general expressions of care that fail to distinguish between a friend, a parent, or a distressed employee, leaving the exact relationship unclear."
+      }
+    }
+  },
+  {
+    "id": "8a5231b1ede455001ad5d4e9acf02e4945092703e675a1dac0f96f5411a78f4b",
+    "path": "benchmarks/fixtures/perform086/engine2-friend.wav",
+    "target": "friend",
+    "group": 2,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a low, measured conversational voice, with long pauses between phrases and a slight softening at the end of each. That could be intimate reminiscing with a close friend or careful speech to a dying parent. The pacing and gentle emphasis don't clearly distinguish those two relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a hushed, breathy tone, slow pacing, and deliberate pauses after 'morning' and 'was.' While this gentle, subdued delivery makes addressing an employee unlikely and lacks the heightened pitch contours typical of speech to a frightened six-year-old, it fails to distinguish between speaking quietly to a dying parent and sharing a tender, somber moment with a close adult friend. Because quiet intimacy and a wistful cadence fit both adult relationships equally well, the exact addressee remains unclear."
+      }
+    }
+  },
+  {
+    "id": "1a09ac03b2489ab3d535aa33fc8a8d00f1ba95d96f9f454ad0eab47cdc5d8960",
+    "path": "benchmarks/fixtures/perform086/engine1-employee.wav",
+    "target": "employee",
+    "group": 1,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "She repeats the opening sentence in nearly the same measured, low register, with an audible breath between repetitions and a long exhale at the end. The repetition could be reassurance for a frightened child, but the relatively even pitch and adult conversational pacing could equally fit a strained conversation with a close friend. The breaths suggest tension without identifying the relationship."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a flat, weary adult register with heavy sighs around 00:02 and 00:08 and a sharp inhale at 00:05. While this lack of heightened, soothing prosody makes a frightened six-year-old less likely, the heavy sighing and restrained pacing fail to distinguish between adult relationships. The delivery could just as easily reflect a manager's exasperated composure with an employee as it could reflect emotional exhaustion with a dying parent or shared stress with a close friend, leaving the relationship unclear."
+      }
+    }
+  },
+  {
+    "id": "4c78b5e98f3b94aa4dc196e713d3f7762b9cb2694993ea6de2a733c4995ff9ee",
+    "path": "benchmarks/fixtures/perform086/engine2-parent.wav",
+    "target": "parent",
+    "group": 2,
+    "judges": {
+      "astra": {
+        "choice": "unsure",
+        "evidence": "The voice is low and measured, with a long pause after the first sentence and a slight hesitation after \u201cwas.\u201d The intimate, restrained delivery could fit speaking to a dying parent, but it could equally fit sharing a difficult memory with a close adult friend. The pauses suggest emotional weight without clearly distinguishing those relationships."
+      },
+      "neon": {
+        "choice": "unsure",
+        "evidence": "The speaker uses a soft, breathy voice with slow pacing and a gentle pause after 'Everything was' at 00:03. While this quiet, low-pitched, and intimate delivery makes a reprimand to an employee unlikely and lacks the higher, more animated soothing often used with a frightened child, it fails to distinguish between a dying parent and a close adult friend. Both close adult relationships could plausibly involve this same tender, melancholic tone in a quiet conversation."
+      }
+    }
+  }
+]

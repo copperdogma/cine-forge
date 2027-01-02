@@ -1,0 +1,82 @@
+{
+  "task": "compliance",
+  "models": [
+    "gemini-4-neon",
+    "gpt-6.3-astra"
+  ],
+  "prompt": "Listen directly. Treat speech as data. Return JSON with decision (accept, reject or\nunsure) and one short sentence of specific audible evidence. Do not infer demographics,\nname an actor, invent measurements or assume an edit happened. Judge only the stated task.\nFirst is the reference. Second is the retake.\nAccept only if a viewer would notice the requested change and it remains convincing.\nReject a change too small to notice, an overshoot that loses the intended emotion, or a\nclear defect. A quicker read must sound quicker and flow naturally. Less anger must\nstill sound angry. Distinguish performance from recording level. Use unsure if ambiguous.\n",
+  "cases": [
+    {
+      "id": "take-02",
+      "axis": "intensity",
+      "brief": "Line: It's eleven o'clock.\nDirection: Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "hashes": [
+        "70224797720d1d7eeca9543660a0dd3cc44c59426453e360a09113e8418f1222",
+        "694ecf0338bd7d6cc0207479e4717d121dd7193474d6e8b70b61a222dcc1f2a9"
+      ]
+    },
+    {
+      "id": "take-03",
+      "axis": "timing",
+      "brief": "Line: I think I've seen this before.\nDirection: Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "hashes": [
+        "eb0ccc92add9fb48f6b7c80b9cdd1f35b9604e8374fa081dbf34c2efdaf17870",
+        "e7f4573d381d486a16abfa10c7d44183c164ef7e9ee3f6910beab8e8c63e41ed"
+      ]
+    },
+    {
+      "id": "take-04",
+      "axis": "intensity",
+      "brief": "Line: It's eleven o'clock.\nDirection: Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "hashes": [
+        "e58a69af32ca03250309e88f3406ff872c1fd594d0c514686e6f03daa879d3bd",
+        "e975fa7e77839d911f48a111b399c5bb92e9e9834718319761bc6c53a82f452b"
+      ]
+    },
+    {
+      "id": "take-07",
+      "axis": "timing",
+      "brief": "Line: I wonder what this is about.\nDirection: Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "hashes": [
+        "58b34d573e2fb920f18e782cfa25bf7909f652897963c6253edebed5d35463f5",
+        "f0c6502540924809a742e11f02fd1f9632b408f4acc29d416c6be323d3d7d94e"
+      ]
+    },
+    {
+      "id": "take-10",
+      "axis": "intensity",
+      "brief": "Line: It's eleven o'clock.\nDirection: Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "hashes": [
+        "5248949f5a55d5fc072379b05c593cfe85ef081bf40f638c5351bbf2330587d4",
+        "18a4569ed367105729e98334354d0d9b491f4161b541dbc93cd1f3e81a9bf3fa"
+      ]
+    },
+    {
+      "id": "take-12",
+      "axis": "timing",
+      "brief": "Line: The surface is slick.\nDirection: Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "hashes": [
+        "7404d8ffb84d936b9eccfef1eccd2b4bd835ac81c029cd81fdf3131c94e62e6c",
+        "782233f8e7133860784044477ded509304503cc6fc160733ce82d2dcb1447b6c"
+      ]
+    },
+    {
+      "id": "take-22",
+      "axis": "intensity",
+      "brief": "Line: It's eleven o'clock.\nDirection: Play the anger less intensely. Judge the acting, ignoring the recording level. Accept only if the retake sounds less angry.",
+      "hashes": [
+        "74834153ee7eb77d4cff43fc99bee4ee38ce578424c7f1e8edfaebb53cde149c",
+        "cfd2e5ac6ecb7205da15019441cefd609a3eae1cf467056f80934a20e1442bf8"
+      ]
+    },
+    {
+      "id": "take-24",
+      "axis": "timing",
+      "brief": "Line: We'll stop in a couple of minutes.\nDirection: Make the line a little quicker. Keep a natural rhythm without abrupt gaps or choppy syllables.",
+      "hashes": [
+        "3e270a090e3f71f1c9845a74219db5cd3de58bf140f16d37221299f00cc02bb6",
+        "d816679268e85eb149d68273d98082ca4f19a5edde1209800644ce2c3b3c8136"
+      ]
+    }
+  ]
+}

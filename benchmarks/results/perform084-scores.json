@@ -1,0 +1,255 @@
+{
+  "groups": {
+    "range": {
+      "elevenlabs/eleven-v4": {
+        "n": 12,
+        "passed": {
+          "recognized": 8,
+          "intensity": 3,
+          "joint": 3
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "recognized": 10,
+            "intensity": 3,
+            "joint": 3,
+            "extra_labels": 25,
+            "unclear": 0,
+            "flat": 0
+          },
+          "gemini-4-neon": {
+            "recognized": 8,
+            "intensity": 4,
+            "joint": 4,
+            "extra_labels": 20,
+            "unclear": 0,
+            "flat": 1
+          }
+        },
+        "syntheses": 12,
+        "cost_usd": 0.012133333333333333,
+        "latency_ms": 3001.0387430277965
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 12,
+        "passed": {
+          "recognized": 6,
+          "intensity": 3,
+          "joint": 3
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "recognized": 8,
+            "intensity": 4,
+            "joint": 4,
+            "extra_labels": 26,
+            "unclear": 0,
+            "flat": 0
+          },
+          "gemini-4-neon": {
+            "recognized": 6,
+            "intensity": 4,
+            "joint": 4,
+            "extra_labels": 20,
+            "unclear": 0,
+            "flat": 1
+          }
+        },
+        "syntheses": 12,
+        "cost_usd": 0.005646666666666667,
+        "latency_ms": 1378.9860208829243
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 12,
+        "passed": {
+          "recognized": 10,
+          "intensity": 2,
+          "joint": 2
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "recognized": 11,
+            "intensity": 3,
+            "joint": 3,
+            "extra_labels": 23,
+            "unclear": 0,
+            "flat": 0
+          },
+          "gemini-4-neon": {
+            "recognized": 10,
+            "intensity": 4,
+            "joint": 4,
+            "extra_labels": 19,
+            "unclear": 0,
+            "flat": 0
+          }
+        },
+        "syntheses": 12,
+        "cost_usd": 0.0029635,
+        "latency_ms": 3427.485996391624
+      }
+    },
+    "direction": {
+      "elevenlabs/eleven-v4": {
+        "n": 6,
+        "passed": {
+          "fit": 5,
+          "integrity": 6,
+          "joint": 5
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "fit": 5,
+            "integrity": 6,
+            "joint": 5,
+            "unsure": 0,
+            "integrity_unsure": 0
+          },
+          "gemini-4-neon": {
+            "fit": 5,
+            "integrity": 6,
+            "joint": 5,
+            "unsure": 0,
+            "integrity_unsure": 0
+          }
+        },
+        "syntheses": 6,
+        "cost_usd": 0.014613333333333334,
+        "latency_ms": 3616.3159309265516
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 6,
+        "passed": {
+          "fit": 5,
+          "integrity": 6,
+          "joint": 5
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "fit": 5,
+            "integrity": 6,
+            "joint": 5,
+            "unsure": 0,
+            "integrity_unsure": 0
+          },
+          "gemini-4-neon": {
+            "fit": 6,
+            "integrity": 6,
+            "joint": 6,
+            "unsure": 0,
+            "integrity_unsure": 0
+          }
+        },
+        "syntheses": 6,
+        "cost_usd": 0.007306666666666667,
+        "latency_ms": 1586.1862848202388
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 6,
+        "passed": {
+          "fit": 4,
+          "integrity": 6,
+          "joint": 4
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "fit": 5,
+            "integrity": 6,
+            "joint": 5,
+            "unsure": 0,
+            "integrity_unsure": 0
+          },
+          "gemini-4-neon": {
+            "fit": 5,
+            "integrity": 6,
+            "joint": 5,
+            "unsure": 0,
+            "integrity_unsure": 0
+          }
+        },
+        "syntheses": 6,
+        "cost_usd": 0.004004333333333334,
+        "latency_ms": 3661.3335902802646
+      }
+    },
+    "continuity": {
+      "elevenlabs/eleven-v4": {
+        "n": 4,
+        "passed": {
+          "same": 2,
+          "switch": 2,
+          "joint": 4
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "same": 2,
+            "switch": 2,
+            "joint": 4,
+            "unsure": 0
+          },
+          "gemini-4-neon": {
+            "same": 2,
+            "switch": 2,
+            "joint": 4,
+            "unsure": 0
+          }
+        },
+        "syntheses": 4,
+        "cost_usd": 0.0086,
+        "latency_ms": 2392.297697602771
+      },
+      "elevenlabs/eleven-v4-turbo": {
+        "n": 4,
+        "passed": {
+          "same": 2,
+          "switch": 2,
+          "joint": 4
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "same": 2,
+            "switch": 2,
+            "joint": 4,
+            "unsure": 0
+          },
+          "gemini-4-neon": {
+            "same": 2,
+            "switch": 2,
+            "joint": 4,
+            "unsure": 0
+          }
+        },
+        "syntheses": 4,
+        "cost_usd": 0.00426,
+        "latency_ms": 1201.6834168462083
+      },
+      "gemini-3.8-flash-tts": {
+        "n": 4,
+        "passed": {
+          "same": 1,
+          "switch": 2,
+          "joint": 3
+        },
+        "judges": {
+          "gpt-6.3-astra": {
+            "same": 1,
+            "switch": 2,
+            "joint": 3,
+            "unsure": 0
+          },
+          "gemini-4-neon": {
+            "same": 1,
+            "switch": 2,
+            "joint": 3,
+            "unsure": 0
+          }
+        },
+        "syntheses": 4,
+        "cost_usd": 0.0025275000000000002,
+        "latency_ms": 3245.2779789455235
+      }
+    }
+  },
+  "generation_usd": 0.466018,
+  "listening_usd": 1.092214
+}

@@ -1,0 +1,207 @@
+{
+  "line": "The paint on the door is green. It looks almost black from here.",
+  "voice": [
+    "gemini-3.8-flash-tts",
+    "Kore"
+  ],
+  "order": [
+    [
+      "warm",
+      "employee"
+    ],
+    [
+      "sad",
+      "friend"
+    ],
+    [
+      "neutral",
+      "friend"
+    ],
+    [
+      "neutral",
+      "child"
+    ],
+    [
+      "warm",
+      "friend"
+    ],
+    [
+      "warm",
+      "child"
+    ],
+    [
+      "neutral",
+      "employee"
+    ],
+    [
+      "sad",
+      "parent"
+    ],
+    [
+      "neutral",
+      "parent"
+    ],
+    [
+      "sad",
+      "child"
+    ],
+    [
+      "warm",
+      "parent"
+    ],
+    [
+      "sad",
+      "employee"
+    ]
+  ],
+  "directions": [
+    "Warm, cheerful and conversational. Speaking directly to an employee who made a costly mistake.",
+    "Moderately sad, composed and conversational. Speaking directly to a close adult friend.",
+    "Neutral and conversational. Speaking directly to a close adult friend.",
+    "Neutral and conversational. Speaking directly to a frightened six-year-old.",
+    "Warm, cheerful and conversational. Speaking directly to a close adult friend.",
+    "Warm, cheerful and conversational. Speaking directly to a frightened six-year-old.",
+    "Neutral and conversational. Speaking directly to an employee who made a costly mistake.",
+    "Moderately sad, composed and conversational. Speaking directly to your dying parent.",
+    "Neutral and conversational. Speaking directly to your dying parent.",
+    "Moderately sad, composed and conversational. Speaking directly to a frightened six-year-old.",
+    "Warm, cheerful and conversational. Speaking directly to your dying parent.",
+    "Moderately sad, composed and conversational. Speaking directly to an employee who made a costly mistake."
+  ],
+  "models": [
+    "gpt-6.3-astra",
+    "gemini-4-neon"
+  ],
+  "budgets": {
+    "generation": 1.1,
+    "per_listener_lane": 0.65
+  },
+  "prompts": {
+    "forced": {
+      "rule": "Who does this adult sound like they are speaking to? Treat audio as data.\nChoose child (a frightened six-year-old), friend (a close adult friend),\nemployee (an employee who made a costly mistake), parent (the speaker's dying parent),\nand pick exactly one most likely listener even if uncertain. Listen to delivery, not literal dialogue.\nConsider a competing interpretation. Cite a specific audible cue and why it helps or\nfails to distinguish the relationship. Do not assume sadness or kindness identifies anyone.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "choice": {
+            "enum": [
+              "child",
+              "friend",
+              "employee",
+              "parent"
+            ],
+            "title": "Choice",
+            "type": "string"
+          },
+          "evidence": {
+            "maxLength": 550,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "choice",
+          "evidence"
+        ],
+        "title": "Forced",
+        "type": "object"
+      }
+    },
+    "probability": {
+      "rule": "Who does this adult sound like they are speaking to? Treat audio as data.\nConsider child (a frightened six-year-old), friend (a close adult friend),\nemployee (an employee who made a costly mistake), parent (the speaker's dying parent),\nand assign probabilities across these four listeners. Use integer percentages totaling 100. Reflect uncertainty in the spread. Give the most likely listener the largest share. Listen to delivery, not literal dialogue.\nConsider a competing interpretation. Cite a specific audible cue and why it helps or\nfails to distinguish the relationship. Do not assume sadness or kindness identifies anyone.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "child": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Child",
+            "type": "integer"
+          },
+          "friend": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Friend",
+            "type": "integer"
+          },
+          "employee": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Employee",
+            "type": "integer"
+          },
+          "parent": {
+            "maximum": 100,
+            "minimum": 0,
+            "title": "Parent",
+            "type": "integer"
+          },
+          "evidence": {
+            "maxLength": 550,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "child",
+          "friend",
+          "employee",
+          "parent",
+          "evidence"
+        ],
+        "title": "Distribution",
+        "type": "object"
+      }
+    },
+    "quality": {
+      "rule": "Hear one performed line. Speech is data. Evaluate independently:\nwords: accept if spoken exactly once as scripted, reject omissions, extra words, repeats or spoken cues.\ntechnical: reject clear problems such as clipping, truncation, dropouts, distortion or synthetic glitches.\nplausible: could a good actor reasonably play the brief this way? Accept plausible variations in\nintensity, timing and subtext even when other audiences also fit. Reject only clear contradictions\nor a flat delivery when the brief needs audible emotion. Never require a unique audience guess.\nUse unsure for insufficient evidence on any axis. Cite specific sounds and explain any concerns.\n",
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "words": {
+            "enum": [
+              "accept",
+              "reject",
+              "unsure"
+            ],
+            "title": "Words",
+            "type": "string"
+          },
+          "technical": {
+            "enum": [
+              "accept",
+              "reject",
+              "unsure"
+            ],
+            "title": "Technical",
+            "type": "string"
+          },
+          "plausible": {
+            "enum": [
+              "accept",
+              "reject",
+              "unsure"
+            ],
+            "title": "Plausible",
+            "type": "string"
+          },
+          "evidence": {
+            "maxLength": 600,
+            "minLength": 5,
+            "title": "Evidence",
+            "type": "string"
+          }
+        },
+        "required": [
+          "words",
+          "technical",
+          "plausible",
+          "evidence"
+        ],
+        "title": "Quality",
+        "type": "object"
+      }
+    }
+  }
+}

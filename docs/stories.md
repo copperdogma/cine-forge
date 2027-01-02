@@ -44,7 +44,6 @@ No stories currently need the sequence-sensitive lane.
 | **112** Continuity Tracking: First Principles Redesign | Valuable redesign candidate, but it still needs tighter scope before it should leave Draft. |
 | **138** Cost Profiles, Model Comparison, and Stage Budget Controls | Deliberate follow-up from Story 032. It owns configurable cost profiles, predictive model-cost comparison, and optional per-stage budget caps, but still needs tighter design before it should move to Pending. |
 | **197** Reference Pack Visual Fidelity | High-value reference-pack visual-fidelity lane from inbox triage, but it needs the provider/reference-pack eval ladder and decision boundary before build. |
-| **199** Casting and Table Read Reference Loop | Vision-level casting and table-read idea from inbox triage; preserve it for Ideal/spec shaping before implementation work. |
 
 ### Deferred — Intentionally Parked
 
@@ -102,7 +101,7 @@ No blocked lines currently need attention.
 ## Active Focus
 
 - Active categories: `spec:6`, `spec:7`
-- UI scout freshness: attention needed — last run 2026-10-24 is 69 days old against a 14-day cadence; +1 more
+- UI scout freshness: attention needed — last run 2026-10-24 is 70 days old against a 14-day cadence; +1 more
 - Sequencing bias: `scene-generation-completion` — Keep `spec:6` / `spec:7` as the active product lane even after Story 164 closed the first surfaced real-scene render route. The next slice should deepen scene-generation completeness from that honest operator path instead of retreating to throughput-only or eval-polish work.
 - Sequencing bias: `pipeline-throughput-efficiency` — Keep screenplay-throughput and per-stage efficiency measurement visible, but do not let it displace scene-generation completeness while the operator-facing render path is still not feature complete. Use measured hotspot truth when throughput work resumes.
 - Sequencing bias: `ui-product-truth-scouting` — If CineForge has not been walked through recently on the canonical full-pipeline fixture, triage should treat stale or awaiting-recheck UI product-truth coverage as real execution risk rather than assuming the surfaced path still feels coherent.
@@ -192,7 +191,6 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 |---|---|---|---|---|---|---|---|
 | 197 | Reference Pack Visual Fidelity | High | Draft | — | spec:3, spec:4, spec:6, spec:7, spec:8 | 029, 056, 186, 190, 192 | [story-197](stories/story-197-reference-pack-visual-fidelity.md) |
 | 112 | Continuity Tracking: First Principles Redesign | Medium | Draft | — | spec:3 | — | [story-112](stories/story-112-continuity-redesign-first-principles.md) |
-| 199 | Casting and Table Read Reference Loop | Medium | Draft | — | spec:3, spec:4, spec:5, spec:7, spec:10 | 023, 029, 097 | [story-199](stories/story-199-casting-table-read-reference-loop.md) |
 | 043 | Entity-First Navigation | High | Done | — | spec:3, spec:5 | — | [story-043](stories/story-043-entity-first-navigation.md) |
 | 045 | Entity Cross-Linking | High | Done | — | spec:3, spec:5 | — | [story-045](stories/story-045-entity-cross-linking.md) |
 | 055 | LLM-First Entity Adjudication for Character, Location, and Prop | High | Done | — | spec:1, spec:3, spec:5, spec:8 | 008, 009, 041, 054 | [story-055](stories/story-055-llm-first-entity-adjudication-for-character-location-prop.md) |
@@ -210,6 +208,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 | 159 | Continuity Tracking Throughput and Output Budget Reduction | Medium | Done | — | spec:3, spec:8 | 011, 032, 155 | [story-159](stories/story-159-continuity-tracking-throughput-and-output-budget-reduction.md) |
 | 160 | Long-Form Character and Location Bible Output Budget Recovery | Medium | Done | — | spec:3, spec:8 | 008, 009, 129, 155 | [story-160](stories/story-160-long-form-character-and-location-bible-output-budget-recovery.md) |
 | 162 | Long-Form Continuity Tracking Stall Recovery | Medium | Done | — | spec:3, spec:8 | 011, 155, 159, 160 | [story-162](stories/story-162-long-form-continuity-tracking-stall-recovery.md) |
+| 199 | Casting and Table Read Reference Loop | Medium | Done | — | spec:3, spec:4, spec:5, spec:7, spec:10 | 023, 029, 097 | [story-199](stories/story-199-casting-table-read-reference-loop.md) |
 | 008 | Bible Infrastructure and Character Bible | Unknown | Done | — | spec:1, spec:3, spec:5, spec:8 | 002, 005 | [story-008](stories/story-008-character-bible.md) |
 | 009 | Location and Prop Bibles | Unknown | Done | — | spec:3, spec:5 | 005, 008 | [story-009](stories/story-009-location-prop-bibles.md) |
 | 010 | Entity Relationship Graph | Unknown | Done | — | spec:1, spec:3, spec:5 | 005, 008, 009 | [story-010](stories/story-010-entity-graph.md) |
@@ -222,6 +221,7 @@ Grouped by primary `spec:N` category. Stories keep all category refs visible in 
 | ID | Title | Priority | Status | Blocker | Categories | Depends On | Link |
 |---|---|---|---|---|---|---|---|
 | 244 | Direct a Radio Play from Cast Performances | Medium | Draft | — | spec:4, spec:7, spec:10 | 027, 199 | [story-244](stories/story-244-directed-radio-play.md) |
+| 247 | Interactive Table Read & Performance Capture | Medium | Draft | — | spec:4, spec:7, spec:10 | 199 | [story-247](stories/story-247-interactive-table-read-performance-capture.md) |
 | 023 | Character & Performance — First Shipped Slice | High | Done | — | spec:4, spec:5 | 005, 008, 010, 011, 084, 094, 097 | [story-023](stories/story-023-actor-agents.md) |
 | 082 | Creative Direction UX | High | Done | — | spec:4, spec:5 | — | [story-082](stories/story-082-creative-direction-ux.md) |
 | 083 | Group Chat Architecture | High | Done | — | spec:4, spec:5, spec:9 | — | [story-083](stories/story-083-group-chat-architecture.md) |

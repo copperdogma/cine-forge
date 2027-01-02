@@ -1,0 +1,2474 @@
+{
+  "arm": "cues",
+  "panel": "d3009c5efbe7dea79072f9f634ee80ad7b5a6a46d852f465ee59553ea012dea0",
+  "cases": [
+    {
+      "id": "scene-01",
+      "line": "Oh, you kept the ticket.",
+      "brief": "You recognize a souvenir from your first date. Start surprised, then let affectionate amusement arrive on the final word.",
+      "hashes": [
+        "c52f9682d6585fdc1d7ae3e0ec47d4cb30c6c87b257c44d48bd32bd63978a643",
+        "71b09b50306dc9f9491b10d863b0eab40a4a94053ad5a87e3fe9ba7869226245",
+        "cf3ef6b693e43f4f32b1e6a090189f4b66d00c8a7ec61fdc2ecea79d1e84f427"
+      ],
+      "voices": [
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You recognize a souvenir from your first date. Start surprised, then let affectionate amusement arrive on the final word.",
+          "receipt": "53794307eae5ee9e079ac1bef004fefff0afc34405a450fb5b1ee12a511d0439",
+          "cost": 0.001916,
+          "seconds": 2.7172664999961853,
+          "usage": {
+            "total_tokens": 114,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 106,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 106
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "a7bc57b00c4073d54ae85f643d1867f84a14900ed199b0106137188dd15f8933"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You recognize a souvenir from your first date. Start surprised, then let affectionate amusement arrive on the final word. Acting note: Keep the startled intake and let the smile bloom just a touch more on the first syllable of ticket.",
+          "receipt": "f95e7353ffa45b4e837f96f0f883b93ac1e14c8d4f561b2b65deb5d0b7eb22e7",
+          "cost": 0.001052,
+          "seconds": 2.6595376250334084,
+          "usage": {
+            "total_tokens": 66,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 58,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 58
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "a472f32e27e50b2cde7ea426f53b80ee04e581cbc8599613288bb6ca4c7e7eb8"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You recognize a souvenir from your first date. Start surprised, then let affectionate amusement arrive on the final word. Acting note: Keep that breath after Oh, then let the smile widen just as you land on ticket.",
+          "receipt": "10ef2d3f19362eaf26e421b2bdd40b738235492b86751e5eecc2446d5a930bf0",
+          "cost": 0.001142,
+          "seconds": 2.627961792051792,
+          "usage": {
+            "total_tokens": 71,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 63,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 63
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "af42a87274ee13591ecc7475c7c62dd6c3eef5495b93fb6be24b51b7c066adae"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "5b22bf3a2c7391e038cfa92c991549926deb6185153e9748dce6aef4402867f4",
+          "request_hash": "029b6a9686cb6617ca5053891887db2f5b88e3b797146c785f9fdc8099a245c8",
+          "response_id": "resp_06fb972699482368016b38453a438087d0b6b3bbf0dec6b330",
+          "usage": {
+            "input_tokens": 425,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 119,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            },
+            "total_tokens": 544
+          },
+          "cost": 0.00816,
+          "seconds": 4.230384042020887,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The quick intake of breath and rounded, drawn-out Oh register genuine surprise. The voice lifts and softens through you kept, then a little breathy smile comes through on ticket, turning the surprise into warm amusement. Words are clear and clean.",
+          "instruction": "Keep the startled intake and let the smile bloom just a touch more on the first syllable of ticket."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "4e3a3dc5481201f82a6aaea6a3fca718ce3b64fcfd0b0497e7863675a32c8798",
+          "request_hash": "44ad3ca403420005ea92f73995344f4afcd0f87d6dfe7cebe877d79445fd7849",
+          "response_id": "resp_0ce0bf1e1d96b7aa016b384541336887d08dce20dbf4215e73",
+          "usage": {
+            "input_tokens": 385,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 22
+            },
+            "total_tokens": 505
+          },
+          "cost": 0.00788,
+          "seconds": 4.420617415569723,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Oh pops out in a startled little laugh, followed by a quick catch of breath. You kept is more measured, with a lift on kept, and the voice turns sweetly playful on ticket. The smile is audible through the last syllable. Words are clear and clean.",
+          "instruction": "Keep that breath after Oh, then let the smile widen just as you land on ticket."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "9e0954ec39f1ca33df3abe3e15116e66b892ee310f9d7850fc282f21d1a8ff39",
+          "request_hash": "8297357dc3c65a220b24bd535e69a28a53fa28209b4440d6e85b906782e84bf5",
+          "response_id": "resp_06c910ef4cb56c67016b38454874c087d0a7f190208756f9fa",
+          "usage": {
+            "input_tokens": 391,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 118,
+            "output_tokens_details": {
+              "reasoning_tokens": 22
+            },
+            "total_tokens": 509
+          },
+          "cost": 0.007848,
+          "seconds": 4.227268333081156,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "A breathy, startled lift on Oh gives way to a little chuckle. You kept slows and softens, then the pitch bounces up on ticket with a warm, audible smile. The words are exact and the sound is clean.",
+          "instruction": "Keep the breathy surprise on Oh, but hold the chuckle back until ticket so the affectionate amusement lands there."
+        }
+      ],
+      "order": [
+        0,
+        2,
+        1
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "ad0aab2eaf32c23c327eac68508faad336c891874cfe69de5badc60ea171e1c5",
+        "request_hash": "e8df06102a90f514f5e5f22b66adc7a56f9d66d6083788db94656f6c1d0df38f",
+        "response_id": "TEU4a_rSNfnAn88PxNrB8Qc",
+        "usage": {
+          "promptTokenCount": 651,
+          "candidatesTokenCount": 95,
+          "totalTokenCount": 1251,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 368
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 283
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 95
+            }
+          ],
+          "thoughtsTokenCount": 505,
+          "serviceTier": "standard"
+        },
+        "cost": 0.010953,
+        "seconds": 6.607335874810815,
+        "position": 2,
+        "evidence": "Performance 2 delivers the most natural and convincing arc, starting with a genuine, soft surprise on 'Oh' and smoothly landing affectionate amusement on 'ticket.' Performance 1 overshoots with an exaggerated gasp and stilted, theatrical pacing, while Performance 3 rushes the line with an immediate giggle that misses the initial surprise."
+      },
+      "selected": 2,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "57113ea3c04a349ae684260e634ba2c1d4b8a3834611ee393b1a50b9e959677c",
+          "request_hash": "a82940c28ccdc2e281f3190ae7b0b3fae976cdd977c80ae92e2162bbcd08779e",
+          "response_id": "resp_0da453b480308d37016b38464d873887d0857fe59e425a21a6",
+          "usage": {
+            "input_tokens": 306,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 25
+            },
+            "total_tokens": 407
+          },
+          "cost": 0.006488,
+          "seconds": 3.8612022502347827,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The quick gasp and rounded opening sound genuinely surprised. The voice softens into a fond, slightly breathy smile on the final word. Words are clear and accurate.",
+          "instruction": "Keep the spontaneous intake of breath, then let a tiny suppressed laugh brighten the final word."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "d0dee4e93997b9ab7fc71eb90969dadfedf3cc6e2e7c890493cbd1b6fa0ec9ce",
+          "request_hash": "715d44ed27200a8226b8fe073b6cc6a2e1b0bc2fb4898df7642c115c227ea36d",
+          "response_id": "resp_0aedade435370968016b3846516a7c87d09154f1d63986753c",
+          "usage": {
+            "input_tokens": 266,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 101,
+            "output_tokens_details": {
+              "reasoning_tokens": 27
+            },
+            "total_tokens": 367
+          },
+          "cost": 0.006168,
+          "seconds": 4.405711125116795,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The breathy, surprised catch on Oh feels spontaneous, and the voice softens into a fond smile on ticket. Words are clear and exact.",
+          "instruction": "Keep the surprised catch and the little pause, but save a touch more of the smile for ticket."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "3531f339606c93dbaca2f23185c60349a2b19fb1f3eff350a0a45fdb5236b567",
+          "request_hash": "856a95c9d5c9c9de9c4260405ffe27d19c38fa2816020586385d7f9c50753feb",
+          "response_id": "resp_0d3469eae0483fbe016b384655b32487d0aeb497116ff3666c",
+          "usage": {
+            "input_tokens": 272,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 20
+            },
+            "total_tokens": 367
+          },
+          "cost": 0.005976,
+          "seconds": 3.4036093330942094,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The breathy surprise on the opening turns into a warm, smiling lift on ticket. The words are clear and the little laugh feels spontaneous.",
+          "instruction": "Keep the breathy catch at the start, but hold the smile back a beat so it blooms on ticket."
+        }
+      ]
+    },
+    {
+      "id": "scene-02",
+      "line": "Leave the keys on the counter.",
+      "brief": "Your ex is moving out. Keep it practical, but let a little hurt break through near the end. No tears.",
+      "hashes": [
+        "7351b7317c67d0835c4137c6d7590ec65aa1cdeabe08898d0450fa8f8460daa0",
+        "188d9d6edb5b037ec9deed357f05bb2ffb034911bbfb533d29e90e836426d2d5",
+        "ee8f65c81fd189b3779e78e098b34323c15324fced79f464ded89c10e99d35ce"
+      ],
+      "voices": [
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "Your ex is moving out. Keep it practical, but let a little hurt break through near the end. No tears.",
+          "receipt": "68c0a44e5eca74f0e5845f3d5def7e380cae83abea5186cb95b49ed73fef65c6",
+          "cost": 0.0045015,
+          "seconds": 1.593470708001405,
+          "usage": {
+            "prompt_tokens": 51,
+            "completion_tokens": 81,
+            "total_tokens": 132,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 51,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 66,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 15
+            }
+          },
+          "response_id": "chatcmpl-F1hJbMgqfpTdLo4GVrVwERQU22fn7",
+          "original_hash": "4fcecf69f436ce76a641ce728f77a897f478ead775aed9348421f538832287fb"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "Your ex is moving out. Keep it practical, but let a little hurt break through near the end. No tears. Acting note: Keep the brisk opening and let the breath catch just a touch more on the first syllable of counter.",
+          "receipt": "4d5efa532673414a33d83490097bbaf401fff7f73a32f2f988510a55621114a7",
+          "cost": 0.0045915,
+          "seconds": 1.5361899579875171,
+          "usage": {
+            "prompt_tokens": 75,
+            "completion_tokens": 84,
+            "total_tokens": 159,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 75,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 66,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 18
+            }
+          },
+          "response_id": "chatcmpl-F1hJg0pl6cImXj9qOO70YvpV4Qop2",
+          "original_hash": "37e63ddc24f223155f88d46ec493af92324883d98365f889235d47d9aced7ddf"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "Your ex is moving out. Keep it practical, but let a little hurt break through near the end. No tears. Acting note: Keep the brisk opening and let that breath catch, but come back in on counter a beat sooner so it feels like you're trying to keep moving.",
+          "receipt": "92eafaa2613960dda3e24dcf39b5aba35692ca1d4fb009e4ab16caf7c2d68831",
+          "cost": 0.0160255,
+          "seconds": 3.447128999978304,
+          "usage": {
+            "prompt_tokens": 83,
+            "completion_tokens": 302,
+            "total_tokens": 385,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 83,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 237,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 65
+            }
+          },
+          "response_id": "chatcmpl-F1hJnHGoaGbL7DHTuMaISGkSOUNGo",
+          "original_hash": "0acfb3e5a6102cf18d2c354e51e67ae0929878af13f1fada9508f964db263156"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "69ea9affe359c42e73864bd28990cde4563c0d52ada3e65c1cc4565fe3076740",
+          "request_hash": "80c31388f229b8ae1dc6574f3accc1d4404497545e238bf66215e69d1cde2158",
+          "response_id": "resp_0cf4e9f94894bd97016b384555103487d18cab7fad1ea3793d",
+          "usage": {
+            "input_tokens": 407,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            },
+            "total_tokens": 535
+          },
+          "cost": 0.008376,
+          "seconds": 3.7778128748759627,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The words are exact and clean. Leave the keys is brisk and matter-of-fact, with a firm stress on keys. On counter the voice softens and thins out into a slightly breathy finish. The hurt is small but audible, without tears.",
+          "instruction": "Keep the brisk opening and let the breath catch just a touch more on the first syllable of counter."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "7ab536b564e1e22910cdf2cff22823b4b82b30e655a37bbff05188c7548c819f",
+          "request_hash": "cd928eebe290496a84378a62558a99fab48d35e6c1e1585cacaaabf3f1056dc9",
+          "response_id": "resp_07ac1af55558a80f016b38455a8d0087d0a25c99f1e2429eba",
+          "usage": {
+            "input_tokens": 407,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 19
+            },
+            "total_tokens": 530
+          },
+          "cost": 0.008176,
+          "seconds": 4.531232832930982,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Leave the keys comes out brisk and matter-of-fact. After the, there's an audible intake of breath and a long hesitation before a softer, lower counter. The hurt breaks through without turning tearful. Words are exact and the audio is clean.",
+          "instruction": "Keep the brisk opening and let that breath catch, but come back in on counter a beat sooner so it feels like you're trying to keep moving."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "696daccd08b74eb74b7ba283e4542b4d6ea7f64ca0d73243abe8986464116590",
+          "request_hash": "98775f08c3e4f50564900af1f88c2f04e28ec62e3ce2c1d78aa638a8992bff39",
+          "response_id": "resp_07b6c8a65be893d0016b384562ce6087d0aa622c47dff35f78",
+          "usage": {
+            "input_tokens": 579,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 92,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 671
+          },
+          "cost": 0.008312,
+          "seconds": 3.0917398338206112,
+          "decision": "reject",
+          "acting": 1,
+          "evidence": "The scripted line is absent. The speaker opens in an even, helpful tone, lifts in pitch on feedback, then settles into a reassuring close. There\u2019s no audible shift from practical restraint to hurt.",
+          "instruction": "Deliver only the scripted line, keeping that matter-of-fact pace through keys, then let your voice catch slightly on counter without tipping into tears."
+        }
+      ],
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "1049d0ae7b3c61c9a1307f007320b442ec878c93f2c6352a4d8273192438ba92",
+        "request_hash": "69f3bc84531dc72cfd1861f99cbfc36e9a7b131015dd983dccb9fb6fde986703",
+        "response_id": "ZkU4a8qOB6_k0PEPsu7o4AU",
+        "usage": {
+          "promptTokenCount": 954,
+          "candidatesTokenCount": 107,
+          "totalTokenCount": 1500,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 388
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 566
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 107
+            }
+          ],
+          "thoughtsTokenCount": 439,
+          "serviceTier": "standard"
+        },
+        "cost": 0.011052,
+        "seconds": 6.775321833789349,
+        "position": 2,
+        "evidence": "Performance 2 best captures the direction by starting practical and steady, then using a subtle pause and softer tone on 'counter' to let hurt break through naturally without tears. Performance 1 is accurate and natural but stays too flat and matter-of-fact, missing the emotional shift at the end. Performance 3 fails completely by speaking meta-commentary instead of the required line."
+      },
+      "selected": 1,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "7834ad740063a3b7a982e29b94216a2f7de4e25e420455c4be1adc131b72cdcb",
+          "request_hash": "03966058e5bbb356ce72ccb6cefbc0bb6fa7fb0824e11dc3f182c0c342218309",
+          "response_id": "resp_045d5b53ea6976da016b3846591eb887d1951958fe2c339f4a",
+          "usage": {
+            "input_tokens": 288,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 81,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            },
+            "total_tokens": 369
+          },
+          "cost": 0.005544,
+          "seconds": 3.366367292124778,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words, clean audio. The practical opening softens into a faint breathy hurt on counter without tipping into tears.",
+          "instruction": "Keep the opening matter-of-fact and let the breath catch just slightly on counter before you finish."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "fc9a4a13b096c7a8d729f0b3660891ae6c70480fb2ebd4823d983ca2f2490dfc",
+          "request_hash": "9800d7f1b737f60dcf97c8c482c58b1e1085c3c4f9fb7a4fb547ad4558f8f100",
+          "response_id": "resp_01d14158e9407296016b38465c80d887d09943983ab8908712",
+          "usage": {
+            "input_tokens": 288,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 85,
+            "output_tokens_details": {
+              "reasoning_tokens": 11
+            },
+            "total_tokens": 373
+          },
+          "cost": 0.005704,
+          "seconds": 3.5556471669115126,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words, clean audio. The practical opening gives way to a caught breath and a quieter final word. The hurt feels restrained and believable.",
+          "instruction": "Keep the brisk opening and let the breath catch for a slightly shorter beat before landing the final word softly."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "26b26c598e032dad6a35e4649df0a979b9312b9f5833a931b1636339dd56f8ad",
+          "request_hash": "86233fc6988d1d013f296f01e91b74f3ae584b3796e6538e55c34418836eb8d9",
+          "response_id": "resp_06c9f06aa6384853016b384660223887d08e15c25e13d25e7d",
+          "usage": {
+            "input_tokens": 460,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 74,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 534
+          },
+          "cost": 0.00664,
+          "seconds": 2.815707125235349,
+          "decision": "reject",
+          "acting": 1,
+          "evidence": "The speaker offers acting guidance in a friendly, questioning tone instead of saying the scripted line. No hurt comes through.",
+          "instruction": "Keep the conversational ease, deliver only the scripted line as a practical request, and let your voice soften slightly on the final word without breaking."
+        }
+      ]
+    },
+    {
+      "id": "scene-03",
+      "line": "Nobody else has seen this, right?",
+      "brief": "You have just discovered a small embarrassing typo. Start breezy and become mildly anxious. No panic.",
+      "hashes": [
+        "65ae437fcab4685383bdc34e4616e0a9accecc618ad4610a2a2182f2845f437c",
+        "4aac1e14739d4853cc5dc9e17af91a06e6a6c70fbb834cd0fe3ef348a02c5647",
+        "af69f2a3a87d25671dd76b12c60c069482c23b8858c52968b55c27bd02a6cc81"
+      ],
+      "voices": [
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You have just discovered a small embarrassing typo. Start breezy and become mildly anxious. No panic.",
+          "receipt": "d801790d1e578f43c34202db7d9bccfcd9f1026c8a41d0aebc9bf49892c6c1fd",
+          "cost": 0.000675,
+          "seconds": 2.378683291375637,
+          "usage": {
+            "total_tokens": 46,
+            "total_input_tokens": 9,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 9
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 37,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 37
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 9
+          },
+          "response_id": null,
+          "original_hash": "7a461dd8cda5d0983b3bdbda3ddf27271ae81ceeda158329f8466a77bbfbbd29"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You have just discovered a small embarrassing typo. Start breezy and become mildly anxious. No panic. Acting note: Let Nobody else roll out on an easy, smiling breath, then let the smile slip on seen this and keep that quick, questioning right.",
+          "receipt": "03e7a0868d084b5f95200efaba3e65414a231017896b29f232e95ebc40960f05",
+          "cost": 0.000711,
+          "seconds": 2.3884797082282603,
+          "usage": {
+            "total_tokens": 48,
+            "total_input_tokens": 9,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 9
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 39,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 39
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 9
+          },
+          "response_id": null,
+          "original_hash": "9645dd424182b20ecca4183387309b7164a76eec08dd5386e5d1ed18ddbb86a8"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You have just discovered a small embarrassing typo. Start breezy and become mildly anxious. No panic. Acting note: Keep the easy opening and let the breath catch just a touch more before seen, keeping right small and quick.",
+          "receipt": "f62af0f3aa6ae46120b1cbbb4e622df8806e353e57a4f9afc351097e4a380518",
+          "cost": 0.001017,
+          "seconds": 2.5381609173491597,
+          "usage": {
+            "total_tokens": 65,
+            "total_input_tokens": 9,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 9
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 56,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 56
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 9
+          },
+          "response_id": null,
+          "original_hash": "58a20db1de2c76b0c69dbe0ded55c33d6c49e0bb76d30690ffdc441de20c3e6b"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "b2a67dea5b2ff40468fb0c59a4a8e52bb993c45dfa608555212ef3eb1df54453",
+          "request_hash": "29f281a090270275165c65e71c0e680afad96ff732fc8885afa76283f98535e0",
+          "response_id": "resp_0f4c99b91e442328016b38456f3e6887d28ac2e21014028bd0",
+          "usage": {
+            "input_tokens": 368,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 137,
+            "output_tokens_details": {
+              "reasoning_tokens": 48
+            },
+            "total_tokens": 505
+          },
+          "cost": 0.008424,
+          "seconds": 5.375412291847169,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "There\u2019s a little catch before Nobody, and the delivery already sounds tentative. The quick, lightly lifted right conveys mild worry without panic, but there\u2019s little contrast with the opening.",
+          "instruction": "Let Nobody else roll out on an easy, smiling breath, then let the smile slip on seen this and keep that quick, questioning right."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "d7d3a0dc3a4b7ea84783f1d5e3033e71e497c6db4ab5533b13477c9e151645b1",
+          "request_hash": "f930ad51e09a9e46a37368333b755880447a6f02ffbbe3b80a695444465c72e3",
+          "response_id": "resp_063c91742534b9f2016b38457727e887d09e6c3b2ae2610e2f",
+          "usage": {
+            "input_tokens": 370,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 126,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 496
+          },
+          "cost": 0.008,
+          "seconds": 4.265340416226536,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Nobody else comes out light and quick. There\u2019s a slight catch on has, then the voice tightens through seen this and lifts on a quick right. The worry comes through without panic. Words are clear, with no audible defects.",
+          "instruction": "Keep the easy opening and let the breath catch just a touch more before seen, keeping right small and quick."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "d90e00b25744df4505fe60b79da6e48ecd3632c6688a90eeebf252cbc3d47c78",
+          "request_hash": "38662c7106aa1baba7f886c28bf5cc086741e6b019f4c87e3414335fb3cc88b1",
+          "response_id": "resp_03f2c839a2591e1b016b38457e39c087d082fc1de15a2885b7",
+          "usage": {
+            "input_tokens": 382,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 120,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 502
+          },
+          "cost": 0.007856,
+          "seconds": 4.753994457889348,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Nobody else has a light, easy lilt. The voice tightens a little and dips through seen this, then lifts quickly on right for reassurance. The worry stays small. Words are clear and the take sounds clean.",
+          "instruction": "Keep the easy swing of Nobody else and let a tiny hesitation before right bring out the worry without getting louder."
+        }
+      ],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "46e8fddf3a4e3ae30c92e1cb2f0c4766ac59fca2fb850fb69bca4ebf7dd712f7",
+        "request_hash": "af0b82cca88f7d3882acbbdfb6d3093cd8fd2bbd67cba8d551f8e471a266cf55",
+        "response_id": "g0U4a928AbqnjdoP_OSxwAs",
+        "usage": {
+          "promptTokenCount": 527,
+          "candidatesTokenCount": 98,
+          "totalTokenCount": 1255,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 358
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 169
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 98
+            }
+          ],
+          "thoughtsTokenCount": 630,
+          "serviceTier": "standard"
+        },
+        "cost": 0.012501,
+        "seconds": 7.657406832557172,
+        "position": 1,
+        "evidence": "Performance 1 best captures the transition from a breezy opening on 'Nobody else' to mild, restrained anxiety on 'has seen this, right?' without tipping into panic. Performance 2 starts with a slight stumble and feels too rushed and tense from the beginning, while Performance 3 sounds a bit too flat and skeptical rather than mildly anxious."
+      },
+      "selected": 2,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "5c9a462f4b3aa5fd7524f1883814e30d3ca84b98d14cbe1e5168af74d31d8031",
+          "request_hash": "1878639551f655847dda1dbca6c645758cfd782e43e6abd79d4f5704797e0c53",
+          "response_id": "resp_0061a7f01bccf535016b384662e7cc87d0aa46aa29788f937a",
+          "usage": {
+            "input_tokens": 249,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 105,
+            "output_tokens_details": {
+              "reasoning_tokens": 29
+            },
+            "total_tokens": 354
+          },
+          "cost": 0.006192,
+          "seconds": 3.475250707939267,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "An extra clipped syllable precedes Nobody. The delivery is conversational, but the quick, even pace leaves little audible shift into anxiety.",
+          "instruction": "Start cleanly with the same breezy tone, then let a brief hesitation before right reveal a flicker of worry."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "6df0eee10774437f921df455be538153652699806d234069c66f0a2896b4ad84",
+          "request_hash": "7806121d88627ba6fae12db7e236ad79449bd647ee23a1d5321e873be0f5132f",
+          "response_id": "resp_0ebadb3e1f7d48b1016b384666867087d0a78d41f63fb652e4",
+          "usage": {
+            "input_tokens": 251,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 94,
+            "output_tokens_details": {
+              "reasoning_tokens": 23
+            },
+            "total_tokens": 345
+          },
+          "cost": 0.005768,
+          "seconds": 3.564866708125919,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The breezy opening tightens slightly through seen this, and the upward turn on right sounds genuinely uneasy without tipping into panic. Words are clear and clean.",
+          "instruction": "Keep the casual opening and let a tiny hesitation before right reveal the embarrassment."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "b1f22d709c61c8e52a355a8779a6f1d7ee199fdab2191dd3ab4a5deec0ea93be",
+          "request_hash": "7c6b3981271ac84f2a3fea1ab08e3614cac4fa6d22e115838926697612bc721e",
+          "response_id": "resp_0f3cf38d961ea9db016b384669fd9c87d09244226e769719f5",
+          "usage": {
+            "input_tokens": 263,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 90,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            },
+            "total_tokens": 353
+          },
+          "cost": 0.005704,
+          "seconds": 3.4121017502620816,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Clean, exact wording. The breezy opening gives way to a slight hesitation and an anxious upward turn at the end, without tipping into panic.",
+          "instruction": "Keep the light opening and let a little more uncertainty creep into the final question as you seek reassurance."
+        }
+      ]
+    },
+    {
+      "id": "scene-04",
+      "line": "I can hear the river now.",
+      "brief": "You are guiding a lost friend in the dark. Move from cautious listening to genuine relief, keeping your voice low.",
+      "hashes": [
+        "cb559c52df5bb7fee5822b987e9871dbb3495c3d44ebcfc12ae5282486febeeb",
+        "f2f87af7ddbb027f0fe84118f1996b8fb8dfacf03d32b1d65a880c7d5a2712f0",
+        "6db113db674d4c80ec0b3a635514529b2e6999f16d0650ebc9b93a29c229b0e3"
+      ],
+      "voices": [
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You are guiding a lost friend in the dark. Move from cautious listening to genuine relief, keeping your voice low.",
+          "receipt": "2119e716696f3a13f427a92ef6d75cdceb1ef524c7ec261fdd66ced7bf29e3f9",
+          "cost": 0.003091,
+          "seconds": 1.288346250075847,
+          "usage": {
+            "prompt_tokens": 50,
+            "completion_tokens": 59,
+            "total_tokens": 109,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 50,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 44,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 15
+            }
+          },
+          "response_id": "chatcmpl-F1hKUOA0vXvoWv5pY4jmHSLPbsUwA",
+          "original_hash": "dce8378cb7dd9a02fc7ba420b52eb143f53587b8b3988b823d4cc1cdb4848110"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You are guiding a lost friend in the dark. Move from cautious listening to genuine relief, keeping your voice low. Acting note: Keep that listening pause after hear and let a little more smile into the breath on now, still barely above a whisper.",
+          "receipt": "35d44769e99a6c98e037c51b0b005c19b3831a8d9342aafb94a8088cb3f781fb",
+          "cost": 0.0046605,
+          "seconds": 1.5501452502794564,
+          "usage": {
+            "prompt_tokens": 77,
+            "completion_tokens": 85,
+            "total_tokens": 162,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 77,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 67,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 18
+            }
+          },
+          "response_id": "chatcmpl-F1hKb5pI19hCRMTWPl9ENnUYP2jdN",
+          "original_hash": "859d238acec650f93f59b6aca8a56eb55d5586af7f4e7d9d3cb09c4539bf9744"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You are guiding a lost friend in the dark. Move from cautious listening to genuine relief, keeping your voice low. Acting note: Keep the quiet, searching start, then let your breath ease out in relief as you connect the river to now.",
+          "receipt": "5cdf807f811509e7a7107578943131d5b029f0b0bc6c234f2068785e33dc1db2",
+          "cost": 0.0029,
+          "seconds": 1.3308801669627428,
+          "usage": {
+            "prompt_tokens": 76,
+            "completion_tokens": 55,
+            "total_tokens": 131,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 76,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 40,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 15
+            }
+          },
+          "response_id": "chatcmpl-F1hKjKdme6EQd9odit7TEMBsV0E4v",
+          "original_hash": "914d06ebd82a8aac074ec61abfbcbe2056029a22496d7100857cee3ad4e7b9e2"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "eca718e5bd4ef75c473736be3ef86100136ddf106a1b3f8f2a6f276920878ddc",
+          "request_hash": "c998881eeb086335ac90cc6f9c796cc905f9be15439ba0e7614de53660668ae7",
+          "response_id": "resp_02f0bdfd18536723016b38458c122087d0907644d5825b0759",
+          "usage": {
+            "input_tokens": 384,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 123,
+            "output_tokens_details": {
+              "reasoning_tokens": 27
+            },
+            "total_tokens": 507
+          },
+          "cost": 0.007992,
+          "seconds": 4.919924042187631,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The words are exact and clean. The hushed, tentative I can stretches into a lifted hear, with a little listening pause. The river now flows more freely, the pitch settling on a soft, relieved exhale without getting louder.",
+          "instruction": "Keep that listening pause after hear and let a little more smile into the breath on now, still barely above a whisper."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "4e099ea03ccc9bc7e7fe1699381e4fd0e9a23c08f91f681fb4e6e0e394a6163e",
+          "request_hash": "7a243b12af6d157cb0c11d5274618318dbc5727587996dd78027df48815171d6",
+          "response_id": "resp_053b738229cde0bd016b384592ba0887d09dc4902275859aef",
+          "usage": {
+            "input_tokens": 408,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 144,
+            "output_tokens_details": {
+              "reasoning_tokens": 46
+            },
+            "total_tokens": 552
+          },
+          "cost": 0.009024,
+          "seconds": 6.245218667201698,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The voice stays low. A stretched hear and the pause before the river suggest cautious listening, but another long pause leads to a low, clipped now. It sounds as guarded at the end as at the start, without a perceptible release of tension.",
+          "instruction": "Keep the quiet, searching start, then let your breath ease out in relief as you connect the river to now."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "5d38781b9424b550d9cab27074de74cd48362d7c816dd400b75d51407f8f9849",
+          "request_hash": "312421a16b7dc8bd5a13ff093c7d81df785af4fd6e01faeb2aa44119673f2f25",
+          "response_id": "resp_082a0ad17cdf79d7016b38459a6d6887d0a5386de22255e0a6",
+          "usage": {
+            "input_tokens": 378,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 136,
+            "output_tokens_details": {
+              "reasoning_tokens": 50
+            },
+            "total_tokens": 514
+          },
+          "cost": 0.008464,
+          "seconds": 4.9770461660809815,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The words are exact and clear. I can is hushed and tentative, then the pitch lifts and holds on hear. The voice softens into a relieved sigh on river now without getting louder.",
+          "instruction": "Keep the low, breathy delivery and give hear a little more time to register before easing into river now."
+        }
+      ],
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "246beb58d4163a0167b354412fd0e601c2cee85dce2c6ec692cd8c73a862271d",
+        "request_hash": "13b4e95c22bb36be7169a9a4f8384e21cba70d91c22eb295be296c7d904784ea",
+        "response_id": "n0U4a8y6Mdy_jdoPxJ3SyAs",
+        "usage": {
+          "promptTokenCount": 600,
+          "candidatesTokenCount": 72,
+          "totalTokenCount": 1250,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 365
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 235
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 72
+            }
+          ],
+          "thoughtsTokenCount": 578,
+          "serviceTier": "standard"
+        },
+        "cost": 0.01155,
+        "seconds": 13.261589749716222,
+        "position": 3,
+        "evidence": "Clip 3 best matches the direction, keeping the voice low while naturally shifting from caution to relief. Clip 1 sounds flat and choppy, and Clip 2 is too rushed and raspy without clear relief."
+      },
+      "selected": 0,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "cdfa023034cc5f53953b30ff8b3f2f40aa39ab886e96de58fc0aa0916c23c810",
+          "request_hash": "d5a29fc718e1c4116171e50c9d70c2250cded0ed790bd4f45e8c1fb3926cf6b9",
+          "response_id": "resp_0eef32722b1d3b4a016b38466d831087d08facdf153a3b6a34",
+          "usage": {
+            "input_tokens": 265,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 88,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            },
+            "total_tokens": 353
+          },
+          "cost": 0.00564,
+          "seconds": 3.330333000048995,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words, clean audio. The hushed stretch on hear suggests careful listening, then the voice settles into quiet relief on river now.",
+          "instruction": "Keep the intimate hush and let a little more breath release on now as the tension leaves your shoulders."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "f98bcfd3c0c693f9afe376b7bab7e390bfadd304361bebc89d9a0bc8325f0be1",
+          "request_hash": "0f5ee785b9622a8b5c7e63842c33974c8217d8ede0b1d785ad0a573c471c0b8b",
+          "response_id": "resp_091903f5382f52ea016b384670d02c87d0898ffabb73a73893",
+          "usage": {
+            "input_tokens": 289,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 99,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            },
+            "total_tokens": 388
+          },
+          "cost": 0.006272,
+          "seconds": 3.096310833003372,
+          "decision": "reject",
+          "acting": 2,
+          "evidence": "The words are clear and the voice stays low, but the long pauses break the thought into three pieces. The flat ending gives little sense of relief.",
+          "instruction": "Keep the quiet, listening pause after hear, then let the rest flow out on one relieved breath."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "69430df1bebf5010a4315280add54dcf51bed63d42fa161fba55412e332cd4b4",
+          "request_hash": "744f31f54e033fc1fa6155726f9b9360e0fa2cb474c25620097438c8759409f7",
+          "response_id": "resp_0a839fe5dce7a6da016b384673e72887d0a852d40ad572670a",
+          "usage": {
+            "input_tokens": 259,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 95,
+            "output_tokens_details": {
+              "reasoning_tokens": 26
+            },
+            "total_tokens": 354
+          },
+          "cost": 0.005872,
+          "seconds": 3.936797708272934,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words in a clean, close whisper. The tentative opening lifts on hear, then softens into believable relief on now.",
+          "instruction": "Keep the intimate whisper and let a little more breath release on now as the relief settles in."
+        }
+      ]
+    },
+    {
+      "id": "scene-05",
+      "line": "That's the third one this morning.",
+      "brief": "A colleague has broken another mug. Dry, weary irritation throughout. Speak directly to them without raising your voice.",
+      "hashes": [
+        "18ca3e7a6d1a7568c30b5b87299d8e13042a204720f05046ee07896e26dcd0a1",
+        "08eaa7f460d0ec0a9279607e1606d0bd0431ba68efb0209e7f5d29fecee8fcf0",
+        "6dcf4f79ab331395a4099a5c30f600ba8bb5034029bec324c6e7e262ad0f7abe"
+      ],
+      "voices": [
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "A colleague has broken another mug. Dry, weary irritation throughout. Speak directly to them without raising your voice.",
+          "receipt": "f6c56f86ac7300951069419f54c67235418ab6553d23b29ca8b299637b6b95f0",
+          "cost": 0.001054,
+          "seconds": 2.4088539578951895,
+          "usage": {
+            "total_tokens": 68,
+            "total_input_tokens": 10,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 10
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 58,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 58
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 10
+          },
+          "response_id": null,
+          "original_hash": "cf31e2126fe58d73fc5c47acd7aaed265e813317b13016c17279cb955ef64dda"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "A colleague has broken another mug. Dry, weary irritation throughout. Speak directly to them without raising your voice. Acting note: Keep that low, tired register and let the stress on third land squarely on your colleague before easing through the last two words.",
+          "receipt": "9629bde36847ba347779ce69f51662911df65c8fcce8bebfe1436ba38a0e3649",
+          "cost": 0.001162,
+          "seconds": 2.6840906660072505,
+          "usage": {
+            "total_tokens": 74,
+            "total_input_tokens": 10,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 10
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 64,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 64
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 10
+          },
+          "response_id": null,
+          "original_hash": "6ca8c4e456b8b74466cc664c66569ba1db8e16fbb325162caa45368e920433d9"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "A colleague has broken another mug. Dry, weary irritation throughout. Speak directly to them without raising your voice. Acting note: Keep the opening sigh and low volume, and hold their gaze through the downward finish on morning.",
+          "receipt": "7b95c4af80f4362077453e2032a915afe5b3484607ecfd0d62bca38a49917cf4",
+          "cost": 0.001072,
+          "seconds": 2.692712875083089,
+          "usage": {
+            "total_tokens": 69,
+            "total_input_tokens": 10,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 10
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 59,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 59
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 10
+          },
+          "response_id": null,
+          "original_hash": "98eb333c8cbf44454ef3510d11d51f4a7e4882e30ff866bd4abe679f33a7965c"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "519ab898d355b4c89ccb8aa7fed76f2509dca1b6745b499e7d812d815937ed5b",
+          "request_hash": "dbfb0db9f8b8649d54495364c6bc518506bbc7373c33f590805f044d83008775",
+          "response_id": "resp_022ad2c085eb461c016b3845aff6c087d18203c5e38e48afef",
+          "usage": {
+            "input_tokens": 385,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 124,
+            "output_tokens_details": {
+              "reasoning_tokens": 22
+            },
+            "total_tokens": 509
+          },
+          "cost": 0.00804,
+          "seconds": 5.185337625443935,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Exact words, clean audio. The low, clipped opening gives way to a pointed stretch on third, then a slight pause after one and a tired, grainy drop through this morning. The reproach stays dry and directed at the listener without getting louder.",
+          "instruction": "Keep that low, tired register and let the stress on third land squarely on your colleague before easing through the last two words."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "64304e17e2789ae1f99a5960cc00acdbf23be9c10b66f290105a8c915e992c08",
+          "request_hash": "020ffccb3e7bff492208d16c7793c5e7b1d4881fae5a18379a07ebce8f125a71",
+          "response_id": "resp_0cd01ff6996ec8bf016b3845b755c087d08ae36d1489a35538",
+          "usage": {
+            "input_tokens": 391,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 20
+            },
+            "total_tokens": 504
+          },
+          "cost": 0.007648,
+          "seconds": 4.4879664168693125,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "The audible sigh carries into a low, tired start. The drawn-out stress on third gives the remark a pointed edge, and the voice settles down on this morning without losing that dry bite. Quiet and direct throughout. Exact words, clean audio.",
+          "instruction": "Keep the opening sigh and low volume, and hold their gaze through the downward finish on morning."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "1f42a11c900d7bbe496e77b60306d7b2822aad0b6f65036a8b43556ca2b94ad7",
+          "request_hash": "c8f503771b91ef7da2df56757083527bc1a675cf1f5b2f3ae8a834967aa2a836",
+          "response_id": "resp_0974a5138f3def86016b3845beb6c887d0826bf7d261f658a7",
+          "usage": {
+            "input_tokens": 387,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 131,
+            "output_tokens_details": {
+              "reasoning_tokens": 32
+            },
+            "total_tokens": 518
+          },
+          "cost": 0.008336,
+          "seconds": 7.23908304143697,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The pointed stress on third gives the quiet opening a dry edge. One drags out into a little breath, then the pitch drops on this morning, keeping the irritation weary and directed at the listener. Words are clear; no audible defects.",
+          "instruction": "Keep that low, tired delivery and hold eye contact through the little breath after one so the final words land squarely on them."
+        }
+      ],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "eb7c752a0545c92d32b4cd985d7e352ba5dde6fe144eec137781210f02d5d6e4",
+        "request_hash": "774b487ce22609b24e0f3b032ac9c3f8a3ebdd4dbabd0502dc7460579e3ca673",
+        "response_id": "xkU4a82LBuWgsNYP6eeF2Qs",
+        "usage": {
+          "promptTokenCount": 593,
+          "candidatesTokenCount": 67,
+          "totalTokenCount": 1346,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 366
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 227
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 67
+            }
+          ],
+          "thoughtsTokenCount": 686,
+          "serviceTier": "standard"
+        },
+        "cost": 0.013074,
+        "seconds": 16.61404270865023,
+        "position": 1,
+        "evidence": "Performance 1 best captures dry, weary irritation with a natural, understated tone. Performance 2 sounds too flat with an awkward pause, while Performance 3 overshoots the dry direction with a heavy, theatrical sigh."
+      },
+      "selected": 2,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "5585b94f579a22034266c97f163bd8da6e94dcf303e898fbbdb6b55b0178e28b",
+          "request_hash": "d88522888eb94037f2c6ca41d4cc3f224b30b3a07688ce8e1bddc23ee60ffb8f",
+          "response_id": "resp_02a58d89c2a2a3c1016b384677dc5487d0916f0a035646fc6d",
+          "usage": {
+            "input_tokens": 266,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 84,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            },
+            "total_tokens": 350
+          },
+          "cost": 0.005488,
+          "seconds": 3.6469409172423184,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Exact words, clean audio. The low, dry emphasis on third and the weary downward finish convey restrained irritation without raising the voice.",
+          "instruction": "Keep the low volume and let the emphasis on third linger a fraction longer while holding your colleague\u2019s gaze."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "94d4ee1c52ebb39da155128de51c12a8d8935f0c32efc5ea4d6a8908a67967bb",
+          "request_hash": "c7d367fcdbefa3e500f98ea91bbfe341fdc8a680248d89f05c1002b4536ceb8b",
+          "response_id": "resp_0da56ee79fda01a8016b38467b855487d1bc151138e9824cf7",
+          "usage": {
+            "input_tokens": 272,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "total_tokens": 352
+          },
+          "cost": 0.005376,
+          "seconds": 3.8572616251185536,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "The opening sigh, pointed stress on third and low, tired finish convey restrained irritation. Words are exact and clear.",
+          "instruction": "Keep the weary sigh and give third a little more bite without increasing volume."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "81c448af7194f6fc8dc2211ef4a36d82a8feb4703b883affde755fec3c67f541",
+          "request_hash": "8abbda43a67a9f9e286dfc4e614c504008f3ecba4ef6cbbdaa18cc0ef0a84d74",
+          "response_id": "resp_0b025f1f1a08ee79016b38467f71a887d0860865a7476a44e8",
+          "usage": {
+            "input_tokens": 268,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 109,
+            "output_tokens_details": {
+              "reasoning_tokens": 30
+            },
+            "total_tokens": 377
+          },
+          "cost": 0.006504,
+          "seconds": 3.619006833061576,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The low, slightly drawn-out emphasis on third and the weary drop at the end convey restrained irritation. The words are clear, with no audible defects.",
+          "instruction": "Keep the low, weary delivery and give third a slightly sharper edge, as if holding them accountable without raising your voice."
+        }
+      ]
+    },
+    {
+      "id": "scene-06",
+      "line": "Don't wake him up.",
+      "brief": "You're smiling at a puppy asleep on your lap. A fond, playful whisper to someone sitting beside you.",
+      "hashes": [
+        "e0c1f843a4f7543254ba34de6e37a2d348cd6abf8c6971c1aca86dc340450a9e",
+        "c74e1ae4c2c3d2904cc290fc8c0870eecb9410f277427c6605ce0594cb433474",
+        "f995870dfb7e2b70f92cf349e1a5943128b363434984c9d336d04f531c501b9e"
+      ],
+      "voices": [
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You're smiling at a puppy asleep on your lap. A fond, playful whisper to someone sitting beside you.",
+          "receipt": "8d7d3aeef33e0ecc5c519d2c4bd235d15a7cea5b3b7052a7180a027fd4783da4",
+          "cost": 0.001761,
+          "seconds": 1.0654284171760082,
+          "usage": {
+            "prompt_tokens": 46,
+            "completion_tokens": 35,
+            "total_tokens": 81,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 46,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 24,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 11
+            }
+          },
+          "response_id": "chatcmpl-F1hLi3vfihc6TXWP8zlvBJNHJq8WU",
+          "original_hash": "dd8f3e526e633a588d4dc427f8f22652c49aa86f923338eff449123d62ce4e47"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You're smiling at a puppy asleep on your lap. A fond, playful whisper to someone sitting beside you. Acting note: Keep that close whisper and let the smile linger a beat longer on wake before the quick, soft finish.",
+          "receipt": "e22e74b4b629c0f4621ce3450fdca9e5cb47073792da69cd29ba2d7b3b37164b",
+          "cost": 0.003037,
+          "seconds": 1.668299375101924,
+          "usage": {
+            "prompt_tokens": 70,
+            "completion_tokens": 54,
+            "total_tokens": 124,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 70,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 43,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 11
+            }
+          },
+          "response_id": "chatcmpl-F1hLpYORJJLkDNhEU7wsrFdz8Y1Rt",
+          "original_hash": "fa173891dd8d548d9a691453dd94f8bf25739d4bb66aa44793f5850251dd4e28"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You're smiling at a puppy asleep on your lap. A fond, playful whisper to someone sitting beside you. Acting note: Keep the whisper just as close, but let a grin lift wake and carry a little breath of amusement through him up.",
+          "receipt": "ee8e101c67ff6d2762b2770c55a2f7ce9458ea99e73ff8187830d01267efbbcc",
+          "cost": 0.0027245,
+          "seconds": 1.3046929999254644,
+          "usage": {
+            "prompt_tokens": 73,
+            "completion_tokens": 49,
+            "total_tokens": 122,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 73,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 38,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 11
+            }
+          },
+          "response_id": "chatcmpl-F1hLv0CbxhzINVIaFh8wi7A12benh",
+          "original_hash": "5f9fa095096311c52978c53a4786feda88a3ac96c90518505186bd0d4303e2d2"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "dcb5a4bc426fff407fdd59d7718ddf649382a233a11abd7a93f4bfc92333f2a8",
+          "request_hash": "4b59876e81bb39e0962ed66a5f6882e480e95074f66f46096221f0fcb83a7653",
+          "response_id": "resp_050f0ac74523dd38016b3845d7dcec87d0af0219932ebc1b75",
+          "usage": {
+            "input_tokens": 360,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 40
+            },
+            "total_tokens": 488
+          },
+          "cost": 0.008,
+          "seconds": 5.286345541011542,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The words are exact and the whisper is clean and close. There's a soft, smiling lift on wake, then him up tumbles out a little quicker and settles gently. It sounds fond and just teasing enough.",
+          "instruction": "Keep that close whisper and let the smile linger a beat longer on wake before the quick, soft finish."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "0849dfbb8d9c8008b5bb542bf087524b84305145d27b7ba37eb2b12d3acdd5eb",
+          "request_hash": "bae4ff88dfeae946783307a00f8d00ae37897aebccf2aa94c0d3a2ea8409178d",
+          "response_id": "resp_0839add441afa33d016b3845df06e087d08e008aca7aea43d8",
+          "usage": {
+            "input_tokens": 380,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 128,
+            "output_tokens_details": {
+              "reasoning_tokens": 39
+            },
+            "total_tokens": 508
+          },
+          "cost": 0.00816,
+          "seconds": 4.367369667161256,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are clear and the close, breathy whisper holds throughout. The firm stress on wake and quick downward finish on him up sound cautionary. I hear little of the fond, playful smile.",
+          "instruction": "Keep the whisper just as close, but let a grin lift wake and carry a little breath of amusement through him up."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "fa9fd5a4d1172b8ba50bdf8509b4fc37d9f7e24ec60fe0ac3ea5c1c99c3e89bd",
+          "request_hash": "bd8ccfdbf5fe6ab4ee13e214cec5cb6d6bffb1d2e892e08ed81c744441e4e657",
+          "response_id": "resp_0ab0efa7e0b04b9a016b3846021c1087d1b6a5678e51c8228e",
+          "usage": {
+            "input_tokens": 374,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 134,
+            "output_tokens_details": {
+              "reasoning_tokens": 38
+            },
+            "total_tokens": 508
+          },
+          "cost": 0.008352,
+          "seconds": 5.806472833268344,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are clear and the close, breathy whisper sounds intimate. There\u2019s a little emphasis on wake, but the low, level tone settles into a serious hush on him up. I don\u2019t hear the playful smile.",
+          "instruction": "Keep the whisper that close and quiet, but let a grin lift the pitch on wake before you soften back down on him up."
+        }
+      ],
+      "order": [
+        1,
+        0,
+        2
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "73ccbecb7564d16698cbd71fb73e12be7517ccb6cdfe9232152e0f67e1fd60f4",
+        "request_hash": "62ea2c0b5ae6fd4302922e894a44bdecfa14c37a2d3b1e2828f00967228d96a7",
+        "response_id": "CEY4a_y_JIGNm9cP9KyXmQw",
+        "usage": {
+          "promptTokenCount": 528,
+          "candidatesTokenCount": 77,
+          "totalTokenCount": 1158,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 361
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 167
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 77
+            }
+          ],
+          "thoughtsTokenCount": 553,
+          "serviceTier": "standard"
+        },
+        "cost": 0.011034,
+        "seconds": 7.037841625045985,
+        "position": 1,
+        "evidence": "Performance 1 best captures the fond, playful, and smiling whisper requested, with natural timing and gentle warmth. Performance 2 sounds heavier and more serious rather than playful, while performance 3 is partially voiced and flatter, missing both the true whisper and the affectionate tone."
+      },
+      "selected": 0,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "28256bd6bc9a78c8cc3eadab9fc79567d377629bbc8268fabb45f9d6da2d72fb",
+          "request_hash": "2642c3b900b69bfc29b057d5895d0e476ee878cb76964eb63b07c98741db7451",
+          "response_id": "resp_04684ea465266820016b38468314f487d0880c14d3000dc6a9",
+          "usage": {
+            "input_tokens": 241,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 83,
+            "output_tokens_details": {
+              "reasoning_tokens": 16
+            },
+            "total_tokens": 324
+          },
+          "cost": 0.005248,
+          "seconds": 3.0295792501419783,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words in a clean, intimate whisper. The gentle lift on wake and soft finish suggest fondness and a little playful complicity.",
+          "instruction": "Keep the whisper close and let a slightly wider smile come through on wake."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "1ab59e83c36d23c923d01982aa32a2bddb5563bc60603070291673f2d8cb8d22",
+          "request_hash": "2eef7f5e0764669f05647e5ef8a8bedae6a518f0d8097c2dd71b245b3713c015",
+          "response_id": "resp_0cde8b7e1d9b3d36016b38468631b887d185036bdc0556a2fe",
+          "usage": {
+            "input_tokens": 261,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 98,
+            "output_tokens_details": {
+              "reasoning_tokens": 24
+            },
+            "total_tokens": 359
+          },
+          "cost": 0.006008,
+          "seconds": 3.8315079999156296,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "The words are clear in a close, airy whisper. A little lift on wake and the soft finish make it feel affectionate rather than stern.",
+          "instruction": "Keep the whisper just as close and let your smile widen a touch on wake for a more playful lift."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "fb74a556d57535ade0eba506d0da80ed4e3e8d1aef1bdef83273087f2ca2e9a9",
+          "request_hash": "dcb7bb84df28064bd81f295831fec9406340a32e04c352a7e9950b0721f39efd",
+          "response_id": "resp_05a91b2fd57ebc8e016b38468a2ec887d2b3cb70243d2819b6",
+          "usage": {
+            "input_tokens": 255,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 14
+            },
+            "total_tokens": 333
+          },
+          "cost": 0.00516,
+          "seconds": 3.398747750092298,
+          "decision": "accept",
+          "acting": 4,
+          "evidence": "Exact words, clean audio. The soft, close whisper has a gentle smile and a playful little lift on wake.",
+          "instruction": "Keep the intimate whisper and let your smile widen slightly on the last two words."
+        }
+      ]
+    },
+    {
+      "id": "scene-07",
+      "line": "You said it would be empty.",
+      "brief": "You hear footsteps in a house you thought was abandoned. Hushed alarm with an edge of accusation toward your companion.",
+      "hashes": [
+        "ad834a8701afb6bc5ac1e1a5c923b2e42df8720aac1a42cc756c11cd74512752",
+        "20ee65ecb9953f089382f7d30eaacd11dd28c582df211a746fa0730bb22ce5f5",
+        "cf083f9c9c7ae6c1764ccaf1eac6ef2d5a61ccfa7c5f7d6f6f61e5670f017e60"
+      ],
+      "voices": [
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You hear footsteps in a house you thought was abandoned. Hushed alarm with an edge of accusation toward your companion.",
+          "receipt": "c1e6dc6d2bebd83806ca04819183e3e83d9c5930cffb670bddf910628b12d4a4",
+          "cost": 0.000728,
+          "seconds": 2.4708796669729054,
+          "usage": {
+            "total_tokens": 48,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 40,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 40
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "85df774045f43f3f894a7a5e3a2e0541ffe0f48c105aa665873f1e0fa464bc29"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You hear footsteps in a house you thought was abandoned. Hushed alarm with an edge of accusation toward your companion. Acting note: Keep the pointed stress on said and let the breath run out a little sooner on the last syllable of empty, as if listening for another footstep.",
+          "receipt": "e705a959a4c3b450bc152f7679c5d4f9d562b22fd67be876d7346c210999524a",
+          "cost": 0.000836,
+          "seconds": 2.5281409579329193,
+          "usage": {
+            "total_tokens": 54,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 46,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 46
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "c6c3b7ad93893068f170994886f9e47416244f232dd3c3e8fe02f435b3fe5bb4"
+        },
+        {
+          "model": "gemini-3.8-flash-tts",
+          "direction": "You hear footsteps in a house you thought was abandoned. Hushed alarm with an edge of accusation toward your companion. Acting note: Keep that quick, breathy hush and give said a slightly harder bite before rushing on to empty.",
+          "receipt": "bfe6d4b37123e97d0c6f291877fd03e35e57ecdf7e494ff5f079227d2cb18770",
+          "cost": 0.000782,
+          "seconds": 2.5094445827417076,
+          "usage": {
+            "total_tokens": 51,
+            "total_input_tokens": 8,
+            "input_tokens_by_modality": [
+              {
+                "modality": "text",
+                "tokens": 8
+              }
+            ],
+            "total_cached_tokens": 0,
+            "total_output_tokens": 43,
+            "output_tokens_by_modality": [
+              {
+                "modality": "audio",
+                "tokens": 43
+              }
+            ],
+            "total_tool_use_tokens": 0,
+            "total_thought_tokens": 0,
+            "initial_input_tokens": 8
+          },
+          "response_id": null,
+          "original_hash": "d55a772bf2aa1499f69b0301b7205f85a60dc5ab47622679765d769bb9e746b2"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "d0377326323e97e5b03c09d200d20b62571a67841b928409ea61026036a36faf",
+          "request_hash": "84fb990fe34f97a6b226582cc20afe609f6d4caec59c4cebcad432b33edaed41",
+          "response_id": "resp_0a4b8ab5f26c1bdd016b38461186c087d0a157c91db8a6c593",
+          "usage": {
+            "input_tokens": 372,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 121,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            },
+            "total_tokens": 493
+          },
+          "cost": 0.007816,
+          "seconds": 4.069341624621302,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "The breathy, tight whisper stays hushed throughout. A sharp stress on said points the blame at the companion, then the words hurry into a higher, strained emphasis on empty that makes the alarm palpable. Exact words, clean take.",
+          "instruction": "Keep the pointed stress on said and let the breath run out a little sooner on the last syllable of empty, as if listening for another footstep."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "df8db42ccfa4168222b2fe3cb261dc5822d76a5653b11c08071a5b996058136b",
+          "request_hash": "93da07628b465c7997160d6411e385826d1b4307ffda8ba1634a1536976c91c3",
+          "response_id": "resp_08f1fb45ee26012f016b384618525c87d0bb7096a7fc5bbf88",
+          "usage": {
+            "input_tokens": 376,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "total_tokens": 488
+          },
+          "cost": 0.007488,
+          "seconds": 4.157633041031659,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "The breathy, urgent hush holds throughout. A sharp stress on said points the blame at the companion, then it would be tumbles out fast into a higher, stretched empty. The alarm comes through without breaking cover. Words are exact and clean.",
+          "instruction": "Keep that quick, breathy hush and give said a slightly harder bite before rushing on to empty."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "0e60c2702ffc6f0a00c4e968970aa375b6fe861fff2c4f4fbcbe83176b369892",
+          "request_hash": "eda36e611db54d40220295f8c283d3a0aed3c8a479d3e924ff6e8e77348ec031",
+          "response_id": "resp_07f89e8657d38085016b38461f6e6487d0a32e030057478335",
+          "usage": {
+            "input_tokens": 374,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 122,
+            "output_tokens_details": {
+              "reasoning_tokens": 26
+            },
+            "total_tokens": 496
+          },
+          "cost": 0.007872,
+          "seconds": 5.30981225008145,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "A tight, breathy hush throughout. The pointed stress on said puts the blame on the companion. The words tumble faster through it would be, then the whisper catches hard on empty, making the alarm palpable. Words are exact and clear.",
+          "instruction": "Keep that pointed stress on said and let the last breath on empty die away as you listen for another footstep."
+        }
+      ],
+      "order": [
+        2,
+        0,
+        1
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "7bf2ec80f717da1eda2fff7469c9219f3dd19a4a0a27a82d936934ab0a98f27a",
+        "request_hash": "e47f5c0176442fe21b9fa0b4766952f4ce1a5cebbd4ddd4cbcb25670026eb43b",
+        "response_id": "JEY4a6fJLa6Dm9cPu-G-mQ8",
+        "usage": {
+          "promptTokenCount": 519,
+          "candidatesTokenCount": 56,
+          "totalTokenCount": 1253,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 359
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 160
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 56
+            }
+          ],
+          "thoughtsTokenCount": 678,
+          "serviceTier": "standard"
+        },
+        "cost": 0.012567,
+        "seconds": 10.514831208158284,
+        "position": 2,
+        "evidence": "Take 2 best balances hushed alarm and accusation with natural pacing. Take 1 sounds flatter and less urgent, while Take 3 feels slightly strained and overshot."
+      },
+      "selected": 0,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "e61261755f9b170745ebc782faf817fc2f5e1dfbdba12399a8e6b7ebc3090663",
+          "request_hash": "f395651a8b39aebcc60badc363a00731fc990b32c03cc2f2fa2678c16219a5ce",
+          "response_id": "resp_096aa0305e6db079016b38468d864487d0b1dd5c1483e7b045",
+          "usage": {
+            "input_tokens": 253,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 73,
+            "output_tokens_details": {
+              "reasoning_tokens": 12
+            },
+            "total_tokens": 326
+          },
+          "cost": 0.004944,
+          "seconds": 4.4294241247698665,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Exact words, clean audio. The urgent whisper and pointed stress on said convey both alarm and blame.",
+          "instruction": "Keep the breath tight and give said a little more bite without raising the volume."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "ce1146ba7a41126f1ef2c95f32ed2f266f329cf20c4f8071b0ce25c034c18513",
+          "request_hash": "dd60fa71d91844fc9ec9d079d12d5de1723cf158a2a5a4e6217638bfe6ca179a",
+          "response_id": "resp_06985a63bcdfbe6f016b384691d4a087d0b593fbb4872a8118",
+          "usage": {
+            "input_tokens": 257,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 80,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            },
+            "total_tokens": 337
+          },
+          "cost": 0.005256,
+          "seconds": 2.8103846251033247,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Exact words, clean breathy hush, and a sharp emphasis on empty that conveys both alarm and blame.",
+          "instruction": "Keep the breathy hush and lean slightly harder on said to sharpen the accusation."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "d26acfe03147fde72d69c856c860ec9fe1d963b40817a7158ca9e3a4a3cd7730",
+          "request_hash": "c1de31c76766092c7a2ce540440623fe3e2efdd16d9e8efd13c340bfac548194",
+          "response_id": "resp_0ed8ffd012a2b089016b384694a4a887d08c85b10482a3cea3",
+          "usage": {
+            "input_tokens": 255,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 78,
+            "output_tokens_details": {
+              "reasoning_tokens": 10
+            },
+            "total_tokens": 333
+          },
+          "cost": 0.00516,
+          "seconds": 3.0276012090034783,
+          "decision": "accept",
+          "acting": 5,
+          "evidence": "Exact words, clean audio. The tense whisper and pointed stress on said convey both alarm and blame without breaking the hush.",
+          "instruction": "Keep the breathy hush and let the accusation sharpen slightly on said before pulling back on empty."
+        }
+      ]
+    },
+    {
+      "id": "scene-08",
+      "line": "We actually made it.",
+      "brief": "You've just crossed the finish line together. Breathless disbelief opens into delighted laughter in the words, with no extra sounds.",
+      "hashes": [
+        "4f9c563354c8ca83457d9b73ef619f692360c6549791728e0a1bab00f6c3b8bd",
+        "c78f5b812748d17a2d51bad39ea5f76b17dd16a1baae87b387f846980f44827a",
+        "7b60b9084bab00f6df80ddc1a04ad41e21ea2d8ce14d3e3d4c01f0deb9ac46f3"
+      ],
+      "voices": [
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You've just crossed the finish line together. Breathless disbelief opens into delighted laughter in the words, with no extra sounds.",
+          "receipt": "e94e64d84c48f1b57f250804224aa086f1dfccc766851453b9b0da255d00cb7e",
+          "cost": 0.0035805,
+          "seconds": 1.5252605001442134,
+          "usage": {
+            "prompt_tokens": 49,
+            "completion_tokens": 65,
+            "total_tokens": 114,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 49,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 52,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 13
+            }
+          },
+          "response_id": "chatcmpl-F1hN9mj9xOIoOu6IUNPtpaUyDMJJ6",
+          "original_hash": "21c6c631582b8022891450b9dc4c4d377c66082db98d5f42f31c0c05e048ab7e"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You've just crossed the finish line together. Breathless disbelief opens into delighted laughter in the words, with no extra sounds. Acting note: Keep the breathy hesitation on We, then let a delighted laugh lift and ripple through made it, ending cleanly on the final consonant.",
+          "receipt": "92f414a1e9f4465ba4849f31169679529699503f2d212715b0b8f4f48d5cc3e9",
+          "cost": 0.0056105,
+          "seconds": 1.95648695807904,
+          "usage": {
+            "prompt_tokens": 81,
+            "completion_tokens": 98,
+            "total_tokens": 179,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 81,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 82,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 16
+            }
+          },
+          "response_id": "chatcmpl-F1hNEWcwgGhpfNDihdgALQd5ESUur",
+          "original_hash": "d6bf7ac0cd6c1da06a2631bad2f45b415fb1434be0477285184d097c8b9ad247"
+        },
+        {
+          "model": "gpt-audio-1.5",
+          "direction": "You've just crossed the finish line together. Breathless disbelief opens into delighted laughter in the words, with no extra sounds. Acting note: Keep the winded, hesitant We, then let the laugh lift and ripple through actually made it without a separate chuckle.",
+          "receipt": "cc1b27b4870ac4fbeffd80ff0aafa34ebd4547968758fd1caa41650b4ed43730",
+          "cost": 0.0051525,
+          "seconds": 1.7748979162424803,
+          "usage": {
+            "prompt_tokens": 77,
+            "completion_tokens": 91,
+            "total_tokens": 168,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "audio_tokens": 0,
+              "text_tokens": 77,
+              "image_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0,
+              "audio_tokens": 75,
+              "accepted_prediction_tokens": 0,
+              "rejected_prediction_tokens": 0,
+              "text_tokens": 16
+            }
+          },
+          "response_id": "chatcmpl-F1hNKWjFFqM2rdgJQ5T2Qe5plIrtE",
+          "original_hash": "a835be58791e191e0033d39b1c116e58003468bb7fe1deb066e68e352d6da726"
+        }
+      ],
+      "reviews": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "9968d59c4100687c470ca03548fa98286d7dc8601bb9a2df3453f49bc4d678fe",
+          "request_hash": "bf4a14a5fb1a9433bbd90aa64381f1d5630528c7917458d28f3a96b67d9a3888",
+          "response_id": "resp_049ad333ee82758f016b384630c17c87d1ad7f8dfbc8ab1da0",
+          "usage": {
+            "input_tokens": 391,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 106,
+            "output_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "total_tokens": 497
+          },
+          "cost": 0.007368,
+          "seconds": 3.4944374999031425,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are exact. The airy catch between We and actually gives the opening breathless disbelief, but made it settles lower and quieter, with no audible turn into delighted laughter.",
+          "instruction": "Keep the breathy hesitation on We, then let a delighted laugh lift and ripple through made it, ending cleanly on the final consonant."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "2c5fafc359b66754195bd9378224ffbb90cc788a87c95f64fa57ad35ba4a6965",
+          "request_hash": "7752134744b81c6059933610b5169ce7467a66ad356f06a923d12988c1529dfc",
+          "response_id": "resp_01df7f29cdc3bd96016b384636786c87d09581a1bb8d09b53a",
+          "usage": {
+            "input_tokens": 421,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 113,
+            "output_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "total_tokens": 534
+          },
+          "cost": 0.007888,
+          "seconds": 4.110580250155181,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are exact. The drawn-out We and gasping pauses convey breathless disbelief, but the laugh comes as a separate chuckle before actually. The voice settles into a quiet, falling made it rather than opening into delight.",
+          "instruction": "Keep the winded, hesitant We, then let the laugh lift and ripple through actually made it without a separate chuckle."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "1406a36d281816fc7681c8d589167fe26064d7580c79105f1437bccf9bed3409",
+          "request_hash": "ebfb22cc055b0ac5d09dc6be1ed2dd4cef03078bb5091e936e8cb8ef96ba4ad4",
+          "response_id": "resp_021683700cf10e17016b38463c745087d2ac21b00828fc59b2",
+          "usage": {
+            "input_tokens": 415,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 112,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            },
+            "total_tokens": 527
+          },
+          "cost": 0.0078,
+          "seconds": 4.012265790719539,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The airy, hesitant We and long catch of breath before actually convey breathless disbelief. Made it falls away softly, still hushed and winded, with no audible lift into delighted laughter. The words are exact.",
+          "instruction": "Keep the breathless pause after We, then let a delighted laugh lift and ripple through made it without adding a separate chuckle."
+        }
+      ],
+      "order": [
+        1,
+        2,
+        0
+      ],
+      "pick": {
+        "model": "gemini-4-neon",
+        "receipt": "e3441d01df7412f506df44ab82fa37c4c2e0b693a2576642c8425090dc6dd65f",
+        "request_hash": "40979c1463027fbc70567c67b3d2be447128b8998c35f1d80d46798a6a675c72",
+        "response_id": "QEY4a53CKt7PjdoP0fq10Ao",
+        "usage": {
+          "promptTokenCount": 696,
+          "candidatesTokenCount": 63,
+          "totalTokenCount": 1502,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 372
+            },
+            {
+              "modality": "AUDIO",
+              "tokenCount": 324
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 63
+            }
+          ],
+          "thoughtsTokenCount": 743,
+          "serviceTier": "standard"
+        },
+        "cost": 0.014178,
+        "seconds": 12.861736583057791,
+        "position": 3,
+        "evidence": "Performance 3 best captures breathless disbelief turning into delighted laughter within the words without extra sounds. Performance 1 is choppy with separate chuckles, and performance 2 relies on heavy breathing while lacking delight."
+      },
+      "selected": 0,
+      "baseline": [
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "24ac3e7d4483c04a31ef2b4e56e9075fb8bd083add306423021e3027a1b2f178",
+          "request_hash": "7bd9b0854fcaef540188cf6e97b6b946582b34e9b0c30976f7507e88b810b4c8",
+          "response_id": "resp_02d07f2127a29cab016b384697ade887d29b9bf64ddcaa3f9e",
+          "usage": {
+            "input_tokens": 272,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 18
+            },
+            "total_tokens": 368
+          },
+          "cost": 0.006016,
+          "seconds": 3.27691787481308,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are exact and the breathy disbelief feels genuine, but the voice stays hushed through the ending without opening into delighted laughter.",
+          "instruction": "Keep the breathless start, then let a bright, delighted laugh break through the last two words without adding a separate chuckle."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "abc60ae7730d7582a9d94f78e124663937ec4ccfd7196612696f8dc448faf5fb",
+          "request_hash": "9d190fe3a7c753c861c4034bba9911b9d013153d9d14765bf34e4e0d9e1adaf2",
+          "response_id": "resp_05af8ac0900ada2b016b38469afec087d0bd380d8093a3f187",
+          "usage": {
+            "input_tokens": 302,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 96,
+            "output_tokens_details": {
+              "reasoning_tokens": 17
+            },
+            "total_tokens": 398
+          },
+          "cost": 0.006256,
+          "seconds": 3.354386624880135,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are right and the breathless disbelief feels real, but a separate chuckle after We leaves the ending sounding composed rather than delighted.",
+          "instruction": "Keep the breathless start, but let the laugh bubble up through actually and carry it into made it without a separate chuckle."
+        },
+        {
+          "model": "gpt-6.3-astra",
+          "receipt": "6e3f8747c7b9871b061691b01bbefc4aefee5c4452b10c9accd2ad7fd992025d",
+          "request_hash": "33730cfc2e1fd5aa1d28e6ec819ffe92282105fa08ce55bab3a7305fd5bb1cfe",
+          "response_id": "resp_0c85651b2b05df58016b38469e646087d09043269285f1968e",
+          "usage": {
+            "input_tokens": 296,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 104,
+            "output_tokens_details": {
+              "reasoning_tokens": 19
+            },
+            "total_tokens": 400
+          },
+          "cost": 0.006528,
+          "seconds": 3.895351457875222,
+          "decision": "reject",
+          "acting": 3,
+          "evidence": "The words are exact and the breathless disbelief feels real, but the audible gasps interrupt the line and the ending stays hushed rather than opening into delighted laughter.",
+          "instruction": "Keep the breathless start, then let a grin break into a laugh through the final two words without a separate gasp or chuckle."
+        }
+      ]
+    }
+  ]
+}

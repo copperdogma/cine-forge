@@ -18,6 +18,7 @@ from cine_forge.api.models import (
     ScriptContextResponse,
     StylePresetResponse,
 )
+from cine_forge.api.routers.casting import casting_router
 from cine_forge.api.routers.directorial_intent import choice_router
 from cine_forge.api.routers.render_revision import revision_router
 from cine_forge.api.routers.screening import screening_router
@@ -56,6 +57,7 @@ def _get_store(project_id: str) -> ArtifactStore:
     return ArtifactStore(project_dir=_get_project_path(project_id))
 
 
+router.include_router(casting_router(_get_store))
 router.include_router(choice_router(_get_store))
 router.include_router(revision_router(_get_store))
 router.include_router(screening_router(_get_store))

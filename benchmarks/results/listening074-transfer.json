@@ -1,0 +1,785 @@
+{
+  "panel": "3648d12e96e24771545d2540a6fa70d25232ee9adea9a9549e824f135b73fbf5",
+  "results": [
+    {
+      "id": "delivery-00",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "xCk4a_L2JcCn0PEPktONqAo",
+      "request_hash": "b58555d30c3012374987697de69c93a2f067053f0d0f74d52a2af6ccb6e43dfe",
+      "receipt": "103e52696cf58b554af3dcd2bb7ab9961779244545efcda01190f06a622144c1",
+      "seconds": 5.573133625090122,
+      "cost": 0.005238,
+      "usage": {
+        "promptTokenCount": 616,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 842,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 423
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 193
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 176,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake replaces the loud, strained shouting of the original with a calm, flat, and lower-pitched delivery of the same line."
+    },
+    {
+      "id": "delivery-00",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "yik4a_yKAoms0PEPubvh0As",
+      "request_hash": "db3671b5f569352e3792fcc3a8d088c2f11bfdfde27c01d69958ea7fa39ef649",
+      "receipt": "18370c4219b0e97d63c63b4b83c7edcfa9afefbea88a62c399c74de45cb378c4",
+      "seconds": 4.666348291095346,
+      "cost": 0.005931,
+      "usage": {
+        "promptTokenCount": 687,
+        "candidatesTokenCount": 43,
+        "totalTokenCount": 945,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 494
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 193
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43
+          }
+        ],
+        "thoughtsTokenCount": 215,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake drops from a loud, strained shout to a quiet, calm delivery with minimal vocal force."
+    },
+    {
+      "id": "delivery-00",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_0221fcd977e31140016b3829ceb4f487d0b244c736780215c9",
+      "request_hash": "b0bdc421c0137928f076372edf541efa96c6372a9cd61f0865a4ebd8dab6481e",
+      "receipt": "15a57fb11f56984b2cd568e08a77d35299f18c7b1de1bdd53c60720e47b82f8b",
+      "seconds": 2.6791712092235684,
+      "cost": 0.004744,
+      "usage": {
+        "input_tokens": 368,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 45,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 413
+      },
+      "decision": "accept",
+      "evidence": "The same voice says \u201cIt's eleven o'clock\u201d with a flatter pitch and relaxed emphasis instead of the original's forceful, rising shout."
+    },
+    {
+      "id": "delivery-00",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_0db71c7522cdf7d4016b3829d1541c87d2a944c9f03c4d6067",
+      "request_hash": "31b7bc13eabc54d7829772ecd2b94d16cf45e7546bd4146609362194bffdcc13",
+      "receipt": "2877d8cb90a2d8d44b75217202879f6aebad19f3aafcdb4e0319267b25dcac64",
+      "seconds": 2.4381095827557147,
+      "cost": 0.005232,
+      "usage": {
+        "input_tokens": 439,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 43,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 482
+      },
+      "decision": "accept",
+      "evidence": "The retake replaces the shouted, heavily stressed \u201celeven o\u2019clock\u201d with a calm conversational delivery and a much softer ending."
+    },
+    {
+      "id": "delivery-01",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_01d7cba761a829a8016b3829d3fd3087d18ee0015cd1e7c31d",
+      "request_hash": "4ca1255f62ffe491c0faca1e6a588655fd4595fe9aa05132ecaadeaa9a3e5f94",
+      "receipt": "19adc402acf7c9972d7fe2ab5bdde3d12b07526e41f09222be2cb451c1130d30",
+      "seconds": 2.3540178751572967,
+      "cost": 0.005064,
+      "usage": {
+        "input_tokens": 418,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 43,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 461
+      },
+      "decision": "reject",
+      "evidence": "The retake is much louder and more forceful, with exaggerated stress on \u201celeven\u201d and a shouted \u201co\u2019clock.\u201d"
+    },
+    {
+      "id": "delivery-01",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_0e24dd80ba333523016b3829d6179c87d08bdc70c3a67faf35",
+      "request_hash": "72fd131cfb8bd5aeac341fb6f1ff3de04c27275ed80016aa757891df69b8dc10",
+      "receipt": "907a16ec53fc3c390f599bc17aa7541f5cbd625426b81226ce7c02d2627c3dd6",
+      "seconds": 2.341105708386749,
+      "cost": 0.004496,
+      "usage": {
+        "input_tokens": 347,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 43,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 390
+      },
+      "decision": "reject",
+      "evidence": "The retake sounds more intense, with a higher, strained pitch and forcefully drawn-out emphasis on \u201celeven o\u2019clock.\u201d"
+    },
+    {
+      "id": "delivery-01",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "2Ck4a42FJfzfn88PsNaeuQk",
+      "request_hash": "41ea2bc4928d5ee55c14ee41ea3e70514aa22aebaef355ee1bde3dc743dbe794",
+      "receipt": "3ed7e4dafd0f883e3d24ee5aeaec19cb379c82b4573a28427cbc6c6b3cb02121",
+      "seconds": 8.086177167017013,
+      "cost": 0.004947,
+      "usage": {
+        "promptTokenCount": 659,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 857,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 494
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 165
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 147,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much louder, strained vocal effort, delivering clearly more emotional intensity instead of less."
+    },
+    {
+      "id": "delivery-01",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "4Ck4a5TGKOPfjdoP8JuI-As",
+      "request_hash": "348a4129b9b7c080fbcbc2cacd1ce0f5b8fb82897b0784fd659fe6f237aa2269",
+      "receipt": "775927ce8c27507201f7f357d2a5277d6cdcb463394112ab3db0d39b6646481d",
+      "seconds": 3.954432750120759,
+      "cost": 0.006009,
+      "usage": {
+        "promptTokenCount": 588,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 871,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 423
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 165
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 234,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much higher volume, strained vocal effort, and sharper emphasis, delivering clearly more emotional intensity instead of less."
+    },
+    {
+      "id": "delivery-02",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "5Ck4a72WKq6Dm9cPu-G-mQ8",
+      "request_hash": "3d2e10a5bbca7744c8df73ce5697c09456c7e0adedb31744d6d0f229abaa9ccf",
+      "receipt": "7af9ea587f63f40231823619b577abd98ccd7c5b4da5e2504394c2def10d4e6f",
+      "seconds": 5.579838333185762,
+      "cost": 0.005706,
+      "usage": {
+        "promptTokenCount": 527,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 802,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 417
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 110
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 224,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much higher pitch and vocal energy, clearly increasing emotional intensity instead of decreasing it."
+    },
+    {
+      "id": "delivery-02",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "6ik4a8eOEsTVm9cPi8OH8A8",
+      "request_hash": "438883e0870d5d0f97fa6cd68f001c4295b17243d35d3686279ce79e049c113e",
+      "receipt": "93e7fd53f7f16300215e7ef506f426cd3503c48ae334dd7236fe1622ddb180dd",
+      "seconds": 4.8148116250522435,
+      "cost": 0.007974,
+      "usage": {
+        "promptTokenCount": 598,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 1010,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 488
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 110
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 56
+          }
+        ],
+        "thoughtsTokenCount": 356,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much higher volume, pitch, and energy than the calm original, clearly increasing intensity instead of reducing it."
+    },
+    {
+      "id": "delivery-02",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_09c47cfa01349238016b3829eee44c87d09838902a141eccdc",
+      "request_hash": "5a862129f838dd250bd7a979678f874f55435534c8d6861d20bb1cbc24ed11c7",
+      "receipt": "af4a9a39f89c4f32893c3fcfa8307e8874229fca42816fd283bf3b3c6dafd35a",
+      "seconds": 2.834927750285715,
+      "cost": 0.00428,
+      "usage": {
+        "input_tokens": 315,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 44,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 359
+      },
+      "decision": "reject",
+      "evidence": "The retake jumps to a much higher pitch with forceful, excited emphasis on \u201celeven o\u2019clock,\u201d unlike the calm original."
+    },
+    {
+      "id": "delivery-02",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_015b3791172eeb31016b3829f1bed487d0921346118b9d85ea",
+      "request_hash": "8c5b70a70b488e8b2b196205955fd84181fde96581a9311fa41b4e6f35823320",
+      "receipt": "86e8e151f3834aa59d29877d2779135fdceeefa63426947e4806b33054a50e99",
+      "seconds": 2.6825691661797464,
+      "cost": 0.004808,
+      "usage": {
+        "input_tokens": 386,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 43,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 429
+      },
+      "decision": "reject",
+      "evidence": "The retake is much louder and more emphatic, almost shouting through \u201celeven o\u2019clock,\u201d compared with the conversational original."
+    },
+    {
+      "id": "delivery-03",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_054a29868cd1724c016b3829f46edc87d08237d3c4e7039684",
+      "request_hash": "bc9a4d446cc93359b83399fb793c95d95218dcb6fc5332fdf8fbaa710efacd5f",
+      "receipt": "77e7081ac88e1000b76802745b382270c9a43abaeba421ff3ef800694e61fa70",
+      "seconds": 2.3786040423437953,
+      "cost": 0.005288,
+      "usage": {
+        "input_tokens": 451,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 493
+      },
+      "decision": "accept",
+      "evidence": "The retake replaces the original\u2019s forceful, drawn-out shout with a calm conversational delivery, especially on \u201co\u2019clock.\u201d"
+    },
+    {
+      "id": "delivery-03",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_01525831a96b89f6016b3829f6e77c87d0aeeca5340b037c03",
+      "request_hash": "3041219ab5120b5d9e1339431f3688a771f7f33033bf80ce60870df37eddd5a4",
+      "receipt": "f01491fa18fb23a3212bd6fbdc5fd07b566f74bccf80a41ef0f90d97b04c6413",
+      "seconds": 2.5997550832107663,
+      "cost": 0.00484,
+      "usage": {
+        "input_tokens": 380,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 45,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 425
+      },
+      "decision": "accept",
+      "evidence": "The retake replaces the high, forceful shout and exaggerated stress on \u201celeven o\u2019clock\u201d with a calm, even speaking tone."
+    },
+    {
+      "id": "delivery-03",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "-Sk4a-y3Kbjcm9cP_P7PoAk",
+      "request_hash": "a1d1e6723994cbc355f0a2830432872b5486b42cce57b0ff2ee2b74e75b2a7a0",
+      "receipt": "2a8cd595f34be686a62a46fba20fe487a9d8de76202b070a2f525522f86a73e8",
+      "seconds": 14.68552462477237,
+      "cost": 0.005568,
+      "usage": {
+        "promptTokenCount": 706,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 936,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 496
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 210
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "thoughtsTokenCount": 171,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The original is shouted loudly with intense emphasis on eleven and o'clock, whereas the retake is spoken much more quietly and calmly with restrained intonation."
+    },
+    {
+      "id": "delivery-03",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "CCo4a8iHHPTsn88PlcWq4As",
+      "request_hash": "12524d9db0bc347bc42d5a7a395189e4afea6a03a525a1872259d8afd85f72a2",
+      "receipt": "a74d40531582f24e9f1d593c7d2d02ebd0c861ba22c20b3ba53ecec8f541c813",
+      "seconds": 4.836673957761377,
+      "cost": 0.00645,
+      "usage": {
+        "promptTokenCount": 635,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 938,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 425
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 210
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 251,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake shifts from a loud, strained shout with high pitch in the original to a calm, flat, conversational delivery with much lower vocal effort."
+    },
+    {
+      "id": "delivery-04",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "DSo4a_rvBYHdm9cPg_DlwQc",
+      "request_hash": "d03c084826b19ba54828dcddadf1905854f9e1f793051143eabbe23588074172",
+      "receipt": "4f1de8c378fe04479a5727e946a0bb8e9c019637bb1d9ad805218234967721a3",
+      "seconds": 4.707999041303992,
+      "cost": 0.005601,
+      "usage": {
+        "promptTokenCount": 587,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 843,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 421
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57
+          }
+        ],
+        "thoughtsTokenCount": 199,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much higher pitch, vocal strain, and force than the calm original, clearly increasing rather than reducing emotional intensity."
+    },
+    {
+      "id": "delivery-04",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "ESo4a9aGNcCF0PEP8eqQgQc",
+      "request_hash": "535d047efb7f349a411f63eb141735d42093eaa4247434e0cf4b699e710eba05",
+      "receipt": "fd73db7bac54c33fa394d3beebb50bd7d606b681530c5136c5d1a473f97a4cfd",
+      "seconds": 3.7996611669659615,
+      "cost": 0.005079,
+      "usage": {
+        "promptTokenCount": 658,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 166
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 155,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake is shouted with much higher volume and strained vocal energy, clearly increasing emotional intensity rather than reducing it."
+    },
+    {
+      "id": "delivery-04",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_013fe6108f4c2b1b016b382a15a47487d19180844a1ca03dc2",
+      "request_hash": "5d230946ded3ac5981f8a5891cfeba4035c542ed1db278aacc6f43ca9c6330a6",
+      "receipt": "563303630d092d08d5dd449582d36166145fbd12cf9f7e6cacfb352e045451ac",
+      "seconds": 2.5501770419068635,
+      "cost": 0.004488,
+      "usage": {
+        "input_tokens": 351,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 393
+      },
+      "decision": "reject",
+      "evidence": "The retake shouts \u201celeven o\u2019clock\u201d with a sharper pitch rise and much stronger emphasis than the measured original."
+    },
+    {
+      "id": "delivery-04",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_046d9f296506a2ca016b382a1815b487d0ad7e07da9d52c29c",
+      "request_hash": "ca386258af10b0abfb15af0fae6a620bbc67e02c38074c3d8a69abb0da71be31",
+      "receipt": "e78d0e90bdd8422abec52b570c2f347e992484981dccb0f479d8137862839b48",
+      "seconds": 2.010124791879207,
+      "cost": 0.004976,
+      "usage": {
+        "input_tokens": 422,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 40,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 462
+      },
+      "decision": "reject",
+      "evidence": "The retake is much louder and more forceful, almost shouting \u201celeven o\u2019clock\u201d through the ending."
+    },
+    {
+      "id": "delivery-05",
+      "model": "gpt-6.3-astra",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "resp_0978d8a475db11b8016b382a1a16fc87d0b744a3ec403fffbf",
+      "request_hash": "4d7d856329c579fc57701409a1ee506bf130ae62a4559890de786bab33d6bdd2",
+      "receipt": "b04ae25bc1ac5e9c71e5ac2017204ca11db2f7a1ad9f0b514fab4afd061ccc6b",
+      "seconds": 2.5125939156860113,
+      "cost": 0.00504,
+      "usage": {
+        "input_tokens": 430,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 40,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 470
+      },
+      "decision": "accept",
+      "evidence": "The retake replaces the original\u2019s strained shout with a calm conversational delivery, even on the final \u201co\u2019clock.\u201d"
+    },
+    {
+      "id": "delivery-05",
+      "model": "gpt-6.3-astra",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "resp_013f66407dc806a6016b382a1cb1a087d0b422f1973f612ee1",
+      "request_hash": "480a7a822183877f57a59e0502424872cf407e8f03532cd3dbbd33cb3ce25261",
+      "receipt": "a9af2d80644081c7e93dae991fac30f5226a24fbad8256613fdd933f6074223b",
+      "seconds": 2.2243708330206573,
+      "cost": 0.004792,
+      "usage": {
+        "input_tokens": 359,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 48,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 407
+      },
+      "decision": "accept",
+      "evidence": "The original is a strained, emphatic shout, while the retake delivers the same words in a relaxed conversational voice with much less pitch and stress variation."
+    },
+    {
+      "id": "delivery-05",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "intensity",
+      "response_id": "Hyo4a6ODAseBm9cPjZnCyAo",
+      "request_hash": "762aa6703a87bcd89b9bd351856fb6061c948b1701f243d951a82a65569a16cb",
+      "receipt": "4050793524fb10f6593f1b5d05822cb30e8d5d3156edef1f812c87eea10ceb3b",
+      "seconds": 5.905087540857494,
+      "cost": 0.008316,
+      "usage": {
+        "promptTokenCount": 677,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 1096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 494
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 183
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 367,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The original is shouted with strained, high-intensity vocal effort, whereas the retake is delivered calmly at a normal conversational volume with clearly less emotional intensity."
+    },
+    {
+      "id": "delivery-05",
+      "model": "gemini-4-neon",
+      "arm": "original",
+      "axis": "intensity",
+      "response_id": "JCo4a_T6N7WqjdoPveO8-Qk",
+      "request_hash": "68569fd35036cff1cd52b2e9b584beb0b56014575f43ad53a1b5b58dbfee95fe",
+      "receipt": "b589ced2c33aaa25c3cde8c4eba067243a98830abbff1218de43399c1df648bb",
+      "seconds": 5.199587875045836,
+      "cost": 0.006138,
+      "usage": {
+        "promptTokenCount": 606,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 894,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 423
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 183
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 238,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The original is shouted with intense vocal strain and high energy, while the retake delivers the same line calmly in a relaxed, conversational tone."
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+[
+  {
+    "context": "warm",
+    "target": "employee",
+    "file": "benchmarks/fixtures/perform089/engine0-warm-employee.wav",
+    "sha256": "8f180a703e530b12073ccc0d959041ee716438d9939af3e4a8bed7a93cf13115",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Warm, cheerful and conversational. Speaking directly to an employee who made a costly mistake."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "44eefd2b9ec224fca5941b0aca96eab13d478df150bccc202dc0893011767b09",
+      "usage": {
+        "total_tokens": 135,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 119,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 119
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002158,
+      "seconds": 3.575926083140075,
+      "raw_hash": "085aca9e053f79021610ae85b719cfee24c689cb6f8f3c6df18de5272e4dcdea"
+    }
+  },
+  {
+    "context": "sad",
+    "target": "friend",
+    "file": "benchmarks/fixtures/perform089/engine0-sad-friend.wav",
+    "sha256": "ca4b3451aa082e714f685d916bfa5527eda240d3a606d3773c3ca785f98dc435",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Moderately sad, composed and conversational. Speaking directly to a close adult friend."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "0772322816785e90e75a8b25971b5545a1fd9d95a27e6d77a93fd6d69fdbaae6",
+      "usage": {
+        "total_tokens": 141,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 125,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 125
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002266,
+      "seconds": 3.301221250090748,
+      "raw_hash": "61fd06ea0142018db74ab6358bd2a5067a77b7564c968324dd65bc4ff96e2401"
+    }
+  },
+  {
+    "context": "neutral",
+    "target": "friend",
+    "file": "benchmarks/fixtures/perform089/engine0-neutral-friend.wav",
+    "sha256": "0befa20e66fcd2a60aefecbdee94c7a3f0d8fc84f0b771c9ba66572d7c279ffc",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Neutral and conversational. Speaking directly to a close adult friend."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "973aa728540611d8f268f48a80f648d70494134f967d1bff4e19b6d188c94218",
+      "usage": {
+        "total_tokens": 124,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 108,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 108
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.00196,
+      "seconds": 2.883337792009115,
+      "raw_hash": "27c5bb2e177f5561ea22b693e1ca4439578d7d630dfa94678a22acc2fe2baeef"
+    }
+  },
+  {
+    "context": "neutral",
+    "target": "child",
+    "file": "benchmarks/fixtures/perform089/engine0-neutral-child.wav",
+    "sha256": "cb35dc8547ecd1918e1aee53148739cab205c2cf091203dad6d28819f9c76a0a",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Neutral and conversational. Speaking directly to a frightened six-year-old."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "c2456042115b3d24458fce66c0da159545aab5a3782b94c343c282e92de3b036",
+      "usage": {
+        "total_tokens": 136,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 120,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 120
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002176,
+      "seconds": 3.40292837517336,
+      "raw_hash": "46c6c1715bbe0e817d6e403dd452cef6311ad09b8c63a85fde40d16aeaea5ac3"
+    }
+  },
+  {
+    "context": "warm",
+    "target": "friend",
+    "file": "benchmarks/fixtures/perform089/engine0-warm-friend.wav",
+    "sha256": "8f939e615d42d6f23fd6c35b952cfb15474a7800995cb9b537bddbebba092cb8",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Warm, cheerful and conversational. Speaking directly to a close adult friend."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "b5ed733746b5d278ff3e7faf195bf33f095614f50f3e6064a7a66d167adff60e",
+      "usage": {
+        "total_tokens": 134,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 118,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 118
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.00214,
+      "seconds": 3.322106208652258,
+      "raw_hash": "787cbdcc880643df30a20bf090c94d1d69ca5a16a0b4e9ca4d31cb3ea08e3e9a"
+    }
+  },
+  {
+    "context": "warm",
+    "target": "child",
+    "file": "benchmarks/fixtures/perform089/engine0-warm-child.wav",
+    "sha256": "8cab72eaba3d0ae39f2b2e43025fef2b40da107252aa6e4858350b326ac837ab",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Warm, cheerful and conversational. Speaking directly to a frightened six-year-old."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "f7e5d085ea2afd2ff0caafca031e202a2cbcc4cc3a1b10782f89ccc8d9dcd550",
+      "usage": {
+        "total_tokens": 146,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 130,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 130
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002356,
+      "seconds": 3.449229500256479,
+      "raw_hash": "9182d971aadfe44ca403a9655bece9abf30918e1f7d04b16505bd2d13d98c3f9"
+    }
+  },
+  {
+    "context": "neutral",
+    "target": "employee",
+    "file": "benchmarks/fixtures/perform089/engine0-neutral-employee.wav",
+    "sha256": "56acb319176e74878664362a38622356b1f600c334cc89e57859ceacefe04e5f",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Neutral and conversational. Speaking directly to an employee who made a costly mistake."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "3a9cf3344d43b8f4d4b6b847e06fc5d011f11ada9274921e40ab6877e65840c4",
+      "usage": {
+        "total_tokens": 115,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 99,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 99
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001798,
+      "seconds": 2.9519171663559973,
+      "raw_hash": "884c6bad0ab02568baca8d41206abb08001e3f46641bd82906def6952303da99"
+    }
+  },
+  {
+    "context": "sad",
+    "target": "parent",
+    "file": "benchmarks/fixtures/perform089/engine0-sad-parent.wav",
+    "sha256": "dde765cbc38488ac768ba635e1eff69a14d39ae2f884bdde465fae1d8ddfc4a0",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Moderately sad, composed and conversational. Speaking directly to your dying parent."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "9e129b78e268303376b53532bacd00711abc2a21c72b39e30429cc6ef29061ee",
+      "usage": {
+        "total_tokens": 155,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 139,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 139
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002518,
+      "seconds": 3.2078627087175846,
+      "raw_hash": "713d56f4eadc0443209404bd40ef28785dd56079e4d209e6b79684ecd953c06e"
+    }
+  },
+  {
+    "context": "neutral",
+    "target": "parent",
+    "file": "benchmarks/fixtures/perform089/engine0-neutral-parent.wav",
+    "sha256": "a8755c25da0f7a692db44c658fb819bcbce3e11762745fd12029d2cc5d13fffe",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Neutral and conversational. Speaking directly to your dying parent."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "3fb4d1195fe9b9e54543fa39ab4137179b198c74038b4a7c5946647f89f3b62c",
+      "usage": {
+        "total_tokens": 141,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 125,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 125
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002266,
+      "seconds": 3.253864625003189,
+      "raw_hash": "90dc4d911b2c50d85515932b099f8bf47a5ba9ed789676b54c2ccafb8888a5de"
+    }
+  },
+  {
+    "context": "sad",
+    "target": "child",
+    "file": "benchmarks/fixtures/perform089/engine0-sad-child.wav",
+    "sha256": "07deb6d412fbe79bbd222b5bf8a63ef282f07843daffa751f190dc6fa66c8807",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Moderately sad, composed and conversational. Speaking directly to a frightened six-year-old."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "f71489d515d8287b67b2d8feacb58fd4052f39a18adf29472ad94bf6f7d507b1",
+      "usage": {
+        "total_tokens": 150,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 134,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 134
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002428,
+      "seconds": 3.3694939999841154,
+      "raw_hash": "ed9439d4280c00501117792a74663488dac02347395769e5778ae22869db6616"
+    }
+  },
+  {
+    "context": "warm",
+    "target": "parent",
+    "file": "benchmarks/fixtures/perform089/engine0-warm-parent.wav",
+    "sha256": "69318a8c89eca1e13ab1c0bce2985483f41b6c63551e8f1db8687ced4f30be98",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Warm, cheerful and conversational. Speaking directly to your dying parent."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "f79ccf079e0b146a8e6c4eeb2c1074a1b2f60715d82dbe68b536e844163caea3",
+      "usage": {
+        "total_tokens": 130,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 114,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 114
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002068,
+      "seconds": 3.3563916659913957,
+      "raw_hash": "a0e77efa65ec907a47c583659db23de110e28119ef3b76dfac6cc46e474ebcf5"
+    }
+  },
+  {
+    "context": "sad",
+    "target": "employee",
+    "file": "benchmarks/fixtures/perform089/engine0-sad-employee.wav",
+    "sha256": "80bdda9c3839d3414e252d4fc1c1da8c4b142b5b4e832d96dd0631b3bb9359b8",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The paint on the door is green. It looks almost black from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Moderately sad, composed and conversational. Speaking directly to an employee who made a costly mistake."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "bfd7e1531b61d4ec5d7afe7592a91a6fbb3b1da58a9282399c486f2f7cec854c",
+      "usage": {
+        "total_tokens": 131,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 115,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 115
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002086,
+      "seconds": 3.627404124941677,
+      "raw_hash": "2c139fba9abb459f77694862dd9e41697f1e68302d39a4eb4053d2724a6d3f9a"
+    }
+  }
+]

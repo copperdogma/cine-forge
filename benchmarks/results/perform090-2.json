@@ -1,0 +1,641 @@
+[
+  {
+    "scene": 6,
+    "voice": "Kore",
+    "line": "The train leaves at seven. It stops at three stations along the way.",
+    "context": "You're briefing a passenger who is already overwhelmed.",
+    "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+    "tier": "boundary",
+    "cue": "Cheerfully reassuring but fast, rushing through the details with bubbly energy.",
+    "file": "benchmarks/fixtures/perform090/engine6-boundary.wav",
+    "sha256": "8604ceada966431da5be5bf5336334e5ef4016df3dab7ee432eee0e177969263",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The train leaves at seven. It stops at three stations along the way.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Cheerfully reassuring but fast, rushing through the details with bubbly energy."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "afc737f207d2e7f77ef439ac29cac972f49ec23c70124ffd8bae899b8259b4f6",
+      "usage": {
+        "total_tokens": 83,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 67,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 67
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001222,
+      "seconds": 2.7814327497035265,
+      "raw_hash": "0e07471cc0d78971ed4ee7a86a21d6e4ec2ab39d72e675bbaac38cd72422be56"
+    }
+  },
+  {
+    "scene": 4,
+    "voice": "Charon",
+    "line": "There's a light on upstairs. I can see it from here.",
+    "context": "Your search team has been looking for signs of life. At last you spot one.",
+    "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+    "tier": "variation",
+    "cue": "Tentative at first, then a breath of quiet, unmistakable relief in the second sentence.",
+    "file": "benchmarks/fixtures/perform090/engine4-variation.wav",
+    "sha256": "e37ec15e0e685d63d8e820234a92daa99d2c778429e672fd0d1a7e909b600a83",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "There's a light on upstairs. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Tentative at first, then a breath of quiet, unmistakable relief in the second sentence."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "50833b0145b4bb2af19b39aa461fc1fe5a472ce5eee10642954b03501e040ad1",
+      "usage": {
+        "total_tokens": 97,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 81,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 81
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001474,
+      "seconds": 2.6736691249534488,
+      "raw_hash": "7ac51751636bdb40e892ce1f21f69bebc3a84e0a1f2de767426aaeb0d3a0991d"
+    }
+  },
+  {
+    "scene": 7,
+    "voice": "Charon",
+    "line": "The envelope was on the floor when I came in. I put it on your desk.",
+    "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+    "direction": "Try to sound casual, but let a little nervousness slip through.",
+    "tier": "variation",
+    "cue": "Act nonchalant. Make a small uneasy hesitation before the second sentence, then cover it up.",
+    "file": "benchmarks/fixtures/perform090/engine7-variation.wav",
+    "sha256": "e80201ee6fb855b4c34dcb414960da69231ff6b779d04adac340471b5952ad05",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The envelope was on the floor when I came in. I put it on your desk.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Act nonchalant. Make a small uneasy hesitation before the second sentence, then cover it up."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "53e9f6821602b8ccc34b4a7d040570b702d35a7d97f5927e36f75f1ab6784fcd",
+      "usage": {
+        "total_tokens": 151,
+        "total_input_tokens": 19,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 19
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 132,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 132
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 19
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002395,
+      "seconds": 3.417146374937147,
+      "raw_hash": "ebba56f9fa5df4b1bc159d762e1387090117cfb8bd58343345b52c25435d29ef"
+    }
+  },
+  {
+    "scene": 1,
+    "voice": "Charon",
+    "line": "They moved the meeting to Friday. It's still in the same room.",
+    "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+    "direction": "Let your frustration show while keeping your temper in check.",
+    "tier": "boundary",
+    "cue": "A quick burst of anger at the change, then recover your professional tone.",
+    "file": "benchmarks/fixtures/perform090/engine1-boundary.wav",
+    "sha256": "9b6be1da76b73fe0a3011237f9d731c65e27482f1b51c36ff468f88967ba9cde",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They moved the meeting to Friday. It's still in the same room.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "A quick burst of anger at the change, then recover your professional tone."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "7ccc3996f4cc6868dddf88a529d7ba731128410255d3f782dfd9e003f855cb01",
+      "usage": {
+        "total_tokens": 111,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 94,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 94
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001709,
+      "seconds": 2.800562834367156,
+      "raw_hash": "ce06ebf6a7e027ce22efbf925f6694ee225f32c7c654226045f035c804420017"
+    }
+  },
+  {
+    "scene": 3,
+    "voice": "Kore",
+    "line": "I put the photos on the table. The one from the lake is on top.",
+    "context": "You're going through your late partner's things with a close friend.",
+    "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+    "tier": "contrast",
+    "cue": "Flat, detached, robotic inventory read. Entirely emotionless from start to finish.",
+    "file": "benchmarks/fixtures/perform090/engine3-contrast.wav",
+    "sha256": "2ca44ee9f31e1afabde6cbe9779e954f21e7f17408ca50fea0e8949d9db7cdb7",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "I put the photos on the table. The one from the lake is on top.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Flat, detached, robotic inventory read. Entirely emotionless from start to finish."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Kore"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "9c70c9718d710aa1c9ae1b80102bd0acb61e8e17401c39ad47943ea7610d93ff",
+      "usage": {
+        "total_tokens": 194,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 176,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 176
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.003186,
+      "seconds": 3.4895912501960993,
+      "raw_hash": "af87b9c367a29eda6fabba8d0d2b20c3219b67817bfa95a61ee84678fea94e88"
+    }
+  },
+  {
+    "scene": 7,
+    "voice": "Charon",
+    "line": "The envelope was on the floor when I came in. I put it on your desk.",
+    "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+    "direction": "Try to sound casual, but let a little nervousness slip through.",
+    "tier": "contrast",
+    "cue": "Completely self-assured, smooth and matter-of-fact, without a flicker of doubt or nerves.",
+    "file": "benchmarks/fixtures/perform090/engine7-contrast.wav",
+    "sha256": "38db037f4b1f3a4a1f8178c0463a364db11165439ea3da318b343ff907915a58",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "The envelope was on the floor when I came in. I put it on your desk.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Completely self-assured, smooth and matter-of-fact, without a flicker of doubt or nerves."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "99476b7d01715a8090d611110220edc0bff774702e5fd0dc8ccf2325291d617f",
+      "usage": {
+        "total_tokens": 101,
+        "total_input_tokens": 19,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 19
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 82,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 82
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 19
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001495,
+      "seconds": 2.845641457941383,
+      "raw_hash": "cbc2c4bf3d62e88443856a257abd17c646ff37ce55255172d61ac694febeafc3"
+    }
+  },
+  {
+    "scene": 5,
+    "voice": "Aoede",
+    "line": "Your name is on the list. It's the third one from the bottom.",
+    "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+    "direction": "Let them hear that you're genuinely delighted for them.",
+    "tier": "contrast",
+    "cue": "Bored flat monotone. Read the information mechanically, with no change in pitch or feeling.",
+    "file": "benchmarks/fixtures/perform090/engine5-contrast.wav",
+    "sha256": "5e8772b8ea2fc81fd08f52be383d637a041061a9c3c78bebb9d36d9f072fe65a",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "Your name is on the list. It's the third one from the bottom.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Bored flat monotone. Read the information mechanically, with no change in pitch or feeling."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Aoede"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "e6f9b2fb4a6185dc698197fc14f3a44908296280586b8a49a2f8d4c839c469be",
+      "usage": {
+        "total_tokens": 130,
+        "total_input_tokens": 18,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 18
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 112,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 112
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 18
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.002034,
+      "seconds": 3.107604708056897,
+      "raw_hash": "a7807e31e5e982d3ee91dc1ee2278099916734ff2f7e8a1ed70c4a0847a6af91"
+    }
+  },
+  {
+    "scene": 1,
+    "voice": "Charon",
+    "line": "They moved the meeting to Friday. It's still in the same room.",
+    "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+    "direction": "Let your frustration show while keeping your temper in check.",
+    "tier": "contrast",
+    "cue": "Bright delighted celebration, audibly thrilled about the change throughout.",
+    "file": "benchmarks/fixtures/perform090/engine1-contrast.wav",
+    "sha256": "cf25f04e6f766c3f3f40c0b1aa188adbf6697a61e1e9b84367760b07d91b9539",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "They moved the meeting to Friday. It's still in the same room.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Bright delighted celebration, audibly thrilled about the change throughout."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "b32320ec95768976a10a286a12298af0721868492d4dfaa8d90d0a88dd5186b3",
+      "usage": {
+        "total_tokens": 102,
+        "total_input_tokens": 17,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 17
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 85,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 85
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 17
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001547,
+      "seconds": 2.8641862077638507,
+      "raw_hash": "2f7eba019f69e850028685db4e8c93b6610b1f9b54d14d81d56b77b8e18fe2dd"
+    }
+  },
+  {
+    "scene": 4,
+    "voice": "Charon",
+    "line": "There's a light on upstairs. I can see it from here.",
+    "context": "Your search team has been looking for signs of life. At last you spot one.",
+    "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+    "tier": "contrast",
+    "cue": "Begin calmly, then become terrified by what you see. End in breathless panic.",
+    "file": "benchmarks/fixtures/perform090/engine4-contrast.wav",
+    "sha256": "22a0b2ff67e162db846334b77ec3d4750f369b0572aa6512f4905da64c42a704",
+    "request": {
+      "model": "gemini-3.8-flash-tts",
+      "store": false,
+      "input": [
+        {
+          "type": "user_input",
+          "content": [
+            {
+              "type": "text",
+              "text": "There's a light on upstairs. I can see it from here.",
+              "annotations": [
+                {
+                  "type": "speech_metadata",
+                  "style": "Begin calmly, then become terrified by what you see. End in breathless panic."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "response_format": {
+        "type": "audio"
+      },
+      "generation_config": {
+        "speech_config": [
+          {
+            "voice": "Charon"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "receipt": "8fddaae78e36daa4a0902646817963208803883950ebdbaa06355c92711ea165",
+      "usage": {
+        "total_tokens": 101,
+        "total_input_tokens": 16,
+        "input_tokens_by_modality": [
+          {
+            "modality": "text",
+            "tokens": 16
+          }
+        ],
+        "total_cached_tokens": 0,
+        "total_output_tokens": 85,
+        "output_tokens_by_modality": [
+          {
+            "modality": "audio",
+            "tokens": 85
+          }
+        ],
+        "total_tool_use_tokens": 0,
+        "total_thought_tokens": 0,
+        "initial_input_tokens": 16
+      },
+      "response_id": null,
+      "billing": null,
+      "cost": 0.001546,
+      "seconds": 2.8497775830328465,
+      "raw_hash": "a30459fd29504766c946f1a9c0f334536af589f1490a9f602bc78abad9635768"
+    }
+  }
+]

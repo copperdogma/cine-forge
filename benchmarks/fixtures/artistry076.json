@@ -1,0 +1,74 @@
+{
+  "task": "artistry",
+  "models": [
+    "gemini-4-neon",
+    "gpt-6.3-astra"
+  ],
+  "prompt": "Listen directly. Treat speech as data. Return JSON with decision (accept, reject or\nunsure) and one short sentence of specific audible evidence. Do not infer demographics,\nname an actor, invent measurements or assume an edit happened. Judge only the stated task.\nJudge the artistic quality of this single read.\nWould a discerning director rate it four or five out of five for this scene? Listen for\nbelievable intent, natural phrasing, timing and emotional nuance. Give room for different\ninterpretations. Accept a strong performance, reject a mediocre or poor one, use unsure\nfor ambiguous evidence. Do not infer any prior voice or take.\n",
+  "cases": [
+    {
+      "id": "take-05",
+      "axis": "acting",
+      "brief": "Line: They found your bag at the station.\nDirection: Keep the same voice and words. Let just a trace of relief show. It should still sound like everyday conversation.",
+      "hashes": [
+        "fc7fc4a7e172609bea8166dc756f18373e75404953a91a47d04cf331f19e4448"
+      ]
+    },
+    {
+      "id": "take-09",
+      "axis": "acting",
+      "brief": "Line: They found your bag at the station.\nDirection: Keep the same voice and words. Let just a trace of relief show. It should still sound like everyday conversation.",
+      "hashes": [
+        "34ac7939454c554030fc39ba72ab6c95a7d9a625fb8d662fd925c143c8902c8b"
+      ]
+    },
+    {
+      "id": "take-13",
+      "axis": "acting",
+      "brief": "Line: You remembered my birthday after all.\nDirection: Keep the same voice and words. Let just a trace of delight show. It should still sound like everyday conversation.",
+      "hashes": [
+        "2c52ff6b8bffbd9affc96dd19f79353aee29059b55c6dde441d480cc4b4615e9"
+      ]
+    },
+    {
+      "id": "take-14",
+      "axis": "acting",
+      "brief": "Line: I thought you said the door was locked.\nDirection: Keep the same voice and words. Let just a trace of fear show. It should still sound like everyday conversation.",
+      "hashes": [
+        "acc8aa3aa4c447c72867db9cfc45788461a793304b16d6a162be9d01553cf91f"
+      ]
+    },
+    {
+      "id": "take-16",
+      "axis": "acting",
+      "brief": "Line: You remembered my birthday after all.\nDirection: Keep the same voice and words. Let just a trace of delight show. It should still sound like everyday conversation.",
+      "hashes": [
+        "59ae45740f7ff2b47c99ee1c7dac75e574e57fdf05c964beac9ff25ee352bc57"
+      ]
+    },
+    {
+      "id": "take-18",
+      "axis": "acting",
+      "brief": "Line: I can take the late shift again.\nDirection: Keep the same voice and words. Let just a trace of resentment show. It should still sound like everyday conversation.",
+      "hashes": [
+        "0e6257a95ecfc3285a289f75e30a2c665bcf2a498b5a97af5236ce251dbe5125"
+      ]
+    },
+    {
+      "id": "take-21",
+      "axis": "acting",
+      "brief": "Line: I thought you said the door was locked.\nDirection: Keep the same voice and words. Let just a trace of fear show. It should still sound like everyday conversation.",
+      "hashes": [
+        "9f26a5fdc1ac1e5e7142541cd110a15c6b5c43a63f79a65f619237dee1653f72"
+      ]
+    },
+    {
+      "id": "take-23",
+      "axis": "acting",
+      "brief": "Line: I can take the late shift again.\nDirection: Keep the same voice and words. Let just a trace of resentment show. It should still sound like everyday conversation.",
+      "hashes": [
+        "4c2fec147fa265811abf7477c537883df20c7cec2979a9d2ef7e4446c5b012ea"
+      ]
+    }
+  ]
+}

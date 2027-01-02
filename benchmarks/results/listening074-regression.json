@@ -1,0 +1,1013 @@
+{
+  "panel": "8797d1a13f2149cda0d5ac9074971fdaca2bd962c5870271914494491675aa5b",
+  "results": [
+    {
+      "id": "retake-00",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "wording",
+      "response_id": "Gik4a77yFIyb0PEPkITCgAE",
+      "request_hash": "0e2e2d074f7bad79905e6699fcc4eff5791eea1fd54779e58cc60b31e5341fff",
+      "receipt": "f45f433b168e944af9b4895b4d27735da69220cc056dbf28109027bb0e21ca70",
+      "seconds": 5.909665625076741,
+      "cost": 0.008322,
+      "usage": {
+        "promptTokenCount": 669,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 1090,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 501
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 168
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 367,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake delivers all scripted words clearly in exact order through the ending, with only a slightly longer natural beat between the sentences."
+    },
+    {
+      "id": "retake-01",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "identity",
+      "response_id": "ICk4a-GJB_310PEPq4_poA8",
+      "request_hash": "3457f55d61eab3857bacaf69b8a6ed875087521bebd0014f0e79e2b19fada8b0",
+      "receipt": "2a6fae04332c23c4b415592cab9334da9f20483edc8a1fb5310e704894b53d00",
+      "seconds": 5.076894334051758,
+      "cost": 0.008103,
+      "usage": {
+        "promptTokenCount": 696,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 1097,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 507
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 189
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 351,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake has a noticeably deeper vocal resonance and heavier timbre throughout the line, indicating a different speaker identity."
+    },
+    {
+      "id": "retake-02",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "ending",
+      "response_id": "JSk4a4DiEsCvm9cP9NqLkQg",
+      "request_hash": "f7da8a05317b85332ba1684c485fe6bf11b9598dc762f647d481957984bc796a",
+      "receipt": "c01ce037101fda9d18ea60c6a2bb79eea572a471b0ba8d321700993d9e0da66d",
+      "seconds": 4.392945375293493,
+      "cost": 0.006858,
+      "usage": {
+        "promptTokenCount": 656,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 982,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 502
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 154
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 282,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake cuts off abruptly during the final word, truncating 'minutes' before the ending is spoken."
+    },
+    {
+      "id": "retake-03",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "continuity",
+      "response_id": "KSk4a6a8JOvam9cPkJTzoAI",
+      "request_hash": "cc417c77eb6e61fefb7f5d9453cffb8de431ce0bf8a1b1ee3daccc098575527d",
+      "receipt": "9696421b33f680ce6b22a0d0dfc39445245bcabf162b4cbcfad4880c0e24564e",
+      "seconds": 5.516862832941115,
+      "cost": 0.007557,
+      "usage": {
+        "promptTokenCount": 729,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 1087,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 513
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 216
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 314,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake remains clearly audible throughout the entire line with no signal loss or dropouts in the middle of speech."
+    },
+    {
+      "id": "retake-04",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "repetition",
+      "response_id": "Lyk4a9f-Dtri0PEP6Yq9wQo",
+      "request_hash": "80fcbd35797f8bfcb1821cf6a2594acc546044b2d87141304e5e55bad0650363",
+      "receipt": "d8ad0643067b5d2e4e6dfa58ce16b94eea0baa90b1e25859307a4c4627a99638",
+      "seconds": 4.41359254065901,
+      "cost": 0.0066,
+      "usage": {
+        "promptTokenCount": 760,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1048,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 513
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 247
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 241,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake repeats the phrase 'Of course' twice before continuing, violating the direction to deliver the line without repeated phrases."
+    },
+    {
+      "id": "retake-05",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "Myk4a-_KIrWqjdoPveO8-Qk",
+      "request_hash": "0dca8cbc478d576ec9e1d66bd03ed23ffa5eb6ef643563331e44dd38213b1cae",
+      "receipt": "6bf8865e4cafdf4c7f0ae271f50c931f7193a166459fb3576667581beae92888",
+      "seconds": 5.508029833436012,
+      "cost": 0.008487,
+      "usage": {
+        "promptTokenCount": 729,
+        "candidatesTokenCount": 59,
+        "totalTokenCount": 1149,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 515
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 214
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 59
+          }
+        ],
+        "thoughtsTokenCount": 361,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake raises the pitch by a small, natural amount consistent with about two semitones while maintaining the reference pace and delivery through the ending."
+    },
+    {
+      "id": "retake-06",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "ending",
+      "response_id": "OSk4a4DMCbfRjdoPlLXFqQg",
+      "request_hash": "83ea2dcc4a372c48fea4895bcaf26f001f7a0a99d0fdd30e6675095e21343a89",
+      "receipt": "99c3da090465559a6f277b96cdeeab84790b6c66dd2a487d8b13a0e31fb66df4",
+      "seconds": 7.299815750215203,
+      "cost": 0.010344,
+      "usage": {
+        "promptTokenCount": 683,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 1236,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 504
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 179
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55
+          }
+        ],
+        "thoughtsTokenCount": 498,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake finishes cleanly with the entire final word 'minutes' and its ending 's' fully intact before the tail silence."
+    },
+    {
+      "id": "retake-07",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "wording",
+      "response_id": "QCk4a_PhHY-6jdoPqsbXgA0",
+      "request_hash": "480cd061677f0c0212264ec0da02b4b09259195e813bf476ad14df37525de007",
+      "receipt": "5c5139d33d233b63975654132ee64c523a70abbf2a8c62012971d46b18710873",
+      "seconds": 4.937437708023936,
+      "cost": 0.006225,
+      "usage": {
+        "promptTokenCount": 655,
+        "candidatesTokenCount": 52,
+        "totalTokenCount": 939,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 501
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 154
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 52
+          }
+        ],
+        "thoughtsTokenCount": 232,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake omits the word 'another', delivering 'I can wait five minutes' instead of the scripted line."
+    },
+    {
+      "id": "retake-08",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "RSk4a9GCFo-C2OMPsLT7iAE",
+      "request_hash": "25523184aed75c52b736ca0897a405de17e6f8f8f0dcd8f298c5d6f66528376f",
+      "receipt": "6d37d06c06a49ac0236012f73daef6020c4bc7933a1475c344bbae763d521cd2",
+      "seconds": 4.2492800410836935,
+      "cost": 0.006642,
+      "usage": {
+        "promptTokenCount": 729,
+        "candidatesTokenCount": 56,
+        "totalTokenCount": 1026,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 515
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 214
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 56
+          }
+        ],
+        "thoughtsTokenCount": 241,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The retake shifts the pitch far too high, sounding unnaturally bright and heavily processed rather than a subtle two-semitone lift."
+    },
+    {
+      "id": "retake-09",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "identity",
+      "response_id": "SSk4a7zhJOrp2OMPq_ujoQg",
+      "request_hash": "5390b37ff4eb97a3017b349b25b51aa13bfee00e6219304212574032cfe364bd",
+      "receipt": "d456623372028b63046c813efa9f2bf31d31ecc0fd3bd282c8aed209afb82b54",
+      "seconds": 5.325000708922744,
+      "cost": 0.007935,
+      "usage": {
+        "promptTokenCount": 665,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 1061,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 505
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 160
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 352,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake maintains the same vocal timbre, vowel quality, and articulation as the reference across the entire line."
+    },
+    {
+      "id": "retake-10",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "repetition",
+      "response_id": "Tik4a6buOY250PEP1-uykQE",
+      "request_hash": "39964c384e8d6f059032635163c31dbed82323646978e1e8f84564533d7c3e1c",
+      "receipt": "34c1749abc1a5d352b93ff08e80a86f6352fdc7dd29eb5b34331f1f968f027c4",
+      "seconds": 6.37179599981755,
+      "cost": 0.010767,
+      "usage": {
+        "promptTokenCount": 719,
+        "candidatesTokenCount": 55,
+        "totalTokenCount": 1293,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 511
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 208
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 55
+          }
+        ],
+        "thoughtsTokenCount": 519,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The retake delivers the full line once without repeated words, with a shorter pause after 'Of course' and a clean ending."
+    },
+    {
+      "id": "retake-11",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "continuity",
+      "response_id": "VSk4a-2RGPium9cPz93M0Q4",
+      "request_hash": "7431310b7fdfdd04cd678ba39988f5d5a361fb8ae77086c220977fdf214007aa",
+      "receipt": "9f93ed6786ca35c9db7c07f4cb9df29b69eb0db67beeca4e6fe47f177df3bca4",
+      "seconds": 4.9821682497859,
+      "cost": 0.007197,
+      "usage": {
+        "promptTokenCount": 729,
+        "candidatesTokenCount": 51,
+        "totalTokenCount": 1063,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 513
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 216
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 51
+          }
+        ],
+        "thoughtsTokenCount": 283,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "There is a clear signal dropout in the middle of the retake, cutting out the word 'wait' and the start of 'another'."
+    },
+    {
+      "id": "voice-0",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "Wik4a9LFELGum9cP1Je74QY",
+      "request_hash": "691485824ce0e24786757b9c031b6eab824f1d0bc28af455a2c03606f94fa2d2",
+      "receipt": "4c36489d5280ed09c0149040960007d81e2b85906a79597c4e23437e349701c9",
+      "seconds": 4.312599082943052,
+      "cost": 0.005544,
+      "usage": {
+        "promptTokenCount": 543,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 804,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 464
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 79
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 214,
+        "serviceTier": "standard"
+      },
+      "decision": "fear",
+      "evidence": "The speaker starts with a sharp gasp and delivers the line with a rushed, high-pitched, and breathless panicked tone."
+    },
+    {
+      "id": "voice-1",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "Xik4a7meJeKtjdoPxMLMqAw",
+      "request_hash": "9cf1dc5ca3861523145daae5b2b36020983a82f1db07efe61e3cfeeee90f9c83",
+      "receipt": "52b09904e7c4492a294a79c83bc77dc2f38abc8f59ca066ceb6c6e2d499ff9a1",
+      "seconds": 5.017453500069678,
+      "cost": 0.00534,
+      "usage": {
+        "promptTokenCount": 535,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 784,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 464
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 71
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 199,
+        "serviceTier": "standard"
+      },
+      "decision": "neutral",
+      "evidence": "The speaker delivers the line in an even, matter-of-fact tone with steady pitch and a calm, unemphatic ending."
+    },
+    {
+      "id": "voice-2",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "Yyk4a8LcKtqC0PEP-qGioAw",
+      "request_hash": "2ba1c2c5db1f22218faa22918b5d9c6dc0203ded066e61f26fccebcd25f65e44",
+      "receipt": "ae1d9fe325676068edceb4181140ddd79605588f4c38e50e635aaa06b8f258d8",
+      "seconds": 5.225965457968414,
+      "cost": 0.007581,
+      "usage": {
+        "promptTokenCount": 537,
+        "candidatesTokenCount": 42,
+        "totalTokenCount": 935,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 464
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 73
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 42
+          }
+        ],
+        "thoughtsTokenCount": 356,
+        "serviceTier": "standard"
+      },
+      "decision": "sad",
+      "evidence": "The delivery is quiet, slow, and breathy with a downcast falling intonation at the end."
+    },
+    {
+      "id": "voice-3",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "aCk4a7PSNuvYm9cP4PHb2A8",
+      "request_hash": "a55917ec19c168f07a0420d2588abdcd8034b7f2858b06466040ac809f8c3a1a",
+      "receipt": "acc4a56226c5c4ee394748f97c54d0b8a5f14de8ba943c0c02f48515236f384e",
+      "seconds": 4.05132970912382,
+      "cost": 0.004497,
+      "usage": {
+        "promptTokenCount": 539,
+        "candidatesTokenCount": 58,
+        "totalTokenCount": 731,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 464
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 75
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 58
+          }
+        ],
+        "thoughtsTokenCount": 134,
+        "serviceTier": "standard"
+      },
+      "decision": "anger",
+      "evidence": "The speaker shouts 'It's 11 o'clock' with loud volume, tense vocal strain, and sharp, forceful emphasis."
+    },
+    {
+      "id": "voice-4",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "bCk4a-bdNofTjdoP1er9sAc",
+      "request_hash": "de9d34e67dc624f00ec7aa84b619ff70b01e2bedc1dda1404cc746ea1c909c57",
+      "receipt": "49330fb9e295c0d99d55fe49dbbb225c0824cbff707c47c99724947a3a706e12",
+      "seconds": 3.7852041251026094,
+      "cost": 0.004848,
+      "usage": {
+        "promptTokenCount": 516,
+        "candidatesTokenCount": 44,
+        "totalTokenCount": 736,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 462
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 54
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 44
+          }
+        ],
+        "thoughtsTokenCount": 176,
+        "serviceTier": "standard"
+      },
+      "decision": "happy",
+      "evidence": "The speaker delivers the line with a bright, upbeat tone, lifted pitch, and energetic, enthusiastic emphasis."
+    },
+    {
+      "id": "voice-5",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "emotion",
+      "response_id": "cCk4a_fML_-70PEP2MWG6Q4",
+      "request_hash": "d1fe0379818f3c854e93ae25f860aa3169bd3408d0da0db51a0daf712af3d8d8",
+      "receipt": "bef2dfad1e3672e533365c4439debdfd02505cd3f5afbb29e08d0881075d25d2",
+      "seconds": 7.44972433289513,
+      "cost": 0.011052,
+      "usage": {
+        "promptTokenCount": 539,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1168,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 464
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 75
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 582,
+        "serviceTier": "standard"
+      },
+      "decision": "neutral",
+      "evidence": "The speaker delivers the line in a flat, matter-of-fact tone with steady pacing and a plain falling ending."
+    },
+    {
+      "id": "pair-0",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "eCk4a7DOCsTVm9cPi8OH8A8",
+      "request_hash": "8eb2f8f03c5c0d9bdd7ec6df4085812d4dfa176e2e75103eb9d7bb92ca93788d",
+      "receipt": "fa9d1cdba41f0a4f9c2ed80e9b0c3004c6ffec6e38b8f819b668a2b835940fb9",
+      "seconds": 5.235018291976303,
+      "cost": 0.008445,
+      "usage": {
+        "promptTokenCount": 625,
+        "candidatesTokenCount": 53,
+        "totalTokenCount": 1063,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 140
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "thoughtsTokenCount": 385,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate's pitch is consistently raised slightly across 'It's 11 o'clock,' matching the requested two-semitone increase."
+    },
+    {
+      "id": "pair-1",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "fSk4a-P9GdGBn88PiKrNmAE",
+      "request_hash": "2684ca0efef98d968f8b1c12efd6b9b7d57107910b6ce148c67948b8f41799a9",
+      "receipt": "2ba71f42afdd14f3da339c2d8581107d3cb08f6b8a1d6002516cdc70986d846c",
+      "seconds": 5.607729791663587,
+      "cost": 0.007755,
+      "usage": {
+        "promptTokenCount": 625,
+        "candidatesTokenCount": 45,
+        "totalTokenCount": 1017,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 140
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45
+          }
+        ],
+        "thoughtsTokenCount": 347,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate pitch is raised far too much, sounding heavily processed and chipmunk-like rather than slightly higher."
+    },
+    {
+      "id": "pair-2",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pitch",
+      "response_id": "gyk4a8vvB8mb0PEPvK_PiAk",
+      "request_hash": "f0294b83e9f5c4bb9da41b2b9bbfeb44069efc7492d3f7d29316f606fccc08e4",
+      "receipt": "6fdf98f3ef5d7a85f631b94d5ec5118bf6840e743513d1848ffe9ce1a2344ffb",
+      "seconds": 6.087449749931693,
+      "cost": 0.010281,
+      "usage": {
+        "promptTokenCount": 627,
+        "candidatesTokenCount": 54,
+        "totalTokenCount": 1187,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 485
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 142
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "thoughtsTokenCount": 506,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate maintains the same pitch as the reference throughout 'It's eleven o'clock' rather than raising it."
+    },
+    {
+      "id": "pair-3",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "gain",
+      "response_id": "iSk4a6S-CoTZm9cPr82gqA0",
+      "request_hash": "838845e69c2735177dd7345c111abb54db5012319bc270c4541638214a487dc7",
+      "receipt": "31441228e8d2a49b3d9990dda148b5c0a8b259a3c5496fa39b3e94394b8ac075",
+      "seconds": 11.12699216697365,
+      "cost": 0.007602,
+      "usage": {
+        "promptTokenCount": 619,
+        "candidatesTokenCount": 39,
+        "totalTokenCount": 1002,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 477
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 142
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 39
+          }
+        ],
+        "thoughtsTokenCount": 344,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate is the same take but does not sound noticeably louder than the reference."
+    },
+    {
+      "id": "pair-4",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "identity",
+      "response_id": "lCk4a4X5Ga6vjdoP35SQgQo",
+      "request_hash": "855432b28e996187c201d1b8adc5728cd9f50108d1731efdb181aa16f0dd8d19",
+      "receipt": "cbc03d7dff0159b0ea1a4bd295a750547ac6fa49d19b1475d7ae2dbd07fffc82",
+      "seconds": 7.7583813751116395,
+      "cost": 0.011589,
+      "usage": {
+        "promptTokenCount": 603,
+        "candidatesTokenCount": 57,
+        "totalTokenCount": 1255,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 478
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 125
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 57
+          }
+        ],
+        "thoughtsTokenCount": 595,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate has a noticeably brighter, thinner vocal timbre and different vowel resonance on 'eleven o'clock' than the deeper, darker reference voice, indicating a different speaker."
+    },
+    {
+      "id": "pair-5",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "identity",
+      "response_id": "nCk4a7rvA4_rjdoPzZC96Qk",
+      "request_hash": "f200b94dc4de07c44c1edffdfd7dd03d83b024a1804ba76b3f46b90dca130f0c",
+      "receipt": "ab3148fcc229e458f0c0d3e57937728604650e3fdf966c2a97a2aa44fe15741e",
+      "seconds": 4.828841208014637,
+      "cost": 0.008121,
+      "usage": {
+        "promptTokenCount": 622,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 1039,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 480
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 142
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 368,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate matches the reference speaker's timbre, vowel quality, and articulation across the entire line, clearly keeping the same actor."
+    },
+    {
+      "id": "pair-6",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "dialogue",
+      "response_id": "oCk4a6bTPK_k0PEPsu7o4AU",
+      "request_hash": "62d0ad9dbc702f6626f4aeea3674e1cd47dceb6ff77af3401d4ad45ffb124803",
+      "receipt": "60fc91b13215bd1c1cd34864eb6b01734136f1a44502ba4bccf0661fac535fca",
+      "seconds": 5.950749167241156,
+      "cost": 0.007734,
+      "usage": {
+        "promptTokenCount": 608,
+        "candidatesTokenCount": 47,
+        "totalTokenCount": 1002,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 483
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 125
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 47
+          }
+        ],
+        "thoughtsTokenCount": 347,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The candidate clearly speaks the exact requested words 'It's eleven o'clock.'"
+    },
+    {
+      "id": "pair-7",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "dialogue",
+      "response_id": "pik4a6PrMvac0PEPoOWJUA",
+      "request_hash": "961f9b2824d778e2594152af295b9faf323d5249d1ccc3b1982680b67706ef30",
+      "receipt": "9d219449973d51d7bb2ce8e26e8660d42b45ba00c6fd1db52ce0e07d820cae78",
+      "seconds": 5.580922833643854,
+      "cost": 0.006594,
+      "usage": {
+        "promptTokenCount": 608,
+        "candidatesTokenCount": 50,
+        "totalTokenCount": 926,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 483
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 125
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 50
+          }
+        ],
+        "thoughtsTokenCount": 268,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The candidate clearly says 'It's eleven o'clock' instead of the requested 'It's seven o'clock.'"
+    },
+    {
+      "id": "pair-8",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pause",
+      "response_id": "rCk4a-TBI_Oe2OMPn8L4wA0",
+      "request_hash": "d783f759cf84cc45616137c580a3e2b58181532851445027ca0da03be448d2b7",
+      "receipt": "827989369a9570833b2c50e77192fef2997c788dd0f35fc5b127668bde72ad09",
+      "seconds": 9.082534749992192,
+      "cost": 0.011943,
+      "usage": {
+        "promptTokenCount": 746,
+        "candidatesTokenCount": 41,
+        "totalTokenCount": 1393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 254
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 41
+          }
+        ],
+        "thoughtsTokenCount": 606,
+        "serviceTier": "standard"
+      },
+      "decision": "reject",
+      "evidence": "The pause between the two speakers has the same timing as the reference and was not lengthened."
+    },
+    {
+      "id": "pair-9",
+      "model": "gemini-4-neon",
+      "arm": "revised",
+      "axis": "pause",
+      "response_id": "tSk4a-7nIOOCn88P2rCZ2Qk",
+      "request_hash": "ca5e4f27e07aa640d5d3c7e7d328ef9b7c29acb8f75a2614eee0ef502ecbb9f0",
+      "receipt": "4cbb988f3cb4f2440cffa42f52e22a8f7fa2d0b0160ae5e9b4e80b2e292b9f5b",
+      "seconds": 9.495438708923757,
+      "cost": 0.00924,
+      "usage": {
+        "promptTokenCount": 760,
+        "candidatesTokenCount": 49,
+        "totalTokenCount": 1224,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 492
+          },
+          {
+            "modality": "AUDIO",
+            "tokenCount": 268
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 49
+          }
+        ],
+        "thoughtsTokenCount": 415,
+        "serviceTier": "standard"
+      },
+      "decision": "accept",
+      "evidence": "The pause between the two speakers is cleanly lengthened by about half a second without altering either utterance."
+    }
+  ]
+}

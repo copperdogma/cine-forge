@@ -1,0 +1,51 @@
+.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.16fr)}
+h1{margin:14px 0 16px;line-height:1.17}
+#guide{margin-bottom:20px}
+#brief{margin-bottom:20px;padding-left:15px;border-left:3px solid var(--accent)}
+#brief h3{color:var(--accent);font-size:13px;margin:12px 0 3px}
+#brief p{font-size:16px}
+#tone{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+#tone button{padding:7px 9px;text-align:left;min-height:38px}
+#tone button[aria-pressed=true]:hover{background:var(--accent);color:var(--inv)}
+#advancePhase.primary{flex:1.8}
+#answer p{margin:6px 0}
+#stats th{font-size:13px}
+#stats th:first-child{width:35%}
+#stats table{margin:7px 0}
+#answer details:last-child{margin-bottom:0}
+@media(min-width:881px){
+  .listening{position:sticky;top:16px}
+  .listening:has(#answer:not(:empty)){position:static}
+  .nav{margin-top:16px}
+  #rail{margin-bottom:22px}
+}
+@media(max-width:880px){
+  .grid{grid-template-columns:1fr;gap:8px}
+  #guide{margin-bottom:14px}
+  h1{font-size:clamp(24px,6.8vw,30px);margin:9px 0}
+  #brief p{font-size:15px}
+  #brief{margin-bottom:15px}
+  .listen{margin:6px 0}
+  #tone button{min-height:42px}
+  #stats th{font-size:12px}
+}
+@media(max-width:380px){
+  .actions{flex-wrap:wrap}
+  #stats .actions button{white-space:normal;flex-basis:100%}
+  #editHint{min-width:0}
+}
+#questions h3+.hint{margin:0 0 9px}
+#questions #tone button{min-width:0;padding:7px 10px}
+#questions #tone button[aria-pressed=true]::before{content:"✓ ";font-weight:bold}
+#questions button[aria-pressed=true]:hover{background:var(--accent);color:var(--inv)}
+.strength{border-top:1px solid var(--line);padding:9px 0}
+.strength .between{margin-bottom:6px;flex-wrap:nowrap}
+.strength strong{font-size:14px;font-weight:600}
+#questions button.primaryTone{min-height:32px;white-space:nowrap;padding:5px 9px;font-size:13px}
+#questions button.primaryTone[aria-pressed=false]{border-color:transparent;color:var(--muted)}
+#questions button.primaryTone[aria-pressed=true]{background:var(--light);border-color:var(--light);color:var(--accent)}
+#stats .jump{align-items:baseline}
+#stats .jump span{max-width:76%}
+@media(min-width:881px){h1{font-size:clamp(28px,2.55vw,35px)}}
+@media(max-width:880px){#questions button.primaryTone{min-height:40px}}
+@media(max-width:380px){#stats .jump{display:block}#stats .jump span{max-width:none;text-align:left}}

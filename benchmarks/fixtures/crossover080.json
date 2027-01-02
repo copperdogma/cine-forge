@@ -1,0 +1,90 @@
+{
+  "roles": [
+    "A reserved, dry-witted night watch officer. Clipped and composed. Hide strong feelings.",
+    "A warm, playful night watch officer. Easy conversational rhythm. Let feelings show."
+  ],
+  "voices": {
+    "elevenlabs/eleven-v4": [
+      "sarah",
+      "george"
+    ],
+    "gemini-3.8-flash-tts": [
+      "Kore",
+      "Puck"
+    ],
+    "elevenlabs/eleven-v4-turbo": [
+      "sarah",
+      "george"
+    ],
+    "gemini-3.8-flash-lite-tts": [
+      "Kore",
+      "Puck"
+    ]
+  },
+  "beats": [
+    [
+      "You can leave your coat on the chair. I'll make some coffee while we wait for the morning shift.",
+      "An ordinary start of shift. Welcome a colleague with a casual offer."
+    ],
+    [
+      "Stop. Don't touch that door. I can see the handle turning, and there's nobody on the other side.",
+      "Real fear breaks through. Warn your partner with urgent intensity but stay quiet."
+    ],
+    [
+      "I thought I'd lost you in there. Give me a second. I need to see that you're really here.",
+      "Your partner has survived. Shock gives way to overwhelming relief. Let your guard down."
+    ],
+    [
+      "The kettle's on the desk now. I moved it away from the window after the rain got in.",
+      "A week later, back to your usual everyday manner at work. No lingering fear."
+    ]
+  ],
+  "tags": [
+    [
+      "dry, matter-of-fact",
+      "hushed, frightened, controlled",
+      "quiet, shaken with relief",
+      "dry, matter-of-fact"
+    ],
+    [
+      "warmly, playful",
+      "hushed, frightened, urgent",
+      "breathless with relief, smiling",
+      "warmly, playful"
+    ]
+  ],
+  "prior": [
+    [
+      "fish-audio/drama-3",
+      0
+    ],
+    [
+      "mistralai/voxtral-mini-tts-3-1",
+      1
+    ],
+    [
+      "bytedance-seed/seed-tts-3-0",
+      1
+    ],
+    [
+      "qwen/qwen-audio-3.1-tts-plus",
+      0
+    ],
+    [
+      "grok",
+      1
+    ],
+    [
+      "gemini-3.8-flash-tts",
+      0
+    ],
+    [
+      "elevenlabs/eleven-v4",
+      0
+    ],
+    [
+      "microsoft/mai-voice-2.1",
+      1
+    ]
+  ]
+}

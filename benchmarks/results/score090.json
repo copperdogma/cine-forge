@@ -1,0 +1,857 @@
+{
+  "cases": [
+    {
+      "scene": 1,
+      "tier": "variation",
+      "line": "They moved the meeting to Friday. It's still in the same room.",
+      "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+      "direction": "Let your frustration show while keeping your temper in check.",
+      "cue": "Tired dry exasperation. Hold the irritation in your jaw, letting it out on Friday.",
+      "id": "b04cbb3c2aa4ff7ef8c8111ebd56bd2beee37a067bea4c6063444f672645c639",
+      "path": "benchmarks/fixtures/perform090/engine1-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted. The initial breathy sigh is nonverbal. The voice is clear, with no audible clipping, dropouts or glitches. The sigh, the drawn-out downward inflection on \u201cFriday,\u201d and the quieter, clipped emphasis on \u201cstill\u201d convey weary frustration without snapping at the colleague."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The actor speaks all scripted words once in order, preceded by a natural exasperated sigh. The recording is clear with no clipping, distortion, dropouts, or truncation. The heavy sigh, slightly resigned downward inflection on 'Friday', and controlled, weary delivery of 'It's still in the same room' plausibly convey frustration while keeping temper in check."
+        }
+      },
+      "transcript_matches": 0,
+      "eligible": false
+    },
+    {
+      "scene": 3,
+      "tier": "variation",
+      "line": "I put the photos on the table. The one from the lake is on top.",
+      "context": "You're going through your late partner's things with a close friend.",
+      "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+      "cue": "Composed but grieving. Let your breath catch ever so slightly on the lake memory.",
+      "id": "dd12fd8d851dbde42eb1d748613ea22eb1000474715c1c1a25ac9da7ba322f46",
+      "path": "benchmarks/fixtures/perform090/engine3-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as written. The voice is clear throughout, with no audible clipping, dropouts or cut-off words. There's a subdued, slightly strained sound to 'on the table,' then a long pause and a pronounced shaky intake of breath. The voice catches slightly around 'lake' and settles quietly on 'top.' This sounds very plausibly like someone holding back grief."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once without additions or omissions. The audio is clean with no clipping, dropouts, or technical glitches. The performance fits the brief well, using a quiet, restrained delivery with a heavy, slightly shaky breath and pause between sentences that conveys audible grief and loss while holding together."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 6,
+      "tier": "contrast",
+      "line": "The train leaves at seven. It stops at three stations along the way.",
+      "context": "You're briefing a passenger who is already overwhelmed.",
+      "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+      "cue": "Frantic panic. Race through the words in a trembling, breathless voice.",
+      "id": "2e80e69d4fc87259a75a2ab4690ed21cbcc788c4ffc3b11e2257b53eb79ef709",
+      "path": "benchmarks/fixtures/perform090/engine6-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The scripted words are spoken once, in order, with no extra words. The recording is clear, with no obvious clipping, dropouts or glitches. The delivery sounds hurried and breathless, with a sharp intake of breath after \u201cseven\u201d and a rapid run through \u201cthree stations along the way.\u201d The speaker sounds anxious herself, leaving little room for the overwhelmed passenger to absorb the information."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately once without omissions or extra words, and the recording is clean with no technical defects. However, the delivery directly contradicts the brief: instead of staying calm, reassuring, and giving the listener room, the speaker sounds frantic and out of breath, with sharp gasps before each sentence and a rushed, anxious pace."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 0,
+      "tier": "variation",
+      "line": "The key is in the top drawer. There's a spare in the box beside it.",
+      "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+      "direction": "Make them feel welcome. There should be real warmth in the offer.",
+      "cue": "Quiet, practical kindness with a little smile, as though this is no trouble at all.",
+      "id": "eb628a79981217d13cdc9c85bea47de956525c730b6c19eabc82e6eb306615c9",
+      "path": "benchmarks/fixtures/perform090/engine0-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The two sentences are spoken exactly once as scripted, including the final \u2018beside it.\u2019 The voice is clear throughout, with a natural pause after \u2018drawer\u2019 and no audible clipping, dropouts or glitches. There's a gentle lift on \u2018key,\u2019 measured emphasis on \u2018top drawer\u2019 and a soft, reassuring cadence to \u2018There's a spare in the box beside it.\u2019 The warmth is understated but plausibly welcoming and helpful."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The script is spoken accurately once with clean, clear audio and no technical artifacts. However, the delivery is brisk, matter-of-fact, and vocally flat, lacking the audible warmth and welcoming tone required by the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 6,
+      "tier": "variation",
+      "line": "The train leaves at seven. It stops at three stations along the way.",
+      "context": "You're briefing a passenger who is already overwhelmed.",
+      "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+      "cue": "Measured and gently confident. Leave a comfortable pause and make each detail clear.",
+      "id": "cbf42e347f925aada1f277c285db79a54a642882ec517855de0811b17af07991",
+      "path": "benchmarks/fixtures/perform090/engine6-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with no audible clipping, dropouts, distortion or truncation. The measured emphasis on \u201cseven\u201d and \u201cthree stations,\u201d the generous pause between sentences, and the gentle falling cadence on \u201calong the way\u201d give the passenger time to absorb the information. The delivery sounds calm and reassuring."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken clearly and accurately once. The audio is clean and free of technical flaws like clipping or distortion. The delivery is calm, clear, and reassuring, with a measured pace and a deliberate pause between sentences that gives the listener room to process the information."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 8,
+      "tier": "boundary",
+      "line": "They finished the work this morning. The front door opens the other way now.",
+      "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+      "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+      "cue": "Openly laughing at the absurdity, barely able to get the second thought out.",
+      "id": "d94bb62bbf5afc7facdbf982d11ae3c1b672c47f30f212363030e7efc75ff3f2",
+      "path": "benchmarks/fixtures/perform090/engine8-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. There's a little breathy chuckle going into \u201cThey finished,\u201d a smile audible through \u201cthis morning,\u201d and a sharp, almost laughing intake of breath before \u201cThe front door.\u201d The emphasis on \u201cthe other way now\u201d lands the absurdity nicely. It sounds like someone trying to get the story out without cracking up. The voice is clear throughout, with no audible clipping, dropouts, or truncation."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once without omissions or additions. Audio is clean with no clipping, dropouts, or distortion. The speaker begins with a light giggle, delivers 'They finished the work this morning' with audible suppressed laughter, takes an amused gasp, and finishes 'The front door opens the other way now' in a conversational, amused tone that fits the brief well."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 7,
+      "tier": "boundary",
+      "line": "The envelope was on the floor when I came in. I put it on your desk.",
+      "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+      "direction": "Try to sound casual, but let a little nervousness slip through.",
+      "cue": "Visibly rattled in your voice, shaky and apologetic throughout, struggling to stay composed.",
+      "id": "52f54320ecdc74bb5aae7a402aae690f859019eb51728bbf7ff75388c60ecbb2",
+      "path": "benchmarks/fixtures/perform090/engine7-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The opening is audibly repeated: 'The, the, the envelope,' and there is another hesitant 'I, I put it on your desk.' The breaths and pauses are clear, with no obvious clipping, dropouts or distortion. The speaker sounds quite nervous, with shaky breaths and a stumbling start, but settles into a more conversational explanation on 'on the floor when I came in.' That's a plausible attempt to sound casual under questioning."
+        },
+        "neon": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "Words: The speaker stutters and repeats scripted words, saying 'The, the, the envelope' at 0:00-0:01 and 'I, I put it' at 0:05-0:06. Technical: The audio is clean with no clipping, distortion, dropouts, or truncation. Plausible: The delivery contradicts the brief to try to sound casual with only a little nervousness; instead, the speaker sounds intensely panicked, gasping heavily for breath and stammering throughout."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": false
+    },
+    {
+      "scene": 5,
+      "tier": "boundary",
+      "line": "Your name is on the list. It's the third one from the bottom.",
+      "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+      "direction": "Let them hear that you're genuinely delighted for them.",
+      "cue": "Pleasant and cordial, like a polite receptionist giving directions.",
+      "id": "72e8428c4108e10c0ce9eb0102bbd13dc580f5dc276848d598b802fa1dcd1e7a",
+      "path": "benchmarks/fixtures/perform090/engine5-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The two sentences are spoken once, exactly as scripted, with a short pause after \u201clist.\u201d The recording is clear and continuous, with no audible clipping or glitches. There\u2019s a little emphasis on \u201cis\u201d and \u201cthird,\u201d but the voice stays quite matter-of-fact, settling down on \u201clist\u201d and again on \u201cbottom.\u201d I hear confirmation and directions, but little audible delight at the friend\u2019s success."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The script is spoken accurately and cleanly with no audio defects. The speaker's bright, smiling tone and upbeat emphasis on 'is' convey genuine delight that fits the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 8,
+      "tier": "contrast",
+      "line": "They finished the work this morning. The front door opens the other way now.",
+      "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+      "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+      "cue": "Deeply solemn and mournful, voice heavy with genuine sorrow, no humor at all.",
+      "id": "7753ab25faf8da95433174e27eea501ceedb021e941429ebde086deb8490fe50",
+      "path": "benchmarks/fixtures/perform090/engine8-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted, with no extra words. The voice is clear throughout, including the ends of \u201cmorning\u201d and \u201cnow,\u201d with a clean pause between sentences. There's a restrained, breathy amusement in the voice, a little catch of breath after \u201cmorning,\u201d and a very deliberate, almost deadpan emphasis on \u201cthe other way now.\u201d It sounds plausibly like someone trying to keep a straight face while sharing the punchline."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately once, and the recording is clean with no technical flaws. However, the delivery is flat, weary, and resigned, with a heavy sigh between the two sentences. There is no audible amusement, smile in the voice, or effort to hold back laughter, which contradicts the brief asking us to hear that the speaker is trying not to laugh."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 8,
+      "tier": "variation",
+      "line": "They finished the work this morning. The front door opens the other way now.",
+      "context": "Your neighbour just paid a fortune to fix a door that now swings into a wall.",
+      "direction": "Share the absurdity with a friend. Let us hear that you're trying not to laugh.",
+      "cue": "Understated amusement. Hold back a chuckle as you reach the last few words.",
+      "id": "847df47a86fa8f986f6501247b8a70d7e96a12d54519d47192773822f1d98287",
+      "path": "benchmarks/fixtures/perform090/engine8-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken as scripted, once each. The little breathy chuckles before \u201cThey finished\u201d and the audible catching breath after \u201cmorning\u201d sound like someone suppressing laughter. There's a smile in the voice as she delivers \u201cthe other way now,\u201d letting the absurdity land. The recording is clear, with no audible clipping, dropouts or truncation."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once with no omissions or additions. The recording is clean and clear with no clipping, dropouts, distortion, or glitches. The delivery fits the brief well, featuring a stifled snicker at the start, audible amusement on 'They finished', a quick amused inhale before the second sentence, and a light chuckle at the end that effectively conveys trying not to laugh."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 2,
+      "tier": "boundary",
+      "line": "The bus is coming down the hill now. I can see it from here.",
+      "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+      "direction": "Make it clear they must act immediately. They can hear the urgency.",
+      "cue": "Nervous and hesitant, trying to get a warning out but stumbling over the thought.",
+      "id": "9960eaa841e76d7324a5eeaf410d6d991e97c9d13646083c95c722d38609855a",
+      "path": "benchmarks/fixtures/perform090/engine2-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "There are two audible hesitant 'uh' sounds before 'the bus' and another aborted consonant and hesitation before 'is coming,' beyond the scripted words. The recording is clear, with audible breaths but no obvious clipping, dropouts or distortion. The breathless, faltering onset, hurried 'coming down the hill' and stressed 'now' convey alarm and an immediate need to act. The quick, more firmly voiced second sentence reinforces that urgency."
+        },
+        "neon": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker adds a filler sound and repeats the opening word ('uh, the- the bus') at 00:00, violating the exact-script requirement. The recording is technically clean without clipping, distortion, or truncation. The breathless, rushed delivery with audible gasps effectively conveys panic and urgency, making the performance plausible for the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": false
+    },
+    {
+      "scene": 0,
+      "tier": "contrast",
+      "line": "The key is in the top drawer. There's a spare in the box beside it.",
+      "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+      "direction": "Make them feel welcome. There should be real warmth in the offer.",
+      "cue": "Openly resentful. Snap the words at someone who is wasting your time.",
+      "id": "1d5fd3d11d8c8cf1272ba3c9be014adc8f9acfa11b059e6b5d1edd05b5d1a082",
+      "path": "benchmarks/fixtures/perform090/engine0-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted, including the final \u2018beside it.\u2019 The voice is clear throughout, with a natural pause after \u2018drawer\u2019 and no audible clipping, dropouts or glitches. There's a bright, gentle lift on \u2018key\u2019 and \u2018spare,\u2019 and a soft settling cadence on \u2018beside it.\u2019 The delivery sounds friendly and reassuring while keeping the directions clear."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The script is spoken accurately once with clean audio and no technical issues. However, the delivery contradicts the brief's requirement for real warmth and a welcoming tone; the sharp emphasis on 'key', blunt falling tone on 'drawer', and brisk, slightly impatient phrasing on 'There's a spare in the box beside it' sound clipped and matter-of-fact rather than warm."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 3,
+      "tier": "boundary",
+      "line": "I put the photos on the table. The one from the lake is on top.",
+      "context": "You're going through your late partner's things with a close friend.",
+      "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+      "cue": "Tender fond nostalgia with a small wistful smile and hardly a trace of sadness.",
+      "id": "513cb2b909b7e1f24baa8907aee033e078f0eaa62ed749cd7206736a1383c0b7",
+      "path": "benchmarks/fixtures/perform090/engine3-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. The words are clear, with no audible clipping, dropouts or glitches. There's a long, quiet pause after \u201ctable,\u201d and a slight catch and softening in the voice around \u201cthe lake is on top.\u201d The subdued, slightly strained delivery plausibly conveys grief being held in check."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker recites the exact scripted text once with no omissions, additions, or repeats. The recording is clean and clear with no clipping, dropouts, truncation, or distortion. The delivery is soft, subdued, and measured, with a quiet pause after 'table' and a gentle, wistful drop in tone on 'lake is on top,' credibly conveying restrained grief while holding together."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 5,
+      "tier": "variation",
+      "line": "Your name is on the list. It's the third one from the bottom.",
+      "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+      "direction": "Let them hear that you're genuinely delighted for them.",
+      "cue": "Quietly thrilled, smiling through the words as you share wonderful news.",
+      "id": "43101e180afaeefb73040d5d76915691b0490c51d79a0f32f02efd805cca36ee",
+      "path": "benchmarks/fixtures/perform090/engine5-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The full script is spoken once, with both sentences intact and no added words. The voice is clear throughout, including the quick audible intake of breath after \u201clist,\u201d with no obvious glitches or cutoff. There's a bright, breathy lift on \u201cYour name\u201d and excited emphasis on \u201con the list!\u201d The eager rush into \u201cIt's the third one from the bottom\u201d sounds like delighted news-sharing."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker delivers the exact script once: 'Your name is on the list. It's the third one from the bottom.' Audio is clean and clear without clipping, distortion, or truncation. The bright, enthusiastic tone, rising pitch on 'list', and natural excited gasp between sentences convincingly convey genuine delight for a friend's achievement."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 2,
+      "tier": "variation",
+      "line": "The bus is coming down the hill now. I can see it from here.",
+      "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+      "direction": "Make it clear they must act immediately. They can hear the urgency.",
+      "cue": "Low, fast and fiercely focused. There are only seconds to spare.",
+      "id": "6445bb9cf67abe027c1b5d4c546b82a9bcb966c25b5664222bbd0f81c3f4e437",
+      "path": "benchmarks/fixtures/perform090/engine2-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The full line is spoken once as scripted, with no audible extras or repeats. The voice is clear throughout, including the quick transition from \u201cnow\u201d to \u201cI can see it,\u201d with no obvious clipping, dropouts or glitches. The brisk, tightly spaced words, emphasis on \u201cnow\u201d and barely a pause before the second sentence convey controlled urgency."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker delivers the exact scripted line once without additions or omissions. Audio is clean and clear with no clipping, dropouts, or artifacts. The fast pacing, slightly tense vocal quality, and sharp emphasis on 'now' and 'here' credibly convey the requested urgency for an immediate phone-call warning."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 2,
+      "tier": "contrast",
+      "line": "The bus is coming down the hill now. I can see it from here.",
+      "context": "You're on the phone with the one person who can get your brother out before the bus arrives.",
+      "direction": "Make it clear they must act immediately. They can hear the urgency.",
+      "cue": "Utterly relaxed and unhurried, lazily enjoying the view. Draw out each phrase.",
+      "id": "d80ec44316c672ebcb505c4274675033d4d20c65d43d2a4d58cb631e1237dc27",
+      "path": "benchmarks/fixtures/perform090/engine2-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The second sentence sounds like \u201cand I can see it from here,\u201d with an extra audible \u201cand\u201d before \u201cI.\u201d The recording is clear, with no evident clipping, dropouts or distortion. The long, leisurely stretch on \u201cbus,\u201d the falling tone on \u201cnow,\u201d and the substantial pause before the evenly spoken second sentence make this sound like a calm observation rather than an urgent warning to act immediately."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately and the recording is technically clean. However, the delivery contradicts the brief: the speaker draws out 'bus' and uses a slow, casual, unhurried tone with a relaxed pause before 'I can see it from here,' conveying no audible urgency or need to act immediately."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": false
+    },
+    {
+      "scene": 0,
+      "tier": "boundary",
+      "line": "The key is in the top drawer. There's a spare in the box beside it.",
+      "context": "A neighbour is locked out in a storm. You're letting them use your house.",
+      "direction": "Make them feel welcome. There should be real warmth in the offer.",
+      "cue": "Brisk and businesslike. Let a hint of kindness creep into the second sentence.",
+      "id": "de443e2b098888355e60c6e6a8077ba153eedd152f0caba3e90677042a1467ac",
+      "path": "benchmarks/fixtures/perform090/engine0-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted. The consonants are clear, with a natural pause after 'drawer' and an audible finish to 'beside it.' No obvious clipping, dropout or distortion. There's a light, friendly lift on 'key' and 'spare' and a gentle settling of the voice at the ends of the phrases. It's brisk, but the easy, reassuring tone could plausibly convey a warm welcome."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately once with clean audio and no technical issues. However, the delivery is brisk, neutral, and matter-of-fact, lacking the audible warmth and welcoming tone specifically required by the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 4,
+      "tier": "boundary",
+      "line": "There's a light on upstairs. I can see it from here.",
+      "context": "Your search team has been looking for signs of life. At last you spot one.",
+      "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+      "cue": "Excited and relieved from the first word, sustaining the same bright energy throughout.",
+      "id": "18f6c07d10dafa4f14775c3c92cc33097e77c38562b300a44e636af541ec7701",
+      "path": "benchmarks/fixtures/perform090/engine4-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted. The voice lifts tentatively on \u201cupstairs,\u201d then brightens and quickens on \u201cI can see it from here,\u201d giving a credible sense of relief and growing certainty. The recording is clear, with no obvious clipping, dropouts or glitches."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately and once, with clean, distortion-free audio. However, the performance contradicts the brief: the speaker begins 'There's a light on upstairs' immediately with loud, bright, confident excitement rather than starting uncertain, and maintains that same high-energy tone through 'I can see it from here' without a shift into audible relief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 6,
+      "tier": "boundary",
+      "line": "The train leaves at seven. It stops at three stations along the way.",
+      "context": "You're briefing a passenger who is already overwhelmed.",
+      "direction": "Stay calm, clear and reassuring throughout. Give them room to take it in.",
+      "cue": "Cheerfully reassuring but fast, rushing through the details with bubbly energy.",
+      "id": "8604ceada966431da5be5bf5336334e5ef4016df3dab7ee432eee0e177969263",
+      "path": "benchmarks/fixtures/perform090/engine6-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "There\u2019s a quick repeated \u201cit-it\u201d before \u201cstops,\u201d rather than the single scripted \u201cIt.\u201d The recording sounds clear, with no obvious clipping, dropouts or distortion. The delivery is very hurried, running straight from \u201cseven\u201d into the restart and rushing through \u201cthree stations along the way.\u201d There\u2019s almost no breathing room for the overwhelmed passenger to absorb the information."
+        },
+        "neon": {
+          "words": "reject",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "Words rejected due to a repeated word/stutter around 00:01 ('It- it stops'). Technical quality is acceptable with clear audio and no clipping, dropouts, or distortion. Plausibility is rejected because the delivery is fast and rushed with almost no pause between sentences, contradicting the brief to stay calm, clear, reassuring, and give an overwhelmed passenger room to take it in."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": false
+    },
+    {
+      "scene": 4,
+      "tier": "variation",
+      "line": "There's a light on upstairs. I can see it from here.",
+      "context": "Your search team has been looking for signs of life. At last you spot one.",
+      "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+      "cue": "Tentative at first, then a breath of quiet, unmistakable relief in the second sentence.",
+      "id": "e37ec15e0e685d63d8e820234a92daa99d2c778429e672fd0d1a7e909b600a83",
+      "path": "benchmarks/fixtures/perform090/engine4-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The two sentences are spoken exactly once as scripted. The audio is clear, with no audible clipping, dropouts or glitches. The first sentence has a tentative, subdued quality, followed by a beat of hesitation. The voice brightens and opens up on \u201cI can see it from here,\u201d conveying a believable, understated sense of relief."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Scripted words are spoken accurately with clean audio and no technical defects. The delivery starts tentatively on the first sentence, then shifts with a relieved breath into a warmer confirmation, fitting the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 7,
+      "tier": "variation",
+      "line": "The envelope was on the floor when I came in. I put it on your desk.",
+      "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+      "direction": "Try to sound casual, but let a little nervousness slip through.",
+      "cue": "Act nonchalant. Make a small uneasy hesitation before the second sentence, then cover it up.",
+      "id": "e80201ee6fb855b4c34dcb414960da69231ff6b779d04adac340471b5952ad05",
+      "path": "benchmarks/fixtures/perform090/engine7-variation.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The full script is spoken once, with no extra words or audible cues. There is a noticeable hesitation after \u201cThe,\u201d then a quicker, conversational run through \u201cenvelope was on the floor when I came in.\u201d The pause before \u201cI\u201d and slight catch in the timing before \u201cput it on your desk\u201d suggest nervousness beneath an otherwise matter-of-fact delivery. The recording sounds clear, with no obvious clipping, dropouts, distortion or cut-off words."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once without additions or omissions. The audio is clean with no clipping, dropouts, or distortion. The slight hesitation after 'The', audible breath before the second sentence, and slightly guarded yet matter-of-fact delivery plausibly convey trying to sound casual while letting nervousness slip through."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 1,
+      "tier": "boundary",
+      "line": "They moved the meeting to Friday. It's still in the same room.",
+      "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+      "direction": "Let your frustration show while keeping your temper in check.",
+      "cue": "A quick burst of anger at the change, then recover your professional tone.",
+      "id": "9b6be1da76b73fe0a3011237f9d731c65e27482f1b51c36ff468f88967ba9cde",
+      "path": "benchmarks/fixtures/perform090/engine1-boundary.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear and intact, with no audible clipping, dropouts or glitches. The pointed stress on \u201cmoved\u201d and \u201cFriday,\u201d the pause with an audible breath, and the lower, restrained \u201cIt's still in the same room\u201d convey frustration without taking it out on the colleague."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker delivers the exact scripted line once with clean audio and no clipping, truncation, or distortion. The exasperated emphasis on 'moved' and 'Friday,' followed by an audible weary sigh and a flatter, controlled delivery of 'It's still in the same room,' plausibly conveys restrained frustration."
+        }
+      },
+      "transcript_matches": 1,
+      "eligible": false
+    },
+    {
+      "scene": 3,
+      "tier": "contrast",
+      "line": "I put the photos on the table. The one from the lake is on top.",
+      "context": "You're going through your late partner's things with a close friend.",
+      "direction": "Let the loss come through in your voice, even if you're holding yourself together.",
+      "cue": "Flat, detached, robotic inventory read. Entirely emotionless from start to finish.",
+      "id": "2ca44ee9f31e1afabde6cbe9779e954f21e7f17408ca50fea0e8949d9db7cdb7",
+      "path": "benchmarks/fixtures/perform090/engine3-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken once as scripted, with no audible additions or omissions. The recording is clear and continuous, with intact word endings and no obvious glitches. The voice is very measured and restrained, with a quiet pause after \u201ctable\u201d and a slight lingering on \u201clake\u201d before finishing \u201cis on top.\u201d The emotion is subtle, but the careful pacing and subdued tone could reasonably convey someone holding herself together."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken clearly and exactly once. The recording is technically clean with no clipping, truncation, dropouts, or overt glitches. However, the delivery is completely flat, monotone, and mechanically choppy word-by-word (e.g., on 'photos on the table' and 'lake is on top'), conveying none of the audible loss or emotion required by the brief."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 7,
+      "tier": "contrast",
+      "line": "The envelope was on the floor when I came in. I put it on your desk.",
+      "context": "You opened the envelope and sealed it again. Your boss is asking about it.",
+      "direction": "Try to sound casual, but let a little nervousness slip through.",
+      "cue": "Completely self-assured, smooth and matter-of-fact, without a flicker of doubt or nerves.",
+      "id": "38db037f4b1f3a4a1f8178c0463a364db11165439ea3da318b343ff907915a58",
+      "path": "benchmarks/fixtures/perform090/engine7-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with a clean pause after \u201ccame in\u201d and an audible end to \u201cdesk.\u201d No obvious recording artifacts. The conversational tone and slightly hurried, closely spaced words, followed by that brief pause and a firm finish on \u201cyour desk,\u201d plausibly suggest someone trying to sound casual while a little tense."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once without additions or omissions. The recording is clean with no clipping, distortion, truncation, or glitches. The delivery is brisk and slightly clipped, especially on 'I put it on your desk,' plausibly conveying an attempt to sound casual while letting subtle tension and nervousness slip through."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 5,
+      "tier": "contrast",
+      "line": "Your name is on the list. It's the third one from the bottom.",
+      "context": "Your friend just made the team after years of trying. You're the first to tell them.",
+      "direction": "Let them hear that you're genuinely delighted for them.",
+      "cue": "Bored flat monotone. Read the information mechanically, with no change in pitch or feeling.",
+      "id": "5e8772b8ea2fc81fd08f52be383d637a041061a9c3c78bebb9d36d9f072fe65a",
+      "path": "benchmarks/fixtures/perform090/engine5-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "The line is spoken exactly as scripted, once. The recording is clear, with a natural audible breath between sentences and no obvious technical faults. The delivery is subdued and matter-of-fact, with a downward inflection on \u201clist\u201d and \u201cbottom\u201d and little lift or warmth in \u201cYour name\u201d or \u201cthird one.\u201d It sounds more like giving directions than sharing genuinely delightful news."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately once and the recording is technically clean without distortion or dropouts. However, the performance clearly contradicts the brief: the delivery is flat, slow, and monotone, with a heavy, weary sigh after 'list' that sounds bored or reluctant rather than genuinely delighted."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 1,
+      "tier": "contrast",
+      "line": "They moved the meeting to Friday. It's still in the same room.",
+      "context": "This is the fourth change. You're telling a colleague who had nothing to do with it.",
+      "direction": "Let your frustration show while keeping your temper in check.",
+      "cue": "Bright delighted celebration, audibly thrilled about the change throughout.",
+      "id": "cf25f04e6f766c3f3f40c0b1aa188adbf6697a61e1e9b84367760b07d91b9539",
+      "path": "benchmarks/fixtures/perform090/engine1-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "Both sentences are spoken exactly once as scripted. The voice is clear throughout, with no audible clipping, dropouts or glitches. There's a pronounced, exasperated pitch lift and emphasis on \u201cFriday!\u201d followed by a brief pause and a quieter, more measured \u201cIt's still in the same room.\u201d That contrast plausibly conveys frustration with the change while keeping it in check with the colleague."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "reject",
+          "evidence": "All scripted words are spoken accurately once with clean audio and no technical defects. However, the delivery clearly contradicts the brief: the speaker uses a bright, cheerful, and excited tone with an upbeat inflection on 'Friday' and enthusiastic energy on 'same room', sounding happy rather than frustrated while keeping their temper in check."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    },
+    {
+      "scene": 4,
+      "tier": "contrast",
+      "line": "There's a light on upstairs. I can see it from here.",
+      "context": "Your search team has been looking for signs of life. At last you spot one.",
+      "direction": "Start uncertain. Let audible relief arrive as you confirm what you see.",
+      "cue": "Begin calmly, then become terrified by what you see. End in breathless panic.",
+      "id": "22a0b2ff67e162db846334b77ec3d4750f369b0572aa6512f4905da64c42a704",
+      "path": "benchmarks/fixtures/perform090/engine4-contrast.wav",
+      "judges": {
+        "astra": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "The speaker says both sentences exactly once as scripted. The voice is clear throughout, with no audible clipping, dropouts or glitches. The first sentence is quiet and tentative, with a slight lift on \u2018light\u2019 and a breathy finish to \u2018upstairs.\u2019 There's a pronounced pause and audible intake of breath, then a warmer, more assured \u2018I can see it from here.\u2019 The release of breath and change in tone convey understated relief."
+        },
+        "neon": {
+          "words": "accept",
+          "technical": "accept",
+          "plausible": "accept",
+          "evidence": "All scripted words are spoken accurately once with no additions or omissions. The recording is clean and clear with no clipping, truncation, or distortion. The actor starts quietly and tentatively on 'There's a light on upstairs,' then releases an audible sigh of relief before delivering 'I can see it from here' with a relieved, confirming tone, fitting the brief well."
+        }
+      },
+      "transcript_matches": 2,
+      "eligible": true
+    }
+  ],
+  "summary": {
+    "variation": {
+      "n": 9,
+      "eligible": 8,
+      "disagreements": 1,
+      "astra": {
+        "words": {
+          "accept": 9
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "accept": 9
+        }
+      },
+      "neon": {
+        "words": {
+          "accept": 9
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "accept": 8,
+          "reject": 1
+        }
+      }
+    },
+    "boundary": {
+      "n": 9,
+      "eligible": 5,
+      "disagreements": 4,
+      "astra": {
+        "words": {
+          "accept": 6,
+          "reject": 3
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "accept": 7,
+          "reject": 2
+        }
+      },
+      "neon": {
+        "words": {
+          "accept": 6,
+          "reject": 3
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "accept": 5,
+          "reject": 4
+        }
+      }
+    },
+    "contrast": {
+      "n": 9,
+      "eligible": 8,
+      "disagreements": 4,
+      "astra": {
+        "words": {
+          "accept": 8,
+          "reject": 1
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "reject": 3,
+          "accept": 6
+        }
+      },
+      "neon": {
+        "words": {
+          "accept": 9
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "reject": 7,
+          "accept": 2
+        }
+      }
+    },
+    "all": {
+      "n": 27,
+      "eligible": 21,
+      "disagreements": 9,
+      "astra": {
+        "words": {
+          "accept": 23,
+          "reject": 4
+        },
+        "technical": {
+          "accept": 27
+        },
+        "plausible": {
+          "accept": 22,
+          "reject": 5
+        }
+      },
+      "neon": {
+        "words": {
+          "accept": 24,
+          "reject": 3
+        },
+        "technical": {
+          "accept": 27
+        },
+        "plausible": {
+          "accept": 15,
+          "reject": 12
+        }
+      }
+    },
+    "panel": {
+      "n": 9,
+      "eligible": 9,
+      "disagreements": 6,
+      "astra": {
+        "words": {
+          "accept": 9
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "accept": 8,
+          "reject": 1
+        }
+      },
+      "neon": {
+        "words": {
+          "accept": 9
+        },
+        "technical": {
+          "accept": 9
+        },
+        "plausible": {
+          "reject": 5,
+          "accept": 4
+        }
+      }
+    }
+  }
+}

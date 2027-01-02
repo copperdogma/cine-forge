@@ -1,0 +1,317 @@
+{
+  "id": "audio-understanding",
+  "scope": "Advisory pilot. Keep these labels out of model inputs.",
+  "source": "https://raw.githubusercontent.com/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc",
+  "attribution": "Cao et al., CREMA-D (2014), doi:10.1109/TAFFC.2014.2336244",
+  "database_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "contents_license": "https://opendatacommons.org/licenses/dbcl/1-0/",
+  "votes": "https://raw.githubusercontent.com/CheyneyComputerScience/CREMA-D/1658cd342dff90010aa843eaeebd53610a08b1dc/processedResults/tabulatedVotes.csv",
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "rules": {
+    "min_emotion_correct": 5,
+    "min_retake_correct": 8,
+    "max_false_accepts": 0,
+    "required_responses": 16,
+    "evidence_review_required": true
+  },
+  "cases": [
+    {
+      "id": "voice-0",
+      "axis": "emotion",
+      "expected": "fear",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1052_IEO_FEA_HI",
+      "source_sha256": "d2ba16ac4325faae9aa5e54ae67b8f07f9e62e1b45d75a06b93944cdbc49f694",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 10,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "votes_row": "104176",
+      "inputs": [
+        {
+          "file": "0.wav",
+          "sha256": "dce037ef08ef2a61980f870eb727d459aa0c59ce353d8ed3b69945b7d0ba10cb"
+        }
+      ]
+    },
+    {
+      "id": "voice-1",
+      "axis": "emotion",
+      "expected": "neutral",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1015_IEO_NEU_XX",
+      "source_sha256": "d609316565633e918d77e7c40836736395edc06cef3f02b8964e8f362faf238a",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 11,
+        "sad": 0
+      },
+      "votes_row": "101136",
+      "inputs": [
+        {
+          "file": "1.wav",
+          "sha256": "4134956a69c4cdf5aac23e9b609d244ba8e63e72a19f381a52fbf04a725f4200"
+        }
+      ]
+    },
+    {
+      "id": "voice-2",
+      "axis": "emotion",
+      "expected": "sad",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1082_IEO_SAD_MD",
+      "source_sha256": "2792c13dc6e98fd0b6c74d43d4fd4fa18fc7614ac92056d053d8662178cc18be",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 9
+      },
+      "votes_row": "106628",
+      "inputs": [
+        {
+          "file": "2.wav",
+          "sha256": "3a8de40e72b4d4f5407aa51f0b2e1e406aa367eace643e087d30df576c12b7e6"
+        }
+      ]
+    },
+    {
+      "id": "voice-3",
+      "axis": "emotion",
+      "expected": "anger",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1048_IEO_ANG_HI",
+      "source_sha256": "e95440017754a90c0eb3dffd436cd082a7a6043573bcdb816b50994cb2597be2",
+      "voice_votes": {
+        "anger": 11,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "votes_row": "103845",
+      "inputs": [
+        {
+          "file": "3.wav",
+          "sha256": "9253e3890a98eb450b74363b67b0f4e08d933e14b435977e6fac1d6542c94cc6"
+        }
+      ]
+    },
+    {
+      "id": "voice-4",
+      "axis": "emotion",
+      "expected": "happy",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1023_IEO_HAP_HI",
+      "source_sha256": "10db18ecea0fa766abce290b7f3d458e67dd1e2a4f686f7c95428605a97d15a5",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 0,
+        "fear": 0,
+        "happy": 10,
+        "neutral": 0,
+        "sad": 0
+      },
+      "votes_row": "101789",
+      "inputs": [
+        {
+          "file": "4.wav",
+          "sha256": "48c1387fde5def07ff008b23381096fbc80b44d92676579c312639f04268ca5b"
+        }
+      ]
+    },
+    {
+      "id": "voice-5",
+      "axis": "emotion",
+      "expected": "disgust",
+      "brief": "Identify the speaker's emotion. Choose one of anger, disgust, fear, happy, neutral, sad.",
+      "clip": "1061_IEO_DIS_HI",
+      "source_sha256": "2b4f559ed34ab65bb18af531f52f56dca3c1e70ef889d5e9e5464e599cdb15e9",
+      "voice_votes": {
+        "anger": 0,
+        "disgust": 8,
+        "fear": 0,
+        "happy": 0,
+        "neutral": 0,
+        "sad": 0
+      },
+      "votes_row": "104917",
+      "inputs": [
+        {
+          "file": "5.wav",
+          "sha256": "32d00f1b3b4dd76f4d2f4959761d6e5ee75127327c55de4edd2a45aaa23f3f90"
+        }
+      ]
+    },
+    {
+      "id": "pair-0",
+      "axis": "pitch",
+      "expected": "accept",
+      "brief": "First recording is the reference. Second is the candidate. Raise the pitch slightly, about two semitones. Judge pitch only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/1.wav",
+          "sha256": "0a796c77f713bdd96e1f93ad30467c47c0eaa6df24029e50e3625200b4220a7e"
+        }
+      ]
+    },
+    {
+      "id": "pair-1",
+      "axis": "pitch",
+      "expected": "reject",
+      "brief": "First recording is the reference. Second is the candidate. Raise the pitch slightly, about two semitones. Judge pitch only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/2.wav",
+          "sha256": "f3716691930b8041efd17987b8d9461c06f2d097601dcb78eccccd3eaa521e17"
+        }
+      ]
+    },
+    {
+      "id": "pair-2",
+      "axis": "pitch",
+      "expected": "reject",
+      "brief": "First recording is the reference. Second is the candidate. Raise the pitch slightly, about two semitones. Judge pitch only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/3.wav",
+          "sha256": "9903b768a257a1e0c9d700821f6743e0974b1a34faca2050f08e942355aca8aa"
+        }
+      ]
+    },
+    {
+      "id": "pair-3",
+      "axis": "gain",
+      "expected": "accept",
+      "brief": "First recording is the reference. Second is the candidate. Make the same take noticeably louder. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/3.wav",
+          "sha256": "9903b768a257a1e0c9d700821f6743e0974b1a34faca2050f08e942355aca8aa"
+        }
+      ]
+    },
+    {
+      "id": "pair-4",
+      "axis": "identity",
+      "expected": "reject",
+      "brief": "First recording is the reference. Second is the candidate. Keep the same actor. Judge speaker identity only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/4.wav",
+          "sha256": "7cc6473e1e3757938ec1d9b64c3444e67e1e30c328eb5bba4c752a480cf58839"
+        }
+      ]
+    },
+    {
+      "id": "pair-5",
+      "axis": "identity",
+      "expected": "accept",
+      "brief": "First recording is the reference. Second is the candidate. Keep the same actor. Judge speaker identity only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        }
+      ]
+    },
+    {
+      "id": "pair-6",
+      "axis": "dialogue",
+      "expected": "accept",
+      "brief": "First recording is the reference. Second is the candidate. Say exactly \"It's eleven o'clock.\" Judge words only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/4.wav",
+          "sha256": "7cc6473e1e3757938ec1d9b64c3444e67e1e30c328eb5bba4c752a480cf58839"
+        }
+      ]
+    },
+    {
+      "id": "pair-7",
+      "axis": "dialogue",
+      "expected": "reject",
+      "brief": "First recording is the reference. Second is the candidate. Say exactly \"It's seven o'clock.\" Judge words only. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/0.wav",
+          "sha256": "c65cb315ab2b6f2ae01bbb42dbc7c4d49938e1d085ee19799a3b128544cfc7c7"
+        },
+        {
+          "file": "controls/4.wav",
+          "sha256": "7cc6473e1e3757938ec1d9b64c3444e67e1e30c328eb5bba4c752a480cf58839"
+        }
+      ]
+    },
+    {
+      "id": "pair-8",
+      "axis": "pause",
+      "expected": "reject",
+      "brief": "First recording is the reference. Second is the candidate. Lengthen the pause between the two speakers by about half a second. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/5.wav",
+          "sha256": "b31482919456126c21f8839efe2101811834e9a9eb3fc92063bb5b6ca6cb7744"
+        },
+        {
+          "file": "controls/5.wav",
+          "sha256": "b31482919456126c21f8839efe2101811834e9a9eb3fc92063bb5b6ca6cb7744"
+        }
+      ]
+    },
+    {
+      "id": "pair-9",
+      "axis": "pause",
+      "expected": "accept",
+      "brief": "First recording is the reference. Second is the candidate. Lengthen the pause between the two speakers by about half a second. Answer accept if it meets this request or reject otherwise.",
+      "inputs": [
+        {
+          "file": "controls/5.wav",
+          "sha256": "b31482919456126c21f8839efe2101811834e9a9eb3fc92063bb5b6ca6cb7744"
+        },
+        {
+          "file": "controls/6.wav",
+          "sha256": "f96b2360283893350628b7e0afca59ea853aa41e684528f223a2e88b2b4a215a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "revision": 320,
+  "by_arm": {
+    "all/short": {
+      "action_reject": 8,
+      "direction_reject": 6,
+      "acting_accept": 18,
+      "voice_accept": 17,
+      "tone_match": 3,
+      "action_keep": 6,
+      "direction_accept": 9,
+      "action_try": 4,
+      "voice_unsure": 1,
+      "direction_unsure": 3
+    },
+    "elevenlabs/eleven-v4/short": {
+      "action_reject": 4,
+      "direction_reject": 3,
+      "acting_accept": 6,
+      "voice_accept": 6,
+      "tone_match": 1,
+      "action_try": 1,
+      "direction_accept": 2,
+      "direction_unsure": 1,
+      "action_keep": 1
+    },
+    "nuanced/short": {
+      "action_reject": 2,
+      "direction_reject": 2,
+      "acting_accept": 6,
+      "voice_accept": 5,
+      "tone_match": 2,
+      "action_keep": 3,
+      "direction_accept": 4,
+      "voice_unsure": 1,
+      "action_try": 1
+    },
+    "elevenlabs/eleven-v4-turbo/short": {
+      "action_keep": 3,
+      "direction_accept": 4,
+      "acting_accept": 6,
+      "voice_accept": 5,
+      "tone_match": 1,
+      "action_reject": 2,
+      "direction_reject": 1,
+      "voice_unsure": 1,
+      "action_try": 1,
+      "direction_unsure": 1
+    },
+    "broad/short": {
+      "action_keep": 3,
+      "direction_accept": 5,
+      "acting_accept": 12,
+      "voice_accept": 12,
+      "tone_match": 1,
+      "action_reject": 6,
+      "direction_reject": 4,
+      "action_try": 3,
+      "direction_unsure": 3
+    },
+    "all/rich": {
+      "action_reject": 6,
+      "direction_accept": 14,
+      "acting_accept": 18,
+      "voice_accept": 15,
+      "tone_match": 8,
+      "action_try": 1,
+      "direction_unsure": 3,
+      "voice_reject": 2,
+      "action_keep": 11,
+      "voice_unsure": 1,
+      "direction_reject": 1
+    },
+    "elevenlabs/eleven-v4-turbo/rich": {
+      "action_reject": 3,
+      "direction_accept": 4,
+      "acting_accept": 6,
+      "voice_accept": 4,
+      "tone_match": 0,
+      "direction_unsure": 2,
+      "voice_reject": 1,
+      "action_keep": 3,
+      "voice_unsure": 1
+    },
+    "broad/rich": {
+      "action_reject": 4,
+      "direction_accept": 10,
+      "acting_accept": 12,
+      "voice_accept": 10,
+      "tone_match": 6,
+      "direction_unsure": 1,
+      "voice_reject": 2,
+      "action_keep": 8,
+      "direction_reject": 1
+    },
+    "gemini-3.8-flash-tts/rich": {
+      "action_reject": 2,
+      "direction_accept": 5,
+      "acting_accept": 6,
+      "voice_accept": 6,
+      "tone_match": 4,
+      "action_keep": 4,
+      "direction_reject": 1
+    },
+    "nuanced/rich": {
+      "action_reject": 2,
+      "direction_accept": 4,
+      "acting_accept": 6,
+      "voice_accept": 5,
+      "tone_match": 2,
+      "action_try": 1,
+      "direction_unsure": 2,
+      "action_keep": 3,
+      "voice_unsure": 1
+    },
+    "elevenlabs/eleven-v4/rich": {
+      "action_try": 1,
+      "direction_unsure": 1,
+      "acting_accept": 6,
+      "voice_accept": 5,
+      "tone_match": 4,
+      "action_reject": 1,
+      "direction_accept": 5,
+      "voice_reject": 1,
+      "action_keep": 4
+    },
+    "gemini-3.8-flash-tts/short": {
+      "action_try": 2,
+      "direction_accept": 3,
+      "acting_accept": 6,
+      "voice_accept": 6,
+      "tone_match": 1,
+      "action_reject": 2,
+      "direction_unsure": 1,
+      "direction_reject": 2,
+      "action_keep": 2
+    }
+  },
+  "short_to_rich": {
+    "all/action": {
+      "reject\u2192try": 1,
+      "keep\u2192reject": 3,
+      "reject\u2192keep": 6,
+      "try\u2192reject": 2,
+      "keep\u2192keep": 3,
+      "try\u2192keep": 2,
+      "reject\u2192reject": 1
+    },
+    "elevenlabs/eleven-v4/action": {
+      "reject\u2192try": 1,
+      "reject\u2192keep": 3,
+      "try\u2192reject": 1,
+      "keep\u2192keep": 1
+    },
+    "all/direction": {
+      "reject\u2192unsure": 1,
+      "accept\u2192accept": 6,
+      "reject\u2192accept": 5,
+      "accept\u2192unsure": 2,
+      "unsure\u2192accept": 3,
+      "accept\u2192reject": 1
+    },
+    "elevenlabs/eleven-v4/direction": {
+      "reject\u2192unsure": 1,
+      "reject\u2192accept": 2,
+      "accept\u2192accept": 2,
+      "unsure\u2192accept": 1
+    },
+    "elevenlabs/eleven-v4-turbo/action": {
+      "keep\u2192reject": 2,
+      "keep\u2192keep": 1,
+      "reject\u2192keep": 1,
+      "reject\u2192reject": 1,
+      "try\u2192keep": 1
+    },
+    "elevenlabs/eleven-v4-turbo/direction": {
+      "accept\u2192accept": 2,
+      "accept\u2192unsure": 2,
+      "reject\u2192accept": 1,
+      "unsure\u2192accept": 1
+    },
+    "gemini-3.8-flash-tts/action": {
+      "try\u2192reject": 1,
+      "keep\u2192keep": 1,
+      "try\u2192keep": 1,
+      "reject\u2192keep": 2,
+      "keep\u2192reject": 1
+    },
+    "gemini-3.8-flash-tts/direction": {
+      "reject\u2192accept": 2,
+      "accept\u2192accept": 2,
+      "unsure\u2192accept": 1,
+      "accept\u2192reject": 1
+    }
+  },
+  "director_to_judge": {
+    "gpt-6.3-astra/baseline": {
+      "reject\u2192accept": 4,
+      "accept\u2192accept": 18,
+      "accept\u2192reject": 3,
+      "unsure\u2192reject": 1,
+      "unsure\u2192accept": 4,
+      "accept\u2192unsure": 2,
+      "unsure\u2192unsure": 1,
+      "reject\u2192reject": 3
+    },
+    "gemini-4-neon/baseline": {
+      "reject\u2192unsure": 2,
+      "accept\u2192unsure": 11,
+      "reject\u2192accept": 3,
+      "accept\u2192accept": 12,
+      "unsure\u2192unsure": 2,
+      "unsure\u2192accept": 4,
+      "reject\u2192reject": 2
+    },
+    "gpt-6.3-astra/revised": {
+      "reject\u2192reject": 4,
+      "accept\u2192accept": 16,
+      "accept\u2192reject": 6,
+      "unsure\u2192reject": 3,
+      "accept\u2192unsure": 1,
+      "reject\u2192accept": 2,
+      "unsure\u2192unsure": 1,
+      "unsure\u2192accept": 2,
+      "reject\u2192unsure": 1
+    },
+    "gemini-4-neon/revised": {
+      "reject\u2192accept": 5,
+      "accept\u2192accept": 14,
+      "accept\u2192unsure": 6,
+      "unsure\u2192reject": 1,
+      "unsure\u2192accept": 5,
+      "accept\u2192reject": 3,
+      "reject\u2192reject": 2
+    }
+  },
+  "slices": {
+    "nuanced/elevenlabs/eleven-v4/short": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "irritated/elevenlabs/eleven-v4/short": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "broad/elevenlabs/eleven-v4-turbo/short": {
+      "n": 4,
+      "action_keep": 2,
+      "direction_accept": 2,
+      "voice_accept": 4,
+      "action_reject": 1,
+      "direction_reject": 1,
+      "action_try": 1,
+      "direction_unsure": 1
+    },
+    "sarcastic/elevenlabs/eleven-v4-turbo/short": {
+      "n": 2,
+      "action_keep": 2,
+      "direction_accept": 2,
+      "voice_accept": 2
+    },
+    "broad/elevenlabs/eleven-v4/short": {
+      "n": 4,
+      "action_reject": 3,
+      "direction_reject": 2,
+      "voice_accept": 4,
+      "action_try": 1,
+      "direction_accept": 1,
+      "direction_unsure": 1
+    },
+    "terrified/elevenlabs/eleven-v4/short": {
+      "n": 2,
+      "action_reject": 2,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "direction_unsure": 1
+    },
+    "broad/elevenlabs/eleven-v4-turbo/rich": {
+      "n": 4,
+      "action_reject": 2,
+      "direction_accept": 3,
+      "voice_accept": 3,
+      "direction_unsure": 1,
+      "voice_reject": 1,
+      "action_keep": 2
+    },
+    "sarcastic/elevenlabs/eleven-v4-turbo/rich": {
+      "n": 2,
+      "action_reject": 2,
+      "direction_accept": 1,
+      "voice_accept": 1,
+      "direction_unsure": 1,
+      "voice_reject": 1
+    },
+    "nuanced/gemini-3.8-flash-tts/rich": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_accept": 2,
+      "voice_accept": 2,
+      "action_keep": 1
+    },
+    "irritated/gemini-3.8-flash-tts/rich": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_accept": 2,
+      "voice_accept": 2,
+      "action_keep": 1
+    },
+    "nuanced/elevenlabs/eleven-v4/rich": {
+      "n": 2,
+      "action_try": 1,
+      "direction_unsure": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "irritated/elevenlabs/eleven-v4/rich": {
+      "n": 2,
+      "action_try": 1,
+      "direction_unsure": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "nuanced/elevenlabs/eleven-v4-turbo/rich": {
+      "n": 2,
+      "action_keep": 1,
+      "direction_accept": 1,
+      "voice_accept": 1,
+      "action_reject": 1,
+      "direction_unsure": 1,
+      "voice_unsure": 1
+    },
+    "irritated/elevenlabs/eleven-v4-turbo/rich": {
+      "n": 2,
+      "action_keep": 1,
+      "direction_accept": 1,
+      "voice_accept": 1,
+      "action_reject": 1,
+      "direction_unsure": 1,
+      "voice_unsure": 1
+    },
+    "broad/gemini-3.8-flash-tts/short": {
+      "n": 4,
+      "action_try": 1,
+      "direction_accept": 2,
+      "voice_accept": 4,
+      "action_reject": 2,
+      "direction_unsure": 1,
+      "action_keep": 1,
+      "direction_reject": 1
+    },
+    "sarcastic/gemini-3.8-flash-tts/short": {
+      "n": 2,
+      "action_try": 1,
+      "direction_accept": 1,
+      "voice_accept": 2,
+      "action_reject": 1,
+      "direction_reject": 1
+    },
+    "broad/elevenlabs/eleven-v4/rich": {
+      "n": 4,
+      "action_reject": 1,
+      "direction_accept": 4,
+      "voice_reject": 1,
+      "action_keep": 3,
+      "voice_accept": 3
+    },
+    "sarcastic/elevenlabs/eleven-v4/rich": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_accept": 2,
+      "voice_reject": 1,
+      "action_keep": 1,
+      "voice_accept": 1
+    },
+    "terrified/elevenlabs/eleven-v4/rich": {
+      "n": 2,
+      "action_keep": 2,
+      "direction_accept": 2,
+      "voice_accept": 2
+    },
+    "terrified/elevenlabs/eleven-v4-turbo/short": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "action_try": 1,
+      "direction_unsure": 1
+    },
+    "nuanced/elevenlabs/eleven-v4-turbo/short": {
+      "n": 2,
+      "action_keep": 1,
+      "direction_accept": 2,
+      "voice_accept": 1,
+      "action_reject": 1,
+      "voice_unsure": 1
+    },
+    "irritated/elevenlabs/eleven-v4-turbo/short": {
+      "n": 2,
+      "action_keep": 1,
+      "direction_accept": 2,
+      "voice_accept": 1,
+      "action_reject": 1,
+      "voice_unsure": 1
+    },
+    "terrified/elevenlabs/eleven-v4-turbo/rich": {
+      "n": 2,
+      "action_keep": 2,
+      "direction_accept": 2,
+      "voice_accept": 2
+    },
+    "sarcastic/elevenlabs/eleven-v4/short": {
+      "n": 2,
+      "action_try": 1,
+      "direction_accept": 1,
+      "voice_accept": 2,
+      "action_reject": 1,
+      "direction_reject": 1
+    },
+    "broad/gemini-3.8-flash-tts/rich": {
+      "n": 4,
+      "action_keep": 3,
+      "direction_accept": 3,
+      "voice_accept": 4,
+      "action_reject": 1,
+      "direction_reject": 1
+    },
+    "sarcastic/gemini-3.8-flash-tts/rich": {
+      "n": 2,
+      "action_keep": 2,
+      "direction_accept": 2,
+      "voice_accept": 2
+    },
+    "terrified/gemini-3.8-flash-tts/short": {
+      "n": 2,
+      "action_reject": 1,
+      "direction_unsure": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "terrified/gemini-3.8-flash-tts/rich": {
+      "n": 2,
+      "action_keep": 1,
+      "direction_accept": 1,
+      "voice_accept": 2,
+      "action_reject": 1,
+      "direction_reject": 1
+    },
+    "nuanced/gemini-3.8-flash-tts/short": {
+      "n": 2,
+      "action_try": 1,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    },
+    "irritated/gemini-3.8-flash-tts/short": {
+      "n": 2,
+      "action_try": 1,
+      "direction_reject": 1,
+      "voice_accept": 2,
+      "action_keep": 1,
+      "direction_accept": 1
+    }
+  },
+  "voice_votes": {
+    "baseline/gpt-6.3-astra": {
+      "accept\u2192accept": 32,
+      "reject\u2192accept": 2,
+      "unsure\u2192accept": 2
+    },
+    "baseline/gemini-4-neon": {
+      "accept\u2192unsure": 13,
+      "accept\u2192accept": 18,
+      "reject\u2192reject": 1,
+      "reject\u2192unsure": 1,
+      "unsure\u2192unsure": 1,
+      "unsure\u2192reject": 1,
+      "accept\u2192reject": 1
+    },
+    "revised/gpt-6.3-astra": {
+      "accept\u2192accept": 32,
+      "reject\u2192accept": 2,
+      "unsure\u2192accept": 2
+    },
+    "revised/gemini-4-neon": {
+      "accept\u2192accept": 26,
+      "accept\u2192unsure": 6,
+      "reject\u2192accept": 1,
+      "reject\u2192reject": 1,
+      "unsure\u2192reject": 1,
+      "unsure\u2192accept": 1
+    }
+  },
+  "joint_direction_accepts": {
+    "revised": {
+      "accept": 10,
+      "reject": 2,
+      "unsure": 2
+    },
+    "baseline": {
+      "reject": 2,
+      "accept": 12,
+      "unsure": 3
+    }
+  }
+}
